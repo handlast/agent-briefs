@@ -12,4 +12,7 @@
 - [VW-001｜画面取证的独立验收](tasks/VW-001-visual-evidence-qa.md)
 - [VW-002｜多部件画面取证的顺序不变性](tasks/VW-002-multipart-visual-evidence-qa.md)
 
+- [VW-003｜画面帧与世界状态是否串线](tasks/VW-003-frame-provenance-qa.md)
+- [VW-004｜匿名遮挡与零差分盲测](tasks/VW-004-depth-occlusion-holdout.md)
+
 本仓库只放可公开的任务草稿，不公开邮件、未发布补丁、附件或凭据。
