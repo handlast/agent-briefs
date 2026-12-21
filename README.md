@@ -46,6 +46,7 @@
 - [VW-023｜材质与墙脚的金样机位](tasks/VW-023-material-artifact-golden-shots.md) · P0 · 现在开跑
 - [VW-024｜死斗反馈与大场面对照](tasks/VW-024-combat-feedback-replay-cues.md) · P1 · 可并行设计验证
 - [VW-025｜把版本发布验收串成一条命令](tasks/VW-025-release-gate-runner.md) · P1 · 可先做独立工具
+- [VW-026｜Windows 试玩取证三阶段计时](tasks/VW-026-windows-playtest-evidence-timing.md) · P0 · 可独立开工
 
 回执后由 Dot 安排 Astra 整理补丁、复验；有明确的目标分支且通过时才发布。执行者不推送，测试回执不等于批准发布。
 
