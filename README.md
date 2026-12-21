@@ -15,4 +15,6 @@
 - [VW-003｜画面帧与世界状态是否串线](tasks/VW-003-frame-provenance-qa.md)
 - [VW-004｜匿名遮挡与零差分盲测](tasks/VW-004-depth-occlusion-holdout.md)
 
+- [VW-005｜从虚幻借低成本视觉做法](tasks/VW-005-unreal-visual-roi.md)
+
 本仓库只放可公开的任务草稿，不公开邮件、未发布补丁、附件或凭据。
