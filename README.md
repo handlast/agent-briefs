@@ -28,6 +28,7 @@
 - [VW-010｜Rust 物理候选的等价与性能验收](tasks/VW-010-rust-kernel-parity-and-budget.md)
 - [VW-011｜找回旧涩谷串流优化的源码](tasks/VW-011-recover-ward-streaming-source.md)
 - [VW-012｜涩谷串流：碰撞不变再提速](tasks/VW-012-streaming-collision-parity.md)
+- [VW-013｜只做墙脚接地，不压暗地面](tasks/VW-013-contact-wear-without-floor-darkening.md)
 
 回执后由 Dot 安排 Astra 整理补丁、复验；有明确的目标分支且通过时才发布。执行者不推送，测试回执不等于批准发布。
 
