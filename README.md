@@ -17,4 +17,6 @@
 
 - [VW-005｜从虚幻借低成本视觉做法](tasks/VW-005-unreal-visual-roi.md)
 
+- [VW-006｜大招叠加时的特效可读性](tasks/VW-006-fx-readability-under-load.md)
+
 本仓库只放可公开的任务草稿，不公开邮件、未发布补丁、附件或凭据。
