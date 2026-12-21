@@ -50,6 +50,8 @@
 
 - [VW-027｜画面回放：原机位与重放不混淆](tasks/VW-027-render-replay-checkpoint-spike.md) · P1 · 可独立验证
 
+- [VW-028｜真实试玩：一组同帧取证走到底](tasks/VW-028-single-draw-evidence-receipt.md) · P0 · 立即开工
+
 回执后由 Dot 安排 Astra 整理补丁、复验；有明确的目标分支且通过时才发布。执行者不推送，测试回执不等于批准发布。
 
 本仓库只放可公开的任务草稿，不公开邮件、未发布补丁、附件或凭据。
