@@ -19,4 +19,15 @@
 
 - [VW-006｜大招叠加时的特效可读性](tasks/VW-006-fx-readability-under-load.md)
 
+
+发布复验队列（按任务依赖执行）：
+
+- [VW-007｜统一地形回执的发布验收](tasks/VW-007-terrain-receipt-release-qa.md)
+- [VW-008｜不透明物体的 ID＋深度接入与盲测](tasks/VW-008-opaque-id-depth-playtest.md)
+- [VW-009｜贴面磨损原型的实景复验](tasks/VW-009-surface-wear-playtest-qa.md)
+- [VW-010｜Rust 物理候选的等价与性能验收](tasks/VW-010-rust-kernel-parity-and-budget.md)
+- [VW-011｜找回旧涩谷串流优化的源码](tasks/VW-011-recover-ward-streaming-source.md)
+
+回执后由 Dot 安排 Astra 整理补丁、复验；有明确的目标分支且通过时才发布。执行者不推送，测试回执不等于批准发布。
+
 本仓库只放可公开的任务草稿，不公开邮件、未发布补丁、附件或凭据。
