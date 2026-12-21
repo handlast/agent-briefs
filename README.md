@@ -27,6 +27,7 @@
 - [VW-009｜贴面磨损原型的实景复验](tasks/VW-009-surface-wear-playtest-qa.md)
 - [VW-010｜Rust 物理候选的等价与性能验收](tasks/VW-010-rust-kernel-parity-and-budget.md)
 - [VW-011｜找回旧涩谷串流优化的源码](tasks/VW-011-recover-ward-streaming-source.md)
+- [VW-012｜涩谷串流：碰撞不变再提速](tasks/VW-012-streaming-collision-parity.md)
 
 回执后由 Dot 安排 Astra 整理补丁、复验；有明确的目标分支且通过时才发布。执行者不推送，测试回执不等于批准发布。
 
