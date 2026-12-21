@@ -30,6 +30,23 @@
 - [VW-012｜涩谷串流：碰撞不变再提速](tasks/VW-012-streaming-collision-parity.md)
 - [VW-013｜只做墙脚接地，不压暗地面](tasks/VW-013-contact-wear-without-floor-darkening.md)
 
+## 蜂群并行任务（VW-014 至 VW-025）
+
+先派 **P0 · 现在开跑**。每个工作单元独立交付，不多路改同一文件。依赖任务可先准备夹具，再接真实功能。外部执行者不推送，由 Astra 独立验收和局部优化。
+
+- [VW-014｜陌生技能盲测题库](tasks/VW-014-held-out-scene-fixtures.md) · P0 · 现在开跑
+- [VW-015｜技能部件身份与生命周期清点](tasks/VW-015-effect-lifecycle-registry-audit.md) · P0 · 现在开跑
+- [VW-016｜透明与泛光的证据边界](tasks/VW-016-transparent-effects-observation.md) · P1 · 可并行做夹具
+- [VW-017｜运动与碎片变形的时序盲测](tasks/VW-017-visual-motion-track-holdout.md) · P1 · 可先造样本，接入等 VW-008
+- [VW-018｜真实试玩取证夹具提速](tasks/VW-018-playtest-evidence-harness.md) · P0 · 现在开跑
+- [VW-019｜眼睛关闭时的性能门禁](tasks/VW-019-diagnostic-idle-overhead-gate.md) · P0 · 现在开跑
+- [VW-020｜手操与观战切镜头证据一致性](tasks/VW-020-camera-mode-receipt-parity.md) · P0 · 现在开跑
+- [VW-021｜大范围场景破坏的慢帧拆账](tasks/VW-021-large-scene-destroy-profile.md) · P0 · 现在开跑
+- [VW-022｜Rust 跨边界拷贝成本基准](tasks/VW-022-native-boundary-cost-replay.md) · P1 · 工具可先做，热点等 VW-021
+- [VW-023｜材质与墙脚的金样机位](tasks/VW-023-material-artifact-golden-shots.md) · P0 · 现在开跑
+- [VW-024｜死斗反馈与大场面对照](tasks/VW-024-combat-feedback-replay-cues.md) · P1 · 可并行设计验证
+- [VW-025｜把版本发布验收串成一条命令](tasks/VW-025-release-gate-runner.md) · P1 · 可先做独立工具
+
 回执后由 Dot 安排 Astra 整理补丁、复验；有明确的目标分支且通过时才发布。执行者不推送，测试回执不等于批准发布。
 
 本仓库只放可公开的任务草稿，不公开邮件、未发布补丁、附件或凭据。
