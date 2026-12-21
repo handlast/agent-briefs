@@ -37,7 +37,7 @@
 - [VW-014｜陌生技能盲测题库](tasks/VW-014-held-out-scene-fixtures.md) · P0 · 现在开跑
 - [VW-015｜技能部件身份与生命周期清点](tasks/VW-015-effect-lifecycle-registry-audit.md) · P0 · 现在开跑
 - [VW-016｜透明与泛光的证据边界](tasks/VW-016-transparent-effects-observation.md) · P1 · 可并行做夹具
-- [VW-017｜运动与碎片变形的时序盲测](tasks/VW-017-visual-motion-track-holdout.md) · P1 · 可先造样本，接入等 VW-008
+- [VW-017｜运动与碎片变形的时序盲测](tasks/VW-017-visual-motion-track-holdout.md) · P0 · 实景输入已齐，可立即盲测
 - [VW-018｜真实试玩取证夹具提速](tasks/VW-018-playtest-evidence-harness.md) · P0 · 现在开跑
 - [VW-019｜眼睛关闭时的性能门禁](tasks/VW-019-diagnostic-idle-overhead-gate.md) · P0 · 现在开跑
 - [VW-020｜手操与观战切镜头证据一致性](tasks/VW-020-camera-mode-receipt-parity.md) · P0 · 现在开跑
