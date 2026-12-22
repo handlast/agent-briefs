@@ -80,3 +80,5 @@
 - [VW-048｜碎块交接物理身份与再次受击](tasks/VW-048-debris-ownership-roundtrip.md) · P0 · VW-039 原执行者接续，只修状态契约
 - [VW-049｜真正失去支撑的判定](tasks/VW-049-support-loss-transition.md) · P0 · 独立结构核心与反例
 - [VW-050｜稳定向量槽位分配](tasks/VW-050-stable-vector-slot-replay.md) · P0 · 真实路线只读回放，先证明收益空间
+
+- [VW-051｜分段向量槽与真实消费者一致性](tasks/VW-051-segmented-vector-slot-authority.md) · P0 · 独立影子回放，不改默认路径
