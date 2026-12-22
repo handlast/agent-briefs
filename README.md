@@ -88,3 +88,5 @@
 - [VW-053｜眼睛：物体身份与真实支撑证据](tasks/VW-053-eye-world-state-provenance.md) · P0 · 独立只读诊断，不改生产物理
 
 - [VW-054｜未结算坍塌跨区交接](tasks/VW-054-pending-collapse-streaming-handoff.md) · P0 · 仅待办生命周期，与接触算法分开
+
+- [VW-055｜共享法线材质库独立样本及实景 QA](tasks/VW-055-normal-material-fixtures-and-qa.md) · P0 · Helium，不改生产着色器
