@@ -78,3 +78,5 @@
 - [VW-046｜地图向量稀疏增量](tasks/VW-046-incremental-vector-apply-dirty.md) · P0 · 更新契约及独立回放候选
 - [VW-047｜Rust 碎片内核与热点毫秒对照](tasks/VW-047-rust-noise-fracture-hotspots.md) · P0 · VW-044 原执行者接续，独立 Rust 性能与等价
 - [VW-048｜碎块交接物理身份与再次受击](tasks/VW-048-debris-ownership-roundtrip.md) · P0 · VW-039 原执行者接续，只修状态契约
+- [VW-049｜真正失去支撑的判定](tasks/VW-049-support-loss-transition.md) · P0 · 独立结构核心与反例
+- [VW-050｜稳定向量槽位分配](tasks/VW-050-stable-vector-slot-replay.md) · P0 · 真实路线只读回放，先证明收益空间
