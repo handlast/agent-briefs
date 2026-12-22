@@ -82,3 +82,5 @@
 - [VW-050｜稳定向量槽位分配](tasks/VW-050-stable-vector-slot-replay.md) · P0 · 真实路线只读回放，先证明收益空间
 
 - [VW-051｜分段向量槽与真实消费者一致性](tasks/VW-051-segmented-vector-slot-authority.md) · P0 · 独立影子回放，不改默认路径
+
+- [VW-052｜实际接触支撑与回访历史](tasks/VW-052-exact-support-contact-revisit.md) · P0 · 仅接续 VW-049 结构核心
