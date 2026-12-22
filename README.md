@@ -94,3 +94,5 @@
 - [VW-056｜真实脱落碎片输入采集](tasks/VW-056-real-detached-fragment-input.md) · P0 · Helium 只读实际命中，准备多边形实战输入
 
 - [VW-057｜多边形碎片独立几何验收器](tasks/VW-057-polygon-fragment-independent-oracle.md) · P0 · Helium 单独真值判定，不改生成器
+
+- [VW-058｜真实碎块到渲染部件的身份链](tasks/VW-058-detached-fragment-render-provenance.md) · P0 · Helium，只读接入审计，独立于生成器
