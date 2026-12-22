@@ -90,3 +90,7 @@
 - [VW-054｜未结算坍塌跨区交接](tasks/VW-054-pending-collapse-streaming-handoff.md) · P0 · 仅待办生命周期，与接触算法分开
 
 - [VW-055｜共享法线材质库独立样本及实景 QA](tasks/VW-055-normal-material-fixtures-and-qa.md) · P0 · Helium，不改生产着色器
+
+- [VW-056｜真实脱落碎片输入采集](tasks/VW-056-real-detached-fragment-input.md) · P0 · Helium 只读实际命中，准备多边形实战输入
+
+- [VW-057｜多边形碎片独立几何验收器](tasks/VW-057-polygon-fragment-independent-oracle.md) · P0 · Helium 单独真值判定，不改生成器
