@@ -72,3 +72,4 @@
 - [VW-040｜真实破坏长帧基准](tasks/VW-040-structural-hitch-replay.md) · P0 · 独立测量工具，生产代码只读
 - [VW-041｜建筑材质实际覆盖](tasks/VW-041-ward-building-material-coverage.md) · P0 · 只改材质分配
 - [VW-042｜大块建筑局部细分](tasks/VW-042-local-vector-fracture-unit.md) · P0 · 独立几何及预算验证
+- [VW-043｜任意尺寸向量块细分精确编码](tasks/VW-043-exact-fracture-cell-encoding.md) · P0 · 几何与传输独立验证，不改生产协议
