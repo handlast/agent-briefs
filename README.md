@@ -74,3 +74,5 @@
 - [VW-042｜大块建筑局部细分](tasks/VW-042-local-vector-fracture-unit.md) · P0 · 独立几何及预算验证
 - [VW-043｜任意尺寸向量块细分精确编码](tasks/VW-043-exact-fracture-cell-encoding.md) · P0 · 几何与传输独立验证，不改生产协议
 - [VW-044｜受控噪声的不规则多边形碎块](tasks/VW-044-noise-shaped-vector-fragments.md) · P0 · 独立几何原型，与 VW-043 并行
+- [VW-045｜Rust 批量空间索引内核](tasks/VW-045-rust-spatial-cells-kernel.md) · P0 · 真实换区数据与端到端核验，默认关闭
+- [VW-046｜地图向量稀疏增量](tasks/VW-046-incremental-vector-apply-dirty.md) · P0 · 更新契约及独立回放候选
