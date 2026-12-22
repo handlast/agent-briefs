@@ -66,4 +66,7 @@
 - [VW-034｜Helium：实战主线回归完整性](tasks/VW-034-engine-regression-integrity.md) · P0 · 离线独立，避开 Neon 与待验补丁
 - [VW-035｜Helium：技能场景交互契约](tasks/VW-035-skill-scene-contract-audit.md) · P0 · 乙骨/里香真实物理交互，独立后端验证
 - [VW-036｜Helium：原生技能的真实场景接触](tasks/VW-036-native-skill-contact-authority.md) · P0 · 真实命中身份、墙面接触和防二次破坏
-- [VW-037｜涩谷建筑支撑与碎块跨区连续性](tasks/VW-037-ward-structural-continuity.md) · P0 · 真实结构和性能验收，独立于装配系统
+- [VW-037｜涩谷建筑支撑与碎块跨区连续性](tasks/VW-037-ward-structural-continuity.md) · 总验收目标 · 不直接派发，拆成下列小任务
+- [VW-038｜建筑连接与支撑](tasks/VW-038-structural-support-neighbors.md) · P0 · 只改结构核心
+- [VW-039｜跨区飞散碎块所有权](tasks/VW-039-ward-debris-lifecycle.md) · P0 · 只改串流交接
+- [VW-040｜真实破坏长帧基准](tasks/VW-040-structural-hitch-replay.md) · P0 · 独立测量工具，生产代码只读
