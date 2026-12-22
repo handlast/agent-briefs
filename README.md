@@ -65,3 +65,4 @@
 - [VW-033｜Helium：死斗实际体验验收](tasks/VW-033-combat-release-hardware-qa.md) · P0 · 独立实机证据
 - [VW-034｜Helium：实战主线回归完整性](tasks/VW-034-engine-regression-integrity.md) · P0 · 离线独立，避开 Neon 与待验补丁
 - [VW-035｜Helium：技能场景交互契约](tasks/VW-035-skill-scene-contract-audit.md) · P0 · 乙骨/里香真实物理交互，独立后端验证
+- [VW-036｜Helium：原生技能的真实场景接触](tasks/VW-036-native-skill-contact-authority.md) · P0 · 真实命中身份、墙面接触和防二次破坏
