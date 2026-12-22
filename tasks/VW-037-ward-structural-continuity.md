@@ -1,4 +1,5 @@
 # VW-037｜实际涩谷建筑坍塌与碎块连续性（P0）
+> 调整：本文件是验收总目标，不再作为新执行任务直接指派。由 Dot 分解为 [VW-038 支撑](VW-038-structural-support-neighbors.md)、[VW-039 碎块交接](VW-039-ward-debris-lifecycle.md)、[VW-040 独立基准](VW-040-structural-hitch-replay.md)，每人仅领一个小任务，不得自行再分派；若此前已经领 VW-037，先与所有者核对，不重复施工。
 
 基线：产品仓库 handlast/vector-world，main `05d6e476af6cffaa2a3fefb25b75d87b5378f8ca`。仅本地工作；不要 push、不要建立远端分支。不需要旧的私有补丁。由所有者指派后开工。
 
