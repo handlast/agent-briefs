@@ -77,3 +77,4 @@
 - [VW-045｜Rust 批量空间索引内核](tasks/VW-045-rust-spatial-cells-kernel.md) · P0 · 真实换区数据与端到端核验，默认关闭
 - [VW-046｜地图向量稀疏增量](tasks/VW-046-incremental-vector-apply-dirty.md) · P0 · 更新契约及独立回放候选
 - [VW-047｜Rust 碎片内核与热点毫秒对照](tasks/VW-047-rust-noise-fracture-hotspots.md) · P0 · VW-044 原执行者接续，独立 Rust 性能与等价
+- [VW-048｜碎块交接物理身份与再次受击](tasks/VW-048-debris-ownership-roundtrip.md) · P0 · VW-039 原执行者接续，只修状态契约
