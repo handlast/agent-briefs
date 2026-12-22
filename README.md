@@ -70,3 +70,5 @@
 - [VW-038｜建筑连接与支撑](tasks/VW-038-structural-support-neighbors.md) · P0 · 只改结构核心
 - [VW-039｜跨区飞散碎块所有权](tasks/VW-039-ward-debris-lifecycle.md) · P0 · 只改串流交接
 - [VW-040｜真实破坏长帧基准](tasks/VW-040-structural-hitch-replay.md) · P0 · 独立测量工具，生产代码只读
+- [VW-041｜建筑材质实际覆盖](tasks/VW-041-ward-building-material-coverage.md) · P0 · 只改材质分配
+- [VW-042｜大块建筑局部细分](tasks/VW-042-local-vector-fracture-unit.md) · P0 · 独立几何及预算验证
