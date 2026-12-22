@@ -86,3 +86,5 @@
 - [VW-052｜实际接触支撑与回访历史](tasks/VW-052-exact-support-contact-revisit.md) · P0 · 仅接续 VW-049 结构核心
 
 - [VW-053｜眼睛：物体身份与真实支撑证据](tasks/VW-053-eye-world-state-provenance.md) · P0 · 独立只读诊断，不改生产物理
+
+- [VW-054｜未结算坍塌跨区交接](tasks/VW-054-pending-collapse-streaming-handoff.md) · P0 · 仅待办生命周期，与接触算法分开
