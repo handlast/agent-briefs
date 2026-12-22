@@ -59,3 +59,7 @@
 本仓库只放可公开的任务草稿，不公开邮件、未发布补丁、附件或凭据。
 - [VW-030｜压低遮挡诊断的整场重绘开销](tasks/VW-030-depth-redraw-cost.md) · P1 · 可先梳理，A/B 用私有候选
 - [VW-031｜让路面细节跟着真正绘制的路面走](tasks/VW-031-ward-street-surface-owner.md) · P0 · 独立于入口磨损样板
+
+## 实战优先阶段
+- [VW-032｜Neon：涩谷街头破墙演出打磨](tasks/VW-032-shibuya-combat-destruction-art.md) · P0 · 玩法保留，只改视觉
+- [VW-033｜Helium：死斗实际体验验收](tasks/VW-033-combat-release-hardware-qa.md) · P0 · 独立实机证据
