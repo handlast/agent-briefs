@@ -9,7 +9,7 @@
 
 ## Helium 当前接单队列（2026-12-23）
 
-**2026-12-23 23:35：所有者指派 Helium 领取 VW-061/062/063，均为独立事前调查；VW-059 待原回执；VW-060 已验收，勿重复领取。READY 立即可领。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（调查基线 `63747cda0f61cc52294bf1a43628106663b9da0d`，当前主线可能更新）；两版分别记 SHA，不把历史数据当作最新验收。
+**2026-12-23 23:35：VW-061/062/063 三项前置已交付并独立复核，第一轮 Astra 正在实现；VW-059 待原回执；VW-060 已发布。勿重复领取已交付事项。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（调查基线 `63747cda0f61cc52294bf1a43628106663b9da0d`，当前主线可能更新）；两版分别记 SHA，不把历史数据当作最新验收。
 
 | 状态 | 编号 | 领取入口 |
 | --- | --- | --- |
@@ -20,9 +20,9 @@
 | REVIEWED | VW-058 | [碎片身份链与实际渲染](tasks/VW-058-detached-fragment-render-provenance.md) |
 | READY | VW-059 | [完整街景连续表面，减轻网格](tasks/VW-059-continuous-world-surface.md) |
 | RELEASED | VW-060 | [低成本夜景光照场](tasks/VW-060-budgeted-night-light-field.md) |
-| READY | VW-061 | [楼梯通用参数与真实几何资料](tasks/VW-061-parametric-stair-research.md) |
-| READY | VW-062 | [多风格建筑形状语法与噪声资料](tasks/VW-062-building-style-grammar-research.md) |
-| READY | VW-063 | [可变尺寸向量块生产调用链](tasks/VW-063-variable-vector-geometry-consumer-audit.md) |
+| REVIEWED | VW-061 | [楼梯通用参数与真实几何资料](tasks/VW-061-parametric-stair-research.md) |
+| REVIEWED | VW-062 | [多风格建筑形状语法与噪声资料](tasks/VW-062-building-style-grammar-research.md) |
+| REVIEWED | VW-063 | [可变尺寸向量块生产调用链](tasks/VW-063-variable-vector-geometry-consumer-audit.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
