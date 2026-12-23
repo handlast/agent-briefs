@@ -13,7 +13,7 @@
 
 | 状态 | 编号 | 领取入口 |
 | --- | --- | --- |
-| DOT_IN_PROGRESS | VW-039 | [零位移脱落构件持久化（仅12月23日新增反例）](tasks/VW-039-ward-debris-lifecycle.md) |
+| HOLD | VW-039 | [零位移脱落构件持久化（仅12月23日新增反例）](tasks/VW-039-ward-debris-lifecycle.md) |
 | READY | VW-055 | [共享法线材质独立 QA](tasks/VW-055-normal-material-fixtures-and-qa.md) |
 | READY | VW-056 | [真实脱落材料采集](tasks/VW-056-real-detached-fragment-input.md) |
 | READY | VW-057 | [多边形几何独立验收器](tasks/VW-057-polygon-fragment-independent-oracle.md) |
