@@ -36,6 +36,8 @@
 | REVIEWED | VW-078 | [室内家具自动摆放与通道规划](tasks/VW-078-furniture-placement-constraints.md) |
 | REVIEWED | VW-079 | [全图家具模板、种子与加载预算](tasks/VW-079-furniture-template-budget.md) |
 | REVIEWED | VW-080 | [家具组合独立验收器](tasks/VW-080-furniture-assembly-independent-qa.md) |
+| WAIT_INPUT | VW-083 | [新楼梯+家具+外楼真实玩法独立验收](tasks/VW-083-unified-shapes-live-acceptance.md) |
+| WAIT_INPUT | VW-084 | [新构件Windows原生GPU/流式性能验收](tasks/VW-084-unified-shapes-windows-performance.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
@@ -157,3 +159,8 @@
 - [VW-078｜室内家具自动摆放与通道规划](tasks/VW-078-furniture-placement-constraints.md)
 - [VW-079｜全图家具模板、种子与加载预算](tasks/VW-079-furniture-template-budget.md)
 - [VW-080｜家具组合独立验收器](tasks/VW-080-furniture-assembly-independent-qa.md)
+
+
+## 联合候选后置验收
+- [VW-083｜真实楼梯与家具、外楼联合玩法](tasks/VW-083-unified-shapes-live-acceptance.md) · WAIT_INPUT，所有者提供精确候选或批准发布后再运行。
+- [VW-084｜实际 Windows GPU 和预算](tasks/VW-084-unified-shapes-windows-performance.md) · WAIT_INPUT，预备测量，不作未验证FPS承诺。
