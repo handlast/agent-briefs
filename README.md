@@ -9,7 +9,7 @@
 
 ## Helium 当前接单队列（2026-12-23）
 
-**2026-12-24 00:42：VW-065/066 独立验收工具已回执复核；VW-070～080 家具/街景十一份均已回执，Astra 分组复验及修订中。VW-061/062/063 已复核；VW-059 待原回执；VW-060 已发布。勿重复领取已交付事项。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（调查基线 `63747cda0f61cc52294bf1a43628106663b9da0d`，当前主线可能更新）；两版分别记 SHA，不把历史数据当作最新验收。
+**2026-12-24 00:42：VW-065/066 独立验收工具已回执复核；VW-070～080 家具/街景十一份均已回执并完成分组离线复验，28套严格静态候选、3套条件候选、4套拒绝；原生 Astra 独立接入实景中。不是生产验收。VW-061/062/063 已复核；VW-059 待原回执；VW-060 已发布。勿重复领取已交付事项。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（调查基线 `63747cda0f61cc52294bf1a43628106663b9da0d`，当前主线可能更新）；两版分别记 SHA，不把历史数据当作最新验收。
 
 | 状态 | 编号 | 领取入口 |
 | --- | --- | --- |
@@ -25,17 +25,17 @@
 | REVIEWED | VW-063 | [可变尺寸向量块生产调用链](tasks/VW-063-variable-vector-geometry-consumer-audit.md) |
 | REVIEWED | VW-065 | [可变尺寸支撑与坍塌独立真值](tasks/VW-065-variable-geometry-support-oracle.md) |
 | REVIEWED | VW-066 | [楼梯和建筑布局独立验收器](tasks/VW-066-building-layout-independent-oracle.md) |
-| REVIEWING | VW-070 | [家具分类、尺寸与组合规则资料](tasks/VW-070-furniture-shape-reference.md) |
-| REVIEWING | VW-071 | [餐桌、办公桌与会议桌](tasks/VW-071-parametric-tables-desks.md) |
-| REVIEWING | VW-072 | [普通椅、餐椅、凳子与长椅](tasks/VW-072-parametric-seats-benches.md) |
-| REVIEWING | VW-073 | [办公转椅、人体工学椅](tasks/VW-073-parametric-office-chair.md) |
-| REVIEWING | VW-074 | [柜子、书架、置物架与抽屉柜](tasks/VW-074-parametric-storage.md) |
-| REVIEWING | VW-075 | [沙发、休息座椅与床](tasks/VW-075-parametric-soft-furniture.md) |
-| REVIEWING | VW-076 | [商场柜台、展台、货架和展示柜](tasks/VW-076-parametric-retail-fixtures.md) |
-| REVIEWING | VW-077 | [街景设施：长凳、垃圾桶、护栏、路桩、灯杆](tasks/VW-077-parametric-street-furniture.md) |
-| REVIEWING | VW-078 | [室内家具自动摆放与通道规划](tasks/VW-078-furniture-placement-constraints.md) |
-| REVIEWING | VW-079 | [全图家具模板、种子与加载预算](tasks/VW-079-furniture-template-budget.md) |
-| REVIEWING | VW-080 | [家具组合独立验收器](tasks/VW-080-furniture-assembly-independent-qa.md) |
+| REVIEWED | VW-070 | [家具分类、尺寸与组合规则资料](tasks/VW-070-furniture-shape-reference.md) |
+| REVIEWED | VW-071 | [餐桌、办公桌与会议桌](tasks/VW-071-parametric-tables-desks.md) |
+| REVIEWED | VW-072 | [普通椅、餐椅、凳子与长椅](tasks/VW-072-parametric-seats-benches.md) |
+| REVIEWED | VW-073 | [办公转椅、人体工学椅](tasks/VW-073-parametric-office-chair.md) |
+| REVIEWED | VW-074 | [柜子、书架、置物架与抽屉柜](tasks/VW-074-parametric-storage.md) |
+| REVIEWED | VW-075 | [沙发、休息座椅与床](tasks/VW-075-parametric-soft-furniture.md) |
+| REVIEWED | VW-076 | [商场柜台、展台、货架和展示柜](tasks/VW-076-parametric-retail-fixtures.md) |
+| REVIEWED | VW-077 | [街景设施：长凳、垃圾桶、护栏、路桩、灯杆](tasks/VW-077-parametric-street-furniture.md) |
+| REVIEWED | VW-078 | [室内家具自动摆放与通道规划](tasks/VW-078-furniture-placement-constraints.md) |
+| REVIEWED | VW-079 | [全图家具模板、种子与加载预算](tasks/VW-079-furniture-template-budget.md) |
+| REVIEWED | VW-080 | [家具组合独立验收器](tasks/VW-080-furniture-assembly-independent-qa.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
