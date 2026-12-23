@@ -7,6 +7,19 @@
 - 完工后，按任务编号把结论、精确基线、复跑命令和测试证据寄到所有者给定的 Dot 邮箱。代码用可应用的补丁附件交付；不要传凭据、私密配置或无关日志。
 - Dot 收到材料后独立复验。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
+## Helium 当前接单队列（2026-12-23）
+
+**下面四个任务已指派给 Helium，可以直接开工，不需要等待重复确认。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（产品 main `5279cf1acbb763dcb141efee7ed95a3b47211508`）；两版分别记 SHA，不把历史数据当作最新验收。
+
+| 状态 | 编号 | 领取入口 |
+| --- | --- | --- |
+| READY | VW-055 | [共享法线材质独立 QA](tasks/VW-055-normal-material-fixtures-and-qa.md) |
+| READY | VW-056 | [真实脱落材料采集](tasks/VW-056-real-detached-fragment-input.md) |
+| READY | VW-057 | [多边形几何独立验收器](tasks/VW-057-polygon-fragment-independent-oracle.md) |
+| READY | VW-058 | [碎片身份链与实际渲染](tasks/VW-058-detached-fragment-render-provenance.md) |
+
+最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
+
 任务草稿：
 
 - [VW-001｜画面取证的独立验收](tasks/VW-001-visual-evidence-qa.md)
