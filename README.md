@@ -9,7 +9,7 @@
 
 ## Helium 当前接单队列（2026-12-23）
 
-**2026-12-24 00:19：所有者指派 Helium 新领 VW-065/066，做独立验收工具与反例。VW-061/062/063 已复核；VW-059 待原回执；VW-060 已发布。勿重复领取已交付事项。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（调查基线 `63747cda0f61cc52294bf1a43628106663b9da0d`，当前主线可能更新）；两版分别记 SHA，不把历史数据当作最新验收。
+**2026-12-24 00:25：所有者指派 Helium 领取 VW-070～080 家具/街景并行小任务，以及 VW-065/066 独立验收工具。VW-061/062/063 已复核；VW-059 待原回执；VW-060 已发布。勿重复领取已交付事项。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（调查基线 `63747cda0f61cc52294bf1a43628106663b9da0d`，当前主线可能更新）；两版分别记 SHA，不把历史数据当作最新验收。
 
 | 状态 | 编号 | 领取入口 |
 | --- | --- | --- |
@@ -25,6 +25,17 @@
 | REVIEWED | VW-063 | [可变尺寸向量块生产调用链](tasks/VW-063-variable-vector-geometry-consumer-audit.md) |
 | READY | VW-065 | [可变尺寸支撑与坍塌独立真值](tasks/VW-065-variable-geometry-support-oracle.md) |
 | READY | VW-066 | [楼梯和建筑布局独立验收器](tasks/VW-066-building-layout-independent-oracle.md) |
+| READY | VW-070 | [家具分类、尺寸与组合规则资料](tasks/VW-070-furniture-shape-reference.md) |
+| READY | VW-071 | [餐桌、办公桌与会议桌](tasks/VW-071-parametric-tables-desks.md) |
+| READY | VW-072 | [普通椅、餐椅、凳子与长椅](tasks/VW-072-parametric-seats-benches.md) |
+| READY | VW-073 | [办公转椅、人体工学椅](tasks/VW-073-parametric-office-chair.md) |
+| READY | VW-074 | [柜子、书架、置物架与抽屉柜](tasks/VW-074-parametric-storage.md) |
+| READY | VW-075 | [沙发、休息座椅与床](tasks/VW-075-parametric-soft-furniture.md) |
+| READY | VW-076 | [商场柜台、展台、货架和展示柜](tasks/VW-076-parametric-retail-fixtures.md) |
+| READY | VW-077 | [街景设施：长凳、垃圾桶、护栏、路桩、灯杆](tasks/VW-077-parametric-street-furniture.md) |
+| READY | VW-078 | [室内家具自动摆放与通道规划](tasks/VW-078-furniture-placement-constraints.md) |
+| READY | VW-079 | [全图家具模板、种子与加载预算](tasks/VW-079-furniture-template-budget.md) |
+| READY | VW-080 | [家具组合独立验收器](tasks/VW-080-furniture-assembly-independent-qa.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
@@ -131,3 +142,18 @@
 
 - [VW-065｜可变尺寸构件承重、破坏与回访独立真值](tasks/VW-065-variable-geometry-support-oracle.md) · Helium，只做独立 QA。
 - [VW-066｜楼梯/多风格建筑布局独立验收器](tasks/VW-066-building-layout-independent-oracle.md) · Helium，只做独立 QA。
+
+
+## 家具与街景蜂群：VW-070～080
+彼此独立；每个任务单独交资料、纯初版生成器或 QA。只交补丁，不推送，等 Astra 可变尺寸底层验收后再接入生产。
+- [VW-070｜家具分类、尺寸与组合规则资料](tasks/VW-070-furniture-shape-reference.md)
+- [VW-071｜餐桌、办公桌与会议桌](tasks/VW-071-parametric-tables-desks.md)
+- [VW-072｜普通椅、餐椅、凳子与长椅](tasks/VW-072-parametric-seats-benches.md)
+- [VW-073｜办公转椅、人体工学椅](tasks/VW-073-parametric-office-chair.md)
+- [VW-074｜柜子、书架、置物架与抽屉柜](tasks/VW-074-parametric-storage.md)
+- [VW-075｜沙发、休息座椅与床](tasks/VW-075-parametric-soft-furniture.md)
+- [VW-076｜商场柜台、展台、货架和展示柜](tasks/VW-076-parametric-retail-fixtures.md)
+- [VW-077｜街景设施：长凳、垃圾桶、护栏、路桩、灯杆](tasks/VW-077-parametric-street-furniture.md)
+- [VW-078｜室内家具自动摆放与通道规划](tasks/VW-078-furniture-placement-constraints.md)
+- [VW-079｜全图家具模板、种子与加载预算](tasks/VW-079-furniture-template-budget.md)
+- [VW-080｜家具组合独立验收器](tasks/VW-080-furniture-assembly-independent-qa.md)
