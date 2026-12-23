@@ -19,7 +19,7 @@
 | REVIEWED | VW-057 | [多边形几何独立验收器](tasks/VW-057-polygon-fragment-independent-oracle.md) |
 | REVIEWED | VW-058 | [碎片身份链与实际渲染](tasks/VW-058-detached-fragment-render-provenance.md) |
 | READY | VW-059 | [完整街景连续表面，减轻网格](tasks/VW-059-continuous-world-surface.md) |
-| READY | VW-060 | [低成本夜景光照场](tasks/VW-060-budgeted-night-light-field.md) |
+| REVIEWED | VW-060 | [低成本夜景光照场](tasks/VW-060-budgeted-night-light-field.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
