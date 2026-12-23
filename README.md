@@ -9,7 +9,7 @@
 
 ## Helium 当前接单队列（2026-12-23）
 
-**2026-12-23 10:25：Helium 暂不可用，已发布任务保留，不重复派发；恢复后领取 READY。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（产品 main `5279cf1acbb763dcb141efee7ed95a3b47211508`）；两版分别记 SHA，不把历史数据当作最新验收。
+**2026-12-23 18:37：新增 VW-059 / VW-060，所有者已要求发任务；READY 可以领取，旧任务不重复派发。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（产品 main `43609e65f7572459c1ca5b8f6ee3cd2fbbf337c6`）；两版分别记 SHA，不把历史数据当作最新验收。
 
 | 状态 | 编号 | 领取入口 |
 | --- | --- | --- |
@@ -18,6 +18,8 @@
 | REVIEWED | VW-056 | [真实脱落材料采集](tasks/VW-056-real-detached-fragment-input.md) |
 | REVIEWED | VW-057 | [多边形几何独立验收器](tasks/VW-057-polygon-fragment-independent-oracle.md) |
 | REVIEWED | VW-058 | [碎片身份链与实际渲染](tasks/VW-058-detached-fragment-render-provenance.md) |
+| READY | VW-059 | [完整街景连续表面，减轻网格](tasks/VW-059-continuous-world-surface.md) |
+| READY | VW-060 | [低成本夜景光照场](tasks/VW-060-budgeted-night-light-field.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
@@ -110,3 +112,6 @@
 - [VW-057｜多边形碎片独立几何验收器](tasks/VW-057-polygon-fragment-independent-oracle.md) · P0 · Helium 单独真值判定，不改生成器
 
 - [VW-058｜真实碎块到渲染部件的身份链](tasks/VW-058-detached-fragment-render-provenance.md) · P0 · Helium，只读接入审计，独立于生成器
+
+- [VW-059｜消除完整街景的过强网格感](tasks/VW-059-continuous-world-surface.md) · P0 · 独立动态内部面与描边
+- [VW-060｜低成本夜景假光场](tasks/VW-060-budgeted-night-light-field.md) · P0 · 世界坐标预计算光场，与VW059并行独立
