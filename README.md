@@ -14,10 +14,10 @@
 | 状态 | 编号 | 领取入口 |
 | --- | --- | --- |
 | HOLD | VW-039 | [零位移脱落构件持久化（仅12月23日新增反例）](tasks/VW-039-ward-debris-lifecycle.md) |
-| RECEIVED_REVIEW | VW-055 | [共享法线材质独立 QA](tasks/VW-055-normal-material-fixtures-and-qa.md) |
-| RECEIVED_REVIEW | VW-056 | [真实脱落材料采集](tasks/VW-056-real-detached-fragment-input.md) |
-| RECEIVED_REVIEW | VW-057 | [多边形几何独立验收器](tasks/VW-057-polygon-fragment-independent-oracle.md) |
-| RECEIVED_REVIEW | VW-058 | [碎片身份链与实际渲染](tasks/VW-058-detached-fragment-render-provenance.md) |
+| REVIEWED | VW-055 | [共享法线材质独立 QA](tasks/VW-055-normal-material-fixtures-and-qa.md) |
+| REVIEWED | VW-056 | [真实脱落材料采集](tasks/VW-056-real-detached-fragment-input.md) |
+| REVIEWED | VW-057 | [多边形几何独立验收器](tasks/VW-057-polygon-fragment-independent-oracle.md) |
+| REVIEWED | VW-058 | [碎片身份链与实际渲染](tasks/VW-058-detached-fragment-render-provenance.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
