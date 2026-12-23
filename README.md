@@ -9,10 +9,11 @@
 
 ## Helium 当前接单队列（2026-12-23）
 
-**下面四个任务已指派给 Helium，可以直接开工，不需要等待重复确认。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（产品 main `5279cf1acbb763dcb141efee7ed95a3b47211508`）；两版分别记 SHA，不把历史数据当作最新验收。
+**下面 READY 的任务已指派给 Helium，可以直接开工，不需要等待重复确认。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（产品 main `5279cf1acbb763dcb141efee7ed95a3b47211508`）；两版分别记 SHA，不把历史数据当作最新验收。
 
 | 状态 | 编号 | 领取入口 |
 | --- | --- | --- |
+| READY | VW-039 | [零位移脱落构件持久化（仅12月23日新增反例）](tasks/VW-039-ward-debris-lifecycle.md) |
 | READY | VW-055 | [共享法线材质独立 QA](tasks/VW-055-normal-material-fixtures-and-qa.md) |
 | READY | VW-056 | [真实脱落材料采集](tasks/VW-056-real-detached-fragment-input.md) |
 | READY | VW-057 | [多边形几何独立验收器](tasks/VW-057-polygon-fragment-independent-oracle.md) |
