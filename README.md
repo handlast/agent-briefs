@@ -86,7 +86,7 @@
 | PREP_REVIEWED | VW-123 | [连续实战破坏后的承重与马蜂窝反例](tasks/VW-123-repeated-damage-structural-continuity.md) |
 | PREP_REVIEWED | VW-124 | [多边形破裂与碎块形状质量验收](tasks/VW-124-fracture-shape-quality-oracle.md) |
 | PREP_REVIEWED | VW-125 | [TW 双阶段接入：局部编辑、破坏与真实 MS 基准](tasks/VW-125-tw-edit-destruction-handoff-oracle.md) |
-| RECEIVED | VW-126 | [真实构件几何：封闭体与开口独立真值](tasks/VW-126-tw-form-geometry-independent-oracle.md) |
+| PREP_REVIEWED | VW-126 | [真实构件几何：封闭体与开口独立真值](tasks/VW-126-tw-form-geometry-independent-oracle.md) |
 | RECEIVED | VW-127 | [非矩形建筑与多楼层真实构件输入](tasks/VW-127-tw-irregular-footprint-fixtures.md) |
 | RECEIVED | VW-128 | [真实构件眼睛：匿名空间问答与反事实](tasks/VW-128-tw-form-eye-text-blind-fixtures.md) |
 | READY | VW-129 | [TW 几何与渲染资源规模、开销拆账](tasks/VW-129-tw-form-scale-resource-bench.md) |
