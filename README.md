@@ -133,6 +133,10 @@
 | READY | VW-166 | [夜景、天空与局部假光公式草稿](tasks/VW-166-analytic-city-light-formula-drafts.md) |
 | READY | VW-167 | [街景设施与植被的自然分布公式草稿](tasks/VW-167-streetscape-organic-layout-formula-drafts.md) |
 | READY | VW-168 | [远近细节、资源预算与质量取舍公式草稿](tasks/VW-168-visual-detail-budget-formula-drafts.md) |
+| READY | VW-169 | [12/15/20万档位后端性能拐点归因](tasks/VW-169-ward-capacity-backend-root-cause.md) |
+| READY | VW-170 | [前端缓冲扩容与真实画面耗时拐点](tasks/VW-170-ward-capacity-renderer-root-cause.md) |
+| READY | VW-171 | [网络与前后端同步成本拐点](tasks/VW-171-ward-capacity-wire-root-cause.md) |
+| READY_PREP | VW-172 | [容量档位×模块热力图与稳定性判断](tasks/VW-172-ward-capacity-hotspot-heatmap.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
