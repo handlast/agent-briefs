@@ -9,6 +9,8 @@
 
 ## Helium 当前接单队列（2026-12-24）
 
+**20:42 更新：产品 main `3353efa` 已发布 TW finish 独立风格预览。VW-131～135 五项都市街区前置任务 READY（现代都市语法、路网与地块、都市材质及夜光、公共设施布置、城市资源预算验收）。126～130 均完成独立预审，不重复接单。**
+
 **19:35 更新：产品 main `51754aa` 已发布 TW 真实构件独立预览（`/tw-buildings/form/`），尚未进入实战物理。VW-126～130 五项独立任务 READY：几何真值、复杂建筑输入、眼睛盲测、规模基准、真实通行接入后置门禁。VW-121～125 已完成独立预审，不重复领取。新任务不得修改生产实现。**
 
 **19:04 更新：产品 main `b6928b0`，VW-115/117/119 可选操作版、VW-116/118 命中修订与可选实况栏已发布；VW-120 仅离线验收器已复核，真实浏览器未验。TW 独立五建筑预览已发布，仅造型，无通行/碰撞/破坏。VW-121～125 五项建筑质感与结构独立任务 READY；其余候选不重复领取。**
@@ -91,6 +93,11 @@
 | PREP_REVIEWED | VW-128 | [真实构件眼睛：匿名空间问答与反事实](tasks/VW-128-tw-form-eye-text-blind-fixtures.md) |
 | PREP_REVIEWED | VW-129 | [TW 几何与渲染资源规模、开销拆账](tasks/VW-129-tw-form-scale-resource-bench.md) |
 | PREP_REVIEWED | VW-130 | [真实构件接入后置验收：角色通行、接触及回访](tasks/VW-130-tw-form-release-integration-gate.md) |
+| READY | VW-131 | [现代都市建筑语法：真实立面和楼层比例](tasks/VW-131-urban-facade-typology-contract.md) |
+| READY | VW-132 | [连续都市街区：地块、路网和步行空间](tasks/VW-132-urban-block-layout-fixtures.md) |
+| READY | VW-133 | [玻璃、混凝土、金属：都市语义材质与夜景基准](tasks/VW-133-urban-material-role-light-oracle.md) |
+| READY | VW-134 | [都市街景设施统一布置：车道、人行道、店面](tasks/VW-134-urban-street-placement-fixtures.md) |
+| READY | VW-135 | [城市分区与资源复用：不牺牲画面的预算验收](tasks/VW-135-urban-chunk-resource-contract.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
