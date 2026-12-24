@@ -86,11 +86,11 @@
 | PREP_REVIEWED | VW-123 | [连续实战破坏后的承重与马蜂窝反例](tasks/VW-123-repeated-damage-structural-continuity.md) |
 | PREP_REVIEWED | VW-124 | [多边形破裂与碎块形状质量验收](tasks/VW-124-fracture-shape-quality-oracle.md) |
 | PREP_REVIEWED | VW-125 | [TW 双阶段接入：局部编辑、破坏与真实 MS 基准](tasks/VW-125-tw-edit-destruction-handoff-oracle.md) |
-| READY | VW-126 | [真实构件几何：封闭体与开口独立真值](tasks/VW-126-tw-form-geometry-independent-oracle.md) |
-| READY | VW-127 | [非矩形建筑与多楼层真实构件输入](tasks/VW-127-tw-irregular-footprint-fixtures.md) |
-| READY | VW-128 | [真实构件眼睛：匿名空间问答与反事实](tasks/VW-128-tw-form-eye-text-blind-fixtures.md) |
+| RECEIVED | VW-126 | [真实构件几何：封闭体与开口独立真值](tasks/VW-126-tw-form-geometry-independent-oracle.md) |
+| RECEIVED | VW-127 | [非矩形建筑与多楼层真实构件输入](tasks/VW-127-tw-irregular-footprint-fixtures.md) |
+| RECEIVED | VW-128 | [真实构件眼睛：匿名空间问答与反事实](tasks/VW-128-tw-form-eye-text-blind-fixtures.md) |
 | READY | VW-129 | [TW 几何与渲染资源规模、开销拆账](tasks/VW-129-tw-form-scale-resource-bench.md) |
-| READY | VW-130 | [真实构件接入后置验收：角色通行、接触及回访](tasks/VW-130-tw-form-release-integration-gate.md) |
+| RECEIVED | VW-130 | [真实构件接入后置验收：角色通行、接触及回访](tasks/VW-130-tw-form-release-integration-gate.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
