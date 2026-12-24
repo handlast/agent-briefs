@@ -432,3 +432,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-257 | [论文拆解：多层功能角色分配及共享核心预留](tasks/VW-257-paper-building-layout-floor-allocation-stacking.md) |
 | READY | VW-258 | [论文拆解：平面方案输出到向量构件的中性接口](tasks/VW-258-paper-building-layout-layout-canonical-vector-handoff.md) |
 | READY | VW-259 | [论文拆解：室内自动布局的随机搜索质量与真实性门禁](tasks/VW-259-paper-building-layout-layout-search-independent-gate.md) |
+
+## 论文研究第11批（McGuire, Mara & Luebke, 2012）
+
+[Scalable Ambient Obscurance, DOI 10.2312/EGGH/HPG12/097-103](https://diglib.eg.org/items/8c96d57d-3df3-43da-8663-07b3ecd60dde)。借鉴屏幕空间环境遮蔽及受控采样预算，增强建筑窗台、家具与墙角的接触阴影感，不当作真实光照或物理接触。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-260 | [论文拆解：现有假光与环境遮蔽的真实消费链路审查](tasks/VW-260-paper-sao-ao-render-path-audit.md) |
+| READY | VW-261 | [论文拆解：从显示深度重建视空间位置的数学与精度](tasks/VW-261-paper-sao-depth-reconstruction-math.md) |
+| READY | VW-262 | [论文拆解：深度多分辨率采样与边界过滤原型](tasks/VW-262-paper-sao-depth-hierarchy-prefilter.md) |
+| READY | VW-263 | [论文拆解：重建表面方向与深度边缘误差独立实验](tasks/VW-263-paper-sao-normal-from-depth-oracle.md) |
+| READY | VW-264 | [论文拆解：有限采样预算的接触遮蔽估计公式](tasks/VW-264-paper-sao-bounded-obscurance-estimator.md) |
+| READY | VW-265 | [论文拆解：遮蔽噪声过滤与墙边漏光/晕影反例](tasks/VW-265-paper-sao-edge-aware-filtering.md) |
+| READY | VW-266 | [论文拆解：环境遮蔽缓冲预算与假光兼容合同](tasks/VW-266-paper-sao-ao-resource-and-composite-contract.md) |
+| READY | VW-267 | [论文拆解：都市与室内接触阴影的独立画质性能门禁](tasks/VW-267-paper-sao-ao-quality-independent-gate.md) |
