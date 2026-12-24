@@ -121,12 +121,12 @@
 | BLOCKED | VW-154 | [结构缓存接入前的实战等价和真实耗时](tasks/VW-154-tw-support-cache-live-parity.md) |
 | BLOCKED | VW-155 | [新建筑的眼睛与实际绘制身份贯通](tasks/VW-155-tw-eye-live-component-readout.md) |
 | BLOCKED | VW-156 | [统一实战接入验收与可回退入口](tasks/VW-156-tw-live-integration-release-gate.md) |
-| READY | VW-157 | [独立都市建筑风格参考（给强前端模型）](tasks/VW-157-urban-independent-architecture-reference.md) |
-| READY | VW-158 | [都市材质、灯光与时段表现资料](tasks/VW-158-urban-material-light-art-reference.md) |
-| READY | VW-159 | [通用都市构件库雏形（无美术绑定）](tasks/VW-159-urban-parametric-structure-catalog.md) |
-| READY | VW-160 | [前端可编辑表现参数雏形](tasks/VW-160-urban-frontend-style-parameter-starter.md) |
-| READY | VW-161 | [后端建筑数据导入与约束检查雏形](tasks/VW-161-urban-backend-design-import-preflight.md) |
-| READY | VW-162 | [前端模型明日交接卡与同机位美术验收](tasks/VW-162-urban-art-acceptance-and-brief.md) |
+| RECEIVED | VW-157 | [独立都市建筑风格参考（给强前端模型）](tasks/VW-157-urban-independent-architecture-reference.md) |
+| RECEIVED | VW-158 | [都市材质、灯光与时段表现资料](tasks/VW-158-urban-material-light-art-reference.md) |
+| RECEIVED | VW-159 | [通用都市构件库雏形（无美术绑定）](tasks/VW-159-urban-parametric-structure-catalog.md) |
+| RECEIVED | VW-160 | [前端可编辑表现参数雏形](tasks/VW-160-urban-frontend-style-parameter-starter.md) |
+| RECEIVED | VW-161 | [后端建筑数据导入与约束检查雏形](tasks/VW-161-urban-backend-design-import-preflight.md) |
+| RECEIVED | VW-162 | [前端模型明日交接卡与同机位美术验收](tasks/VW-162-urban-art-acceptance-and-brief.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
