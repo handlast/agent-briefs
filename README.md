@@ -112,9 +112,9 @@
 | LIVE_MAIN | VW-145 | [实战统一体验入口（已有功能）](tasks/VW-145-live-optional-feature-entry.md) |
 | PREP_REVIEWED | VW-146 | [真实实战连续破墙的画面回归](tasks/VW-146-live-red-double-breach-presentation.md) |
 | PREP_REVIEWED | VW-147 | [正式实战新版动作与键位体验](tasks/VW-147-live-parkour-and-input-experience.md) |
-| RECEIVED | VW-148 | [扩大真实涩谷房间覆盖范围](tasks/VW-148-live-room-coverage-source-planning.md) |
+| BLOCKED | VW-148 | [扩大真实涩谷房间覆盖范围](tasks/VW-148-live-room-coverage-source-planning.md) |
 | BLOCKED | VW-149 | [复用既有建筑生成器与向量编译器的通用适配](tasks/VW-149-tw-existing-compiler-bridge.md) |
-| PREP_REVIEWED | VW-150 | [TW 都市连续材质和低成本光照接入真实前端](tasks/VW-150-tw-live-material-render-bridge.md) |
+| LIVE_MAIN | VW-150 | [TW 都市连续材质和低成本光照接入真实前端](tasks/VW-150-tw-live-material-render-bridge.md) |
 | BLOCKED | VW-151 | [把已有多层壳体接到受支持的实战房间入口](tasks/VW-151-tw-shell-existing-room-adapter.md) |
 | BLOCKED | VW-152 | [既有破碎结果的连续多边形显示接入](tasks/VW-152-tw-fracture-live-presentation.md) |
 | BLOCKED | VW-153 | [碎片跨区状态完整性：现有存取接口验收与接入](tasks/VW-153-tw-residency-live-contract.md) |
