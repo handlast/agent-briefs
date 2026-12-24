@@ -100,11 +100,11 @@
 | PREP_REVIEWED | VW-133 | [玻璃、混凝土、金属：都市语义材质与夜景基准](tasks/VW-133-urban-material-role-light-oracle.md) |
 | PREP_REVIEWED | VW-134 | [都市街景设施统一布置：车道、人行道、店面](tasks/VW-134-urban-street-placement-fixtures.md) |
 | PREP_REVIEWED | VW-135 | [城市分区与资源复用：不牺牲画面的预算验收](tasks/VW-135-urban-chunk-resource-contract.md) |
-| RECEIVED | VW-136 | [真实都市楼体：实心内核改为可进入的壳体合同](tasks/VW-136-city-solid-core-hollow-shell-contract.md) |
+| PREP_REVIEWED | VW-136 | [真实都市楼体：实心内核改为可进入的壳体合同](tasks/VW-136-city-solid-core-hollow-shell-contract.md) |
 | RECEIVED | VW-137 | [都市多层真实布局：房间、楼板洞、楼梯通行](tasks/VW-137-city-room-stair-floor-constraint-fixtures.md) |
 | RECEIVED | VW-138 | [都市构件统一身份：渲染、命中、碰撞、眼睛](tasks/VW-138-city-authoritative-member-identity-oracle.md) |
 | RECEIVED | VW-139 | [真实实战命中：输入、弹道、实体接触与墙后遮挡](tasks/VW-139-city-live-skill-contact-acceptance.md) |
-| RECEIVED | VW-140 | [都市墙体局部破碎：不再一次打掉整栋](tasks/VW-140-city-local-fracture-conservation-oracle.md) |
+| PREP_REVIEWED | VW-140 | [都市墙体局部破碎：不再一次打掉整栋](tasks/VW-140-city-local-fracture-conservation-oracle.md) |
 | RECEIVED | VW-141 | [碎片跨区恢复：满槽也不能瞬移或复生](tasks/VW-141-rigid-residency-pending-restore-contract.md) |
 | RECEIVED | VW-142 | [构件支撑关系缓存：消掉跨区重复重建](tasks/VW-142-city-immutable-support-template-cache-gate.md) |
 | RECEIVED | VW-143 | [都市破坏后的视觉与眼睛：LOD不能复活墙体](tasks/VW-143-city-destruction-render-readout-consistency.md) |
