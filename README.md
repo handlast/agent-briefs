@@ -46,8 +46,8 @@
 | READY_PREP | VW-088 | [只用眼睛构造三层可进入房屋](tasks/VW-088-eye-driven-three-story-house.md) |
 | READY | VW-090 | [已访问房壳空间索引与数组淘汰](tasks/VW-090-room-shell-spatial-lifecycle.md) |
 | READY | VW-091 | [室内低成本假光与空间层次](tasks/VW-091-budget-room-light-field.md) |
-| READY | VW-092 | [多楼层房间分区与空间布局语法](tasks/VW-092-multilevel-room-layout-grammar.md) |
-| READY | VW-093 | [多风格建筑立面比例与材质分配](tasks/VW-093-architectural-facade-variation.md) |
+| REVIEWED | VW-092 | [多楼层房间分区与空间布局语法](tasks/VW-092-multilevel-room-layout-grammar.md) |
+| REVIEWED | VW-093 | [多风格建筑立面比例与材质分配](tasks/VW-093-architectural-facade-variation.md) |
 | READY_PREP | VW-094 | [近区构件占用与硬预算独立方案](tasks/VW-094-active-shape-residency-budget.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
