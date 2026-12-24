@@ -120,7 +120,7 @@
 | BLOCKED | VW-153 | [碎片跨区状态完整性：现有存取接口验收与接入](tasks/VW-153-tw-residency-live-contract.md) |
 | BLOCKED | VW-154 | [结构缓存接入前的实战等价和真实耗时](tasks/VW-154-tw-support-cache-live-parity.md) |
 | BLOCKED | VW-155 | [新建筑的眼睛与实际绘制身份贯通](tasks/VW-155-tw-eye-live-component-readout.md) |
-| RECEIVED | VW-156 | [统一实战接入验收与可回退入口](tasks/VW-156-tw-live-integration-release-gate.md) |
+| BLOCKED | VW-156 | [统一实战接入验收与可回退入口](tasks/VW-156-tw-live-integration-release-gate.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
