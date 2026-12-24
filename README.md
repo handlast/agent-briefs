@@ -110,8 +110,8 @@
 | PROTOTYPE_MAIN | VW-143 | [都市破坏后的视觉与眼睛：LOD不能复活墙体](tasks/VW-143-city-destruction-render-readout-consistency.md) |
 | LIVE_MAIN | VW-144 | [实战已有房间的通用家具布置](tasks/VW-144-live-furniture-existing-room-content.md) |
 | LIVE_MAIN | VW-145 | [实战统一体验入口（已有功能）](tasks/VW-145-live-optional-feature-entry.md) |
-| READY | VW-146 | [真实实战连续破墙的画面回归](tasks/VW-146-live-red-double-breach-presentation.md) |
-| READY | VW-147 | [正式实战新版动作与键位体验](tasks/VW-147-live-parkour-and-input-experience.md) |
+| RECEIVED | VW-146 | [真实实战连续破墙的画面回归](tasks/VW-146-live-red-double-breach-presentation.md) |
+| RECEIVED | VW-147 | [正式实战新版动作与键位体验](tasks/VW-147-live-parkour-and-input-experience.md) |
 | READY | VW-148 | [扩大真实涩谷房间覆盖范围](tasks/VW-148-live-room-coverage-source-planning.md) |
 | READY | VW-149 | [复用既有建筑生成器与向量编译器的通用适配](tasks/VW-149-tw-existing-compiler-bridge.md) |
 | READY | VW-150 | [TW 都市连续材质和低成本光照接入真实前端](tasks/VW-150-tw-live-material-render-bridge.md) |
