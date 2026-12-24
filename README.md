@@ -9,6 +9,8 @@
 
 ## Helium 当前接单队列（2026-12-24）
 
+**19:04 更新：产品 main `b6928b0`，VW-115/117/119 可选操作版、VW-116/118 命中修订与可选实况栏已发布；VW-120 仅离线验收器已复核，真实浏览器未验。TW 独立五建筑预览已发布，仅造型，无通行/碰撞/破坏。VW-121～125 五项建筑质感与结构独立任务 READY；其余候选不重复领取。**
+
 **15:32 更新：VW-114 已合入产品 main `dfba038`（修复两条非主动重开路径，Windows实际首次卡顿原因仍待验）。新任务 VW-115～120 六份可以并行领取，分别验收瞄准输入、战斗反馈、跑酷、技能UI、键位和统一真实对局测试；不要自行派代理、不要 push。**
 
 **最新：VW-095 已入 main `586d01c`，默认开启，`timberFinish=0` 关闭；VW-059 继续排查其他无意义条纹。095–099 独立复核，家具仍有生产接入及承重阻断；新增104–106三项有明确反例的前置任务，095木料修订待最终主线复验。VW-095～099 五项回执均已收齐，独立 Astra 验收中；不要重复领取。眼睛独立模块 main `06a9a45` 已发布；VW-088 正式阶段 WAIT_INPUT，先并行 VW-100～103，四项通过后由 Dot 判断是否 READY。VW-095～099 已发布，家具美术、真实室内布置、支撑回访和批量渲染细节预算可独立领取；VW-059 条纹仍为 P0。VW-090 已在 main `f023057` 发布（默认关闭，`shellIndex=1`）；VW-083～087 前置与离线复验已完成；新增 VW-090～093，VW-059 追加异形构件纹理尺度。** VW-088 等待眼睛和几何可用版本。先执行 READY；不要重复领取已复核任务。
@@ -71,12 +73,17 @@
 | PREP_REVIEWED | VW-112 | [有界逐帧差异与主动查询](tasks/VW-112-eye-bounded-frame-history.md) |
 | PREP_REVIEWED | VW-113 | [最终真实画面的按需局部像素回执](tasks/VW-113-eye-on-demand-presented-roi-receipt.md) |
 | RELEASED | VW-114 | [严重卡顿后无指令重开对局诊断](tasks/VW-114-freeze-then-uncommanded-round-restart.md) |
-| RECEIVED | VW-115 | [Apex 风格：第一人称瞄准与输入响应](tasks/VW-115-fps-aim-and-input-latency.md) |
-| RECEIVED | VW-116 | [Apex 风格：击中反馈、命中/落空辨识](tasks/VW-116-combat-hit-feedback.md) |
-| RECEIVED | VW-117 | [泰坦陨落风格：连续跑图与动量衔接](tasks/VW-117-parkour-momentum.md) |
-| RECEIVED | VW-118 | [守望先锋风格：技能响应、状态提示与连携](tasks/VW-118-ability-input-and-hud.md) |
-| RECEIVED | VW-119 | [Apex 风格：可改键的统一操作布局](tasks/VW-119-apex-keybinding-layout.md) |
-| RECEIVED | VW-120 | [操作体验统一验收：真实对局全链性能与手感](tasks/VW-120-player-experience-acceptance.md) |
+| RELEASED | VW-115 | [Apex 风格：第一人称瞄准与输入响应](tasks/VW-115-fps-aim-and-input-latency.md) |
+| RELEASED | VW-116 | [Apex 风格：击中反馈、命中/落空辨识](tasks/VW-116-combat-hit-feedback.md) |
+| RELEASED | VW-117 | [泰坦陨落风格：连续跑图与动量衔接](tasks/VW-117-parkour-momentum.md) |
+| RELEASED | VW-118 | [守望先锋风格：技能响应、状态提示与连携](tasks/VW-118-ability-input-and-hud.md) |
+| RELEASED | VW-119 | [Apex 风格：可改键的统一操作布局](tasks/VW-119-apex-keybinding-layout.md) |
+| PREP_REVIEWED | VW-120 | [操作体验统一验收：真实对局全链性能与手感](tasks/VW-120-player-experience-acceptance.md) |
+| READY | VW-121 | [TW 建筑材料语义与整体配色](tasks/VW-121-tw-semantic-material-palette.md) |
+| READY | VW-122 | [TW 方块边界与材质自带网格的独立验收](tasks/VW-122-tw-continuous-surface-art-qa.md) |
+| READY | VW-123 | [连续实战破坏后的承重与马蜂窝反例](tasks/VW-123-repeated-damage-structural-continuity.md) |
+| READY | VW-124 | [多边形破裂与碎块形状质量验收](tasks/VW-124-fracture-shape-quality-oracle.md) |
+| READY | VW-125 | [TW 双阶段接入：局部编辑、破坏与真实 MS 基准](tasks/VW-125-tw-edit-destruction-handoff-oracle.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
