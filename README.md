@@ -60,7 +60,7 @@
 | READY_PREP | VW-103 | [眼睛盲读与真实通行独立验收门（VW-088 前置）](tasks/VW-103-eye-blind-house-acceptance-gate.md) |
 | READY_PREP | VW-104 | [家具脚、座面与地面真实接触合同](tasks/VW-104-furniture-contact-geometry-contract.md) |
 | RECEIVED | VW-105 | [室内墙顶地及楼梯用途材质分配](tasks/VW-105-role-based-interior-finishes.md) |
-| READY_PREP | VW-106 | [同尺寸家具的结构款式与实例身份](tasks/VW-106-furniture-structure-style-variation.md) |
+| RECEIVED | VW-106 | [同尺寸家具的结构款式与实例身份](tasks/VW-106-furniture-structure-style-variation.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
