@@ -108,8 +108,8 @@
 | PROTOTYPE_MAIN | VW-141 | [碎片跨区恢复：满槽也不能瞬移或复生](tasks/VW-141-rigid-residency-pending-restore-contract.md) |
 | PROTOTYPE_MAIN | VW-142 | [构件支撑关系缓存：消掉跨区重复重建](tasks/VW-142-city-immutable-support-template-cache-gate.md) |
 | PROTOTYPE_MAIN | VW-143 | [都市破坏后的视觉与眼睛：LOD不能复活墙体](tasks/VW-143-city-destruction-render-readout-consistency.md) |
-| READY | VW-144 | [实战已有房间的通用家具布置](tasks/VW-144-live-furniture-existing-room-content.md) |
-| READY | VW-145 | [实战统一体验入口（已有功能）](tasks/VW-145-live-optional-feature-entry.md) |
+| RECEIVED | VW-144 | [实战已有房间的通用家具布置](tasks/VW-144-live-furniture-existing-room-content.md) |
+| RECEIVED | VW-145 | [实战统一体验入口（已有功能）](tasks/VW-145-live-optional-feature-entry.md) |
 | READY | VW-146 | [真实实战连续破墙的画面回归](tasks/VW-146-live-red-double-breach-presentation.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
