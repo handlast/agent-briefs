@@ -357,3 +357,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-217 | [论文拆解：颜色、粗糙度与法线的同源采样合同](tasks/VW-217-paper-stochastic-texture-aligned-material-channels.md) |
 | READY | VW-218 | [论文拆解：远近纹理筛选与随机采样预算](tasks/VW-218-paper-stochastic-texture-mip-filtering-cost.md) |
 | READY | VW-219 | [论文拆解：都市材质抗重复的独立验收门禁](tasks/VW-219-paper-stochastic-texture-repeat-artifact-independent-gate.md) |
+
+## 论文研究第06批（Chen et al., 2008）
+
+[Interactive Procedural Street Modeling, DOI 10.1145/1360612.1360702](https://www2.cs.uh.edu/~chengu/Publications/streetModeling/street_modeling.html)。借鉴可编辑方向场生成街道网络、路口与街坊地块，面向都市生成，不替换真实地图或实战碰撞。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-220 | [论文拆解：真实都市道路与街区生成链路审查](tasks/VW-220-paper-street-tensor-city-network-authority-audit.md) |
+| READY | VW-221 | [论文拆解：街道方向场的基本数学表示](tasks/VW-221-paper-street-tensor-tensor-direction-field.md) |
+| READY | VW-222 | [论文拆解：方向场约束、边界引导与局部编辑](tasks/VW-222-paper-street-tensor-field-edit-constraints.md) |
+| READY | VW-223 | [论文拆解：沿方向场追踪干路支路的最小算法](tasks/VW-223-paper-street-tensor-streamline-trace.md) |
+| READY | VW-224 | [论文拆解：道路中心线相交后的图拓扑整理](tasks/VW-224-paper-street-tensor-planar-intersection-graph.md) |
+| READY | VW-225 | [论文拆解：闭环道路提取街坊地块及临街边](tasks/VW-225-paper-street-tensor-blocks-and-frontages.md) |
+| READY | VW-226 | [论文拆解：道路图到可解释接缝的表面草稿](tasks/VW-226-paper-street-tensor-street-surface-continuity.md) |
+| READY | VW-227 | [论文拆解：城市道路生成的独立质量与性能验收](tasks/VW-227-paper-street-tensor-street-network-independent-gate.md) |
