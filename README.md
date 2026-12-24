@@ -53,7 +53,7 @@
 | RECEIVED | VW-096 | [房间用途与真实完整家具布局](tasks/VW-096-furnished-room-interior-program.md) |
 | RECEIVED | VW-097 | [家具细节与矢量块组装升级](tasks/VW-097-furniture-detail-shape-recipes.md) |
 | RECEIVED | VW-098 | [家具部件失去支撑与卸载回访验收](tasks/VW-098-furniture-support-lifecycle-qa.md) |
-| RECEIVED | VW-099 | [近景家具细节分层与批量预算](tasks/VW-099-furniture-render-detail-budget.md) |
+| REVIEWED | VW-099 | [近景家具细节分层与批量预算](tasks/VW-099-furniture-render-detail-budget.md) |
 | READY_PREP | VW-100 | [真实眼睛能力探针（VW-088 前置）](tasks/VW-100-eye-runtime-capability-probe.md) |
 | READY_PREP | VW-101 | [三层房屋构建通用输入与生产接口预检（VW-088 前置）](tasks/VW-101-house-generation-contract-preflight.md) |
 | READY_PREP | VW-102 | [眼睛文本空间查询与楼层推理（VW-088 前置）](tasks/VW-102-eye-house-spatial-query-preflight.md) |
