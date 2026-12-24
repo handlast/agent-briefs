@@ -269,15 +269,15 @@
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-173 | [建筑生成约束系统全链路审查](tasks/VW-173-building-constraint-system-call-chain-audit.md) |
-| READY | VW-174 | [通用建筑约束语法与优先级](tasks/VW-174-building-constraint-grammar-schema-priority.md) |
-| READY | VW-175 | [任意轮廓与高低错落楼体约束](tasks/VW-175-building-footprint-massing-constraints.md) |
-| READY | VW-176 | [墙体、屋顶和转角自动收口规则](tasks/VW-176-building-wall-roof-junction-constraints.md) |
-| READY | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
-| READY | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
-| READY | VW-179 | [跨建筑类型风格一致性的软约束](tasks/VW-179-building-role-style-consistency-constraints.md) |
-| READY | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
-| READY | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
+| RECEIVED | VW-173 | [建筑生成约束系统全链路审查](tasks/VW-173-building-constraint-system-call-chain-audit.md) |
+| RECEIVED | VW-174 | [通用建筑约束语法与优先级](tasks/VW-174-building-constraint-grammar-schema-priority.md) |
+| RECEIVED | VW-175 | [任意轮廓与高低错落楼体约束](tasks/VW-175-building-footprint-massing-constraints.md) |
+| RECEIVED | VW-176 | [墙体、屋顶和转角自动收口规则](tasks/VW-176-building-wall-roof-junction-constraints.md) |
+| RECEIVED | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
+| RECEIVED | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
+| RECEIVED | VW-179 | [跨建筑类型风格一致性的软约束](tasks/VW-179-building-role-style-consistency-constraints.md) |
+| RECEIVED | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
+| RECEIVED | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
 | READY | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
 
 
