@@ -71,11 +71,11 @@
 | PREP_REVIEWED | VW-112 | [有界逐帧差异与主动查询](tasks/VW-112-eye-bounded-frame-history.md) |
 | PREP_REVIEWED | VW-113 | [最终真实画面的按需局部像素回执](tasks/VW-113-eye-on-demand-presented-roi-receipt.md) |
 | RELEASED | VW-114 | [严重卡顿后无指令重开对局诊断](tasks/VW-114-freeze-then-uncommanded-round-restart.md) |
-| READY | VW-115 | [Apex 风格：第一人称瞄准与输入响应](tasks/VW-115-fps-aim-and-input-latency.md) |
-| READY | VW-116 | [Apex 风格：击中反馈、命中/落空辨识](tasks/VW-116-combat-hit-feedback.md) |
-| READY | VW-117 | [泰坦陨落风格：连续跑图与动量衔接](tasks/VW-117-parkour-momentum.md) |
-| READY | VW-118 | [守望先锋风格：技能响应、状态提示与连携](tasks/VW-118-ability-input-and-hud.md) |
-| READY | VW-119 | [Apex 风格：可改键的统一操作布局](tasks/VW-119-apex-keybinding-layout.md) |
+| RECEIVED | VW-115 | [Apex 风格：第一人称瞄准与输入响应](tasks/VW-115-fps-aim-and-input-latency.md) |
+| RECEIVED | VW-116 | [Apex 风格：击中反馈、命中/落空辨识](tasks/VW-116-combat-hit-feedback.md) |
+| RECEIVED | VW-117 | [泰坦陨落风格：连续跑图与动量衔接](tasks/VW-117-parkour-momentum.md) |
+| RECEIVED | VW-118 | [守望先锋风格：技能响应、状态提示与连携](tasks/VW-118-ability-input-and-hud.md) |
+| RECEIVED | VW-119 | [Apex 风格：可改键的统一操作布局](tasks/VW-119-apex-keybinding-layout.md) |
 | READY | VW-120 | [操作体验统一验收：真实对局全链性能与手感](tasks/VW-120-player-experience-acceptance.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
