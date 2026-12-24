@@ -284,3 +284,13 @@
 ### 蜂群批量回执（减少人工确认）
 
 Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独立工作区分别完成每个编号并保存各自补丁、基线/tree/SHA256、测试与状态，不必每完成一项就发邮件。每批 4–10 项（控制附件大小，必要时分批）完成后，可一次提交汇总邮件：标题列出全部 VW 编号，正文逐项列结果/阻断/证据，附件保持原编号、独立哈希、互不混合；未完成项记 WAIT_INPUT/进行中。发送仍遵守原人工确认流程。不要自行推送产品/绕过确认或创建代理；没有回执并不表示失败或完成。
+
+## 论文研究第01批（Kelly & Wonka, 2011）
+
+源论文：[Interactive Architectural Modeling with Procedural Extrusions, DOI 10.1145/1944846.1944854](https://eprints.gla.ac.uk/48707/)。研究其轮廓挤出、扫掠事件和几何有效性，原创独立草稿，不直接复制论文/源代码。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-183 | [论文拆解：轮廓驱动的通用挤出型材合同](tasks/VW-183-paper-procedural-extrusion-profile-contract.md) |
+| READY | VW-184 | [论文拆解：扫掠推进的独立几何雏形](tasks/VW-184-paper-procedural-extrusion-sweep-prototype.md) |
+| READY | VW-185 | [论文拆解：扫掠外形拓扑与量化独立验收](tasks/VW-185-paper-procedural-extrusion-manifold-oracle.md) |
