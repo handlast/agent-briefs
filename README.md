@@ -9,7 +9,7 @@
 
 ## Helium 当前接单队列（2026-12-24）
 
-**21:16 更新：产品 main `373b13d` 已发布独立现代都市预览。下一阶段为小型真实都市区域接入，VW-136～143 八项蜂群前置任务 PREP_REVIEWED（独立原型修订中，非实战发布）：真实壳体、内部楼梯、跨层身份、真实技能接触、局部破碎、碎片满槽恢复、支撑模板缓存、破坏视觉/眼睛一致性。VW-131～135 均已复核，不重复接单。**
+**21:16 更新：产品 main `373b13d` 已发布独立现代都市预览。下一阶段为小型真实都市区域接入，VW-136～143 八项蜂群前置任务 PROTOTYPE_MAIN（独立原型与 QA 已入产品 main `7f4faf4`，未接实战）：真实壳体、内部楼梯、跨层身份、真实技能接触、局部破碎、碎片满槽恢复、支撑模板缓存、破坏视觉/眼睛一致性。VW-131～135 均已复核，不重复接单。**
 
 **20:42 更新：产品 main `3353efa` 已发布 TW finish 独立风格预览。VW-131～135 五项都市街区前置任务 READY（现代都市语法、路网与地块、都市材质及夜光、公共设施布置、城市资源预算验收）。126～130 均完成独立预审，不重复接单。**
 
@@ -100,14 +100,14 @@
 | PREP_REVIEWED | VW-133 | [玻璃、混凝土、金属：都市语义材质与夜景基准](tasks/VW-133-urban-material-role-light-oracle.md) |
 | PREP_REVIEWED | VW-134 | [都市街景设施统一布置：车道、人行道、店面](tasks/VW-134-urban-street-placement-fixtures.md) |
 | PREP_REVIEWED | VW-135 | [城市分区与资源复用：不牺牲画面的预算验收](tasks/VW-135-urban-chunk-resource-contract.md) |
-| PREP_REVIEWED | VW-136 | [真实都市楼体：实心内核改为可进入的壳体合同](tasks/VW-136-city-solid-core-hollow-shell-contract.md) |
-| PREP_REVIEWED | VW-137 | [都市多层真实布局：房间、楼板洞、楼梯通行](tasks/VW-137-city-room-stair-floor-constraint-fixtures.md) |
-| PREP_REVIEWED | VW-138 | [都市构件统一身份：渲染、命中、碰撞、眼睛](tasks/VW-138-city-authoritative-member-identity-oracle.md) |
-| PREP_REVIEWED | VW-139 | [真实实战命中：输入、弹道、实体接触与墙后遮挡](tasks/VW-139-city-live-skill-contact-acceptance.md) |
-| PREP_REVIEWED | VW-140 | [都市墙体局部破碎：不再一次打掉整栋](tasks/VW-140-city-local-fracture-conservation-oracle.md) |
-| PREP_REVIEWED | VW-141 | [碎片跨区恢复：满槽也不能瞬移或复生](tasks/VW-141-rigid-residency-pending-restore-contract.md) |
-| PREP_REVIEWED | VW-142 | [构件支撑关系缓存：消掉跨区重复重建](tasks/VW-142-city-immutable-support-template-cache-gate.md) |
-| PREP_REVIEWED | VW-143 | [都市破坏后的视觉与眼睛：LOD不能复活墙体](tasks/VW-143-city-destruction-render-readout-consistency.md) |
+| PROTOTYPE_MAIN | VW-136 | [真实都市楼体：实心内核改为可进入的壳体合同](tasks/VW-136-city-solid-core-hollow-shell-contract.md) |
+| PROTOTYPE_MAIN | VW-137 | [都市多层真实布局：房间、楼板洞、楼梯通行](tasks/VW-137-city-room-stair-floor-constraint-fixtures.md) |
+| PROTOTYPE_MAIN | VW-138 | [都市构件统一身份：渲染、命中、碰撞、眼睛](tasks/VW-138-city-authoritative-member-identity-oracle.md) |
+| PROTOTYPE_MAIN | VW-139 | [真实实战命中：输入、弹道、实体接触与墙后遮挡](tasks/VW-139-city-live-skill-contact-acceptance.md) |
+| PROTOTYPE_MAIN | VW-140 | [都市墙体局部破碎：不再一次打掉整栋](tasks/VW-140-city-local-fracture-conservation-oracle.md) |
+| PROTOTYPE_MAIN | VW-141 | [碎片跨区恢复：满槽也不能瞬移或复生](tasks/VW-141-rigid-residency-pending-restore-contract.md) |
+| PROTOTYPE_MAIN | VW-142 | [构件支撑关系缓存：消掉跨区重复重建](tasks/VW-142-city-immutable-support-template-cache-gate.md) |
+| PROTOTYPE_MAIN | VW-143 | [都市破坏后的视觉与眼睛：LOD不能复活墙体](tasks/VW-143-city-destruction-render-readout-consistency.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
