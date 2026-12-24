@@ -13,3 +13,6 @@
 5. 隔离运行并记录真实 CPU 帧时、激活构件数、包大小，区分软件渲染和原生 GPU。不得以整栋空壳、瞬移上楼、视觉有门而碰撞堵住、或把二三楼只画成纹理通过。
 
 交付精确基线、独立可应用补丁、生成器/验证脚本、逐轮眼睛报告与锁定盲读、验收证据、FAIL/PASS/UNTESTED。完成前置即可先交邮件 [VW-088]；实际阶段等 Dot 提供新版准确入口。只交补丁，不 push，不新增远端分支，不自行派代理；不上传任何私密配置或无关日志。
+
+## 眼睛接口约定（本地候选已验证，尚未发布）
+正常试玩选角后，`const id = await __ANIME_ARENA__.captureShapeFrame({kind:"box", column:[x,z]});`，循环 `__ANIME_ARENA__.readShapeFrame(id,{cursor,maxBytes:2048})`，按 `next` 分页。`kind` 可为 `box`、`scalar`、`fracture`，`column` 精确竖线仅对 box；region 为 `[xmin,ymin,zmin,xmax,ymax,zmax]`。每次成功新采样令前一个 ID 过期，不拼接不同帧。记录真实 draw、scene、camera、sequence/revision、owner/member、center、size、yaw、faceY；非逐像素可见性、支撑和可走性均保持未知。普通 main 当前只有旧构件生产数据，新候选未发布；先按原前置阶段交付，不宣称眼睛已经能从远端直接使用。后续由 Dot 写入获准可用版本。
