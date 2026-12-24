@@ -477,3 +477,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-281 | [论文拆解：几何属性与构件身份原样恢复的旁路合同](tasks/VW-281-paper-edgebreaker-attribute-id-sidecar.md) |
 | READY | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
 | READY | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
+
+## 论文研究第14批（Ramamoorthi & Hanrahan, 2001）
+
+[An Efficient Representation for Irradiance Environment Maps, DOI 10.1145/383259.383317](https://cseweb.ucsd.edu/~ravir/papers/envmap/)。借鉴九个低频方向系数的漫反射环境填充光，针对都市日夜的暗面色彩、方向感和计算预算，不视为真正GI、阴影或镜面。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-284 | [论文拆解：现有假光、环境光和材质消费链路审计](tasks/VW-284-paper-irradiance-sh-ambient-path-audit.md) |
+| READY | VW-285 | [论文拆解：球面环境光自制样本与立体角积分真值](tasks/VW-285-paper-irradiance-sh-solid-angle-sampling.md) |
+| READY | VW-286 | [论文拆解：九维球谐表示的基函数与坐标约定](tasks/VW-286-paper-irradiance-sh-sh-nine-basis-contract.md) |
+| READY | VW-287 | [论文拆解：低频漫反射卷积与法线着色公式原型](tasks/VW-287-paper-irradiance-sh-diffuse-convolution-evaluator.md) |
+| READY | VW-288 | [论文拆解：日夜预设的线性系数混合与缓存身份](tasks/VW-288-paper-irradiance-sh-day-night-coefficient-blend.md) |
+| READY | VW-289 | [论文拆解：方向性环境填充光与现有材质/遮蔽组合合同](tasks/VW-289-paper-irradiance-sh-material-composition-contract.md) |
+| READY | VW-290 | [论文拆解：九系数着色的数据上传及隔离WebGL性能探针](tasks/VW-290-paper-irradiance-sh-shader-resource-capability.md) |
+| READY | VW-291 | [论文拆解：都市漫反射环境填充光质量及成本独立验收](tasks/VW-291-paper-irradiance-sh-environment-light-independent-gate.md) |
