@@ -58,7 +58,7 @@
 | READY_PREP | VW-101 | [三层房屋构建通用输入与生产接口预检（VW-088 前置）](tasks/VW-101-house-generation-contract-preflight.md) |
 | READY_PREP | VW-102 | [眼睛文本空间查询与楼层推理（VW-088 前置）](tasks/VW-102-eye-house-spatial-query-preflight.md) |
 | READY_PREP | VW-103 | [眼睛盲读与真实通行独立验收门（VW-088 前置）](tasks/VW-103-eye-blind-house-acceptance-gate.md) |
-| READY_PREP | VW-104 | [家具脚、座面与地面真实接触合同](tasks/VW-104-furniture-contact-geometry-contract.md) |
+| RECEIVED | VW-104 | [家具脚、座面与地面真实接触合同](tasks/VW-104-furniture-contact-geometry-contract.md) |
 | RECEIVED | VW-105 | [室内墙顶地及楼梯用途材质分配](tasks/VW-105-role-based-interior-finishes.md) |
 | RECEIVED | VW-106 | [同尺寸家具的结构款式与实例身份](tasks/VW-106-furniture-structure-style-variation.md) |
 
