@@ -132,7 +132,7 @@
 | READY | VW-165 | [连续材质与多尺度噪声公式草稿](tasks/VW-165-continuous-surface-noise-formula-drafts.md) |
 | READY | VW-166 | [夜景、天空与局部假光公式草稿](tasks/VW-166-analytic-city-light-formula-drafts.md) |
 | READY | VW-167 | [街景设施与植被的自然分布公式草稿](tasks/VW-167-streetscape-organic-layout-formula-drafts.md) |
-| READY | VW-168 | [远近细节、资源预算与质量取舍公式草稿](tasks/VW-168-visual-detail-budget-formula-drafts.md) |
+| RECEIVED | VW-168 | [远近细节、资源预算与质量取舍公式草稿](tasks/VW-168-visual-detail-budget-formula-drafts.md) |
 | READY | VW-169 | [12/15/20万档位后端性能拐点归因](tasks/VW-169-ward-capacity-backend-root-cause.md) |
 | READY | VW-170 | [前端缓冲扩容与真实画面耗时拐点](tasks/VW-170-ward-capacity-renderer-root-cause.md) |
 | READY | VW-171 | [网络与前后端同步成本拐点](tasks/VW-171-ward-capacity-wire-root-cause.md) |
