@@ -94,8 +94,8 @@
 | PREP_REVIEWED | VW-129 | [TW 几何与渲染资源规模、开销拆账](tasks/VW-129-tw-form-scale-resource-bench.md) |
 | PREP_REVIEWED | VW-130 | [真实构件接入后置验收：角色通行、接触及回访](tasks/VW-130-tw-form-release-integration-gate.md) |
 | READY | VW-131 | [现代都市建筑语法：真实立面和楼层比例](tasks/VW-131-urban-facade-typology-contract.md) |
-| RECEIVED | VW-132 | [连续都市街区：地块、路网和步行空间](tasks/VW-132-urban-block-layout-fixtures.md) |
-| RECEIVED | VW-133 | [玻璃、混凝土、金属：都市语义材质与夜景基准](tasks/VW-133-urban-material-role-light-oracle.md) |
+| PREP_REVIEWED | VW-132 | [连续都市街区：地块、路网和步行空间](tasks/VW-132-urban-block-layout-fixtures.md) |
+| PREP_REVIEWED | VW-133 | [玻璃、混凝土、金属：都市语义材质与夜景基准](tasks/VW-133-urban-material-role-light-oracle.md) |
 | READY | VW-134 | [都市街景设施统一布置：车道、人行道、店面](tasks/VW-134-urban-street-placement-fixtures.md) |
 | READY | VW-135 | [城市分区与资源复用：不牺牲画面的预算验收](tasks/VW-135-urban-chunk-resource-contract.md) |
 
