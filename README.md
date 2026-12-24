@@ -65,7 +65,7 @@
 | PREP_REVIEWED | VW-108 | [眼睛真实绘制构件身份贯通](tasks/VW-108-eye-authoritative-source-binding.md) |
 | PREP_REVIEWED | VW-109 | [地面与低位构件形状来源](tasks/VW-109-ground-shape-policy-contract.md) |
 | PREP_REVIEWED | VW-110 | [画面局部美术测量](tasks/VW-110-eye-local-appearance-measurements.md) |
-| RECEIVED | VW-111 | [视野覆盖与遮挡证据分级](tasks/VW-111-eye-projected-coverage-evidence.md) |
+| PREP_REVIEWED | VW-111 | [视野覆盖与遮挡证据分级](tasks/VW-111-eye-projected-coverage-evidence.md) |
 | PREP_REVIEWED | VW-112 | [有界逐帧差异与主动查询](tasks/VW-112-eye-bounded-frame-history.md) |
 | READY | VW-113 | [最终真实画面的按需局部像素回执](tasks/VW-113-eye-on-demand-presented-roi-receipt.md) |
 
