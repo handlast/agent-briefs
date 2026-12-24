@@ -372,3 +372,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-225 | [论文拆解：闭环道路提取街坊地块及临街边](tasks/VW-225-paper-street-tensor-blocks-and-frontages.md) |
 | READY | VW-226 | [论文拆解：道路图到可解释接缝的表面草稿](tasks/VW-226-paper-street-tensor-street-surface-continuity.md) |
 | READY | VW-227 | [论文拆解：城市道路生成的独立质量与性能验收](tasks/VW-227-paper-street-tensor-street-network-independent-gate.md) |
+
+## 论文研究第07批（Garland & Heckbert, 1997）
+
+[Surface Simplification Using Quadric Error Metrics, DOI 10.1145/258734.258849](https://mgarland.org/research/quadrics.html)。借鉴按几何误差简化显示网格，保留建筑关键轮廓、开口、材料与原向量构件身份，不简化实战权威。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-228 | [论文拆解：向量构件到显示网格的简化入口审查](tasks/VW-228-paper-qem-mesh-lod-authority-audit.md) |
+| READY | VW-229 | [论文拆解：平面距离误差矩阵与局部代价真值](tasks/VW-229-paper-qem-plane-quadric-math.md) |
+| READY | VW-230 | [论文拆解：收缩合并点求解及奇异退化处理](tasks/VW-230-paper-qem-collapse-position-solver.md) |
+| READY | VW-231 | [论文拆解：建筑边缘与门窗洞口的保留规则](tasks/VW-231-paper-qem-feature-edge-protection.md) |
+| READY | VW-232 | [论文拆解：局部三角形收缩的独立拓扑验收](tasks/VW-232-paper-qem-local-mesh-topology-oracle.md) |
+| READY | VW-233 | [论文拆解：简化显示网格的材质与构件映射合同](tasks/VW-233-paper-qem-material-seam-provenance.md) |
+| READY | VW-234 | [论文拆解：候选收缩队列、停止条件与性能预算](tasks/VW-234-paper-qem-priority-cost-and-budget.md) |
+| READY | VW-235 | [论文拆解：静态显示远景 LOD 质量和成本的独立门禁](tasks/VW-235-paper-qem-quality-independent-ab-benchmark.md) |
