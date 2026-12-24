@@ -327,3 +327,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-201 | [论文拆解：地表绘制缓存版本和过期结果回收](tasks/VW-201-paper-clipmap-versioned-cache-lifecycle.md) |
 | READY | VW-202 | [论文拆解：新增区域逐帧预算与长帧控制](tasks/VW-202-paper-clipmap-bounded-update-scheduler.md) |
 | READY | VW-203 | [论文拆解：大地图缓存增量的独立 A/B 性能与画质门禁](tasks/VW-203-paper-clipmap-streaming-independent-benchmark.md) |
+
+## 论文研究第04批（Olsson, Billeter & Assarsson, 2012）
+
+[Clustered Deferred and Forward Shading, DOI 10.2312/EGGH/HPG12/087-096](https://diglib.eg.org/items/6342d4d6-5220-4376-a5c6-a153058f4a3c)。研究如何分组有限影响范围的灯、减少多余光照计算，适合独立评估都市夜景的灯数及成本，不等价全局光照或阴影。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-204 | [论文拆解：现有夜景假光与多灯分组适用链路](tasks/VW-204-paper-clustered-shading-light-consumer-audit.md) |
+| READY | VW-205 | [论文拆解：三维光照分区的深度切片与坐标合同](tasks/VW-205-paper-clustered-shading-view-depth-cluster-address.md) |
+| READY | VW-206 | [论文拆解：局部光源与分区的保守相交测试](tasks/VW-206-paper-clustered-shading-conservative-volume-assignment.md) |
+| READY | VW-207 | [论文拆解：稳定灯光身份与紧凑索引表](tasks/VW-207-paper-clustered-shading-packed-light-lists.md) |
+| READY | VW-208 | [论文拆解：表面法线筛灯的保守约束](tasks/VW-208-paper-clustered-shading-normal-cone-culling.md) |
+| READY | VW-209 | [论文拆解：多灯成本封顶、重复与溢出可解释退化](tasks/VW-209-paper-clustered-shading-light-budget-overflow.md) |
+| READY | VW-210 | [论文拆解：WebGL2灯表读取及兼容性隔离探针](tasks/VW-210-paper-clustered-shading-webgl-light-list-capability.md) |
+| READY | VW-211 | [论文拆解：都市多光源分组的质量和性能独立门禁](tasks/VW-211-paper-clustered-shading-night-light-independent-benchmark.md) |
