@@ -89,7 +89,7 @@
 | PREP_REVIEWED | VW-126 | [真实构件几何：封闭体与开口独立真值](tasks/VW-126-tw-form-geometry-independent-oracle.md) |
 | PREP_REVIEWED | VW-127 | [非矩形建筑与多楼层真实构件输入](tasks/VW-127-tw-irregular-footprint-fixtures.md) |
 | PREP_REVIEWED | VW-128 | [真实构件眼睛：匿名空间问答与反事实](tasks/VW-128-tw-form-eye-text-blind-fixtures.md) |
-| RECEIVED | VW-129 | [TW 几何与渲染资源规模、开销拆账](tasks/VW-129-tw-form-scale-resource-bench.md) |
+| PREP_REVIEWED | VW-129 | [TW 几何与渲染资源规模、开销拆账](tasks/VW-129-tw-form-scale-resource-bench.md) |
 | PREP_REVIEWED | VW-130 | [真实构件接入后置验收：角色通行、接触及回访](tasks/VW-130-tw-form-release-integration-gate.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
