@@ -492,3 +492,17 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-289 | [论文拆解：方向性环境填充光与现有材质/遮蔽组合合同](tasks/VW-289-paper-irradiance-sh-material-composition-contract.md) |
 | READY | VW-290 | [论文拆解：九系数着色的数据上传及隔离WebGL性能探针](tasks/VW-290-paper-irradiance-sh-shader-resource-capability.md) |
 | READY | VW-291 | [论文拆解：都市漫反射环境填充光质量及成本独立验收](tasks/VW-291-paper-irradiance-sh-environment-light-independent-gate.md) |
+
+## 论文研究第15批（Mogul et al., 1997）
+
+[Potential Benefits of Delta Encoding and Data Compression for HTTP, DOI 10.1145/263105.263162](https://conferences.sigcomm.org/sigcomm/1997/papers/p156.pdf)。借鉴真实连续版本轨迹对比完整传输、差分和压缩，严格核实基线与总延迟；与 VW-046 内存局部写入、VW-276～283 静态网格拓扑压缩互补，不改游戏协议。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-292 | [论文拆解：真实状态传输中可复用旧版本的比例审查](tasks/VW-292-paper-http-delta-wire-trace-eligibility.md) |
+| READY | VW-293 | [论文拆解：差分数据基线版本与接收方确认的离线合同](tasks/VW-293-paper-http-delta-base-identity-contract.md) |
+| READY | VW-294 | [论文拆解：字节级差分与普通压缩的四路独立样机](tasks/VW-294-paper-http-delta-byte-delta-codec-comparison.md) |
+| READY | VW-295 | [论文拆解：多个候选旧版本保留的资源与收益折中](tasks/VW-295-paper-http-delta-baseline-cache-cost.md) |
+| READY | VW-296 | [论文拆解：传输差分的实际总延迟与带宽盈亏模型](tasks/VW-296-paper-http-delta-end-to-end-time-model.md) |
+| READY | VW-297 | [论文拆解：按数据类型和成本选择完整或差分的离线规则](tasks/VW-297-paper-http-delta-adaptive-format-selector.md) |
+| READY | VW-298 | [论文拆解：差分传输完整性及总流量的独立回放验收](tasks/VW-298-paper-http-delta-delta-independent-replay-gate.md) |
