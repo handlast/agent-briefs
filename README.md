@@ -9,6 +9,8 @@
 
 ## Helium 当前接单队列（2026-12-24）
 
+**19:35 更新：产品 main `51754aa` 已发布 TW 真实构件独立预览（`/tw-buildings/form/`），尚未进入实战物理。VW-126～130 五项独立任务 READY：几何真值、复杂建筑输入、眼睛盲测、规模基准、真实通行接入后置门禁。VW-121～125 已完成独立预审，不重复领取。新任务不得修改生产实现。**
+
 **19:04 更新：产品 main `b6928b0`，VW-115/117/119 可选操作版、VW-116/118 命中修订与可选实况栏已发布；VW-120 仅离线验收器已复核，真实浏览器未验。TW 独立五建筑预览已发布，仅造型，无通行/碰撞/破坏。VW-121～125 五项建筑质感与结构独立任务 READY；其余候选不重复领取。**
 
 **15:32 更新：VW-114 已合入产品 main `dfba038`（修复两条非主动重开路径，Windows实际首次卡顿原因仍待验）。新任务 VW-115～120 六份可以并行领取，分别验收瞄准输入、战斗反馈、跑酷、技能UI、键位和统一真实对局测试；不要自行派代理、不要 push。**
@@ -84,6 +86,11 @@
 | PREP_REVIEWED | VW-123 | [连续实战破坏后的承重与马蜂窝反例](tasks/VW-123-repeated-damage-structural-continuity.md) |
 | PREP_REVIEWED | VW-124 | [多边形破裂与碎块形状质量验收](tasks/VW-124-fracture-shape-quality-oracle.md) |
 | PREP_REVIEWED | VW-125 | [TW 双阶段接入：局部编辑、破坏与真实 MS 基准](tasks/VW-125-tw-edit-destruction-handoff-oracle.md) |
+| READY | VW-126 | [真实构件几何：封闭体与开口独立真值](tasks/VW-126-tw-form-geometry-independent-oracle.md) |
+| READY | VW-127 | [非矩形建筑与多楼层真实构件输入](tasks/VW-127-tw-irregular-footprint-fixtures.md) |
+| READY | VW-128 | [真实构件眼睛：匿名空间问答与反事实](tasks/VW-128-tw-form-eye-text-blind-fixtures.md) |
+| READY | VW-129 | [TW 几何与渲染资源规模、开销拆账](tasks/VW-129-tw-form-scale-resource-bench.md) |
+| READY | VW-130 | [真实构件接入后置验收：角色通行、接触及回访](tasks/VW-130-tw-form-release-integration-gate.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
