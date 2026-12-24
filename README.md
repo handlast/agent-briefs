@@ -278,7 +278,7 @@
 | REVISE | VW-179 | [跨建筑类型风格一致性的软约束](tasks/VW-179-building-role-style-consistency-constraints.md) |
 | REVISE | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
 | REVISE | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
-| READY | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
+| REVISE | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
 
 
 ### 蜂群批量回执（减少人工确认）
@@ -297,3 +297,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-186 | [论文深化：剖面编辑与边缘身份持久化](tasks/VW-186-paper-extrusion-profile-edit-lineage.md) |
 | READY | VW-187 | [论文深化：扫掠表面材质坐标连续性](tasks/VW-187-paper-extrusion-surface-material-coordinates.md) |
 | READY | VW-188 | [论文深化：几何事件调度与大楼群计算预算](tasks/VW-188-paper-extrusion-event-cost-budget.md) |
+
+
+## 论文研究第02批（Bittner et al., 2004）
+
+[Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful, DOI 10.1111/j.1467-8659.2004.00793.x](https://www.cg.tuwien.ac.at/research/publications/2004/Bittner-2004-CHC/)。研究层次可见性、异步查询、保守遮挡与动态失效，目标仅渲染可见性优化，不减实战实体。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-189 | [论文拆解：层次遮挡剔除与现引擎调用链](tasks/VW-189-paper-chc-engine-visibility-audit.md) |
+| READY | VW-190 | [论文拆解：可见性层次与保守包围盒](tasks/VW-190-paper-chc-hierarchy-bounds-draft.md) |
+| READY | VW-191 | [论文拆解：异步查询队列与时间连贯性](tasks/VW-191-paper-chc-async-query-state-machine.md) |
+| READY | VW-192 | [论文拆解：合法遮挡体与反例判定](tasks/VW-192-paper-chc-occluder-conservative-contract.md) |
+| READY | VW-193 | [论文深化：相机急转与动态场景失效](tasks/VW-193-paper-chc-dynamic-invalidation-contract.md) |
+| READY | VW-194 | [论文深化：WebGL2查询能力与成本测量合同](tasks/VW-194-paper-chc-webgl-capability-budget.md) |
+| READY | VW-195 | [论文深化：正式场景可见性 A/B 验收和性能判据](tasks/VW-195-paper-chc-visibility-independent-benchmark.md) |
