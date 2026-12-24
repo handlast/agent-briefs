@@ -38,8 +38,8 @@
 | REVIEWED | VW-078 | [室内家具自动摆放与通道规划](tasks/VW-078-furniture-placement-constraints.md) |
 | REVIEWED | VW-079 | [全图家具模板、种子与加载预算](tasks/VW-079-furniture-template-budget.md) |
 | REVIEWED | VW-080 | [家具组合独立验收器](tasks/VW-080-furniture-assembly-independent-qa.md) |
-| READY_PREP | VW-083 | [新楼梯+家具+外楼真实玩法独立验收](tasks/VW-083-unified-shapes-live-acceptance.md) |
-| READY_PREP | VW-084 | [新构件Windows原生GPU/流式性能验收](tasks/VW-084-unified-shapes-windows-performance.md) |
+| PREP_REVIEWED | VW-083 | [新楼梯+家具+外楼真实玩法独立验收](tasks/VW-083-unified-shapes-live-acceptance.md) |
+| PREP_REVIEWED | VW-084 | [新构件Windows原生GPU/流式性能验收](tasks/VW-084-unified-shapes-windows-performance.md) |
 | READY | VW-085 | [家具密度与房间用途分配](tasks/VW-085-furniture-room-density-atlas.md) |
 | READY | VW-086 | [通用种子家具布置初版](tasks/VW-086-furniture-seeded-room-layout.md) |
 | READY | VW-087 | [大规模家具加载与可达性独立压力测验](tasks/VW-087-furniture-scale-budget-qa.md) |
@@ -168,5 +168,5 @@
 
 
 ## 联合候选后置验收
-- [VW-083｜真实楼梯与家具、外楼联合玩法](tasks/VW-083-unified-shapes-live-acceptance.md) · READY_PREP，立即跑旧版实景基线并交独立脚本，候选发布后复跑。
-- [VW-084｜实际 Windows GPU 和预算](tasks/VW-084-unified-shapes-windows-performance.md) · READY_PREP，立即准备并测量原生 GPU 旧版基线，候选发布后复跑。
+- [VW-083｜真实楼梯与家具、外楼联合玩法](tasks/VW-083-unified-shapes-live-acceptance.md) · PREP_REVIEWED，独立脚本已修订，候选发布后复跑。
+- [VW-084｜实际 Windows GPU 和预算](tasks/VW-084-unified-shapes-windows-performance.md) · PREP_REVIEWED，独立脚本已修订，候选发布后复跑，Windows 原生 GPU 未测。
