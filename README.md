@@ -9,6 +9,8 @@
 
 ## Helium 当前接单队列（2026-12-24）
 
+**15:32 更新：VW-114 已合入产品 main `dfba038`（修复两条非主动重开路径，Windows实际首次卡顿原因仍待验）。新任务 VW-115～120 六份可以并行领取，分别验收瞄准输入、战斗反馈、跑酷、技能UI、键位和统一真实对局测试；不要自行派代理、不要 push。**
+
 **最新：VW-095 已入 main `586d01c`，默认开启，`timberFinish=0` 关闭；VW-059 继续排查其他无意义条纹。095–099 独立复核，家具仍有生产接入及承重阻断；新增104–106三项有明确反例的前置任务，095木料修订待最终主线复验。VW-095～099 五项回执均已收齐，独立 Astra 验收中；不要重复领取。眼睛独立模块 main `06a9a45` 已发布；VW-088 正式阶段 WAIT_INPUT，先并行 VW-100～103，四项通过后由 Dot 判断是否 READY。VW-095～099 已发布，家具美术、真实室内布置、支撑回访和批量渲染细节预算可独立领取；VW-059 条纹仍为 P0。VW-090 已在 main `f023057` 发布（默认关闭，`shellIndex=1`）；VW-083～087 前置与离线复验已完成；新增 VW-090～093，VW-059 追加异形构件纹理尺度。** VW-088 等待眼睛和几何可用版本。先执行 READY；不要重复领取已复核任务。
 
 **2026-12-24 00:42：VW-065/066 独立验收工具已回执复核；VW-070～080 家具/街景十一份均已回执并完成分组离线复验，28套严格静态候选、3套条件候选、4套拒绝；原生 Astra 独立接入实景中。不是生产验收。VW-061/062/063 已复核；VW-059 待原回执；VW-060 已发布。勿重复领取已交付事项。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（调查基线 `63747cda0f61cc52294bf1a43628106663b9da0d`，当前主线可能更新）；两版分别记 SHA，不把历史数据当作最新验收。
@@ -68,7 +70,13 @@
 | PREP_REVIEWED | VW-111 | [视野覆盖与遮挡证据分级](tasks/VW-111-eye-projected-coverage-evidence.md) |
 | PREP_REVIEWED | VW-112 | [有界逐帧差异与主动查询](tasks/VW-112-eye-bounded-frame-history.md) |
 | PREP_REVIEWED | VW-113 | [最终真实画面的按需局部像素回执](tasks/VW-113-eye-on-demand-presented-roi-receipt.md) |
-| PREP_REVIEWED | VW-114 | [严重卡顿后无指令重开对局诊断](tasks/VW-114-freeze-then-uncommanded-round-restart.md) |
+| RELEASED | VW-114 | [严重卡顿后无指令重开对局诊断](tasks/VW-114-freeze-then-uncommanded-round-restart.md) |
+| READY | VW-115 | [Apex 风格：第一人称瞄准与输入响应](tasks/VW-115-fps-aim-and-input-latency.md) |
+| READY | VW-116 | [Apex 风格：击中反馈、命中/落空辨识](tasks/VW-116-combat-hit-feedback.md) |
+| READY | VW-117 | [泰坦陨落风格：连续跑图与动量衔接](tasks/VW-117-parkour-momentum.md) |
+| READY | VW-118 | [守望先锋风格：技能响应、状态提示与连携](tasks/VW-118-ability-input-and-hud.md) |
+| READY | VW-119 | [Apex 风格：可改键的统一操作布局](tasks/VW-119-apex-keybinding-layout.md) |
+| READY | VW-120 | [操作体验统一验收：真实对局全链性能与手感](tasks/VW-120-player-experience-acceptance.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
