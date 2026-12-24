@@ -127,10 +127,10 @@
 | RELEASED | VW-160 | [前端可编辑表现参数雏形](tasks/VW-160-urban-frontend-style-parameter-starter.md) |
 | RELEASED | VW-161 | [后端建筑数据导入与约束检查雏形](tasks/VW-161-urban-backend-design-import-preflight.md) |
 | RELEASED | VW-162 | [前端模型明日交接卡与同机位美术验收](tasks/VW-162-urban-art-acceptance-and-brief.md) |
-| READY | VW-163 | [都市楼体比例与形态参数公式草稿](tasks/VW-163-urban-massing-formula-drafts.md) |
-| READY | VW-164 | [立面窗格、层次与构件节奏公式草稿](tasks/VW-164-facade-rhythm-variation-formula-drafts.md) |
-| READY | VW-165 | [连续材质与多尺度噪声公式草稿](tasks/VW-165-continuous-surface-noise-formula-drafts.md) |
-| READY | VW-166 | [夜景、天空与局部假光公式草稿](tasks/VW-166-analytic-city-light-formula-drafts.md) |
+| RECEIVED | VW-163 | [都市楼体比例与形态参数公式草稿](tasks/VW-163-urban-massing-formula-drafts.md) |
+| RECEIVED | VW-164 | [立面窗格、层次与构件节奏公式草稿](tasks/VW-164-facade-rhythm-variation-formula-drafts.md) |
+| RECEIVED | VW-165 | [连续材质与多尺度噪声公式草稿](tasks/VW-165-continuous-surface-noise-formula-drafts.md) |
+| RECEIVED | VW-166 | [夜景、天空与局部假光公式草稿](tasks/VW-166-analytic-city-light-formula-drafts.md) |
 | READY | VW-167 | [街景设施与植被的自然分布公式草稿](tasks/VW-167-streetscape-organic-layout-formula-drafts.md) |
 | RECEIVED | VW-168 | [远近细节、资源预算与质量取舍公式草稿](tasks/VW-168-visual-detail-budget-formula-drafts.md) |
 | READY | VW-169 | [12/15/20万档位后端性能拐点归因](tasks/VW-169-ward-capacity-backend-root-cause.md) |
