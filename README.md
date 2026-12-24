@@ -79,11 +79,11 @@
 | RELEASED | VW-118 | [守望先锋风格：技能响应、状态提示与连携](tasks/VW-118-ability-input-and-hud.md) |
 | RELEASED | VW-119 | [Apex 风格：可改键的统一操作布局](tasks/VW-119-apex-keybinding-layout.md) |
 | PREP_REVIEWED | VW-120 | [操作体验统一验收：真实对局全链性能与手感](tasks/VW-120-player-experience-acceptance.md) |
-| RECEIVED | VW-121 | [TW 建筑材料语义与整体配色](tasks/VW-121-tw-semantic-material-palette.md) |
+| PREP_REVIEWED | VW-121 | [TW 建筑材料语义与整体配色](tasks/VW-121-tw-semantic-material-palette.md) |
 | READY | VW-122 | [TW 方块边界与材质自带网格的独立验收](tasks/VW-122-tw-continuous-surface-art-qa.md) |
-| RECEIVED | VW-123 | [连续实战破坏后的承重与马蜂窝反例](tasks/VW-123-repeated-damage-structural-continuity.md) |
-| RECEIVED | VW-124 | [多边形破裂与碎块形状质量验收](tasks/VW-124-fracture-shape-quality-oracle.md) |
-| RECEIVED | VW-125 | [TW 双阶段接入：局部编辑、破坏与真实 MS 基准](tasks/VW-125-tw-edit-destruction-handoff-oracle.md) |
+| PREP_REVIEWED | VW-123 | [连续实战破坏后的承重与马蜂窝反例](tasks/VW-123-repeated-damage-structural-continuity.md) |
+| PREP_REVIEWED | VW-124 | [多边形破裂与碎块形状质量验收](tasks/VW-124-fracture-shape-quality-oracle.md) |
+| PREP_REVIEWED | VW-125 | [TW 双阶段接入：局部编辑、破坏与真实 MS 基准](tasks/VW-125-tw-edit-destruction-handoff-oracle.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
