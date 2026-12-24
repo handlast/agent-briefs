@@ -5,7 +5,7 @@
 - Dot 把任务草稿放进 `tasks/`，由仓库所有者把入口交给另一个 agent。草稿只有得到所有者指派才开工。
 - 执行者只拉取、在本地工作，不 push，不建远端分支或 PR，不修改产品仓库 main。
 - 完工后，按任务编号把结论、精确基线、复跑命令和测试证据寄到所有者给定的 Dot 邮箱。代码用可应用的补丁附件交付；不要传凭据、私密配置或无关日志。
-- Dot 收到材料后独立复验。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
+- Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## Helium 当前接单队列（2026-12-24）
 
@@ -61,7 +61,7 @@
 | PREP_REVIEWED | VW-104 | [家具脚、座面与地面真实接触合同](tasks/VW-104-furniture-contact-geometry-contract.md) |
 | PREP_REVIEWED | VW-105 | [室内墙顶地及楼梯用途材质分配](tasks/VW-105-role-based-interior-finishes.md) |
 | PREP_REVIEWED | VW-106 | [同尺寸家具的结构款式与实例身份](tasks/VW-106-furniture-structure-style-variation.md) |
-| READY_PREP | VW-107 | [统一向量块形状与来源身份贯通](tasks/VW-107-authoritative-shape-provenance.md) |
+| RECEIVED | VW-107 | [统一向量块形状与来源身份贯通](tasks/VW-107-authoritative-shape-provenance.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
