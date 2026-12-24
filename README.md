@@ -80,7 +80,7 @@
 | RELEASED | VW-119 | [Apex 风格：可改键的统一操作布局](tasks/VW-119-apex-keybinding-layout.md) |
 | PREP_REVIEWED | VW-120 | [操作体验统一验收：真实对局全链性能与手感](tasks/VW-120-player-experience-acceptance.md) |
 | PREP_REVIEWED | VW-121 | [TW 建筑材料语义与整体配色](tasks/VW-121-tw-semantic-material-palette.md) |
-| READY | VW-122 | [TW 方块边界与材质自带网格的独立验收](tasks/VW-122-tw-continuous-surface-art-qa.md) |
+| RECEIVED | VW-122 | [TW 方块边界与材质自带网格的独立验收](tasks/VW-122-tw-continuous-surface-art-qa.md) |
 | PREP_REVIEWED | VW-123 | [连续实战破坏后的承重与马蜂窝反例](tasks/VW-123-repeated-damage-structural-continuity.md) |
 | PREP_REVIEWED | VW-124 | [多边形破裂与碎块形状质量验收](tasks/VW-124-fracture-shape-quality-oracle.md) |
 | PREP_REVIEWED | VW-125 | [TW 双阶段接入：局部编辑、破坏与真实 MS 基准](tasks/VW-125-tw-edit-destruction-handoff-oracle.md) |
