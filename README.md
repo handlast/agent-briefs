@@ -312,3 +312,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-193 | [论文深化：相机急转与动态场景失效](tasks/VW-193-paper-chc-dynamic-invalidation-contract.md) |
 | READY | VW-194 | [论文深化：WebGL2查询能力与成本测量合同](tasks/VW-194-paper-chc-webgl-capability-budget.md) |
 | READY | VW-195 | [论文深化：正式场景可见性 A/B 验收和性能判据](tasks/VW-195-paper-chc-visibility-independent-benchmark.md) |
+
+## 论文研究第03批（Losasso & Hoppe, 2004）
+
+[Geometry Clipmaps: Terrain Rendering Using Nested Regular Grids, DOI 10.1145/1015706.1015799](https://hhoppe.com/proj/geomclipmap/)。借鉴随观察位置平移的分层缓存、补充新区域而非整张重建及平滑衔接；只针对可表达的地表/远景绘制缓存，不把任意3D建筑和实战权威降为高度图。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-196 | [论文拆解：大地图分层缓存的真实调用链与适用边界](tasks/VW-196-paper-clipmap-applicability-audit.md) |
+| READY | VW-197 | [论文拆解：多层世界坐标窗口与环形槽寻址](tasks/VW-197-paper-clipmap-nested-window-addressing.md) |
+| READY | VW-198 | [论文拆解：移动窗口的增量更新与条带真值](tasks/VW-198-paper-clipmap-incremental-strip-refill.md) |
+| READY | VW-199 | [论文拆解：远近层预过滤与采样误差](tasks/VW-199-paper-clipmap-filtered-pyramid-sampling.md) |
+| READY | VW-200 | [论文拆解：不同精度地面连接无裂缝的独立验收](tasks/VW-200-paper-clipmap-seam-morph-oracle.md) |
+| READY | VW-201 | [论文拆解：地表绘制缓存版本和过期结果回收](tasks/VW-201-paper-clipmap-versioned-cache-lifecycle.md) |
+| READY | VW-202 | [论文拆解：新增区域逐帧预算与长帧控制](tasks/VW-202-paper-clipmap-bounded-update-scheduler.md) |
+| READY | VW-203 | [论文拆解：大地图缓存增量的独立 A/B 性能与画质门禁](tasks/VW-203-paper-clipmap-streaming-independent-benchmark.md) |
