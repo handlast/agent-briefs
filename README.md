@@ -127,6 +127,12 @@
 | PREP_REVIEWED | VW-160 | [前端可编辑表现参数雏形](tasks/VW-160-urban-frontend-style-parameter-starter.md) |
 | PREP_REVIEWED | VW-161 | [后端建筑数据导入与约束检查雏形](tasks/VW-161-urban-backend-design-import-preflight.md) |
 | PREP_REVIEWED | VW-162 | [前端模型明日交接卡与同机位美术验收](tasks/VW-162-urban-art-acceptance-and-brief.md) |
+| READY | VW-163 | [都市楼体比例与形态参数公式草稿](tasks/VW-163-urban-massing-formula-drafts.md) |
+| READY | VW-164 | [立面窗格、层次与构件节奏公式草稿](tasks/VW-164-facade-rhythm-variation-formula-drafts.md) |
+| READY | VW-165 | [连续材质与多尺度噪声公式草稿](tasks/VW-165-continuous-surface-noise-formula-drafts.md) |
+| READY | VW-166 | [夜景、天空与局部假光公式草稿](tasks/VW-166-analytic-city-light-formula-drafts.md) |
+| READY | VW-167 | [街景设施与植被的自然分布公式草稿](tasks/VW-167-streetscape-organic-layout-formula-drafts.md) |
+| READY | VW-168 | [远近细节、资源预算与质量取舍公式草稿](tasks/VW-168-visual-detail-budget-formula-drafts.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
