@@ -62,7 +62,7 @@
 | PREP_REVIEWED | VW-105 | [室内墙顶地及楼梯用途材质分配](tasks/VW-105-role-based-interior-finishes.md) |
 | PREP_REVIEWED | VW-106 | [同尺寸家具的结构款式与实例身份](tasks/VW-106-furniture-structure-style-variation.md) |
 | PREP_REVIEWED | VW-107 | [统一向量块形状与来源身份贯通](tasks/VW-107-authoritative-shape-provenance.md) |
-| READY | VW-108 | [眼睛真实绘制构件身份贯通](tasks/VW-108-eye-authoritative-source-binding.md) |
+| RECEIVED | VW-108 | [眼睛真实绘制构件身份贯通](tasks/VW-108-eye-authoritative-source-binding.md) |
 | READY | VW-109 | [地面与低位构件形状来源](tasks/VW-109-ground-shape-policy-contract.md) |
 | READY | VW-110 | [画面局部美术测量](tasks/VW-110-eye-local-appearance-measurements.md) |
 | READY | VW-111 | [视野覆盖与遮挡证据分级](tasks/VW-111-eye-projected-coverage-evidence.md) |
