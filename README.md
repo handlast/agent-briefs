@@ -103,7 +103,7 @@
 | PREP_REVIEWED | VW-136 | [真实都市楼体：实心内核改为可进入的壳体合同](tasks/VW-136-city-solid-core-hollow-shell-contract.md) |
 | RECEIVED | VW-137 | [都市多层真实布局：房间、楼板洞、楼梯通行](tasks/VW-137-city-room-stair-floor-constraint-fixtures.md) |
 | PREP_REVIEWED | VW-138 | [都市构件统一身份：渲染、命中、碰撞、眼睛](tasks/VW-138-city-authoritative-member-identity-oracle.md) |
-| RECEIVED | VW-139 | [真实实战命中：输入、弹道、实体接触与墙后遮挡](tasks/VW-139-city-live-skill-contact-acceptance.md) |
+| PREP_REVIEWED | VW-139 | [真实实战命中：输入、弹道、实体接触与墙后遮挡](tasks/VW-139-city-live-skill-contact-acceptance.md) |
 | PREP_REVIEWED | VW-140 | [都市墙体局部破碎：不再一次打掉整栋](tasks/VW-140-city-local-fracture-conservation-oracle.md) |
 | PREP_REVIEWED | VW-141 | [碎片跨区恢复：满槽也不能瞬移或复生](tasks/VW-141-rigid-residency-pending-restore-contract.md) |
 | PREP_REVIEWED | VW-142 | [构件支撑关系缓存：消掉跨区重复重建](tasks/VW-142-city-immutable-support-template-cache-gate.md) |
