@@ -63,9 +63,9 @@
 | PREP_REVIEWED | VW-106 | [同尺寸家具的结构款式与实例身份](tasks/VW-106-furniture-structure-style-variation.md) |
 | PREP_REVIEWED | VW-107 | [统一向量块形状与来源身份贯通](tasks/VW-107-authoritative-shape-provenance.md) |
 | RECEIVED | VW-108 | [眼睛真实绘制构件身份贯通](tasks/VW-108-eye-authoritative-source-binding.md) |
-| READY | VW-109 | [地面与低位构件形状来源](tasks/VW-109-ground-shape-policy-contract.md) |
+| RECEIVED | VW-109 | [地面与低位构件形状来源](tasks/VW-109-ground-shape-policy-contract.md) |
 | RECEIVED | VW-110 | [画面局部美术测量](tasks/VW-110-eye-local-appearance-measurements.md) |
-| READY | VW-111 | [视野覆盖与遮挡证据分级](tasks/VW-111-eye-projected-coverage-evidence.md) |
+| RECEIVED | VW-111 | [视野覆盖与遮挡证据分级](tasks/VW-111-eye-projected-coverage-evidence.md) |
 | RECEIVED | VW-112 | [有界逐帧差异与主动查询](tasks/VW-112-eye-bounded-frame-history.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
