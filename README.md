@@ -506,3 +506,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-296 | [论文拆解：传输差分的实际总延迟与带宽盈亏模型](tasks/VW-296-paper-http-delta-end-to-end-time-model.md) |
 | READY | VW-297 | [论文拆解：按数据类型和成本选择完整或差分的离线规则](tasks/VW-297-paper-http-delta-adaptive-format-selector.md) |
 | READY | VW-298 | [论文拆解：差分传输完整性及总流量的独立回放验收](tasks/VW-298-paper-http-delta-delta-independent-replay-gate.md) |
+
+## 论文研究第16批（Donnelly & Lauritzen, 2006）
+
+[Variance Shadow Maps, DOI 10.1145/1111411.1111440](https://cgl.uwaterloo.ca/publication.html)。借鉴阴影深度的可过滤统计量，研究抗锯齿、漏光及深度精度问题，不把近似遮蔽当真实物理或全局光照。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-299 | [论文拆解：实际街景投影阴影链路与锯齿来源审计](tasks/VW-299-paper-vsm-shadow-path-audit.md) |
+| READY | VW-300 | [论文拆解：阴影深度一阶二阶矩与加权分布真值](tasks/VW-300-paper-vsm-depth-moments-reference.md) |
+| READY | VW-301 | [论文拆解：单侧概率上界及逐样本遮蔽真值](tasks/VW-301-paper-vsm-visibility-bound-oracle.md) |
+| READY | VW-302 | [论文拆解：可过滤深度矩纹理与多尺度采样原型](tasks/VW-302-paper-vsm-moment-filtering.md) |
+| READY | VW-303 | [论文拆解：隔墙漏光与多深度混合的独立失败地图](tasks/VW-303-paper-vsm-light-bleeding-counterexamples.md) |
+| READY | VW-304 | [论文拆解：深度方差精度、偏移与自遮蔽反例](tasks/VW-304-paper-vsm-precision-bias-contract.md) |
+| READY | VW-305 | [论文拆解：WebGL2双通道矩纹理能力与成本隔离探针](tasks/VW-305-paper-vsm-webgl-moments-capability.md) |
+| READY | VW-306 | [论文拆解：都市实时投影边缘、漏光及成本独立A/B门禁](tasks/VW-306-paper-vsm-shadow-quality-independent-gate.md) |
