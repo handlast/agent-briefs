@@ -417,3 +417,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-249 | [论文拆解：三角形置换的材质、身份及显示等价门禁](tasks/VW-249-paper-triangle-order-permutation-provenance-gate.md) |
 | READY | VW-250 | [论文拆解：网格重排结果的缓存、失效与主线程成本](tasks/VW-250-paper-triangle-order-reorder-cache-cost-lifecycle.md) |
 | READY | VW-251 | [论文拆解：真实三角顺序优化的独立性能和画面A/B](tasks/VW-251-paper-triangle-order-index-reorder-independent-ab.md) |
+
+## 论文研究第10批（Merrell, Schkufza & Koltun, 2010）
+
+[Computer-Generated Residential Building Layouts, DOI 10.1145/1866158.1866203](https://vladlen.info/publications/computer-generated-residential-building-layouts/)。借鉴功能需求先行、概率图和随机优化的室内布局生成，都市公寓、办公、商住为独立扩展假设，不以住宅统计直接外推。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-252 | [论文拆解：建筑需求到房间布局的真实接口审查](tasks/VW-252-paper-building-layout-program-consumer-audit.md) |
+| READY | VW-253 | [论文拆解：建筑功能需求的概率模型与可解释输出](tasks/VW-253-paper-building-layout-program-probability.md) |
+| READY | VW-254 | [论文拆解：楼层面积分配与不可行需求的前置验证](tasks/VW-254-paper-building-layout-area-budget-feasibility.md) |
+| READY | VW-255 | [论文拆解：房间邻接、功能分区及成本函数](tasks/VW-255-paper-building-layout-adjacency-objective.md) |
+| READY | VW-256 | [论文拆解：随机优化的可逆布局编辑与接受规则](tasks/VW-256-paper-building-layout-layout-search-mutations.md) |
+| READY | VW-257 | [论文拆解：多层功能角色分配及共享核心预留](tasks/VW-257-paper-building-layout-floor-allocation-stacking.md) |
+| READY | VW-258 | [论文拆解：平面方案输出到向量构件的中性接口](tasks/VW-258-paper-building-layout-layout-canonical-vector-handoff.md) |
+| READY | VW-259 | [论文拆解：室内自动布局的随机搜索质量与真实性门禁](tasks/VW-259-paper-building-layout-layout-search-independent-gate.md) |
