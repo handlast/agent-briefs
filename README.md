@@ -43,6 +43,7 @@
 | READY | VW-085 | [家具密度与房间用途分配](tasks/VW-085-furniture-room-density-atlas.md) |
 | READY | VW-086 | [通用种子家具布置初版](tasks/VW-086-furniture-seeded-room-layout.md) |
 | READY | VW-087 | [大规模家具加载与可达性独立压力测验](tasks/VW-087-furniture-scale-budget-qa.md) |
+| READY_PREP | VW-088 | [只用眼睛构造三层可进入房屋](tasks/VW-088-eye-driven-three-story-house.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
