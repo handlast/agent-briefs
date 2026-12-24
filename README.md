@@ -279,3 +279,8 @@
 | READY | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
 | READY | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
 | READY | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
+
+
+### 蜂群批量回执（减少人工确认）
+
+Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独立工作区分别完成每个编号并保存各自补丁、基线/tree/SHA256、测试与状态，不必每完成一项就发邮件。每批 4–10 项（控制附件大小，必要时分批）完成后，可一次提交汇总邮件：标题列出全部 VW 编号，正文逐项列结果/阻断/证据，附件保持原编号、独立哈希、互不混合；未完成项记 WAIT_INPUT/进行中。发送仍遵守原人工确认流程。不要自行推送产品/绕过确认或创建代理；没有回执并不表示失败或完成。
