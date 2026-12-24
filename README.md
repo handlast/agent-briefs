@@ -68,7 +68,7 @@
 | PREP_REVIEWED | VW-111 | [视野覆盖与遮挡证据分级](tasks/VW-111-eye-projected-coverage-evidence.md) |
 | PREP_REVIEWED | VW-112 | [有界逐帧差异与主动查询](tasks/VW-112-eye-bounded-frame-history.md) |
 | PREP_REVIEWED | VW-113 | [最终真实画面的按需局部像素回执](tasks/VW-113-eye-on-demand-presented-roi-receipt.md) |
-| READY | VW-114 | [严重卡顿后无指令重开对局诊断](tasks/VW-114-freeze-then-uncommanded-round-restart.md) |
+| RECEIVED | VW-114 | [严重卡顿后无指令重开对局诊断](tasks/VW-114-freeze-then-uncommanded-round-restart.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
