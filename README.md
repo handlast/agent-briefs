@@ -9,7 +9,7 @@
 
 ## Helium 当前接单队列（2026-12-24）
 
-**最新：VW-095～099 五项回执均已收齐，独立 Astra 验收中；不要重复领取。眼睛独立模块 main `06a9a45` 已发布；VW-088 正式阶段 WAIT_INPUT，先并行 VW-100～103，四项通过后由 Dot 判断是否 READY。VW-095～099 已发布，家具美术、真实室内布置、支撑回访和批量渲染细节预算可独立领取；VW-059 条纹仍为 P0。VW-090 已在 main `f023057` 发布（默认关闭，`shellIndex=1`）；VW-083～087 前置与离线复验已完成；新增 VW-090～093，VW-059 追加异形构件纹理尺度。** VW-088 等待眼睛和几何可用版本。先执行 READY；不要重复领取已复核任务。
+**最新：095–099 独立复核，家具仍有生产接入及承重阻断；新增104–106三项有明确反例的前置任务，095木料修订待最终主线复验。VW-095～099 五项回执均已收齐，独立 Astra 验收中；不要重复领取。眼睛独立模块 main `06a9a45` 已发布；VW-088 正式阶段 WAIT_INPUT，先并行 VW-100～103，四项通过后由 Dot 判断是否 READY。VW-095～099 已发布，家具美术、真实室内布置、支撑回访和批量渲染细节预算可独立领取；VW-059 条纹仍为 P0。VW-090 已在 main `f023057` 发布（默认关闭，`shellIndex=1`）；VW-083～087 前置与离线复验已完成；新增 VW-090～093，VW-059 追加异形构件纹理尺度。** VW-088 等待眼睛和几何可用版本。先执行 READY；不要重复领取已复核任务。
 
 **2026-12-24 00:42：VW-065/066 独立验收工具已回执复核；VW-070～080 家具/街景十一份均已回执并完成分组离线复验，28套严格静态候选、3套条件候选、4套拒绝；原生 Astra 独立接入实景中。不是生产验收。VW-061/062/063 已复核；VW-059 待原回执；VW-060 已发布。勿重复领取已交付事项。** 自动接单时先读取本节，跳过已经交付的编号；不要默认接历史任务。只执行下列独立小任务，不推送，不自行派代理。按原任务的历史基线复现 A/B，并优先验收最新已合入的可选功能（调查基线 `63747cda0f61cc52294bf1a43628106663b9da0d`，当前主线可能更新）；两版分别记 SHA，不把历史数据当作最新验收。
 
@@ -49,15 +49,18 @@
 | REVIEWED | VW-092 | [多楼层房间分区与空间布局语法](tasks/VW-092-multilevel-room-layout-grammar.md) |
 | REVIEWED | VW-093 | [多风格建筑立面比例与材质分配](tasks/VW-093-architectural-facade-variation.md) |
 | PREP_REVIEWED | VW-094 | [近区构件占用与硬预算独立方案](tasks/VW-094-active-shape-residency-budget.md) |
-| RECEIVED | VW-095 | [材质条纹定位和米制连续采样](tasks/VW-095-meter-scale-material-audit.md) |
-| RECEIVED | VW-096 | [房间用途与真实完整家具布局](tasks/VW-096-furnished-room-interior-program.md) |
-| RECEIVED | VW-097 | [家具细节与矢量块组装升级](tasks/VW-097-furniture-detail-shape-recipes.md) |
-| RECEIVED | VW-098 | [家具部件失去支撑与卸载回访验收](tasks/VW-098-furniture-support-lifecycle-qa.md) |
+| REVIEWED | VW-095 | [材质条纹定位和米制连续采样](tasks/VW-095-meter-scale-material-audit.md) |
+| REVIEWED | VW-096 | [房间用途与真实完整家具布局](tasks/VW-096-furnished-room-interior-program.md) |
+| REVIEWED | VW-097 | [家具细节与矢量块组装升级](tasks/VW-097-furniture-detail-shape-recipes.md) |
+| REVIEWED | VW-098 | [家具部件失去支撑与卸载回访验收](tasks/VW-098-furniture-support-lifecycle-qa.md) |
 | REVIEWED | VW-099 | [近景家具细节分层与批量预算](tasks/VW-099-furniture-render-detail-budget.md) |
 | READY_PREP | VW-100 | [真实眼睛能力探针（VW-088 前置）](tasks/VW-100-eye-runtime-capability-probe.md) |
 | READY_PREP | VW-101 | [三层房屋构建通用输入与生产接口预检（VW-088 前置）](tasks/VW-101-house-generation-contract-preflight.md) |
 | READY_PREP | VW-102 | [眼睛文本空间查询与楼层推理（VW-088 前置）](tasks/VW-102-eye-house-spatial-query-preflight.md) |
 | READY_PREP | VW-103 | [眼睛盲读与真实通行独立验收门（VW-088 前置）](tasks/VW-103-eye-blind-house-acceptance-gate.md) |
+| READY_PREP | VW-104 | [家具脚、座面与地面真实接触合同](tasks/VW-104-furniture-contact-geometry-contract.md) |
+| READY_PREP | VW-105 | [室内墙顶地及楼梯用途材质分配](tasks/VW-105-role-based-interior-finishes.md) |
+| READY_PREP | VW-106 | [同尺寸家具的结构款式与实例身份](tasks/VW-106-furniture-structure-style-variation.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
