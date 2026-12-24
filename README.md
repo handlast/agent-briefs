@@ -447,3 +447,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-265 | [论文拆解：遮蔽噪声过滤与墙边漏光/晕影反例](tasks/VW-265-paper-sao-edge-aware-filtering.md) |
 | READY | VW-266 | [论文拆解：环境遮蔽缓冲预算与假光兼容合同](tasks/VW-266-paper-sao-ao-resource-and-composite-contract.md) |
 | READY | VW-267 | [论文拆解：都市与室内接触阴影的独立画质性能门禁](tasks/VW-267-paper-sao-ao-quality-independent-gate.md) |
+
+## 论文研究第12批（Merrell et al., 2011）
+
+[Interactive Furniture Layout Using Interior Design Guidelines, DOI 10.1145/1964921.1964982](https://graphics.stanford.edu/projects/furniture/)。借鉴功能关系与视觉软代价共同驱动多个家具布置建议、锁定手工摆放；区别于已有家具模板，针对自动布局多样性，不声称实际通行或规范合规。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-268 | [论文拆解：现有家具模板和真实房间关系审查](tasks/VW-268-paper-furniture-layout-furniture-relationship-audit.md) |
+| READY | VW-269 | [论文拆解：家具用途对应的使用空间与方向约束](tasks/VW-269-paper-furniture-layout-semantic-use-clearance.md) |
+| READY | VW-270 | [论文拆解：功能组距离、朝向与关系评分](tasks/VW-270-paper-furniture-layout-functional-pairing-energy.md) |
+| READY | VW-271 | [论文拆解：室内视觉平衡与几何轴线的可解释软代价](tasks/VW-271-paper-furniture-layout-visual-composition-soft-energy.md) |
+| READY | VW-272 | [论文拆解：手工固定家具与可逆布局提议](tasks/VW-272-paper-furniture-layout-locked-objects-proposals.md) |
+| READY | VW-273 | [论文拆解：多个布局方案的随机采样与差异性](tasks/VW-273-paper-furniture-layout-stochastic-suggestions-diversity.md) |
+| READY | VW-274 | [论文拆解：家具方案生成的可取消任务与成本上界](tasks/VW-274-paper-furniture-layout-interactive-sampling-cost.md) |
+| READY | VW-275 | [论文拆解：功能可用、审美差异及候选多样性验收](tasks/VW-275-paper-furniture-layout-furniture-suggestions-independent-gate.md) |
