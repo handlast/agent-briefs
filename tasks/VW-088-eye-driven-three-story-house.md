@@ -1,6 +1,6 @@
 # VW-088｜只凭引擎眼睛生成并验收一栋三层可进入建筑
 
-**Helium / READY_PREP；依赖新版眼睛，真实构建阶段须等 Dot 补写精确可用版本。** 现有产品 main 参考 `26f7b751668029a01f324ecc5d0d73f54c7f3c7b`，新可变构件候选尚未发布，不要替代版本或宣称已装入引擎。现在可以先写通用建筑生成输入契约和独立测试，不等待新版本完成才动工。此任务不重复 VW-061/062/066 的资料研究，也不重复 VW-085/086 家具密度/布置。
+**Helium / WAIT_INPUT；四项前置 VW-100～103 返回并由 Dot 独立验收后，才决定是否开放正式构建。** 现有产品 main 参考 `06a9a45f579472ef8a79b9c87bc1443aea623ffc`（眼睛独立模块已发布），新可变构件候选尚未发布，不要替代版本或宣称已装入引擎。前置工作请领取 VW-100～103，禁止重复领取本编号。此任务不重复 VW-061/062/066 的资料研究，也不重复 VW-085/086 家具密度/布置。
 
 ## 目标
 在真实游戏场景内从空楼/地块构造一栋具备三层、独立房间、功能用途、有真实碰撞的门窗和楼梯的游戏建筑。使用向量构件：长宽高独立、局部旋转、多边形或其他实际已支持的几何；禁止把同尺寸标准立方体堆成网格作为最终方案，禁止新建演示网页、仅概念图或手做贴图假装实体。布局是游戏设计，不是现实测绘；不得声明现实工程结构安全。
@@ -14,5 +14,11 @@
 
 交付精确基线、独立可应用补丁、生成器/验证脚本、逐轮眼睛报告与锁定盲读、验收证据、FAIL/PASS/UNTESTED。完成前置即可先交邮件 [VW-088]；实际阶段等 Dot 提供新版准确入口。只交补丁，不 push，不新增远端分支，不自行派代理；不上传任何私密配置或无关日志。
 
-## 眼睛接口约定（本地候选已验证，尚未发布）
-正常试玩选角后，`const id = await __ANIME_ARENA__.captureShapeFrame({kind:"box", column:[x,z]});`，循环 `__ANIME_ARENA__.readShapeFrame(id,{cursor,maxBytes:2048})`，按 `next` 分页。`kind` 可为 `box`、`scalar`、`fracture`，`column` 精确竖线仅对 box；region 为 `[xmin,ymin,zmin,xmax,ymax,zmax]`。每次成功新采样令前一个 ID 过期，不拼接不同帧。记录真实 draw、scene、camera、sequence/revision、owner/member、center、size、yaw、faceY；非逐像素可见性、支撑和可走性均保持未知。普通 main 当前只有旧构件生产数据，新候选未发布；先按原前置阶段交付，不宣称眼睛已经能从远端直接使用。后续由 Dot 写入获准可用版本。
+## 眼睛接口约定（独立模块已发布，异形运行时尚未发布）
+正常试玩选角后，`const id = await __ANIME_ARENA__.captureShapeFrame({kind:"box", column:[x,z]});`，循环 `__ANIME_ARENA__.readShapeFrame(id,{cursor,maxBytes:2048})`，按 `next` 分页。`kind` 可为 `box`、`scalar`、`fracture`，`column` 精确竖线仅对 box；region 为 `[xmin,ymin,zmin,xmax,ymax,zmax]`。每次成功新采样令前一个 ID 过期，不拼接不同帧。记录真实 draw、scene、camera、sequence/revision、owner/member、center、size、yaw、faceY；非逐像素可见性、支撑和可走性均保持未知。普通 main 当前可读现有标准构件，尚未具备联合候选的三层异形运行时；眼睛接口可拉取，不能宣称三层构建已经可用。
+
+## 启动门槛（2026-12-24）
+- VW-100：真实眼睛能力探针；
+- VW-101：构建合同与生产接口；
+- VW-102：空间查询及诚实 unknown；
+- VW-103：盲读和实际通行验收。所有四项独立复核，且存在获准可分发的三层异形运行时，Dot 才把 VW-088 标为 READY。当前保持 WAIT_INPUT。
