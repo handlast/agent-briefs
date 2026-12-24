@@ -136,7 +136,7 @@
 | PREP_REVIEWED | VW-169 | [12/15/20万档位后端性能拐点归因](tasks/VW-169-ward-capacity-backend-root-cause.md) |
 | READY | VW-170 | [前端缓冲扩容与真实画面耗时拐点](tasks/VW-170-ward-capacity-renderer-root-cause.md) |
 | PREP_REVIEWED | VW-171 | [网络与前后端同步成本拐点](tasks/VW-171-ward-capacity-wire-root-cause.md) |
-| RECEIVED | VW-172 | [容量档位×模块热力图与稳定性判断](tasks/VW-172-ward-capacity-hotspot-heatmap.md) |
+| REVISE | VW-172 | [容量档位×模块热力图与稳定性判断](tasks/VW-172-ward-capacity-hotspot-heatmap.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
@@ -263,3 +263,19 @@
 ## 联合候选后置验收
 - [VW-083｜真实楼梯与家具、外楼联合玩法](tasks/VW-083-unified-shapes-live-acceptance.md) · PREP_REVIEWED，独立脚本已修订，候选发布后复跑。
 - [VW-084｜实际 Windows GPU 和预算](tasks/VW-084-unified-shapes-windows-performance.md) · PREP_REVIEWED，独立脚本已修订，候选发布后复跑，Windows 原生 GPU 未测。
+
+
+## VW-173–182 约束驱动建筑生成蜂群（都市优先，兼容小屋）
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-173 | [建筑生成约束系统全链路审查](tasks/VW-173-building-constraint-system-call-chain-audit.md) |
+| READY | VW-174 | [通用建筑约束语法与优先级](tasks/VW-174-building-constraint-grammar-schema-priority.md) |
+| READY | VW-175 | [任意轮廓与高低错落楼体约束](tasks/VW-175-building-footprint-massing-constraints.md) |
+| READY | VW-176 | [墙体、屋顶和转角自动收口规则](tasks/VW-176-building-wall-roof-junction-constraints.md) |
+| READY | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
+| READY | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
+| READY | VW-179 | [跨建筑类型风格一致性的软约束](tasks/VW-179-building-role-style-consistency-constraints.md) |
+| READY | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
+| READY | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
+| READY | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
