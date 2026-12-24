@@ -387,3 +387,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-233 | [论文拆解：简化显示网格的材质与构件映射合同](tasks/VW-233-paper-qem-material-seam-provenance.md) |
 | READY | VW-234 | [论文拆解：候选收缩队列、停止条件与性能预算](tasks/VW-234-paper-qem-priority-cost-and-budget.md) |
 | READY | VW-235 | [论文拆解：静态显示远景 LOD 质量和成本的独立门禁](tasks/VW-235-paper-qem-quality-independent-ab-benchmark.md) |
+
+## 论文研究第08批（Yang et al., 2009）
+
+[Amortized Supersampling, DOI 10.1145/1618452.1618481](https://www.hhoppe.com/proj/supersample/)。借鉴慢变着色的跨帧复用、重投影与模糊控制，专门检验都市细线、纹理的闪烁及历史拖影，不替代玩法状态同步。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-236 | [论文拆解：真实前端锯齿、闪烁与运动抖动的来源审查](tasks/VW-236-paper-temporal-aa-shading-aliasing-audit.md) |
+| READY | VW-237 | [论文拆解：亚像素样本序列和高分辨率参考](tasks/VW-237-paper-temporal-aa-subpixel-sampling-reference.md) |
+| READY | VW-238 | [论文拆解：前后帧坐标重投影和采样有效性](tasks/VW-238-paper-temporal-aa-history-reprojection-math.md) |
+| READY | VW-239 | [论文拆解：遮挡变化及历史样本失效合同](tasks/VW-239-paper-temporal-aa-disocclusion-history-reject.md) |
+| READY | VW-240 | [论文拆解：多次重采样造成模糊的量化与滤波公式](tasks/VW-240-paper-temporal-aa-reprojection-blur-filter.md) |
+| READY | VW-241 | [论文拆解：动态材质与透明/UI层的历史策略](tasks/VW-241-paper-temporal-aa-dynamic-shading-policy.md) |
+| READY | VW-242 | [论文拆解：WebGL2隔离历史缓冲容量与能力探针](tasks/VW-242-paper-temporal-aa-temporal-buffer-capability.md) |
+| READY | VW-243 | [论文拆解：移动相机锯齿、拖影和成本的独立验收](tasks/VW-243-paper-temporal-aa-motion-quality-independent-gate.md) |
