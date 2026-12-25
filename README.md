@@ -564,3 +564,18 @@ VW-220～258、260～322：102项随附单测通过，尚不满足各自任务�
 ### 第一～五批修订优先点
 
 保留已有实质原型，不重新从零编写。183～188：验证边与轮廓完整一致、非退化、外表面绕序与闭合、量化后几何不塌缩、撤销不重用异义身份、真实相邻表面UV接缝以及队列预分配预算。189～195：独立复核真实可见性路径，拒绝无效代数与过期查询；历史经撤销重用时不能隐藏新表面，需实际A/B/A或诚实WAIT_INPUT。196～203：保留198进入网格集合原型（独立2418例正确），补离开集合、真实字节与路线实验，缓存异步版本及容量严格有界。204～213：实际光源和材质消费者证据、索引范围/唯一性、宽法线包络保守性及能量/画质误差，不能仅传布尔值或计数。先解决架构与实质算法，交独立正负例；不修改生产。
+
+## 论文研究第19批（Palubicki et al., 2009）
+
+[Self-organizing tree models for image synthesis, DOI 10.1145/1531326.1531364](https://algorithmicbotany.org/papers/selforg.sig2009.html)。借鉴枝芽对光和空间的竞争产生不同树冠，重点都市行道树、灌木的形态多样性及通用静态显示几何。严格对照原题、不以占位或单测通过冒充完成；仅离线、自制样本，不改变实际游戏权威。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-323 | [论文拆解：真实街景植物输入、显示和资源用途审计](tasks/VW-323-paper-selforg-tree-vegetation-consumer-audit.md) |
+| READY | VW-324 | [论文拆解：通用有向枝条与芽点的中性数据结构](tasks/VW-324-paper-selforg-tree-tree-branch-schema.md) |
+| READY | VW-325 | [论文拆解：树冠空间竞争与低成本环境取样](tasks/VW-325-paper-selforg-tree-space-light-competition.md) |
+| READY | VW-326 | [论文拆解：芽点选择与受限枝条生长方向算法](tasks/VW-326-paper-selforg-tree-bud-growth-proposals.md) |
+| READY | VW-327 | [论文拆解：分支生长资源与形态风格的可解释约束](tasks/VW-327-paper-selforg-tree-resource-allocation.md) |
+| READY | VW-328 | [论文拆解：枝条扫掠和叶簇的可复用显示几何](tasks/VW-328-paper-selforg-tree-branch-leaf-geometry.md) |
+| READY | VW-329 | [论文拆解：生成树的稳定身份、局部编辑与批量生成预算](tasks/VW-329-paper-selforg-tree-stable-edit-and-budget.md) |
+| READY | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
