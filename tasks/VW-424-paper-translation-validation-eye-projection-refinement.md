@@ -1,0 +1,18 @@
+# VW-424｜向量编译器与眼睛的有限转换校验：眼睛投影记录与分页的有界无损验证
+
+状态：READY（所有者指派后领取）
+产品固定基线：`10a9fb36c11c9680e0d15a9a3065eeae7227d437`（handlast/vector-world）。
+
+## 来源与范围
+Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), *Alive2: Bounded Translation Validation for LLVM*, PLDI 2021, DOI [10.1145/3453483.3454030](https://doi.org/10.1145/3453483.3454030)，[作者论文页](https://web.tecnico.ulisboa.pt/nuno.lopes/pubs.php?id=alive2-pldi21)。借鉴在有限资源内独立验证具体转换是否保持原语义、输出可复跑反例的思想，不引入LLVM/Alive2框架、不复制论文代码或图。有限覆盖不是全域证明。 先读[研发工具索引](https://github.com/handlast/vector-world/blob/10a9fb36c11c9680e0d15a9a3065eeae7227d437/docs/RESEARCH_TOOL_INDEX.md)。396–411工具串联验收反复暴露伪来源/假通过，本批聚焦现有运行函数的输入→输出独立语义对照及有限可证范围，而不是再造工具注册表、缓存或简单自比hash。严格单一事实源：同一真实成员、版本、几何、属性；渲染与眼睛衍生记录不得篡改权威状态。禁止默认盒、假来源、固定hash自验；无接口或真实证据标WAIT_INPUT。不改生产或权威/碰撞/破坏/技能。各任务独立于未回候选。
+
+## 独立工作
+针对web/arena/typed_shape_eye.js的readBatch/page/makeShapeEye已存在实际观察代码，使用真实有限box/异形数据及可取得实际viewer capture验证读出的成员位置、方向、尺寸、来源、页边界；定义只读观察语义与有界输出，不依赖新IR/候选。区别旧盲读任务：这里比较有限原始输入与变换后记录的精确适用域。
+
+## 验收与反例
+实际renderer可合法抓取时至少同版本真实帧/静态观察；另独立小fixture枚举不同ID、负坐标、形状、区域边界、页大小1–32记录、重复游标、帧切换、缺字段/预算不足。绝不可将未知形状/截断当空；UTF-8字节与记录数实际测，降级保留来源和未知，真实屏幕像素/实战缺输入WAIT_INPUT。
+
+## 交付
+- 只新增 `tools/vw_translation_validation_424/`、`tests/test_vw_translation_validation_424.*`、`docs/research/VW-424-TRANSLATION-VALIDATION.md` 中必要文件，实际原始入口只读，不推送、不自行派代理。
+- 精确基线/候选tree，真实源码、输入输出SHA/字节、定义枚举域/边界/超时/状态、独立oracle及可复跑正负例、实际CPU成本。真实GPU/像素/实战未验标WAIT_INPUT；不把有界核验当形式化全域证明。
+- 独立纯文本 `VW-424.patch` 附SHA256/字节及报告，4–10项一次人工确认回执，不打ZIP/合并patch，不含私人日志配置。
