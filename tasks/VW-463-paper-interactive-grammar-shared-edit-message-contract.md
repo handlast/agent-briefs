@@ -31,3 +31,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 增加一条真实迟到消息：旧rev的exact `nw_01/main/f1/front/win1`，到+2m新版本时同名仍在但位置已经变更。旧exact命令须拒绝或明确重新授权，不自动转换为中心semantic命令；新rev中心semantic若两个候选同距，也须显式冲突且两者不改。+6m唯一中心win2仍需合法当前rev和明确语义意图。此仅离线命令序列，非联机实测。
 仅真实离线输入反例，不称当前编辑器、碰撞或网络已实现；此处参数变化并非对现行地块实际编辑。与已有验收合同一起复跑，不重复领取、不修改产品main。
+
+
+## 独立复验返工（12月25日 20:53 回执）
+状态：REVISE。真实旧rev拒绝通过，但同命令ID重放、当期rev旧窗身份、同目标并发冲突、+2m歧义中心、ghost/跨owner、任意字段/NaN/bool/负rev均OK。必须以真实源与当前revision、owner、命令身份、允许操作和值类型校验，拒旧/重复/冲突、未经授权语义重绑；原始生成数据不受候选修改。不要宣称网络联机实现。
