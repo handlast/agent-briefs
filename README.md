@@ -1140,3 +1140,18 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 - VW-448 REVISE：原2/2通过；实际独立A1(seed11)/A2全七缓冲和record一致、144 ray105 hit与独立oracle两路0差，seed17全144有119差。仅一个高空miss时异seed A1/B/A2却PASS；新rev B/A2、假world/source/hash、复用A1冒A2、重复ray_id、0 ray、NaN ray仍PASS。必须提供真实独立采集与完整 source/world/building/seed/revision/camera/7 buffer绑定、有覆盖且有实际命中的有效观测序列，逐射线独立真值、拒绝复用A1与假声明，不得仅以相同错误结果验证。 追加独立真实共享对角线50条射线反例：50/50 A/B同样错误但PASS，例如core/main同t=5.00000075 face4/5应取4却5，front/cornerL face28变成left/cornerR 988。根因是在tie比较前先圆整t，必须保留原精度求全局nearest、固定tie (member_id,face_idx)，仅输出时圆整；独立oracle须核实每一真实共享边，不得只A/B相等。
 
 6项REVISE各原任务已登记具体原因并回读。论文298项72 PREP_REVIEWED/173 PARTIAL/21 REVISE/32 READY，早期另3 REVISE。
+
+### 论文研究第39批：参数特征持久身份与眼睛/编译器关联（18:50）
+
+Rafael Bidarra, Paulos J. Nyirenda, Willem F. Bronsvoort (2005), *A Feature-Based Solution to the Persistent Naming Problem*, Computer-Aided Design and Applications 2(1–4):517–526，[DOI10.1080/16864360.2005.10738401](https://doi.org/10.1080/16864360.2005.10738401)，[TU Delft 作者页](https://graphics.tudelft.nl/~rafa/myPapers/jrnl-bidarra.CAD05.html)。研究参数面、有限边、半空间消歧、面拆分合并来源和眼睛引用，区别457–464玩家建筑语义覆盖和397–398三角材质映射。固定main9b03fe4，独立离线、不改生产。另18:45已真实复现nw_01宽度变化导致中心窗身份变化的反例并补VW460/462/463，不另发任务。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-481 | [权威构件、设计特征与实际可见面身份审计](tasks/VW-481-paper-feature-naming-feature-boundary-audit.md) |
+| READY | VW-482 | [持久参数特征面与局部支撑平面合同](tasks/VW-482-paper-feature-naming-parametric-supporting-faces.md) |
+| READY | VW-483 | [两参数面交线与真实有限边的可追溯标识](tasks/VW-483-paper-feature-naming-feature-intersection-edges.md) |
+| READY | VW-484 | [同名边界多个候选的参数域半空间消歧](tasks/VW-484-paper-feature-naming-halfspace-reference.md) |
+| READY | VW-485 | [参数面边界拆分合并后的来源与覆盖追溯](tasks/VW-485-paper-feature-naming-feature-lineage.md) |
+| READY | VW-486 | [三角重排与细分后眼睛读取同一参数面](tasks/VW-486-paper-feature-naming-tessellation-invariant-readout.md) |
+| READY | VW-487 | [眼睛观察与编译器编辑的两类身份消费合同](tasks/VW-487-paper-feature-naming-exact-vs-feature-consumer.md) |
+| READY | VW-488 | [真实参数面、边界和眼睛身份独立A/B/A验收](tasks/VW-488-paper-feature-naming-independent-feature-reference-ab.md) |
