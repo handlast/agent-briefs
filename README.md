@@ -988,14 +988,14 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-434 | [都市及实战粗糙度与高光真实调用链](tasks/VW-434-paper-microfacet-actual-roughness-consumers.md) |
-| READY | VW-435 | [微表面法线分布及面积归一化](tasks/VW-435-paper-microfacet-ndf-projected-area.md) |
-| READY | VW-436 | [Smith 遮蔽项与可见投影面积独立真值](tasks/VW-436-paper-microfacet-smith-visible-projection.md) |
-| READY | VW-437 | [联合遮挡与掠角高光稳定性](tasks/VW-437-paper-microfacet-joint-masking-shadowing.md) |
-| READY | VW-438 | [高光能量与反射一致性独立验证](tasks/VW-438-paper-microfacet-energy-reciprocity-oracle.md) |
-| READY | VW-439 | [都市材质角色的可控粗糙度与反射参数](tasks/VW-439-paper-microfacet-material-role-parameters.md) |
-| READY | VW-440 | [微表面着色独立实现成本与能力探针](tasks/VW-440-paper-microfacet-shader-cost-and-capability.md) |
-| READY | VW-441 | [真实都市微表面显示同机位独立 A/B/A](tasks/VW-441-paper-microfacet-independent-material-ab.md) |
+| RECEIVED | VW-434 | [都市及实战粗糙度与高光真实调用链](tasks/VW-434-paper-microfacet-actual-roughness-consumers.md) |
+| RECEIVED | VW-435 | [微表面法线分布及面积归一化](tasks/VW-435-paper-microfacet-ndf-projected-area.md) |
+| RECEIVED | VW-436 | [Smith 遮蔽项与可见投影面积独立真值](tasks/VW-436-paper-microfacet-smith-visible-projection.md) |
+| RECEIVED | VW-437 | [联合遮挡与掠角高光稳定性](tasks/VW-437-paper-microfacet-joint-masking-shadowing.md) |
+| RECEIVED | VW-438 | [高光能量与反射一致性独立验证](tasks/VW-438-paper-microfacet-energy-reciprocity-oracle.md) |
+| RECEIVED | VW-439 | [都市材质角色的可控粗糙度与反射参数](tasks/VW-439-paper-microfacet-material-role-parameters.md) |
+| RECEIVED | VW-440 | [微表面着色独立实现成本与能力探针](tasks/VW-440-paper-microfacet-shader-cost-and-capability.md) |
+| RECEIVED | VW-441 | [真实都市微表面显示同机位独立 A/B/A](tasks/VW-441-paper-microfacet-independent-material-ab.md) |
 
 
 **16:53 R3 六项独立结案**：6/6精确SHA/bytes/tree，87/87原测通过，六项仍REVISE（保留有效有限核心，不进入生产）。 VW-409：7/7。原10种常规损坏已能fail-closed，16并发正常，597B拒而598B允许的预算边界有效。严重新反例：真实子进程在原子pointer成功替换之后、pending marker清除之前崩溃；丢失pointer后cleanup PASS却删除已提交v1；真实v2 postcommit crash后人工回v1，cleanup又删已提交v2；错hash、错revision marker也能删合法v2。  VW-177：23/23。原公寓正例实际底层覆盖40/40/42.4691/42.5%均低于最低45%，目标68%超过开口上界；商办目标78%>56.2963%上界，仍只记录底层比不使用判定。新12非法假PASS，复制同一玻璃异ID使38.63%虚增77.26%；假bay/宿主、浮门、穿楼板、巨mullion/错误kind/layer/50m深度。  VW-178：12/12；旧11/12非法已拒，仍上层假外门绕过楼梯。新15非法PASS、2崩溃：0.01×0.01门自报宽1.6、无几何门/廊、错误/无zone连接、窗外非邻接廊、远离楼梯或0.01×0.01平台、错误zone/16.9级、假井道层号反向井底、建筑外家具、重叠zone、地下假外门、非有限zone及缺bounds。  VW-180：16/16；原跨scene同名add→undo→redo A/B/A/B正确，拖动分历史，NaN/None tombstone及0.1m层拒。仍旧generation=1重放通过，删除复生同名墙可用旧generation=2移动；不同scene同位置不同building地块相互串扰。初始重复canonical覆盖，move undo缺成员仍成功并改状态，删除无dirty范围。  VW-181：22/22；旧悬空、未知宿主、假巨门、EXTRUDE撞楼/NaN、pending soft篡改已拦。缩矮支撑后上层浮0.8m仍过、宿主变矮门超出仍过；假的DELETE bridge、连接指定远target但碰别栋仍过；自报wall_width=100使超细边柱通过，重复门位置未检，ADD_FLOOR NaN崩、未知roof先VALID后KeyError、pending合法高度篡改仍提交、offgrid override通过。  VW-182：7/7；已真实调用权威compile_shape，虚高低count/offgrid/重复门连接/实体占用重叠反例改善。真实frame(6,8,1,door=True)=20格，孔x=.4..1.6,y=0..2.4与真实格0相交，却L3整盒错误OPENING_BLOCKED拒合法门。NaN层高/标高、伪source、非法角色、4元origin、无门、未知opening、无几何梯、楼层重叠/相隔100m、door='false'强制true仍过；NaN顶点崩，摘要漏kind/door/cell_byte/door_no_sill/target_scene。 各编号已逐文追加最新复验原因、限制与修复门槛并读回。当前论文259项71 PREP_REVIEWED/153 PARTIAL/12 REVISE/23 READY；早期另5 REVISE。产品main未改。
@@ -1007,3 +1007,6 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 **17:05 第31批独立验收结案**：7/7精确，7/7原测试（另13+10旧权威测试）；4 REVISE/3 PARTIAL。 VW-419 REVISE：原1/1。只检四条文件名存在和SHA长度，64位非十六进制/空格、未知pass、bool域界、未知上限、VERIFIED附反例均过，四份零字节假源码也标ok。需真实基线hash、精确生产四条调用及证据文件内容、已知pass/有限域契约，对伪来源和矛盾状态拒绝。  VW-420 REVISE：原1/1。独立5200组真实编译器形状整数映射数学0差，但与生产shape_cells锚定4550/5200不同，先正确锚点归一才0错。171真实建筑件×8=1368自比过，删除占用格1232组仍VERIFIED、换材质/锚定/身份1368组恒等。bool/float/NaN/Inf、字符串mirror、32769格超限仍过。需独立候选目标、真实格锚点与完整属性/拓扑/有限合法域对照。  VW-421 PARTIAL：原1/1；独立360组实际compile_shape，格中心转边缘后physical_bounds精确一致，360扩边拒；直接真实中心误拒360。真门frame20格/82面、panel48格/124面同AABB仍VERIFIED，不能证明表面/洞口；非法fraction/bool/duplicates/NaN/无限tol/超预算过，短元组崩。保留严格合法边缘AABB公式；真实表面和完整输入另待。  VW-422 PARTIAL：原1/1；独立真lakeside_cottage360槽6504B，权威env_delta_parts产3槽[0,23,359]90B，对照编码一致，错误alpha槽23 REFUTED；Node24旧header拒短包。候选仅dict，缺实际wire/header/scene/owner/固定槽；None、NaN、signed zero、bool=1、非法/越界槽和错destroyed同字典仍过，混类型崩。仅有限可信字典比较，非VEC1 gate。  VW-423 REVISE：原1/1；实际基线两VEC1 360/471 cells，6504/8502B。截1B/改魔数/多1B原权威gate3/3拒，候选仅SHA长度3/3 VERIFIED，非hex/bool rev/异scene重复payload仍过，list hash抛；真实FSM支持变scene tick20→1、同tick重启、JSON-only，候选错拒。需实际snapshot gate和scene/frame pairing/reconnect/schema输入，明确阶段与重启反例。  VW-424 REVISE：原1/1；真实基线makeShapeEye读取360单元（非浏览器）、360/52页，8cap真截断8/2页，旧capture过期。候选原记录没有id/capture_id直输FAIL；手拼ID后位置改999、尺寸负/材质9000、混帧重标、截8/360当无损、倒序/巨页/空页均PASS。需消费真实API捕获、源帧/页cursor/记录内容/字节与截断、非零整体覆盖，伪造与遗漏拒绝。  VW-425 PARTIAL：原1/1；独立真VEC1失败谓词，5变体经6步缩至单个short-tail，原JS拒而候选过。工具只同一caller predicate，无独立replay、失败签名、严格预算；max_steps≤0未缩仍MINIMIZED、浮数和字符串布尔过、故障类型可切换，非单调全局1却返回2、未尝试空。仅确定性明确失败签名/布尔谓词的贪婪删块候选，不保证全局最小。四项返工已逐原文写明并读回。
 
 **17:04 第32批回执**：VW426–433 八项原件+报告，8/8哈希/字节匹配、固定main10a9fb3、32新增路径。三组Sol复验中，未改生产。
+
+
+**17:07 第33批回执**：VW434–441 八项原件+报告，8/8实际SHA/字节匹配，固定main10a9fb3，32新增路径，2组原生Sol独立验收中。未改生产。
