@@ -1070,14 +1070,14 @@ Matthias Müller, Nuttapong Chentanez, Tae-Yong Kim (2013), *Real Time Dynamic F
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-449 | [现代都市可组合构件库存与实际缺口](tasks/VW-449-urban-component-fracture-existing-city-component-inventory.md) |
-| READY | VW-450 | [不同轮廓尺寸与旋转的通用都市构件草稿](tasks/VW-450-urban-component-fracture-variable-city-component-primitives.md) |
-| READY | VW-451 | [可进入都市室内构件组合与真实承托合同](tasks/VW-451-urban-component-fracture-interior-support-compatible-components.md) |
-| READY | VW-452 | [真实构件材质与游戏碎片显示数据合同](tasks/VW-452-urban-component-fracture-render-material-fracture-contract.md) |
-| READY | VW-453 | [抽象游戏技能形状与构件局部变化合同](tasks/VW-453-urban-component-fracture-abstract-skill-effect-kernels.md) |
-| READY | VW-454 | [自由多边形游戏碎片的局部分解原型](tasks/VW-454-urban-component-fracture-local-fragment-decomposition.md) |
-| READY | VW-455 | [游戏碎片连通与未受影响构件保护](tasks/VW-455-urban-component-fracture-connected-fragment-islands.md) |
-| READY | VW-456 | [一栋真实都市构件破碎后的独立复验门槛](tasks/VW-456-urban-component-fracture-one-building-demolition-acceptance.md) |
+| RECEIVED | VW-449 | [现代都市可组合构件库存与实际缺口](tasks/VW-449-urban-component-fracture-existing-city-component-inventory.md) |
+| RECEIVED | VW-450 | [不同轮廓尺寸与旋转的通用都市构件草稿](tasks/VW-450-urban-component-fracture-variable-city-component-primitives.md) |
+| RECEIVED | VW-451 | [可进入都市室内构件组合与真实承托合同](tasks/VW-451-urban-component-fracture-interior-support-compatible-components.md) |
+| RECEIVED | VW-452 | [真实构件材质与游戏碎片显示数据合同](tasks/VW-452-urban-component-fracture-render-material-fracture-contract.md) |
+| RECEIVED | VW-453 | [抽象游戏技能形状与构件局部变化合同](tasks/VW-453-urban-component-fracture-abstract-skill-effect-kernels.md) |
+| RECEIVED | VW-454 | [自由多边形游戏碎片的局部分解原型](tasks/VW-454-urban-component-fracture-local-fragment-decomposition.md) |
+| RECEIVED | VW-455 | [游戏碎片连通与未受影响构件保护](tasks/VW-455-urban-component-fracture-connected-fragment-islands.md) |
+| RECEIVED | VW-456 | [一栋真实都市构件破碎后的独立复验门槛](tasks/VW-456-urban-component-fracture-one-building-demolition-acceptance.md) |
 
 
 ### 主人要求提前派发（17:42）：交互式建筑语法与自由建造，论文第36批
@@ -1187,3 +1187,6 @@ Umut A. Acar、Guy E. Blelloch、Matthias Blume、Robert Harper、Kanat Tangwong
 | READY | VW-502 | [过期计算记录的生命周期与内存预算](tasks/VW-502-paper-self-adjusting-trace-lifecycle.md) |
 | READY | VW-503 | [单楼与街区局部编辑的增量性能折中](tasks/VW-503-paper-self-adjusting-granularity-benchmark.md) |
 | READY | VW-504 | [真实编辑序列与重算等价的独立验收](tasks/VW-504-paper-self-adjusting-independent-fresh-run-gate.md) |
+
+
+**20:04 回执登记**：VW449–456 八份独立文本patch与一份报告齐全、字节及SHA核对一致，固定main9b03fe4。已静态确认新增离线工具/测试/文档；独立复验进行中，不代表可接生产。
