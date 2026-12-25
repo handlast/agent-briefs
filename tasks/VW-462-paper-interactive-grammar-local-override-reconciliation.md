@@ -35,3 +35,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 独立复验返工（12月25日 20:53 回执）
 状态：REVISE。真实seed11 nw_01 width增2m中心两窗±1.880425778等距，候选正序重绑win1、倒序win2均OK；+6m唯一中心win2，但旧exact引用仍错移，跨楼/scene、占用目标、多对一、重复、缺role均过。必须区分精确引用与明确授权语义锚点；歧义或碰撞不修改任何对象，保留待选状态和原覆盖；跨楼/owner/world/epoch/revision拒绝。真实独立A/B/A和正反序选择对照，使用此前width变更样本。
+
+
+## 21:02 扩展版本独立复验（更新上一版判定）
+最新状态：PARTIAL。扩展可拒角色错、缺目标与占用目标，具备简单三类分类；真实+2m双中心仍把旧win1判valid、+6m旧win1已偏离中心仍valid，跨scene/owner、字典key与实际member不同、缺role、重复调用仍valid。不得把分类当完整安全迁移；区分exact和经授权语义引用，歧义保留待选。 GPU/编辑器实战/联机未验；不改生产。
