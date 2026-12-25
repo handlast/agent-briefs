@@ -17,3 +17,8 @@
 - **仍未通过原因**：空成员和40m虚报1格拦截，但候选未实际调用compile_shape，只round乘积；真实frame(6,8,1)20格非48，过报100格、offgrid、无solid/假source/假kind、重复门/connector/重叠体积、NaN仍过或崩，6正例仅自报孤立墙。
 - **再验收**：必须实际调用编译器核体素集合、真实成员源及跨楼层必要几何，拒虚报或缺失、重复与非法；严格真实门梯/owner通行/碰撞若未接入则WAIT_INPUT。不得仅根据bbox乘积或自报连通判断。
 - 沿原编号小范围修订；复跑旧测试与独立反例，交独立文本patch/SHA256/字节、基线及候选tree、实际证据和适用域。不改生产、不推送；缺真实输入WAIT_INPUT。
+
+
+## 2026-12-25 16:53 独立 R3 复验（最新，仍 REVISE）
+原件SHA、字节、固定基线10a9fb36与目标tree验证一致；以下为原生 Sol 复验实际发现，覆盖前轮结论，不需推倒重做。7/7；已真实调用权威compile_shape，虚高低count/offgrid/重复门连接/实体占用重叠反例改善。真实frame(6,8,1,door=True)=20格，孔x=.4..1.6,y=0..2.4与真实格0相交，却L3整盒错误OPENING_BLOCKED拒合法门。NaN层高/标高、伪source、非法角色、4元origin、无门、未知opening、无几何梯、楼层重叠/相隔100m、door='false'强制true仍过；NaN顶点崩，摘要漏kind/door/cell_byte/door_no_sill/target_scene。修复要求：L3/L4同真实编译占用/物理边界与连接，相同来源和全部属性身份、合法类型与几何可达绝不能由自报替代；用真实门框正例、反例及真实路线。
+只继续具体失败条件，不要扩大研究范围。未接生产，真实GPU/实战WAIT_INPUT；按原编号交独立纯文本patch、真实独立反例及报告。
