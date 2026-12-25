@@ -868,14 +868,14 @@ Chris Lattner et al. (2021), *MLIR: Scaling Compiler Infrastructure for Domain S
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-396 | [通用补丁工具注册表与兼容性清单](tasks/VW-396-paper-mlir-toolchain-registry.md) |
-| READY | VW-397 | [通用多阶段中间数据合同](tasks/VW-397-paper-mlir-toolchain-typed-ir.md) |
-| READY | VW-398 | [通用逐阶段源身份与误差追溯](tasks/VW-398-paper-mlir-toolchain-provenance.md) |
-| READY | VW-399 | [通用处理步骤声明与验证器](tasks/VW-399-paper-mlir-toolchain-pass-contract.md) |
-| READY | VW-400 | [统一实际数据捕获适配接口](tasks/VW-400-paper-mlir-toolchain-capture-adapter.md) |
-| READY | VW-401 | [统一已归档工具的只读分析适配器](tasks/VW-401-paper-mlir-toolchain-tool-adapters.md) |
-| READY | VW-402 | [通用阶段失败、回退与独立证据门禁](tasks/VW-402-paper-mlir-toolchain-failure-gate.md) |
-| READY | VW-403 | [真实单栋通用工具链独立端到端验收](tasks/VW-403-paper-mlir-toolchain-single-building-chain.md) |
+| RECEIVED | VW-396 | [通用补丁工具注册表与兼容性清单](tasks/VW-396-paper-mlir-toolchain-registry.md) |
+| RECEIVED | VW-397 | [通用多阶段中间数据合同](tasks/VW-397-paper-mlir-toolchain-typed-ir.md) |
+| RECEIVED | VW-398 | [通用逐阶段源身份与误差追溯](tasks/VW-398-paper-mlir-toolchain-provenance.md) |
+| RECEIVED | VW-399 | [通用处理步骤声明与验证器](tasks/VW-399-paper-mlir-toolchain-pass-contract.md) |
+| RECEIVED | VW-400 | [统一实际数据捕获适配接口](tasks/VW-400-paper-mlir-toolchain-capture-adapter.md) |
+| RECEIVED | VW-401 | [统一已归档工具的只读分析适配器](tasks/VW-401-paper-mlir-toolchain-tool-adapters.md) |
+| RECEIVED | VW-402 | [通用阶段失败、回退与独立证据门禁](tasks/VW-402-paper-mlir-toolchain-failure-gate.md) |
+| RECEIVED | VW-403 | [真实单栋通用工具链独立端到端验收](tasks/VW-403-paper-mlir-toolchain-single-building-chain.md) |
 
 
 **14:46 第26批VW380–387独立复验**：8/8精确原件/tree，18/18原测通过；送审基线为当前10a9fb36（比任务初发149ce7a仅增加已批准离线工具与索引），独立检查真实源与Three bake。380 REVISE：120/120真实源缺center/size/material，默认原点单位盒，全部不符真实AABB，max26.869m；两seed387/436件4644/5232真实三角，伪盒边界/硬折统计失真。381 PREP仅同切平面有限旋转对称，4000独立误差≤2.254e−14；跨90°折面平行运输本应1却0。382 PREP限预检同平面图，250独立谐和解误差≤1.18e−9rad；未收敛、极值、重边需严格拒。383 PARTIAL：2500量化点oracle误差≤1.01e−14m，但实物轮廓0.5m网格186/387及211/436件零面积仍ALIGNED，0.1m仍47/387及62/436；不可替换权威几何。384 PARTIAL：500角度0差，真实4644硬边/2322软边分类同数但6966均无对应真实edge key；直接parts为0约束、空/伪ID/NaN/开口缺loop可过。385 PARTIAL：500矩形网格105146三角面积max7.11e−15，限二维轴对齐矩形，非法极值、复杂轮廓、洞、预算无门禁。386 REVISE：平移100m+抬77m、等面积重叠漏面、材质替换获PASS；真实4644原始三角自身被拒。387 REVISE：3真实场景387/795/436件皆使用1x1x1默认盒；真实首栋9288verts/4644tri CPU属性+索引613008B、position+index167184B，声称142416→133128B纯算术，没有真正候选mesh；A/B/A同一hash两次，非重建。真实GPU/像素/实战WAIT_INPUT，无生产修改。2 PREP/3 PARTIAL/3 REVISE。221项70PREP/124PARTIAL/11REVISE/8RECEIVED/8READY。
@@ -890,17 +890,34 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-404 | [现有工具真实读取依赖与版本足迹](tasks/VW-404-paper-build-tools-dependency-footprint.md) |
-| READY | VW-405 | [确定性依赖执行与共享计算调度](tasks/VW-405-paper-build-tools-scheduler.md) |
-| READY | VW-406 | [动态依赖发现与过期结果拒绝](tasks/VW-406-paper-build-tools-dynamic-dependencies.md) |
-| READY | VW-407 | [内容寻址缓存键与依赖版本失效](tasks/VW-407-paper-build-tools-content-key.md) |
-| READY | VW-408 | [输出不变时的增量截断与证据保真](tasks/VW-408-paper-build-tools-early-cutoff.md) |
-| READY | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
-| READY | VW-410 | [增量工具缓存容量与保留预算](tasks/VW-410-paper-build-tools-bounded-retention.md) |
-| READY | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
+| RECEIVED | VW-404 | [现有工具真实读取依赖与版本足迹](tasks/VW-404-paper-build-tools-dependency-footprint.md) |
+| RECEIVED | VW-405 | [确定性依赖执行与共享计算调度](tasks/VW-405-paper-build-tools-scheduler.md) |
+| RECEIVED | VW-406 | [动态依赖发现与过期结果拒绝](tasks/VW-406-paper-build-tools-dynamic-dependencies.md) |
+| RECEIVED | VW-407 | [内容寻址缓存键与依赖版本失效](tasks/VW-407-paper-build-tools-content-key.md) |
+| RECEIVED | VW-408 | [输出不变时的增量截断与证据保真](tasks/VW-408-paper-build-tools-early-cutoff.md) |
+| RECEIVED | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
+| RECEIVED | VW-410 | [增量工具缓存容量与保留预算](tasks/VW-410-paper-build-tools-bounded-retention.md) |
+| RECEIVED | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
 
 
 **15:04 VW380/386/387 对单一事实源的定向返工独立复验**：3/3精确SHA/tree，8/8原测试。三项均PARTIAL，仍不可接生产。380：两真实seed 823成员、9876三角、29628角转Float32逐角全匹配真实Three bake，823语义slot匹配，原真实CPU613008/690624B计数一致，默认盒已消除。实际Float32包围盒813/823内缩最大0.953µm；索引边与几何折边不同，aCol/aUv/aSem其他字段/LOD/街景实例漏查，重复ID、伪hash、蝴蝶/反绕/非流形与1e8坐标退化仍valid。386：500独立3D循环绕序比较零差、四组4644/12972/5232/9540实际mesh自比与逆排列过，旧错位100m+77m、删重、反绕和外来材质拒；但同一成员已知材质互换、UV/owner丢失仍PASS，精准4.5m²两面各重叠仅3m²而漏/增1.5m²仍过，等覆盖换对角线false FAIL，NaN normal tolerance放过倒面，限同拓扑诊断。387：四组位置A hash及actual/A/B定向三角+成员多重集零差、A2==A、B!=A，实际pos+index 167184→92880、466992→259440、188352→104640、343440→190800B；真实full原613008/1712304/690624/1259280B，所有新焊接位置均存在多法线+UV属性冲突，未保存aCol/aUv/aSem/normal/LOD，真实index次序不同，身份字符串也未缩。替换真实color/role/emis/seed导致真实属性变却B hash不变。不能声称全属性/显存/真实GPU减量；候选仅位置几何。真GPU/像素/实战WAIT_INPUT，无生产改动。累计229项71PREP/130PARTIAL/12REVISE/16READY。
 
 
 **15:13 返工说明核对与补齐**：当前19个REVISE任务均可在各自原任务文件直接阅读独立失败原因与重验要求。172、177–182原有逐项反馈；225、283、317、346、347、363、375、379、388、390、392、395已补入各自任务文件（12/12回读核实），不改变编号、基线、范围或生产。执行者按原编号修复明确反例，而非重写全部；PARTIAL保留受限正确内核，未通过部分仍需独立复验。最新状态以本账本为准。
+
+
+**15:20 两批通用工具链回执**：396–403八份79,588B、404–411八份51,709B，独立patch/报告SHA及字节均一致，基线10a9fb36、64新增独立docs/tests/tools，已交原生Sol四组独立复跑，未改生产。提交者Node18环境限制两已归档捕获；独立验收以实际可用Node24和真实源为准。
+
+### 论文研究第30批：单次计算组织、局部性与分块融合（15:20）
+
+Jonathan Ragan-Kelley, Connelly Barnes, Andrew Adams, Sylvain Paris, Frédo Durand, Saman Amarasinghe (2013), *Halide: A Language and Compiler for Optimizing Parallelism, Locality, and Recomputation in Image Processing Pipelines*, PLDI 2013, pp.519–530, DOI [10.1145/2499370.2462176](https://doi.org/10.1145/2499370.2462176)，[MIT作者稿](https://dspace.mit.edu/entities/publication/a1eb8c3a-91fe-40d7-978d-16b31cf11178)。借鉴固定算法结果而探索内部计算组织，减少重复遍历、中间数组、局部多余读取；不同于396–403接口与404–411跨任务重建。以真实已归档工具的实际循环及数据为参照，保留原几何、UV、身份、源版本与误差门禁。不引入Halide，不改原工具/生产、物理/碰撞/眼睛权威。固定产品基线 `10a9fb36c11c9680e0d15a9a3065eeae7227d437`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-412 | [实际研发工具的数据循环与内存访问画像](tasks/VW-412-paper-halide-actual-loop-footprint.md) |
+| READY | VW-413 | [局部数据区域及依赖边界推导](tasks/VW-413-paper-halide-region-propagation.md) |
+| READY | VW-414 | [局部深度/法线分块及邻域重叠](tasks/VW-414-paper-halide-tile-halo.md) |
+| READY | VW-415 | [真实构件数据单次遍历与中间数组缩减](tasks/VW-415-paper-halide-scan-fusion.md) |
+| READY | VW-416 | [确定性分块统计与并行归并](tasks/VW-416-paper-halide-ordered-reduction.md) |
+| READY | VW-417 | [局部重复计算与中间存储取舍](tasks/VW-417-paper-halide-recompute-storage.md) |
+| READY | VW-418 | [真实工具计算组织方式的独立A/B/A验收](tasks/VW-418-paper-halide-schedule-benchmark.md) |
