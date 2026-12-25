@@ -16,3 +16,7 @@ Zina H. Cigolle, Sam Donow, Daniel Evangelakos, Michael Mara, Morgan McGuire, Qu
 - 只新增 `tools/vw_unit_vector_encoding_516/`、`tests/test_vw_unit_vector_encoding_516.*`、`docs/research/VW-516-UNIT-VECTOR-ENCODING.md` 等必要独立文件，不改原工具/生产，不推，不自行派代理。
 - 提供真实调用链、源hash、原始输入输出SHA/字节、独立正反例、复跑及实际CPU；没有实测GPU、浏览器与真实游戏则WAIT_INPUT。派生编码绝不反写权威数据。
 - 每项独立纯文本patch、报告、SHA和字节；4–10项合并一次由所有者人工确认发送，不打ZIP，不含私人文件。
+
+
+## 2026-12-26 00:48 独立复验：REVISE
+固定9b03fe4补丁SHA、字节、独立候选tree匹配，原2/2单测通过。真实23160条（每5条1个掩码空位）往返39967B正确，但重签CRC后的非法bit位15、mask末尾非法padding、禁用SNORM值-128均接受。必须严格验证格式/有效数/空间及资源上限，不能把CRC当语义校验。 未接生产，真实GPU/像素/实战WAIT_INPUT；只保留明确受限的离线成果，不自动派返修。
