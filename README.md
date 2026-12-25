@@ -743,14 +743,14 @@ Tero Karras (2012), *Maximizing Parallelism in the Construction of BVHs, Octrees
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-364 | [真实显示空间索引与幂等输入合同](tasks/VW-364-paper-linear-bvh-source-snapshot.md) |
-| READY | VW-365 | [空间排序键与量化碰撞](tasks/VW-365-paper-linear-bvh-morton-key.md) |
-| READY | VW-366 | [二叉前缀树施工与拓扑真值](tasks/VW-366-paper-linear-bvh-radix-tree.md) |
-| READY | VW-367 | [自底向上合并真实包围盒](tasks/VW-367-paper-linear-bvh-bounds-reduction.md) |
-| READY | VW-368 | [可序列化BVH节点和身份表](tasks/VW-368-paper-linear-bvh-packed-layout.md) |
-| READY | VW-369 | [显示变化时重建/有限节点更新](tasks/VW-369-paper-linear-bvh-rebuild-refit.md) |
-| READY | VW-370 | [层次索引查询候选正确性](tasks/VW-370-paper-linear-bvh-candidate-query.md) |
-| READY | VW-371 | [真实建筑规模构树和查询成本对照](tasks/VW-371-paper-linear-bvh-build-query-benchmark.md) |
+| RECEIVED | VW-364 | [真实显示空间索引与幂等输入合同](tasks/VW-364-paper-linear-bvh-source-snapshot.md) |
+| RECEIVED | VW-365 | [空间排序键与量化碰撞](tasks/VW-365-paper-linear-bvh-morton-key.md) |
+| RECEIVED | VW-366 | [二叉前缀树施工与拓扑真值](tasks/VW-366-paper-linear-bvh-radix-tree.md) |
+| RECEIVED | VW-367 | [自底向上合并真实包围盒](tasks/VW-367-paper-linear-bvh-bounds-reduction.md) |
+| RECEIVED | VW-368 | [可序列化BVH节点和身份表](tasks/VW-368-paper-linear-bvh-packed-layout.md) |
+| RECEIVED | VW-369 | [显示变化时重建/有限节点更新](tasks/VW-369-paper-linear-bvh-rebuild-refit.md) |
+| RECEIVED | VW-370 | [层次索引查询候选正确性](tasks/VW-370-paper-linear-bvh-candidate-query.md) |
+| RECEIVED | VW-371 | [真实建筑规模构树和查询成本对照](tasks/VW-371-paper-linear-bvh-build-query-benchmark.md) |
 
 
 **12:52 第13批压缩返工回执**：276–283八个独立补丁与报告，共82,009B，原件SHA/字节匹配，固定 `149ce7a`，新增离线tools及测试，开始独立复验。真实WS传输/GPU与浏览器耗时仍WAIT_INPUT。
@@ -780,3 +780,6 @@ Tero Karras (2012), *Maximizing Parallelism in the Construction of BVHs, Octrees
 - 317 REVISE：旧普通二次峰和极值改好，但共线真尖点仍IN_DOMAIN_LINEAR，升阶三次峰值抽样仍漏；361 PREP限定有限合法范围默认精确fallback，4000独立Fraction例及2000广域有限位型均零错，非法范围/无回退仍须拒绝；363 REVISE：空帧等旧反例修好，但全部UNKNOWN或MISS/零候选仍过，自报内存及同源真值非独立。
 - 339 R4 REVISE：六材质角色U/V周期映射和5000次整数N数学选择确实修好；却重新使用XY宽高周长而忽略Z深度，原900及真实30栋3892已知周期件全部误差>1mm，最大85.4726m；误放781、误拒798，679带中5跨楼，禁止合入。应仅把本版材质映射及N选择与R3已验证实际底边提取组合，不可承诺真实连续墙或批准缩放。
 产品main未改，实际游戏/UI/GPU证据仍待验。
+
+
+**13:05 BVH 第24批回执**：364–371八份独立原件及报告151,035B，原件SHA/字节符合报告，基线 `149ce7a`，仅独立docs/tests/tools；交独立Sol审查真实空间树与候选性能，浏览器、GPU、动态实战均未验。
