@@ -1086,14 +1086,14 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-457 | [真实建筑生成层次与实例身份审计](tasks/VW-457-paper-interactive-grammar-hierarchy-real-source.md) |
-| RECEIVED | VW-458 | [跨编辑的精确构件定位地址](tasks/VW-458-paper-interactive-grammar-exact-instance-locator.md) |
-| RECEIVED | VW-459 | [楼层、立面、列与材质的语义选择器](tasks/VW-459-paper-interactive-grammar-semantic-multi-selector.md) |
-| RECEIVED | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
-| RECEIVED | VW-461 | [局部修改与全体规则分离、重新生成不丢修改](tasks/VW-461-paper-interactive-grammar-local-overrides-persistent-derivation.md) |
-| RECEIVED | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
-| RECEIVED | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
-| RECEIVED | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
+| PARTIAL | VW-457 | [真实建筑生成层次与实例身份审计](tasks/VW-457-paper-interactive-grammar-hierarchy-real-source.md) |
+| PARTIAL | VW-458 | [跨编辑的精确构件定位地址](tasks/VW-458-paper-interactive-grammar-exact-instance-locator.md) |
+| PARTIAL | VW-459 | [楼层、立面、列与材质的语义选择器](tasks/VW-459-paper-interactive-grammar-semantic-multi-selector.md) |
+| PARTIAL | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
+| PARTIAL | VW-461 | [局部修改与全体规则分离、重新生成不丢修改](tasks/VW-461-paper-interactive-grammar-local-overrides-persistent-derivation.md) |
+| PARTIAL | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
+| PARTIAL | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
+| REVISE | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
 
 
 ### 论文研究第37批：分层街区布局、自由编辑与重生成（17:50）
@@ -1250,3 +1250,14 @@ Zina H. Cigolle、Sam Donow、Daniel Evangelakos、Michael Mara、Morgan McGuire
 
 
 **21:02 第二版材料登记**：另有VW457–464八份不同SHA的独立扩展版，原件校验齐全，已安排两原复验组独立复核。上一版本结案记录保留，待新结论后再变更；不改生产。
+
+
+**21:02 扩展版结案（不同原件，不覆盖首版）**：扩展8/8精确tree、16/16原测；两版共16/16精确、24/24原测。新状态457–463 PARTIAL、464 REVISE；8项逐文登记最新结论与剩余缺口，无生产、GPU/编辑器/实战/联机WAIT。
+- 457：真实6楼3130件统计与平面层级缺失诚实报告，单bit损坏/重复ID/反range拒；越界、重叠、分数range、伪源/父节点仍过。
+- 458：3130/3130合规真实ID及逆序查找匹配，跨seed/重复拒；revision未参与resolve，旧版本、非法revision、伪源及地址分隔符冲突仍过。
+- 459：六栋真实506个glass及role/LOD正确，实际楼层/立面字段缺失，20个目标窗口语义查询明确报错；column/material未接，短路遗漏缺字段、重复及bool仍过。
+- 460：左右槽位普通域有用，真实+2m双窗等距仍静默选win1，+6m中心win2正确；奇数差及无效类型未门禁。
+- 461：深复制原始记录及版本不匹配检查新增；覆盖值别名、非法字段/身份、重复和实际宽度编辑后旧窗走偏未修。
+- 462：缺目标/角色错误/占用能拒；真实中心歧义与旧身份仍被当valid，跨源与重复调用需修。
+- 463：基础重复ID和旧revision、声明scope核对通过；同ID异payload被忽略，伪正确scope可写错楼、任意字段/ghost/NaN/bool revision等通过。仅普通账本核心。
+- 464：真实独立A1/A2七缓冲确能一致，seed17 B真有差；但gate B只改字典role，伪A2、假源、删件、重签非法index仍PASS。必须重新验真实几何与完整来源，继续REVISE。
