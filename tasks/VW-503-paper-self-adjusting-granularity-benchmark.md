@@ -16,3 +16,8 @@ Umut A. Acar, Guy E. Blelloch, Matthias Blume, Robert Harper, Kanat Tangwongsan 
 - 只新增 `tools/vw_self_adjusting_503/`、`tests/test_vw_self_adjusting_503.*`、`docs/research/VW-503-SELF-ADJUSTING.md` 中必要独立文件。不得改生产或已归档工具、推远端、派其他代理，也不得反向修改权威源。
 - 提交实际调用链、源hash、原始输入输出SHA与字节、完整独立正反例、命令与CPU实测；未实测浏览器、原生GPU、实际游戏和联机明确WAIT_INPUT。
 - 每项独立纯文本patch、报告、SHA与字节；4–10项合并一次由所有者人工确认发送，不打ZIP、不含私人文件。
+
+
+## 2026-12-25 独立复验：REVISE
+原测硬依赖其他机器Three.js路径且硬断言Node18；使用现有仓库loader独立复验，所谓subcall实际还是整楼重算，真实ne_01 1081件cx+3/baseY+1 guard不变但position/UV/member变化；NaN、负加速比仍过。须使用仓库自带加载器、真正细粒度调用计数、逐轮校验、实际完整输出与开销，不能把整楼重算当subcall或宣称已有实战提速。
+仅离线原型，不改生产，按原编号补独立文本补丁和实际复跑证明。
