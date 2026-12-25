@@ -1120,14 +1120,14 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-473 | [真实城市屋顶、斜屋顶与墙轮廓的输入合同](tasks/VW-473-paper-straight-skeleton-actual-roof-input.md) |
-| READY | VW-474 | [凸形建筑轮廓的同速内缩与屋脊原型](tasks/VW-474-paper-straight-skeleton-convex-wavefront.md) |
-| READY | VW-475 | [L形和凹形建筑的内缩分裂事件](tasks/VW-475-paper-straight-skeleton-reflex-split-events.md) |
-| READY | VW-476 | [屋顶内缩的共时事件、有限精度与退出策略](tasks/VW-476-paper-straight-skeleton-simultaneous-events.md) |
-| READY | VW-477 | [由二维屋脊图生成连续三维坡面](tasks/VW-477-paper-straight-skeleton-facet-lift.md) |
-| READY | VW-478 | [屋脊、坡面和檐口生成向量构件与材质映射](tasks/VW-478-paper-straight-skeleton-face-material-member-contract.md) |
-| READY | VW-479 | [拖动墙体后屋顶局部更新和保留身份](tasks/VW-479-paper-straight-skeleton-roof-edits-and-boundaries.md) |
-| READY | VW-480 | [自动屋顶独立几何验收与现有建筑兼容](tasks/VW-480-paper-straight-skeleton-independent-roof-acceptance.md) |
+| RECEIVED | VW-473 | [真实城市屋顶、斜屋顶与墙轮廓的输入合同](tasks/VW-473-paper-straight-skeleton-actual-roof-input.md) |
+| RECEIVED | VW-474 | [凸形建筑轮廓的同速内缩与屋脊原型](tasks/VW-474-paper-straight-skeleton-convex-wavefront.md) |
+| RECEIVED | VW-475 | [L形和凹形建筑的内缩分裂事件](tasks/VW-475-paper-straight-skeleton-reflex-split-events.md) |
+| RECEIVED | VW-476 | [屋顶内缩的共时事件、有限精度与退出策略](tasks/VW-476-paper-straight-skeleton-simultaneous-events.md) |
+| RECEIVED | VW-477 | [由二维屋脊图生成连续三维坡面](tasks/VW-477-paper-straight-skeleton-facet-lift.md) |
+| RECEIVED | VW-478 | [屋脊、坡面和檐口生成向量构件与材质映射](tasks/VW-478-paper-straight-skeleton-face-material-member-contract.md) |
+| RECEIVED | VW-479 | [拖动墙体后屋顶局部更新和保留身份](tasks/VW-479-paper-straight-skeleton-roof-edits-and-boundaries.md) |
+| RECEIVED | VW-480 | [自动屋顶独立几何验收与现有建筑兼容](tasks/VW-480-paper-straight-skeleton-independent-roof-acceptance.md) |
 
 
 **18:24 眼睛同帧批量射线独立验收结案**：7/7原件字节、SHA、固定基线补丁tree均精确，26/26原测通过；6 REVISE，1 PARTIAL。CPU离线，未改生产，原生GPU/实战待验证。
@@ -1147,14 +1147,14 @@ Rafael Bidarra, Paulos J. Nyirenda, Willem F. Bronsvoort (2005), *A Feature-Base
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-481 | [权威构件、设计特征与实际可见面身份审计](tasks/VW-481-paper-feature-naming-feature-boundary-audit.md) |
-| READY | VW-482 | [持久参数特征面与局部支撑平面合同](tasks/VW-482-paper-feature-naming-parametric-supporting-faces.md) |
-| READY | VW-483 | [两参数面交线与真实有限边的可追溯标识](tasks/VW-483-paper-feature-naming-feature-intersection-edges.md) |
-| READY | VW-484 | [同名边界多个候选的参数域半空间消歧](tasks/VW-484-paper-feature-naming-halfspace-reference.md) |
-| READY | VW-485 | [参数面边界拆分合并后的来源与覆盖追溯](tasks/VW-485-paper-feature-naming-feature-lineage.md) |
-| READY | VW-486 | [三角重排与细分后眼睛读取同一参数面](tasks/VW-486-paper-feature-naming-tessellation-invariant-readout.md) |
-| READY | VW-487 | [眼睛观察与编译器编辑的两类身份消费合同](tasks/VW-487-paper-feature-naming-exact-vs-feature-consumer.md) |
-| READY | VW-488 | [真实参数面、边界和眼睛身份独立A/B/A验收](tasks/VW-488-paper-feature-naming-independent-feature-reference-ab.md) |
+| RECEIVED | VW-481 | [权威构件、设计特征与实际可见面身份审计](tasks/VW-481-paper-feature-naming-feature-boundary-audit.md) |
+| RECEIVED | VW-482 | [持久参数特征面与局部支撑平面合同](tasks/VW-482-paper-feature-naming-parametric-supporting-faces.md) |
+| RECEIVED | VW-483 | [两参数面交线与真实有限边的可追溯标识](tasks/VW-483-paper-feature-naming-feature-intersection-edges.md) |
+| RECEIVED | VW-484 | [同名边界多个候选的参数域半空间消歧](tasks/VW-484-paper-feature-naming-halfspace-reference.md) |
+| RECEIVED | VW-485 | [参数面边界拆分合并后的来源与覆盖追溯](tasks/VW-485-paper-feature-naming-feature-lineage.md) |
+| RECEIVED | VW-486 | [三角重排与细分后眼睛读取同一参数面](tasks/VW-486-paper-feature-naming-tessellation-invariant-readout.md) |
+| RECEIVED | VW-487 | [眼睛观察与编译器编辑的两类身份消费合同](tasks/VW-487-paper-feature-naming-exact-vs-feature-consumer.md) |
+| RECEIVED | VW-488 | [真实参数面、边界和眼睛身份独立A/B/A验收](tasks/VW-488-paper-feature-naming-independent-feature-reference-ab.md) |
 
 
 ### 论文研究第40批：有限精度轮廓与自由建造的拓扑可靠性（19:20）
@@ -1163,14 +1163,14 @@ Goodrich、Guibas、Hershberger、Tanenbaum（1997），*Snap Rounding Line Segm
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-489 | [真实建筑轮廓的同平面输入与舍入合同](tasks/VW-489-paper-snap-rounding-source-plane-contract.md) |
-| READY | VW-490 | [端点与交点触发格的精确真值](tasks/VW-490-paper-snap-rounding-critical-cell-oracle.md) |
-| READY | VW-491 | [格边界与线段-格相遇的保守分类](tasks/VW-491-paper-snap-rounding-cell-incidence.md) |
-| READY | VW-492 | [原线段到有序折线的来源保持](tasks/VW-492-paper-snap-rounding-ordered-polyline.md) |
-| READY | VW-493 | [舍入前后接合、交叉与环结构对照](tasks/VW-493-paper-snap-rounding-arrangement-topology.md) |
-| READY | VW-494 | [数值舍入不吞门窗和细窄构件的尺度门禁](tasks/VW-494-paper-snap-rounding-opening-clearance-gate.md) |
-| READY | VW-495 | [二维轮廓交点簇的事件与输出规模预算](tasks/VW-495-paper-snap-rounding-output-sensitive-budget.md) |
-| READY | VW-496 | [真实轮廓舍入几何一致性独立验收](tasks/VW-496-paper-snap-rounding-independent-ab-gate.md) |
+| RECEIVED | VW-489 | [真实建筑轮廓的同平面输入与舍入合同](tasks/VW-489-paper-snap-rounding-source-plane-contract.md) |
+| RECEIVED | VW-490 | [端点与交点触发格的精确真值](tasks/VW-490-paper-snap-rounding-critical-cell-oracle.md) |
+| RECEIVED | VW-491 | [格边界与线段-格相遇的保守分类](tasks/VW-491-paper-snap-rounding-cell-incidence.md) |
+| RECEIVED | VW-492 | [原线段到有序折线的来源保持](tasks/VW-492-paper-snap-rounding-ordered-polyline.md) |
+| RECEIVED | VW-493 | [舍入前后接合、交叉与环结构对照](tasks/VW-493-paper-snap-rounding-arrangement-topology.md) |
+| RECEIVED | VW-494 | [数值舍入不吞门窗和细窄构件的尺度门禁](tasks/VW-494-paper-snap-rounding-opening-clearance-gate.md) |
+| RECEIVED | VW-495 | [二维轮廓交点簇的事件与输出规模预算](tasks/VW-495-paper-snap-rounding-output-sensitive-budget.md) |
+| RECEIVED | VW-496 | [真实轮廓舍入几何一致性独立验收](tasks/VW-496-paper-snap-rounding-independent-ab-gate.md) |
 
 
 ### 论文研究第41批：自调整计算与编译器内部增量重算（19:50）
@@ -1179,14 +1179,14 @@ Umut A. Acar、Guy E. Blelloch、Matthias Blume、Robert Harper、Kanat Tangwong
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-497 | [真实都市生成器的数据与分支依赖审计](tasks/VW-497-paper-self-adjusting-actual-generator-trace.md) |
-| READY | VW-498 | [可变参数单元与内容身份合同](tasks/VW-498-paper-self-adjusting-data-cell-contract.md) |
-| READY | VW-499 | [条件分支改变后的依赖重建](tasks/VW-499-paper-self-adjusting-control-dependency.md) |
-| READY | VW-500 | [基于调用子迹的安全局部重用](tasks/VW-500-paper-self-adjusting-trace-reuse.md) |
-| READY | VW-501 | [传递变更的重算顺序与稳定输出](tasks/VW-501-paper-self-adjusting-change-queue.md) |
-| READY | VW-502 | [过期计算记录的生命周期与内存预算](tasks/VW-502-paper-self-adjusting-trace-lifecycle.md) |
-| READY | VW-503 | [单楼与街区局部编辑的增量性能折中](tasks/VW-503-paper-self-adjusting-granularity-benchmark.md) |
-| READY | VW-504 | [真实编辑序列与重算等价的独立验收](tasks/VW-504-paper-self-adjusting-independent-fresh-run-gate.md) |
+| RECEIVED | VW-497 | [真实都市生成器的数据与分支依赖审计](tasks/VW-497-paper-self-adjusting-actual-generator-trace.md) |
+| RECEIVED | VW-498 | [可变参数单元与内容身份合同](tasks/VW-498-paper-self-adjusting-data-cell-contract.md) |
+| RECEIVED | VW-499 | [条件分支改变后的依赖重建](tasks/VW-499-paper-self-adjusting-control-dependency.md) |
+| RECEIVED | VW-500 | [基于调用子迹的安全局部重用](tasks/VW-500-paper-self-adjusting-trace-reuse.md) |
+| RECEIVED | VW-501 | [传递变更的重算顺序与稳定输出](tasks/VW-501-paper-self-adjusting-change-queue.md) |
+| RECEIVED | VW-502 | [过期计算记录的生命周期与内存预算](tasks/VW-502-paper-self-adjusting-trace-lifecycle.md) |
+| RECEIVED | VW-503 | [单楼与街区局部编辑的增量性能折中](tasks/VW-503-paper-self-adjusting-granularity-benchmark.md) |
+| RECEIVED | VW-504 | [真实编辑序列与重算等价的独立验收](tasks/VW-504-paper-self-adjusting-independent-fresh-run-gate.md) |
 
 
 **20:04 回执登记**：VW449–456 八份独立文本patch与一份报告齐全、字节及SHA核对一致，固定main9b03fe4。已静态确认新增离线工具/测试/文档；独立复验进行中，不代表可接生产。
@@ -1209,14 +1209,14 @@ Qingnan Zhou、Eitan Grinspun、Denis Zorin、Alec Jacobson（2016），*Mesh Ar
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-505 | [真实向量构件转三角网格的组合输入合同](tasks/VW-505-paper-mesh-arrangements-source-mesh-contract.md) |
-| READY | VW-506 | [闭合有向表面与输入适用域审计](tasks/VW-506-paper-mesh-arrangements-oriented-boundary-admission.md) |
-| READY | VW-507 | [相交构件表面的局部几何关系](tasks/VW-507-paper-mesh-arrangements-intersection-arrangement.md) |
-| READY | VW-508 | [受限闭合模型的空间单元来源标签](tasks/VW-508-paper-mesh-arrangements-winding-membership.md) |
-| READY | VW-509 | [多构件组合的并集交集与镂空显示边界](tasks/VW-509-paper-mesh-arrangements-set-operation-extraction.md) |
-| READY | VW-510 | [组合后内外显示面与原向量材质身份](tasks/VW-510-paper-mesh-arrangements-surface-provenance.md) |
-| READY | VW-511 | [真实模型组合的闭合性和可观察边界独立真值](tasks/VW-511-paper-mesh-arrangements-composition-invariants.md) |
-| READY | VW-512 | [组合模型规模、局部更新与独立A/B/A](tasks/VW-512-paper-mesh-arrangements-bounded-work-and-ab.md) |
+| RECEIVED | VW-505 | [真实向量构件转三角网格的组合输入合同](tasks/VW-505-paper-mesh-arrangements-source-mesh-contract.md) |
+| RECEIVED | VW-506 | [闭合有向表面与输入适用域审计](tasks/VW-506-paper-mesh-arrangements-oriented-boundary-admission.md) |
+| RECEIVED | VW-507 | [相交构件表面的局部几何关系](tasks/VW-507-paper-mesh-arrangements-intersection-arrangement.md) |
+| RECEIVED | VW-508 | [受限闭合模型的空间单元来源标签](tasks/VW-508-paper-mesh-arrangements-winding-membership.md) |
+| RECEIVED | VW-509 | [多构件组合的并集交集与镂空显示边界](tasks/VW-509-paper-mesh-arrangements-set-operation-extraction.md) |
+| RECEIVED | VW-510 | [组合后内外显示面与原向量材质身份](tasks/VW-510-paper-mesh-arrangements-surface-provenance.md) |
+| RECEIVED | VW-511 | [真实模型组合的闭合性和可观察边界独立真值](tasks/VW-511-paper-mesh-arrangements-composition-invariants.md) |
+| RECEIVED | VW-512 | [组合模型规模、局部更新与独立A/B/A](tasks/VW-512-paper-mesh-arrangements-bounded-work-and-ab.md) |
 
 
 ### 论文研究第43批：眼睛法线的单位方向编码（20:50）
@@ -1277,3 +1277,6 @@ Marc Shapiro、Nuno Preguiça、Carlos Baquero、Marek Zawirski（2011），*Con
 | READY | VW-526 | [协作建筑关系的端点一致与冲突门禁](tasks/VW-526-paper-crdt-graph-reference-conflict-gate.md) |
 | READY | VW-527 | [协作历史、重连与元数据预算](tasks/VW-527-paper-crdt-replica-history-rejoin-budget.md) |
 | READY | VW-528 | [联机编辑草稿的独立收敛与单一事实门禁](tasks/VW-528-paper-crdt-independent-convergence-and-authority-gate.md) |
+
+
+**21:24 回执登记**：VW-473～512 五批共40份独立文本patch及5份报告，已核对全部附件原件字节、SHA256及新增文件范围，均匹配；固定产品main9b03fe4。五组独立复验按屋顶、持续特征命名、吸附舍入、自调整计算、网格排列并行进行；当前只是 RECEIVED，不表示验收或实战接入。旧VW465～472及513～528仍按原状态管理。
