@@ -16,3 +16,8 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 - 仅新增 `tools/vw_layered_city_469/`、`tests/test_vw_layered_city_469.*`、`docs/research/VW-469-LAYERED-CITY.md` 独立必要文件；不改生产、原工具、不推、不自行派代理，不依赖其他新候选。
 - 固定真实基线，提供源文件hash与调用链、真实原始输入/输出字节和SHA、独立正反例、复跑命令和CPU数据。仅离线设计；实际游戏碰撞、导航、玩家UI、联机、硬件GPU未测明确WAIT_INPUT。任何显示诊断不能反写权威几何。
 - 每项独立纯文本patch、报告、SHA与字节，4–10项合并一次由所有者人工确认发送；不打ZIP、不含私人文件。
+
+
+## 22:50 独立验收：REVISE
+实际两seed60楼，坐标yaw sin/cos与候选cos/sin不一致，正确沿街45/60被拒；10km远路、相切与负宽仍connected。用实际入口/人行道关系、引擎yaw，拒绝无效距离/宽度，独立复核。
+独立候选树精确匹配，原样测试通过；未修改生产，GPU/实战 WAIT_INPUT。保留有用内核，以上差距未解决前不要宣称整项通过。
