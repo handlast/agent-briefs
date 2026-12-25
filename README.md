@@ -371,10 +371,10 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PREP_REVIEWED | VW-221 | [论文拆解：街道方向场的基本数学表示](tasks/VW-221-paper-street-tensor-tensor-direction-field.md) |
 | PARTIAL | VW-222 | [论文拆解：方向场约束、边界引导与局部编辑](tasks/VW-222-paper-street-tensor-field-edit-constraints.md) |
 | PARTIAL | VW-223 | [论文拆解：沿方向场追踪干路支路的最小算法](tasks/VW-223-paper-street-tensor-streamline-trace.md) |
-| REVISE | VW-224 | [论文拆解：道路中心线相交后的图拓扑整理](tasks/VW-224-paper-street-tensor-planar-intersection-graph.md) |
+| PARTIAL | VW-224 | [论文拆解：道路中心线相交后的图拓扑整理](tasks/VW-224-paper-street-tensor-planar-intersection-graph.md) |
 | REVISE | VW-225 | [论文拆解：闭环道路提取街坊地块及临街边](tasks/VW-225-paper-street-tensor-blocks-and-frontages.md) |
 | PARTIAL | VW-226 | [论文拆解：道路图到可解释接缝的表面草稿](tasks/VW-226-paper-street-tensor-street-surface-continuity.md) |
-| REVISE | VW-227 | [论文拆解：城市道路生成的独立质量与性能验收](tasks/VW-227-paper-street-tensor-street-network-independent-gate.md) |
+| PARTIAL | VW-227 | [论文拆解：城市道路生成的独立质量与性能验收](tasks/VW-227-paper-street-tensor-street-network-independent-gate.md) |
 
 ## 论文研究第07批（Garland & Heckbert, 1997）
 
@@ -385,11 +385,11 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PARTIAL | VW-228 | [论文拆解：向量构件到显示网格的简化入口审查](tasks/VW-228-paper-qem-mesh-lod-authority-audit.md) |
 | PREP_REVIEWED | VW-229 | [论文拆解：平面距离误差矩阵与局部代价真值](tasks/VW-229-paper-qem-plane-quadric-math.md) |
 | PREP_REVIEWED | VW-230 | [论文拆解：收缩合并点求解及奇异退化处理](tasks/VW-230-paper-qem-collapse-position-solver.md) |
-| PARTIAL | VW-231 | [论文拆解：建筑边缘与门窗洞口的保留规则](tasks/VW-231-paper-qem-feature-edge-protection.md) |
+| RECEIVED | VW-231 | [论文拆解：建筑边缘与门窗洞口的保留规则](tasks/VW-231-paper-qem-feature-edge-protection.md) |
 | PARTIAL | VW-232 | [论文拆解：局部三角形收缩的独立拓扑验收](tasks/VW-232-paper-qem-local-mesh-topology-oracle.md) |
 | PARTIAL | VW-233 | [论文拆解：简化显示网格的材质与构件映射合同](tasks/VW-233-paper-qem-material-seam-provenance.md) |
 | PARTIAL | VW-234 | [论文拆解：候选收缩队列、停止条件与性能预算](tasks/VW-234-paper-qem-priority-cost-and-budget.md) |
-| PARTIAL | VW-235 | [论文拆解：静态显示远景 LOD 质量和成本的独立门禁](tasks/VW-235-paper-qem-quality-independent-ab-benchmark.md) |
+| RECEIVED | VW-235 | [论文拆解：静态显示远景 LOD 质量和成本的独立门禁](tasks/VW-235-paper-qem-quality-independent-ab-benchmark.md) |
 
 ## 论文研究第08批（Yang et al., 2009）
 
@@ -839,3 +839,21 @@ Wenzel Jakob、Marco Tarini、Daniele Panozzo、Olga Sorkine-Hornung (2015), *In
 
 
 **14:00 第25批372–379独立复验完成**：8/8精确原件/tree、15/15原始单测。372 PARTIAL：两种子3栋真实1802/1828成员全部唯一精确模板；相对形状候选202/212组但每组真实aSem/世界UV不同，街景漏计。373 PREP仅有限闭合一致绕序签名，1500刚体/24真实平移零变化，开放面平移改变chirality；374 PREP仅合法刚体候选，2000三轴误差≤2.274e−13m，镜像需要独立非共面点/法线，非法容差仍须预检。375 REVISE：24真实成员自比全部误判PARTIAL，拓扑缺失、重复及非刚体仍EXACT。376 PARTIAL：1000有限连通组0差，但实际旋转循环误报漏报、3000空边诊断1251ms；377 PARTIAL：1000受限字段无损、混合估算116890B→实际162387B、缺真实UV/法线/旋转/预算回退；378 PARTIAL：1000独立记录恢复0差、122446B、token未知，实际预算182→192B，篡改重复及跨版本身份仍过。379 REVISE：真实30栋12641成员，0精确共享，生成JSON 4,345,876→6,140,900B(+41.3%)，真实CPU上传数组20,023,344B非GPU；10520局部近似件不能直接共享，伪hash/无效形状仍PASS。仅离线，真实GPU/像素/动态 WAIT_INPUT。禁止直接把近似形状替换为几何共享。总205项：68 PREP_REVIEWED/119 PARTIAL/10 REVISE/8 READY。
+
+
+**14:22 五项定向返工回执**：224/225/227/231/235五份独立patch及报告共124,745B，SHA和字节全匹配，固定原149ce7a，仅离线tools及测试。224/225/227独立复验3/3精确tree、28/28原测：224 PARTIAL，旧短线/长近平行修复，2500 Fraction谓词零差，但±1e12构图错0.089mm，±1e16/1e307精确交点被浮点t损失而断连；225 REVISE，200图1123割边精确、旧重复环和偏移面积修复，但三重嵌套双扣净48而非64、4e−7平方米小块丢及未分割交叉无明确无效；227 PARTIAL，旧近端点及非法容差修复，但默认5e−7m同端重叠仍假PASS，phys_tol=0正确拒；极大总长错误溢出。231/235独立真实几何复验中，GPU仍WAIT_INPUT。
+
+### 论文研究第27批：保角UV展开与纹理图集（14:20）
+
+Bruno Lévy、Sylvain Petitjean、Nicolas Ray、Jérôme Maillot (2002), *Least Squares Conformal Maps for Automatic Texture Atlas Generation*, ACM TOG 21(3):362–371. DOI [10.1145/566654.566590](https://doi.org/10.1145/566654.566590)，[作者全文](https://brunolevy.github.io/papers/LSCM_SIGGRAPH_2002.pdf)。借鉴分片、保角残差、锚定求解与图集组织，研究向量编译器真实UV失真与接缝及眼睛的核验能力，非单件周期工具、Ptex或QEM减面。保角不等于无重叠，不改变生产UV/几何/碰撞。固定基线 `10a9fb36c11c9680e0d15a9a3065eeae7227d437`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-388 | [真实显示UV与材质重复来源审计](tasks/VW-388-paper-lscm-uv-source.md) |
+| READY | VW-389 | [按构件和特征边划分可展开表面](tasks/VW-389-paper-lscm-chart-boundaries.md) |
+| READY | VW-390 | [单三角局部坐标及保角残差公式](tasks/VW-390-paper-lscm-triangle-conformal-energy.md) |
+| READY | VW-391 | [有限chart锚定最小二乘求解](tasks/VW-391-paper-lscm-anchored-least-squares.md) |
+| READY | VW-392 | [UV全局重叠与折叠独立门禁](tasks/VW-392-paper-lscm-uv-injectivity.md) |
+| READY | VW-393 | [米制纹理密度与图集坐标分离](tasks/VW-393-paper-lscm-world-scale-material.md) |
+| READY | VW-394 | [有界纹理图集打包和边缘隔离](tasks/VW-394-paper-lscm-atlas-packing.md) |
+| READY | VW-395 | [真实建筑UV连续性与成本独立对照](tasks/VW-395-paper-lscm-independent-uv-benchmark.md) |
