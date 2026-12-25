@@ -18,3 +18,8 @@
 - **仍未通过原因**：单scene局部dirty和整数旧代号已修；跨scene同名undo先删5成员再抛，state/generation均变，跨scene coalesce后undo不能复原，NaN/None代号通过，0.1m层生成4反向AABB。
 - **再验收**：事务必须先完整预检、原子成功或无任何变化；跨场景identity、coalesce、undo/redo及代号高水位明确，失败严格相等，严格层高/有限整数代号及合法AABB。
 - 沿原编号小范围修订；复跑旧测试与独立反例，交独立文本patch/SHA256/字节、基线及候选tree、实际证据和适用域。不改生产、不推送；缺真实输入WAIT_INPUT。
+
+
+## 2026-12-25 16:53 独立 R3 复验（最新，仍 REVISE）
+原件SHA、字节、固定基线10a9fb36与目标tree验证一致；以下为原生 Sol 复验实际发现，覆盖前轮结论，不需推倒重做。16/16；原跨scene同名add→undo→redo A/B/A/B正确，拖动分历史，NaN/None tombstone及0.1m层拒。仍旧generation=1重放通过，删除复生同名墙可用旧generation=2移动；不同scene同位置不同building地块相互串扰。初始重复canonical覆盖，move undo缺成员仍成功并改状态，删除无dirty范围。修复要求：scene+building+member版本身份与单调generation、删除高水位防重放、lots场景隔离、初始重复拒；撤销完整预检后再变更，拒绝部分执行；真实受影响区域与快照证明。
+只继续具体失败条件，不要扩大研究范围。未接生产，真实GPU/实战WAIT_INPUT；按原编号交独立纯文本patch、真实独立反例及报告。
