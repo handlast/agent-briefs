@@ -1086,14 +1086,14 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-457 | [真实建筑生成层次与实例身份审计](tasks/VW-457-paper-interactive-grammar-hierarchy-real-source.md) |
-| RECEIVED | VW-458 | [跨编辑的精确构件定位地址](tasks/VW-458-paper-interactive-grammar-exact-instance-locator.md) |
-| RECEIVED | VW-459 | [楼层、立面、列与材质的语义选择器](tasks/VW-459-paper-interactive-grammar-semantic-multi-selector.md) |
-| RECEIVED | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
-| RECEIVED | VW-461 | [局部修改与全体规则分离、重新生成不丢修改](tasks/VW-461-paper-interactive-grammar-local-overrides-persistent-derivation.md) |
-| RECEIVED | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
-| RECEIVED | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
-| RECEIVED | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
+| PARTIAL | VW-457 | [真实建筑生成层次与实例身份审计](tasks/VW-457-paper-interactive-grammar-hierarchy-real-source.md) |
+| REVISE | VW-458 | [跨编辑的精确构件定位地址](tasks/VW-458-paper-interactive-grammar-exact-instance-locator.md) |
+| REVISE | VW-459 | [楼层、立面、列与材质的语义选择器](tasks/VW-459-paper-interactive-grammar-semantic-multi-selector.md) |
+| PARTIAL | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
+| PARTIAL | VW-461 | [局部修改与全体规则分离、重新生成不丢修改](tasks/VW-461-paper-interactive-grammar-local-overrides-persistent-derivation.md) |
+| REVISE | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
+| REVISE | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
+| REVISE | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
 
 
 ### 论文研究第37批：分层街区布局、自由编辑与重生成（17:50）
@@ -1236,3 +1236,14 @@ Zina H. Cigolle、Sam Donow、Daniel Evangelakos、Michael Mara、Morgan McGuire
 
 
 **20:53 回执登记**：VW457–464 八份独立文本patch及报告齐全、全部字节及SHA一致，固定main9b03fe4，仅独立离线新增。两组独立审查进行中，不代表可用或生产接入。
+
+
+**20:53 回执独立结案**：8/8 原件及候选tree精确、8/8原测。真实6栋（5种archetype及另一seed）3,130构件/37,560三角、七缓冲及逐成员真实属性一致；独立5次建筑宽度编辑对照明确实际差异。3 PARTIAL、5 REVISE，未动生产，GPU/实战/联机WAIT_INPUT。
+- VW-457 PARTIAL：两seed真实楼总数387/578正确，仅聚合；3实例组不是实例数，无层级、父节点、七缓冲与身份，伪输出parts=1、ghost、负实例仍OK，输出SHA非源码SHA。真实统计可保留。
+- VW-458 REVISE：1,982可映射真实标签与候选自造exact地址0同名，同seed525重复、跨seed145同址；斜杠歧义和非整数/NaN/空白仍过。原任务已登记真实身份及可逆定位门槛。
+- VW-459 REVISE：真实六栋一层front glass 3/4/3/3/3/4（20）独立几何与源标签零差；候选直接按真实R3语义字段筛选全0，未知字段=None反选387、重复及bool-int接受。仅普通role过滤内核可保留，原任务已登记。
+- VW-460 PARTIAL：真实宽度+0/+1/+2/+6/+0m对应387/387/423/471/387件；窗中心唯一→唯一→±1.880425778歧义→win2唯一→恢复。仅等距bay数3/3/4/5/3正确，槽中心和真玻璃偏0.181–0.218m，无old/new身份或冲突，0/负尺寸及bool仍接受，半数round与JS不同。限定普通等距排列草图。
+- VW-461 PARTIAL：真实387构件简单同ID颜色覆盖可重复；任意ID/role/LOD/空poly/NaN/负rev/其他字段仍过；浅拷贝poly串改原对象，旧ID在宽度改变后移位仍自动覆盖。只能作简易映射内核。
+- VW-462 REVISE：真实+2m等距窗口按遍历顺序选win1或win2，+6m旧exact错误改绑定win2；跨楼、重复、多对一、未知角色照过。必须保留歧义待选，区别exact和授权语义锚点，原任务已登记。
+- VW-463 REVISE：旧rev比较拒绝，但同ID重放、当前rev旧窗身份、同目标冲突、中心歧义、ghost/跨owner、禁止字段/非法数仍过。需完整真实身份和命令合同，原任务已登记。
+- VW-464 REVISE：真实独立A1/A2 parts和七缓冲相等，B宽度+2m七缓冲全变；候选只哈希同一base两次，无真实B/A2接口，缺目标、伪源、空base、NaN照过。须独立真实完整重算与覆盖保留，原任务已登记。
