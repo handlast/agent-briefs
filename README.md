@@ -139,7 +139,7 @@
 | PREP_REVIEWED | VW-169 | [12/15/20万档位后端性能拐点归因](tasks/VW-169-ward-capacity-backend-root-cause.md) |
 | READY | VW-170 | [前端缓冲扩容与真实画面耗时拐点](tasks/VW-170-ward-capacity-renderer-root-cause.md) |
 | PREP_REVIEWED | VW-171 | [网络与前后端同步成本拐点](tasks/VW-171-ward-capacity-wire-root-cause.md) |
-| REVISE | VW-172 | [容量档位×模块热力图与稳定性判断](tasks/VW-172-ward-capacity-hotspot-heatmap.md) |
+| RECEIVED | VW-172 | [容量档位×模块热力图与稳定性判断](tasks/VW-172-ward-capacity-hotspot-heatmap.md) |
 
 最新实战入口 `/playtest?surfaceNormals=1&fractures=1`；两个开关分别或同时开启均可，默认关。假光已合入主线 26f7b75，默认开启；`/playtest?nightLight=0` 可恢复旧光照。先做独立检验，不重复实现已合入的功能。领取时按任务编号回复一条接单回执，完工后仍按原交付格式邮件返回。若无法拉取产品代码，报告具体错误，不以任务草稿代替源码。
 
@@ -276,12 +276,12 @@
 | PREP_REVIEWED | VW-174 | [通用建筑约束语法与优先级](tasks/VW-174-building-constraint-grammar-schema-priority.md) |
 | PREP_REVIEWED | VW-175 | [任意轮廓与高低错落楼体约束](tasks/VW-175-building-footprint-massing-constraints.md) |
 | PREP_REVIEWED | VW-176 | [墙体、屋顶和转角自动收口规则](tasks/VW-176-building-wall-roof-junction-constraints.md) |
-| REVISE | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
-| REVISE | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
-| REVISE | VW-179 | [跨建筑类型风格一致性的软约束](tasks/VW-179-building-role-style-consistency-constraints.md) |
-| REVISE | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
-| REVISE | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
-| REVISE | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
+| RECEIVED | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
+| RECEIVED | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
+| RECEIVED | VW-179 | [跨建筑类型风格一致性的软约束](tasks/VW-179-building-role-style-consistency-constraints.md) |
+| RECEIVED | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
+| RECEIVED | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
+| RECEIVED | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
 
 
 ### 蜂群批量回执（减少人工确认）
@@ -869,13 +869,13 @@ Chris Lattner et al. (2021), *MLIR: Scaling Compiler Infrastructure for Domain S
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
 | PARTIAL | VW-396 | [通用补丁工具注册表与兼容性清单](tasks/VW-396-paper-mlir-toolchain-registry.md) |
-| REVISE | VW-397 | [通用多阶段中间数据合同](tasks/VW-397-paper-mlir-toolchain-typed-ir.md) |
-| REVISE | VW-398 | [通用逐阶段源身份与误差追溯](tasks/VW-398-paper-mlir-toolchain-provenance.md) |
+| RECEIVED | VW-397 | [通用多阶段中间数据合同](tasks/VW-397-paper-mlir-toolchain-typed-ir.md) |
+| RECEIVED | VW-398 | [通用逐阶段源身份与误差追溯](tasks/VW-398-paper-mlir-toolchain-provenance.md) |
 | PARTIAL | VW-399 | [通用处理步骤声明与验证器](tasks/VW-399-paper-mlir-toolchain-pass-contract.md) |
 | PARTIAL | VW-400 | [统一实际数据捕获适配接口](tasks/VW-400-paper-mlir-toolchain-capture-adapter.md) |
 | PARTIAL | VW-401 | [统一已归档工具的只读分析适配器](tasks/VW-401-paper-mlir-toolchain-tool-adapters.md) |
 | PARTIAL | VW-402 | [通用阶段失败、回退与独立证据门禁](tasks/VW-402-paper-mlir-toolchain-failure-gate.md) |
-| REVISE | VW-403 | [真实单栋通用工具链独立端到端验收](tasks/VW-403-paper-mlir-toolchain-single-building-chain.md) |
+| RECEIVED | VW-403 | [真实单栋通用工具链独立端到端验收](tasks/VW-403-paper-mlir-toolchain-single-building-chain.md) |
 
 
 **14:46 第26批VW380–387独立复验**：8/8精确原件/tree，18/18原测通过；送审基线为当前10a9fb36（比任务初发149ce7a仅增加已批准离线工具与索引），独立检查真实源与Three bake。380 REVISE：120/120真实源缺center/size/material，默认原点单位盒，全部不符真实AABB，max26.869m；两seed387/436件4644/5232真实三角，伪盒边界/硬折统计失真。381 PREP仅同切平面有限旋转对称，4000独立误差≤2.254e−14；跨90°折面平行运输本应1却0。382 PREP限预检同平面图，250独立谐和解误差≤1.18e−9rad；未收敛、极值、重边需严格拒。383 PARTIAL：2500量化点oracle误差≤1.01e−14m，但实物轮廓0.5m网格186/387及211/436件零面积仍ALIGNED，0.1m仍47/387及62/436；不可替换权威几何。384 PARTIAL：500角度0差，真实4644硬边/2322软边分类同数但6966均无对应真实edge key；直接parts为0约束、空/伪ID/NaN/开口缺loop可过。385 PARTIAL：500矩形网格105146三角面积max7.11e−15，限二维轴对齐矩形，非法极值、复杂轮廓、洞、预算无门禁。386 REVISE：平移100m+抬77m、等面积重叠漏面、材质替换获PASS；真实4644原始三角自身被拒。387 REVISE：3真实场景387/795/436件皆使用1x1x1默认盒；真实首栋9288verts/4644tri CPU属性+索引613008B、position+index167184B，声称142416→133128B纯算术，没有真正候选mesh；A/B/A同一hash两次，非重建。真实GPU/像素/实战WAIT_INPUT，无生产修改。2 PREP/3 PARTIAL/3 REVISE。221项70PREP/124PARTIAL/11REVISE/8RECEIVED/8READY。
@@ -890,14 +890,14 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| REVISE | VW-404 | [现有工具真实读取依赖与版本足迹](tasks/VW-404-paper-build-tools-dependency-footprint.md) |
+| RECEIVED | VW-404 | [现有工具真实读取依赖与版本足迹](tasks/VW-404-paper-build-tools-dependency-footprint.md) |
 | PARTIAL | VW-405 | [确定性依赖执行与共享计算调度](tasks/VW-405-paper-build-tools-scheduler.md) |
 | PARTIAL | VW-406 | [动态依赖发现与过期结果拒绝](tasks/VW-406-paper-build-tools-dynamic-dependencies.md) |
-| REVISE | VW-407 | [内容寻址缓存键与依赖版本失效](tasks/VW-407-paper-build-tools-content-key.md) |
+| RECEIVED | VW-407 | [内容寻址缓存键与依赖版本失效](tasks/VW-407-paper-build-tools-content-key.md) |
 | PARTIAL | VW-408 | [输出不变时的增量截断与证据保真](tasks/VW-408-paper-build-tools-early-cutoff.md) |
-| REVISE | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
+| RECEIVED | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
 | PARTIAL | VW-410 | [增量工具缓存容量与保留预算](tasks/VW-410-paper-build-tools-bounded-retention.md) |
-| REVISE | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
+| RECEIVED | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
 
 
 **15:04 VW380/386/387 对单一事实源的定向返工独立复验**：3/3精确SHA/tree，8/8原测试。三项均PARTIAL，仍不可接生产。380：两真实seed 823成员、9876三角、29628角转Float32逐角全匹配真实Three bake，823语义slot匹配，原真实CPU613008/690624B计数一致，默认盒已消除。实际Float32包围盒813/823内缩最大0.953µm；索引边与几何折边不同，aCol/aUv/aSem其他字段/LOD/街景实例漏查，重复ID、伪hash、蝴蝶/反绕/非流形与1e8坐标退化仍valid。386：500独立3D循环绕序比较零差、四组4644/12972/5232/9540实际mesh自比与逆排列过，旧错位100m+77m、删重、反绕和外来材质拒；但同一成员已知材质互换、UV/owner丢失仍PASS，精准4.5m²两面各重叠仅3m²而漏/增1.5m²仍过，等覆盖换对角线false FAIL，NaN normal tolerance放过倒面，限同拓扑诊断。387：四组位置A hash及actual/A/B定向三角+成员多重集零差、A2==A、B!=A，实际pos+index 167184→92880、466992→259440、188352→104640、343440→190800B；真实full原613008/1712304/690624/1259280B，所有新焊接位置均存在多法线+UV属性冲突，未保存aCol/aUv/aSem/normal/LOD，真实index次序不同，身份字符串也未缩。替换真实color/role/emis/seed导致真实属性变却B hash不变。不能声称全属性/显存/真实GPU减量；候选仅位置几何。真GPU/像素/实战WAIT_INPUT，无生产改动。累计229项71PREP/130PARTIAL/12REVISE/16READY。
@@ -950,3 +950,6 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 **15:58 第30批412–418独立验收结案**：7/7 exact、11/11原测，独立固定62/63源码blob，Node24实际归档depth/extrusion/facade及其它原CLI 9/9可运行。412 PARTIAL仅静态AST；候选2178读/3.7ms为手写合成，真实raster p50 46.781ms、独立tracemalloc峰2,388,776B、27864位置读取及16460像素循环；真实3栋30件135对/12重叠。413 PARTIAL：1000有限矩形、真实400区域min/8层零差，原验证全图越halo仍MATCH、非法NaN半径/非整数通过。414 REVISE：8450次全图调用非tile；原436严格真实法线 vs候选1038，281共有全超0.001°、max57.135°，额外757/漏155。415 REVISE：真实facade3892/3892与extrusion30/30均MISSING_MATERIAL，两个自写简化函数并未调用原工具；投影15568→3892读不保真实几何/身份，不同ID/位置/角度同hash、真实owner/yaw/退化漏。416 PARTIAL：真实投影133/3892件各50独立乱序分块零差，极端[1e16,1,1]不同chunk结果不等仍PASS，NaN/负/无身份等可过，非真并行。417 REVISE：合成sqrt，前策略中间数组未释放、源在tracemalloc之外，非完整峰值，fsum与朴素n262144差0.008159637；真实独立深度子阶段三组同语义可相等但非候选。418 REVISE：65²合成、仅总和、A2复用源；真实反射错位2490/3969内点仍ok（sum仅2.91e−11），随机热26次p50 full1.268/tile1.327ms无提速结论。四个REVISE已逐原任务补失败与验收，三PARTIAL限内核。
 
 **15:58 第27批四项UV R2独立验收**：4/4 exact，20/20原测。388 PARTIAL：真实两seed六栋3165成员/75960顶点/37980三角五属性与index原始位型和真实role都匹配，旧58B桩实质修复；但LOD tier-local offsets直接读取compact index，漏18252/重复18252/错成员19428真实三角，首栋接缝键4500→2332（非像素缝），伪hash/身份/空范围仍过。390 PARTIAL：37980真实面+1000独立100位Decimal普通比例测试全对，最大面积/CR/能量误差5.6844e−14/3.4281e−14/1.7054e−13；旧面积75vs7.5、反射及极小普通面已修，超极端有限比例仍误拒/除零，非法bool/索引/零UV仍ok。392 PARTIAL：30/30旧嵌套、2379独立精确交集含1550正例零差，唯一ID顺序不变；非法重复/空NaN id、bool、混合元数据、过大整数仍异常或假PASS，限合法binary64精确核。395 REVISE：真实A/B UV数组及独立A2全原属性稳定，默认盒已修，但933/1802成员错误读取LOD局部范围、10152/21624真三角漏并重复同数，846未变却100% adopted；独立全真实B出现7648零面积（A0）、1912非零反绕、3824正面积重叠对、532原连续同角色/法线边被裂开，真实能量三栋2.191×/2.950×/2.369×。原完整CPU 2,854,368B，候选A遗漏518,976B aCol，额外345,984B仅并存。真实源码变更后伪pin仍允许；严禁作为当前UV替换。四任务原文件已补本轮结论与门禁。GPU/像素/实战均WAIT_INPUT，无生产修改。合计11份31/31原测，6 PARTIAL、5 REVISE。243项71PREP/145PARTIAL/20REVISE/7READY，0 RECEIVED。
+
+
+**16:11 两批定向返工回执**：397/398/403/404/407/409/411七份125,979B与172/177–182七份719,524B（均含独立报告），全部原件SHA256/字节与报告吻合，固定base10a9fb36，只新增docs/data/tests/tools。172本次纯文本SVG，无PNG二进制。四组原生Sol按旧独立失败反例继续复验，产品main不改。论文243项71PREP/145PARTIAL/13REVISE/7RECEIVED/7READY，另7早期返工正在验收。
