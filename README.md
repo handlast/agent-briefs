@@ -1026,13 +1026,13 @@ Ingo Wald, Solomon Boulos, Peter Shirley (2007), *Ray Tracing Deformable Scenes 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-442 | [眼睛同帧多射线真实输入合同](tasks/VW-442-paper-coherent-ray-capture-query-contract.md) |
-| RECEIVED | VW-443 | [多射线包与空间盒的保守全未命中判定](tasks/VW-443-paper-coherent-ray-interval-packet-miss.md) |
-| RECEIVED | VW-444 | [首个活跃射线与共享节点访问候选](tasks/VW-444-paper-coherent-ray-first-active-ray.md) |
-| RECEIVED | VW-445 | [共享遍历与每条射线独立最近可见构件](tasks/VW-445-paper-coherent-ray-packet-hit-order.md) |
-| RECEIVED | VW-446 | [同帧观察射线分组的相关性与实际成本](tasks/VW-446-paper-coherent-ray-coherence-and-budget.md) |
-| RECEIVED | VW-447 | [相邻帧观察索引的身份边界和失效策略](tasks/VW-447-paper-coherent-ray-moving-capture-lifecycle.md) |
-| RECEIVED | VW-448 | [真实城市批量观察与逐射线独立 A/B 验收](tasks/VW-448-paper-coherent-ray-real-independent-packet-ab.md) |
+| REVISE | VW-442 | [眼睛同帧多射线真实输入合同](tasks/VW-442-paper-coherent-ray-capture-query-contract.md) |
+| REVISE | VW-443 | [多射线包与空间盒的保守全未命中判定](tasks/VW-443-paper-coherent-ray-interval-packet-miss.md) |
+| REVISE | VW-444 | [首个活跃射线与共享节点访问候选](tasks/VW-444-paper-coherent-ray-first-active-ray.md) |
+| REVISE | VW-445 | [共享遍历与每条射线独立最近可见构件](tasks/VW-445-paper-coherent-ray-packet-hit-order.md) |
+| PARTIAL | VW-446 | [同帧观察射线分组的相关性与实际成本](tasks/VW-446-paper-coherent-ray-coherence-and-budget.md) |
+| REVISE | VW-447 | [相邻帧观察索引的身份边界和失效策略](tasks/VW-447-paper-coherent-ray-moving-capture-lifecycle.md) |
+| REVISE | VW-448 | [真实城市批量观察与逐射线独立 A/B 验收](tasks/VW-448-paper-coherent-ray-real-independent-packet-ab.md) |
 
 
 **17:32 三批24项返修/扩展独立结案**：24/24原件sha/bytes/tree精确；162/162原测试通过，1限定PREP/13PARTIAL/10REVISE。十项REVISE逐任务写明并回读；其余保留可信有限核心，不表示完整功能已进入生产。
@@ -1128,3 +1128,15 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 | READY | VW-478 | [屋脊、坡面和檐口生成向量构件与材质映射](tasks/VW-478-paper-straight-skeleton-face-material-member-contract.md) |
 | READY | VW-479 | [拖动墙体后屋顶局部更新和保留身份](tasks/VW-479-paper-straight-skeleton-roof-edits-and-boundaries.md) |
 | READY | VW-480 | [自动屋顶独立几何验收与现有建筑兼容](tasks/VW-480-paper-straight-skeleton-independent-roof-acceptance.md) |
+
+
+**18:24 眼睛同帧批量射线独立验收结案**：7/7原件字节、SHA、固定基线补丁tree均精确，26/26原测通过；6 REVISE，1 PARTIAL。CPU离线，未改生产，原生GPU/实战待验证。
+- VW-442 REVISE：原7/7通过，真实387构件4644三角631584B及原full6504B/delta90B与基线JS头校验一致。frame_seq=-999/Inf/None/bool、无关联伪camera、同改source摘要、两件或零件截断、伪2件、重签index[0]=UINT32_MAX仍OK（R3原验证INDEX_OUT_OF_RANGE，候选extract崩）。必须调用真实R3源/索引及完整缓冲验证，明确绑定真实frame/camera/revision与眼睛实际观测而非自报，核验全源覆盖、合法索引、伪造和混帧拒绝。
+- VW-443 REVISE：原4/4通过，独立Fraction两seed/965真构件×32包每楼共30880盒查0漏135保守误报7451快速剪；但真实单位方向(5e−16,1,0)从实际边界外一ULP起77个命中全部漏掉，普通精确切点t=3/5（盒[6,0,-1]到[7,9,1]、ray(10,15,0)）因0.6与0.6000000000000001误剪，有限1e308溢出。必须将近零非零方向与真零区分、保守带外向舍入的区间下上界、合法切边/切角接触独立精确真值；明确有限域或回退，绝不能以普通样本0漏宣称全域保守。
+- VW-444 REVISE：原2/2通过；实际127/255节点以及256普通真实选择射线产798成员候选无漏无串。但同77个真实近零单位方向命中全漏、普通切点错，NaN/零向量报告命中、NaN子盒与叶遗漏全部构件的validate_containment仍True。需保守slab及切边/切角精确真值、合法有限射线和盒、叶子来源/全部真实成员及索引身份完整覆盖；共享遍历不能删真命中。
+- VW-445 REVISE：原4/4通过，真实387件4644三角，144固定视线独立 plane/oriented-edge oracle 105 hit 正反顺序0差，最大t误差5.33e-15。普通有界数值域核心可保留，但合法近等距链（t=5.00000004/5.00000012/5.00000020）4种访问顺序产生3种member ID；缺访问序列[]漏真实命中、负索引返回face=-1、bool和无限t_eps接受，微小真实三角被固定det阈值滤掉。需要以真实最近t定义一致、传递的tie集合和确定性身份规则，完整覆盖真实三角索引且拒非法输入；窄小/极端范围明确前置约束或独立精确回退。不能以两种遍历的普通样本通过解决顺序不变门禁。
+- VW-446 PARTIAL：原2/2通过；真实387盒×20相干/20分散射线，Fraction独立15480对125命中，4/8/16包0差，相干box 7740→2039/1269/890，p50 16.70→34.74、16.837→16.304、18.913→16.481ms；分散检测9675/8901/8514，三档退单射线。计数相等但ID错仍过，-4包全miss、NaN/空/零ray通过，0轮崩，max冒p95。仅可信普通域分组核心留存，尚非全域加速或验收。
+- VW-447 REVISE：原5/5通过；真实seed11独立重采reuse，rev1→2同几何invalidate、seed17 rebuild，但rev2→1仅invalidate，真实 index 绕序、triangle_member归属、role/sem/source_geometry、成员world/building/rev、camera/frame改动仍reuse。NaN bounds refit、unknown mode/空members/同假源reuse。必须重新核验两帧真实采集及world/owner/epoch、单调revision，所有实际索引与三角归属/属性hash绑定，未知mode及未观测动态几何fail-closed，旧世代绝不冒充新快照。
+- VW-448 REVISE：原2/2通过；实际独立A1(seed11)/A2全七缓冲和record一致、144 ray105 hit与独立oracle两路0差，seed17全144有119差。仅一个高空miss时异seed A1/B/A2却PASS；新rev B/A2、假world/source/hash、复用A1冒A2、重复ray_id、0 ray、NaN ray仍PASS。必须提供真实独立采集与完整 source/world/building/seed/revision/camera/7 buffer绑定、有覆盖且有实际命中的有效观测序列，逐射线独立真值、拒绝复用A1与假声明，不得仅以相同错误结果验证。 追加独立真实共享对角线50条射线反例：50/50 A/B同样错误但PASS，例如core/main同t=5.00000075 face4/5应取4却5，front/cornerL face28变成left/cornerR 988。根因是在tie比较前先圆整t，必须保留原精度求全局nearest、固定tie (member_id,face_idx)，仅输出时圆整；独立oracle须核实每一真实共享边，不得只A/B相等。
+
+6项REVISE各原任务已登记具体原因并回读。论文298项72 PREP_REVIEWED/173 PARTIAL/21 REVISE/32 READY，早期另3 REVISE。
