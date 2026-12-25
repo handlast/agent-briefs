@@ -578,7 +578,7 @@ VW-220～258、260～322：102项随附单测通过，尚不满足各自任务�
 | PARTIAL | VW-327 | [论文拆解：分支生长资源与形态风格的可解释约束](tasks/VW-327-paper-selforg-tree-resource-allocation.md) |
 | PARTIAL | VW-328 | [论文拆解：枝条扫掠和叶簇的可复用显示几何](tasks/VW-328-paper-selforg-tree-branch-leaf-geometry.md) |
 | PARTIAL | VW-329 | [论文拆解：生成树的稳定身份、局部编辑与批量生成预算](tasks/VW-329-paper-selforg-tree-stable-edit-and-budget.md) |
-| RECEIVED | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
+| REVISE | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
 
 **10:11 第二轮建筑挤出复核（VW-183～188）：** 六项新版有真实修复（无效轮廓、面绕序、底盖、整体翻面、量化塌缩、普通撤销身份、采样接缝检测、队列容量）。仍应针对性修订：183/184微尺度自交、184重复步ID及零高度、185交叠实体与独立内翻壳、186预存退役ID及撤销后修订号、187闭环接缝与空/NaN输入、188非整数预算与被拒事件全枚举；勿重新做已验证修复。189～195新版、323～330首版均已收到，复核中。无生产接入声明。
 
@@ -606,7 +606,7 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 
 **建筑挤出离线整合前置：** 183/184＋186/187 的受限组合已形成单栋矩形离线证明；实战仍未接入。新增 VW-339 专门处理真实最终立面的材质闭环及缩放边界，185/188 独立门禁保持原任务。
 
-| RECEIVED | VW-339 | [真实立面周长与连续材质周期适配](tasks/VW-339-facade-texture-closed-loop-adaptation.md) |
+| REVISE | VW-339 | [真实立面周长与连续材质周期适配](tasks/VW-339-facade-texture-closed-loop-adaptation.md) |
 
 **第20批独立复核补充（335–338）**：原件树与9项原单测匹配，但尚未达到合同。335保留同材质直边不同分辨率线性滤波，需修四边、角点及无效数据/明确材质隔断；336保留主轴采样，补二维足迹积分与严格采样预算；337保留有界载荷LRU，补版本/延迟及零字节条目与元数据整体预算；338须独立读取真实候选输出、计算接缝/污染/资源差异并拒绝伪造报告，不能只校验自报字段。浏览器/GPU未验，均不接主线。
 
@@ -625,12 +625,12 @@ Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transp
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-340 | [论文拆解：真实透明材质消费路径与适用边界](tasks/VW-340-paper-oit-existing-transparency-consumer.md) |
+| PARTIAL | VW-340 | [论文拆解：真实透明材质消费路径与适用边界](tasks/VW-340-paper-oit-existing-transparency-consumer.md) |
 | PARTIAL | VW-341 | [论文拆解：精确排序透明合成真值](tasks/VW-341-paper-oit-sorted-over-reference.md) |
 | PARTIAL | VW-342 | [论文拆解：加权累加与精确背景透过率](tasks/VW-342-paper-oit-weighted-accumulation.md) |
 | PARTIAL | VW-343 | [论文拆解：深度权重与颜色近似误差研究](tasks/VW-343-paper-oit-depth-weight-study.md) |
 | PARTIAL | VW-344 | [论文拆解：累加纹理精度与内存预算](tasks/VW-344-paper-oit-precision-storage-budget.md) |
-| RECEIVED | VW-345 | [论文拆解：不透明深度、遮罩与透明边界契约](tasks/VW-345-paper-oit-opaque-cutout-boundary.md) |
+| PARTIAL | VW-345 | [论文拆解：不透明深度、遮罩与透明边界契约](tasks/VW-345-paper-oit-opaque-cutout-boundary.md) |
 | REVISE | VW-346 | [论文拆解：WebGL2能力探测、pass和回退](tasks/VW-346-paper-oit-webgl2-capability-budget.md) |
 | REVISE | VW-347 | [论文拆解：独立透明合成画面与成本验收](tasks/VW-347-paper-oit-independent-composite-gate.md) |
 
@@ -668,3 +668,5 @@ Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transp
 
 **11:21 补充**：331–338 R2 8/8精确树、20/21随附测试，331真实RG8资产不可取得，保留WAIT_INPUT。332合法边1088点映射零误差、334规则矩形150组实际mip成本与上限一致；335同分辨率直边324个解析点误差≤4.44e−16，336有限二维非正交足迹120组较点采样误差下降，但跨分辨率/角点、全材质拒绝时采样预算仍须补。以上四项仅受限内核可复用。331静态审计与333规则拓扑PARTIAL，337旧令牌/预算元数据仍无界，338仍接受NaN/负字节/常量/伪指标，REVISE。主线 `8aee916` 已按批准归档8个深度法线离线诊断文件，`44a4755` 更新研发索引；未更改产品运行眼睛或实战入口。新任务查最新main。
 **11:23** 新收201、330、339、340、345五项定向返工，原基线 b93a871，全部原件SHA/字节一致；201已独立复核4/4原测、精确树，旧版本ABA修复但同/跨键token未原子消费、未签发token接受，50k不同键失效后仍约8.88MB元数据无界，继续REVISE。其余4项独立复核中。
+
+**11:25五项定向返工独立复核结束**：201前述版本记录无界仍REVISE；330 R3新增严格检查未接入主gate，非法radius_m、零长边、假多样性仍能过；340跨构造器污染修复、静态样本正确，但死分支/字符串/嵌套仍误判活用，PARTIAL；345正常枚举路由改善，但奇异类型/冲突模式仍漏，PARTIAL；339 R2虽调用真实生成器，但把poly的Y高度误为Z深度、丢失p.z，并使用错误硬编码周期。同900个真实构件对照900/900周长差>1mm，最大85.47m。例角柱宽0.811m、高20.222m、深0.457m，候选周长42.065m、实际2.535585m；禁止假闭环或未经授权缩放。真正770个已知材质周期构件≤2%拟合368，≤12%705，最大31.87%，不能当整栋最终连续墙面结果。保留真实构件ID提取，339仍REVISE。
