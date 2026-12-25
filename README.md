@@ -671,3 +671,18 @@ Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transp
 
 **11:25五项定向返工独立复核结束**：201前述版本记录无界仍REVISE；330 R3新增严格检查未接入主gate，非法radius_m、零长边、假多样性仍能过；340跨构造器污染修复、静态样本正确，但死分支/字符串/嵌套仍误判活用，PARTIAL；345正常枚举路由改善，但奇异类型/冲突模式仍漏，PARTIAL；339 R2虽调用真实生成器，但把poly的Y高度误为Z深度、丢失p.z，并使用错误硬编码周期。同900个真实构件对照900/900周长差>1mm，最大85.47m。例角柱宽0.811m、高20.222m、深0.457m，候选周长42.065m、实际2.535585m；禁止假闭环或未经授权缩放。真正770个已知材质周期构件≤2%拟合368，≤12%705，最大31.87%，不能当整栋最终连续墙面结果。保留真实构件ID提取，339仍REVISE。
 **11:28**：用户明确批准仅归档编译器精确几何离线工具，已合入产品 `80e248e1023161841b8cf4207fea72cf64d94302`（4新增），`149ce7a9807f399219a0905b68eff081053c9367` 更新研发索引为当前main。精确数值真值只作离线开发参考，未启用原错误自适应快速路径、未改变生产几何/碰撞/编译器接口，真实实时成本与跨语言仍待验。旧回执仍按各固定原始基线验证。
+
+### 论文研究第22批：眼睛可见身份缓冲与按需恢复属性（11:50）
+
+Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Friendly Approach to Deferred Shading*, JCGT 2(2):55–69，[出版方](https://jcgt.org/published/0002/02/04/)。按题名及永久定位去重（未核实 DOI）。参考可见图元身份与属性恢复，目标是让眼睛以可追溯的稀疏证据读取实际显示几何，不采用完整延迟渲染器。固定产品基线 `149ce7a9807f399219a0905b68eff081053c9367`。八项独立，均只读/离线/隔离探针；不改生产、不声称 GPU 或实战已验收。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-348 | [真实绘制三角形与构件身份溯源](tasks/VW-348-paper-visibility-buffer-draw-provenance.md) |
+| READY | VW-349 | [紧凑可见身份编码与完整代价](tasks/VW-349-paper-visibility-buffer-id-codec.md) |
+| READY | VW-350 | [独立可见性采样真值](tasks/VW-350-paper-visibility-buffer-visibility-oracle.md) |
+| READY | VW-351 | [按可见三角形恢复位置法线材质](tasks/VW-351-paper-visibility-buffer-attribute-reconstruction.md) |
+| READY | VW-352 | [有界可见身份摘要与模型输入预算](tasks/VW-352-paper-visibility-buffer-tile-summary.md) |
+| READY | VW-353 | [同帧可见性快照与失效合同](tasks/VW-353-paper-visibility-buffer-snapshot-validity.md) |
+| READY | VW-354 | [WebGL2整数身份缓冲能力与读回成本](tasks/VW-354-paper-visibility-buffer-webgl-readback.md) |
+| READY | VW-355 | [可见身份眼睛对照与独立验收](tasks/VW-355-paper-visibility-buffer-independent-eye-gate.md) |
