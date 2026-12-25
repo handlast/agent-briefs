@@ -16,3 +16,7 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 - 只新增独立必要文件 `tools/vw_microfacet_440/`、`tests/test_vw_microfacet_440.*`、`docs/research/VW-440-MICROFACET.md`，不改原工具或生产、不推产品、不自行派代理，不依赖未回候选。
 - 精确基线与候选tree、实际源路径/身份/输入输出SHA及字节、独立正反例、适用域与失败回退、CPU测量；原生GPU/实际像素与实战均按独立真实证据，否则WAIT_INPUT，不用合成性能冒充。
 - 独立纯文本 `VW-440.patch` 附SHA256、字节及报告，4–10项合并一次所有者人工确认回执，不打ZIP，不合并、不交私人日志和配置。
+
+
+## 2026-12-25 17:31 最新返工独立复核：REVISE
+原固定基线10a9fb36；候选原件、字节、SHA与tree匹配。3/3。native GPU报告接受自报RTX无pixel、NaN/负/字符串/bool GPU ms、空renderer、NaN宽、fractional frame、真假字符串、WARP；软件/CPU WAIT可留。必须实际运行真实GL probe且读回合法帧&尺寸、timer query及disjoint与实际renderer来源同源，缺实机绝不能激活或宣称native通过。 独立Mesa EGL/GLES3.2 llvmpipe真实编译实际隔离片段，128×128完整RGBA32F真实baked metal三角115像素；A1/A2重新draw+readPixels字节同、B不同、mask同，B未tone map线性radiance峰2.73972不代表整场炸白，候选441正确拒绝设定1.5。可留该实际软件验证证据，不等原生GPU/WebGL/真实城市。 仅按上述具体失败条件继续返工，不重写已验证核心，不新增生产实现；GPU/实战WAIT_INPUT。提交独立纯文本patch与真实复现报告。
