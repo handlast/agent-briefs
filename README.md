@@ -1070,14 +1070,14 @@ Matthias Müller, Nuttapong Chentanez, Tae-Yong Kim (2013), *Real Time Dynamic F
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-449 | [现代都市可组合构件库存与实际缺口](tasks/VW-449-urban-component-fracture-existing-city-component-inventory.md) |
-| RECEIVED | VW-450 | [不同轮廓尺寸与旋转的通用都市构件草稿](tasks/VW-450-urban-component-fracture-variable-city-component-primitives.md) |
-| RECEIVED | VW-451 | [可进入都市室内构件组合与真实承托合同](tasks/VW-451-urban-component-fracture-interior-support-compatible-components.md) |
-| RECEIVED | VW-452 | [真实构件材质与游戏碎片显示数据合同](tasks/VW-452-urban-component-fracture-render-material-fracture-contract.md) |
-| RECEIVED | VW-453 | [抽象游戏技能形状与构件局部变化合同](tasks/VW-453-urban-component-fracture-abstract-skill-effect-kernels.md) |
-| RECEIVED | VW-454 | [自由多边形游戏碎片的局部分解原型](tasks/VW-454-urban-component-fracture-local-fragment-decomposition.md) |
-| RECEIVED | VW-455 | [游戏碎片连通与未受影响构件保护](tasks/VW-455-urban-component-fracture-connected-fragment-islands.md) |
-| RECEIVED | VW-456 | [一栋真实都市构件破碎后的独立复验门槛](tasks/VW-456-urban-component-fracture-one-building-demolition-acceptance.md) |
+| PARTIAL | VW-449 | [现代都市可组合构件库存与实际缺口](tasks/VW-449-urban-component-fracture-existing-city-component-inventory.md) |
+| PARTIAL | VW-450 | [不同轮廓尺寸与旋转的通用都市构件草稿](tasks/VW-450-urban-component-fracture-variable-city-component-primitives.md) |
+| PARTIAL | VW-451 | [可进入都市室内构件组合与真实承托合同](tasks/VW-451-urban-component-fracture-interior-support-compatible-components.md) |
+| REVISE | VW-452 | [真实构件材质与游戏碎片显示数据合同](tasks/VW-452-urban-component-fracture-render-material-fracture-contract.md) |
+| REVISE | VW-453 | [抽象游戏技能形状与构件局部变化合同](tasks/VW-453-urban-component-fracture-abstract-skill-effect-kernels.md) |
+| PARTIAL | VW-454 | [自由多边形游戏碎片的局部分解原型](tasks/VW-454-urban-component-fracture-local-fragment-decomposition.md) |
+| PARTIAL | VW-455 | [游戏碎片连通与未受影响构件保护](tasks/VW-455-urban-component-fracture-connected-fragment-islands.md) |
+| REVISE | VW-456 | [一栋真实都市构件破碎后的独立复验门槛](tasks/VW-456-urban-component-fracture-one-building-demolition-acceptance.md) |
 
 
 ### 主人要求提前派发（17:42）：交互式建筑语法与自由建造，论文第36批
@@ -1190,3 +1190,14 @@ Umut A. Acar、Guy E. Blelloch、Matthias Blume、Robert Harper、Kanat Tangwong
 
 
 **20:04 回执登记**：VW449–456 八份独立文本patch与一份报告齐全、字节及SHA核对一致，固定main9b03fe4。已静态确认新增离线工具/测试/文档；独立复验进行中，不代表可接生产。
+
+
+**20:04 两版回执独立复验结案（共16个不同版本原件、16/16精确tree、26/26原测）**：以真实模型数据较完整版本为主要评价，保留两版各自证据，5 PARTIAL / 3 REVISE。未动生产，实战和GPU WAIT_INPUT。
+- VW-449 PARTIAL：扩展真实三栋1915构件、role/LOD精确（nw01 387、ne01 1081、nw02 447），小版两seed各30栋role数量12641/13311正确但材质全UNKNOWN。扩展loader非法重签index UINT32_MAX、假source/seed/world、单点poly错ID/role及只保留1件皆接受；应以真实R3已验证输入为前置，库存统计可保留，不能称完整真值。
+- VW-450 PARTIAL：小版1915真实矩形原八角与bake最大差2.593e-6m；扩展1915凸矩形数值通过，体积独立误差最大绝对4.999e-7，164.6ms；只返回自报n+2面数而不是实际面，自交星形、重复点、无效origin/role、无限体积仍接受。限定普通轮廓的几何原型可用，非完整构件生成。
+- VW-451 PARTIAL：扩展实际98套游戏门框占格与独立参考零差，旧版真实门框/开口未接。扩展能拒重复ID和不存在的引用，却接受空图、自链、无锚循环、字符串grounded、错误虚拟连边及空ID。只保留门洞格检查，不能宣称楼梯/房间/可进入性或实际游戏通过。
+- VW-452 REVISE：真实glass/concrete/metal标签映射正确，但伪身份、非法色值/NaN albedo、假LOD/role、错世界与版本、伪UV/法线/index均未核验，无实际7缓冲面属性和唯一输出身份。小版仅材料字符串。已在原任务写明返工。
+- VW-453 REVISE：扩展真实两seed显示模型的61760次AABB候选对比普通域0差，point与默认volume相同，p50 0.709ms。NaN半宽、Inf厚度、重复ID、倒置盒及跨源记录接受，空输入未拒；不是完整且精确的虚拟图形选择合同。已原任务登记返工。
+- VW-454 PARTIAL：小版965真实矩形二维裁剪0误差，扩展965个虚拟包围盒分区独立非重叠/总量/包含0差（0.0216ms p50）。但非法无界值、空ID、浮点/布尔片数仍接受，原生多边形与身份未实现；仅普通有界几何数据分组原型，不代表实际模型效果。
+- VW-455 PARTIAL：实际387个游戏ID标签+344人工抽象图边，扩展独立参考135标记节点/28岛一致，但未知标记、空ID、跨scene或重复节点接受。纯图连通内核有用，非真实构件关系或玩法验收。
+- VW-456 REVISE：扩展真实独立A1(seed11)/B(seed17)/A2(seed11)且A1/A2七缓冲一致，却可复用A1冒A2、伪改世界/版本/role/几何/index、错源或空B、全伪空A；磁盘重签非法index也PASS。小版八类伪总量输入照过。已在原任务登记必须严验完整真实源、来源与独立性。
