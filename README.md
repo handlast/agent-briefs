@@ -371,10 +371,10 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PREP_REVIEWED | VW-221 | [论文拆解：街道方向场的基本数学表示](tasks/VW-221-paper-street-tensor-tensor-direction-field.md) |
 | PARTIAL | VW-222 | [论文拆解：方向场约束、边界引导与局部编辑](tasks/VW-222-paper-street-tensor-field-edit-constraints.md) |
 | PARTIAL | VW-223 | [论文拆解：沿方向场追踪干路支路的最小算法](tasks/VW-223-paper-street-tensor-streamline-trace.md) |
-| RECEIVED | VW-224 | [论文拆解：道路中心线相交后的图拓扑整理](tasks/VW-224-paper-street-tensor-planar-intersection-graph.md) |
-| RECEIVED | VW-225 | [论文拆解：闭环道路提取街坊地块及临街边](tasks/VW-225-paper-street-tensor-blocks-and-frontages.md) |
-| RECEIVED | VW-226 | [论文拆解：道路图到可解释接缝的表面草稿](tasks/VW-226-paper-street-tensor-street-surface-continuity.md) |
-| RECEIVED | VW-227 | [论文拆解：城市道路生成的独立质量与性能验收](tasks/VW-227-paper-street-tensor-street-network-independent-gate.md) |
+| REVISE | VW-224 | [论文拆解：道路中心线相交后的图拓扑整理](tasks/VW-224-paper-street-tensor-planar-intersection-graph.md) |
+| REVISE | VW-225 | [论文拆解：闭环道路提取街坊地块及临街边](tasks/VW-225-paper-street-tensor-blocks-and-frontages.md) |
+| PARTIAL | VW-226 | [论文拆解：道路图到可解释接缝的表面草稿](tasks/VW-226-paper-street-tensor-street-surface-continuity.md) |
+| REVISE | VW-227 | [论文拆解：城市道路生成的独立质量与性能验收](tasks/VW-227-paper-street-tensor-street-network-independent-gate.md) |
 
 ## 论文研究第07批（Garland & Heckbert, 1997）
 
@@ -403,8 +403,8 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PARTIAL | VW-239 | [论文拆解：遮挡变化及历史样本失效合同](tasks/VW-239-paper-temporal-aa-disocclusion-history-reject.md) |
 | PARTIAL | VW-240 | [论文拆解：多次重采样造成模糊的量化与滤波公式](tasks/VW-240-paper-temporal-aa-reprojection-blur-filter.md) |
 | PARTIAL | VW-241 | [论文拆解：动态材质与透明/UI层的历史策略](tasks/VW-241-paper-temporal-aa-dynamic-shading-policy.md) |
-| RECEIVED | VW-242 | [论文拆解：WebGL2隔离历史缓冲容量与能力探针](tasks/VW-242-paper-temporal-aa-temporal-buffer-capability.md) |
-| RECEIVED | VW-243 | [论文拆解：移动相机锯齿、拖影和成本的独立验收](tasks/VW-243-paper-temporal-aa-motion-quality-independent-gate.md) |
+| PREP_REVIEWED | VW-242 | [论文拆解：WebGL2隔离历史缓冲容量与能力探针](tasks/VW-242-paper-temporal-aa-temporal-buffer-capability.md) |
+| PARTIAL | VW-243 | [论文拆解：移动相机锯齿、拖影和成本的独立验收](tasks/VW-243-paper-temporal-aa-motion-quality-independent-gate.md) |
 
 ## 论文研究第09批（Sander, Nehab & Barczak, 2007）
 
@@ -760,3 +760,6 @@ Tero Karras (2012), *Maximizing Parallelism in the Construction of BVHs, Octrees
 
 
 **12:55 第13批276–283独立验完**：8/8精确tree、31/31原测。276实际JS VEC1头14,040组合与候选零差（108合法），真实CPU上传侧3,071,376B中索引279,216B仅9.09%，VEC1线上格式无连接索引字段不等于实际链路抓包。277 独立460拓扑分类全一致，真实三楼及街道原始网格均开放且组件多，禁止为压缩焊接异身份；278 48,240角点邻接对照无差，邻接表比原索引2.333倍，须严格合法输入；279 738闭合球拓扑、28,914事件独立编码一致，限一分量genus0，不是完整无损解码。四项PREP受限。280 自描述全FACE+序号7686三角往返零差但非CLERS压缩、pinch/空余点仍过；281 7311原始位型及ID置换零差但非法长度/越界吞数据，PARTIAL。282 截断流/空流/跨codec/超总16MiB仍commit，REVISE。283 不同原始索引同码流反例证明未无损；真实23,268三角全部fallback，位置/索引837,696B、直接zlib173,387B vs fallback+zlib358,491B，不能称压缩增益；REVISE。真实WS/GPU仍WAIT_INPUT，无生产改动。
+
+
+**12:55 六项定向返工独立完成**：6/6精确tree、34/34原测。224普通同层共线分割与已知跨层分离修好，但UNKNOWN层仍错误合并，1m/1e6m线段T点被相对参数容差吞掉，REVISE；225普通内院面积修复，内伸支路仍生成重复环与相反frontage，REVISE；226 miter顶点数学可保留，但真实输出四边形右角(0.1,-0.1)不覆盖仍报continuous，斜角缺真实桥接面，PARTIAL；227明确旧交叉拒绝，但长尺度真实内交叉及1m叠线仍被判PASS，REVISE。242 有限CPU缓冲生命周期300组×40事件独立状态/字节零误差，原重复释放修好，1080p模型49,766,400B（非GPU实测），伪计数/非法尺寸仍能骗门禁，仅受限PREP；243合成移动边ghost .063643→.007771，历史透传旧反例拒，但current-only加偏差、静止噪声、NaN阈值仍假过，PARTIAL。以上14份原件均独立复验，真实GPU/实战帧未验。
