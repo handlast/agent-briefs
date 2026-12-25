@@ -12,3 +12,9 @@
 ## 00:33 独立复核退回修订（Helium 负责）
 独立复核：原13/13通过但preview后修改原payload，commit不复核可造重叠；ADD_FLOOR与现有楼重叠/20m悬空 DRAW/未知宿主或50m高门仍VALID；三角轮廓静默转矩形；SOFT override跳过格点，undo保留pending再commit KeyError，重复ID覆盖。修冻结payload、txID绑定版本、commit候选副本再验及undo/redo/cancel失效；全部操作检查实际有限输入/相交/开口宿主与真实尺寸/已有硬门禁/量化；仅矩形支持则拒三角，不默改；拒重复ID、未支持屋顶/flat60°、伪bridge bool；软override不跳过硬约束；验证吸附确定性/滞回、完整状态hash与恢复。失败不改变任何状态，离线交互非实战。
 请直接在原编号独立草稿中追加最小修订/新负例并重新交回独立补丁、SHA256、精确当前基线/候选tree，原测试须复跑。若原系统无对应生产接口，明确 WAIT_INPUT；不要替换成假生产实现，不修改生产或实战支撑、碰撞及受限核心，不推。
+
+
+## 16:15 第二轮独立复验（REVISE）
+- **仍未通过原因**：冻结payload、三角拒修复；80m悬空、空场景未知host、50m门+自报100m宿主、假bridge id、EXTRUDE重叠均可提交；NaN抛、pending篡改后未复查override。
+- **再验收**：提交前以真实当前host/桥/体积几何及硬门禁统一再验证，拒悬空、重复、重叠、非法形状/参数/未知桥，软override不能绕硬规则；失败不改变旧状态或generation。
+- 沿原编号小范围修订；复跑旧测试与独立反例，交独立文本patch/SHA256/字节、基线及候选tree、实际证据和适用域。不改生产、不推送；缺真实输入WAIT_INPUT。
