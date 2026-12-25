@@ -593,14 +593,14 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 
 | 状态 | 编号 | 任务 |
 |---|---|---|
-| READY | VW-331 | [论文拆解：逐面纹理适用性与真实材质调用链](tasks/VW-331-paper-ptex-existing-consumer.md) |
-| READY | VW-332 | [论文拆解：局部面坐标及有向边转换](tasks/VW-332-paper-ptex-face-local-frame.md) |
-| READY | VW-333 | [论文拆解：邻接拓扑、边界与材质隔断](tasks/VW-333-paper-ptex-adjacency-graph.md) |
-| READY | VW-334 | [论文拆解：按表面尺度分配各面纹理分辨率](tasks/VW-334-paper-ptex-resolution-budget.md) |
-| READY | VW-335 | [论文拆解：不同分辨率邻面的边缘连续滤波](tasks/VW-335-paper-ptex-cross-edge-filter.md) |
-| READY | VW-336 | [论文拆解：远景多面覆盖与各向异性取样](tasks/VW-336-paper-ptex-minification-footprint.md) |
-| READY | VW-337 | [论文拆解：逐面纹理页、层级缓存与稳定更新](tasks/VW-337-paper-ptex-face-page-residency.md) |
-| READY | VW-338 | [论文拆解：接缝、保真与资源独立验收](tasks/VW-338-paper-ptex-independent-seam-gate.md) |
+| RECEIVED | VW-331 | [论文拆解：逐面纹理适用性与真实材质调用链](tasks/VW-331-paper-ptex-existing-consumer.md) |
+| RECEIVED | VW-332 | [论文拆解：局部面坐标及有向边转换](tasks/VW-332-paper-ptex-face-local-frame.md) |
+| RECEIVED | VW-333 | [论文拆解：邻接拓扑、边界与材质隔断](tasks/VW-333-paper-ptex-adjacency-graph.md) |
+| RECEIVED | VW-334 | [论文拆解：按表面尺度分配各面纹理分辨率](tasks/VW-334-paper-ptex-resolution-budget.md) |
+| RECEIVED | VW-335 | [论文拆解：不同分辨率邻面的边缘连续滤波](tasks/VW-335-paper-ptex-cross-edge-filter.md) |
+| RECEIVED | VW-336 | [论文拆解：远景多面覆盖与各向异性取样](tasks/VW-336-paper-ptex-minification-footprint.md) |
+| RECEIVED | VW-337 | [论文拆解：逐面纹理页、层级缓存与稳定更新](tasks/VW-337-paper-ptex-face-page-residency.md) |
+| RECEIVED | VW-338 | [论文拆解：接缝、保真与资源独立验收](tasks/VW-338-paper-ptex-independent-seam-gate.md) |
 
 **10:24 第三轮建筑挤出复核与整合准备：** 6个精确候选树一致，32个随附单测通过。183/184 已通过受限离线原型审查（有限简单直角轮廓、统一退台/平屋顶）：独立12份矩形合同、24份矩形挤出和3份L形体积对照。186 部分身份内核可用（合法初始段、split/move/undo；merge/replace须先修）；187 完整整数贴图周期的矩形条带可用（不把缺面/不完整邻接当通过）。两项标 PARTIAL，保留这些已验部分。185 仍漏判4m对齐盒的12.8/2.56/5.76m³交叠，空身份也需拒绝；188 队列64上限正确，但拒绝日志无限增长（固定声明6144B下实际追踪峰值随400→20000事件约82KB→5.39MB），应改为受限聚合计数/有限例子或独立限额流式日志。185/188 继续独立 REVISE，不当生产门禁。现在仅有受限离线整合准备资格；真实运行接入、碰撞一致性、像素及GPU仍未验，保持主线不动。
 
