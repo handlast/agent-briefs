@@ -1225,14 +1225,14 @@ Zina H. Cigolle、Sam Donow、Daniel Evangelakos、Michael Mara、Morgan McGuire
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-513 | [真实眼睛与展示法线数据流审计](tasks/VW-513-paper-unit-vector-encoding-actual-normal-stream-audit.md) |
-| READY | VW-514 | [单位方向的八面体映射与解码](tasks/VW-514-paper-unit-vector-encoding-octahedral-map.md) |
-| READY | VW-515 | [等字节法线量化的候选选择](tasks/VW-515-paper-unit-vector-encoding-precise-quantization.md) |
-| READY | VW-516 | [紧凑二进制法线与观察有效掩码合同](tasks/VW-516-paper-unit-vector-encoding-binary-view-and-mask.md) |
-| READY | VW-517 | [真实法线压缩角度误差的独立真值](tasks/VW-517-paper-unit-vector-encoding-angular-error-oracle.md) |
-| READY | VW-518 | [法线压缩对都市材质显示的敏感性](tasks/VW-518-paper-unit-vector-encoding-display-sensitivity.md) |
-| READY | VW-519 | [实际法线缓冲与读取成本的位宽取舍](tasks/VW-519-paper-unit-vector-encoding-resource-and-codec-budget.md) |
-| READY | VW-520 | [真实法线派生层同源A/B/A独立验收](tasks/VW-520-paper-unit-vector-encoding-independent-normal-ab.md) |
+| PARTIAL | VW-513 | [真实眼睛与展示法线数据流审计](tasks/VW-513-paper-unit-vector-encoding-actual-normal-stream-audit.md) |
+| PARTIAL | VW-514 | [单位方向的八面体映射与解码](tasks/VW-514-paper-unit-vector-encoding-octahedral-map.md) |
+| PARTIAL | VW-515 | [等字节法线量化的候选选择](tasks/VW-515-paper-unit-vector-encoding-precise-quantization.md) |
+| REVISE | VW-516 | [紧凑二进制法线与观察有效掩码合同](tasks/VW-516-paper-unit-vector-encoding-binary-view-and-mask.md) |
+| PARTIAL | VW-517 | [真实法线压缩角度误差的独立真值](tasks/VW-517-paper-unit-vector-encoding-angular-error-oracle.md) |
+| PARTIAL | VW-518 | [法线压缩对都市材质显示的敏感性](tasks/VW-518-paper-unit-vector-encoding-display-sensitivity.md) |
+| PARTIAL | VW-519 | [实际法线缓冲与读取成本的位宽取舍](tasks/VW-519-paper-unit-vector-encoding-resource-and-codec-budget.md) |
+| REVISE | VW-520 | [真实法线派生层同源A/B/A独立验收](tasks/VW-520-paper-unit-vector-encoding-independent-normal-ab.md) |
 
 
 **20:53 回执登记**：VW457–464 八份独立文本patch及报告齐全、全部字节及SHA一致，固定main9b03fe4，仅独立离线新增。两组独立审查进行中，不代表可用或生产接入。
@@ -1371,3 +1371,14 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-558 | [静态显示预览的深度顺序与合成对照](tasks/VW-558-paper-layered-depth-images-preview-layer-ordering-composite.md) |
 | READY | VW-559 | [静态多视图缓存的误差和资源盈亏点](tasks/VW-559-paper-layered-depth-images-view-reuse-resource-budget.md) |
 | READY | VW-560 | [新机位静态预览的独立证据门禁](tasks/VW-560-paper-layered-depth-images-independent-new-view-evidence-gate.md) |
+
+
+**2026-12-26 00:48 第43批独立验收结案（VW-513–520）**：8/8补丁SHA/字节/独立tree匹配，16/16原单测；Node24.24三次真实单栋capture，两种种子共23,160法线，A1/A2全7缓冲一致。6 PARTIAL/2 REVISE；无生产或GPU/实战验证。
+- VW-513 PARTIAL：真实seed11/17的9288/13872条normal.f32全部通过，但任意world/view重标、tol=NaN的9倍向量、空流仍valid；缺真实来源、角色、坐标空间/版本绑定，只保留有限单位长度检查。
+- VW-514 PARTIAL：真实23160法线往返0°，10000随机方向最大约3e-14°；极端有限1e308输入ZeroDivisionError、bool仍接受。保留有限正规单位向量映射，不标通用解码。
+- VW-515 PARTIAL：10000随机方向8bit最大误差0.934→0.625°，10bit 0.225→0.156°，12bit 0.0585→0.0392°，16bit 0.00358→0.00245°，0例变差；真实23160条轴向法线本身0°，不能用此夸大普遍收益，8.0 bitwidth抛TypeError。尚缺打包/实际显示及适用域。
+- VW-516 REVISE：真实23160条（每5条1个掩码空位）往返39967B正确，但重签CRC后的非法bit位15、mask末尾非法padding、禁用SNORM值-128均接受。必须严格验证格式/有效数/空间及资源上限，不能把CRC当语义校验。
+- VW-517 PARTIAL：真实23160条角度与独立半角公式0差；NaN输入使p50=NaN却max=0°掩盖坏标签，极端正交1e308向量错误0°。只保留正常有限范围角度函数，严格拒非有限/超域。
+- VW-518 PARTIAL：Lambert单项可量化漫反射变化，但roughness=0/1完全同结果，残缺/非单位输入ndotl>1、NaN被吞成0；尚无真实材质角色、镜面/粗糙度与像素，非完整都市材质敏感性。
+- VW-519 PARTIAL：真实23160条全有效normal.f32 277920B→49231B与8bit实际pack一致；80%有效掩码实际39967B却仍算49231；负header及小数count给出负总字节。仅可信全有效CPU字节估算，不是实际上传或GPU收益。
+- VW-520 REVISE：独立Node24三次真实capture A1(seed11)/B(seed17)/A2(seed11)及实际量化B可测，但候选接受fake/garbage/fake+wrong base、以不相关seed17 B卡位、A2直接复制均PASS。必须真实独立A2、同源真实B解码、源/版本/空间及全部必需缓冲/身份绑定，拒绝无证据通过。
