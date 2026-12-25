@@ -16,3 +16,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 - 仅新增 `tools/vw_interactive_grammar_457/`、`tests/test_vw_interactive_grammar_457.*`、`docs/research/VW-457-INTERACTIVE-GRAMMAR.md` 独立必要文件；不改生产/原工具、不推、不自行派代理、不依赖未回候选。
 - 精确基线/tree、真实来源及全部必要身份和几何属性，输入输出SHA/字节、独立正反例、范围、错误恢复与CPU实测；浏览器、原生GPU、联机、实战未实测明确WAIT_INPUT。
 - 每项独立纯文本patch、报告及SHA与字节，4–10项合并一次所有者人工确认发送，不打ZIP、不含私人文件。
+
+
+## 21:02 扩展版本独立复验（更新上一版判定）
+最新状态：PARTIAL。六栋真实3,130项身份统计，原生parent缺失如实标记，缓冲单比特篡改及重复ID、反range能拒绝。仍接受重签伪source/seed/role、越界/重叠/分数范围、空ID、ghost parent。仅保留真实数据审计，必须用R3完整来源校验，不把声明当层级。 GPU/编辑器实战/联机未验；不改生产。
