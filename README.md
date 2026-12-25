@@ -1086,14 +1086,14 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-457 | [真实建筑生成层次与实例身份审计](tasks/VW-457-paper-interactive-grammar-hierarchy-real-source.md) |
-| READY | VW-458 | [跨编辑的精确构件定位地址](tasks/VW-458-paper-interactive-grammar-exact-instance-locator.md) |
-| READY | VW-459 | [楼层、立面、列与材质的语义选择器](tasks/VW-459-paper-interactive-grammar-semantic-multi-selector.md) |
-| READY | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
-| READY | VW-461 | [局部修改与全体规则分离、重新生成不丢修改](tasks/VW-461-paper-interactive-grammar-local-overrides-persistent-derivation.md) |
-| READY | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
-| READY | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
-| READY | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
+| RECEIVED | VW-457 | [真实建筑生成层次与实例身份审计](tasks/VW-457-paper-interactive-grammar-hierarchy-real-source.md) |
+| RECEIVED | VW-458 | [跨编辑的精确构件定位地址](tasks/VW-458-paper-interactive-grammar-exact-instance-locator.md) |
+| RECEIVED | VW-459 | [楼层、立面、列与材质的语义选择器](tasks/VW-459-paper-interactive-grammar-semantic-multi-selector.md) |
+| RECEIVED | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
+| RECEIVED | VW-461 | [局部修改与全体规则分离、重新生成不丢修改](tasks/VW-461-paper-interactive-grammar-local-overrides-persistent-derivation.md) |
+| RECEIVED | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
+| RECEIVED | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
+| RECEIVED | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
 
 
 ### 论文研究第37批：分层街区布局、自由编辑与重生成（17:50）
@@ -1233,3 +1233,6 @@ Zina H. Cigolle、Sam Donow、Daniel Evangelakos、Michael Mara、Morgan McGuire
 | READY | VW-518 | [法线压缩对都市材质显示的敏感性](tasks/VW-518-paper-unit-vector-encoding-display-sensitivity.md) |
 | READY | VW-519 | [实际法线缓冲与读取成本的位宽取舍](tasks/VW-519-paper-unit-vector-encoding-resource-and-codec-budget.md) |
 | READY | VW-520 | [真实法线派生层同源A/B/A独立验收](tasks/VW-520-paper-unit-vector-encoding-independent-normal-ab.md) |
+
+
+**20:53 回执登记**：VW457–464 八份独立文本patch及报告齐全、全部字节及SHA一致，固定main9b03fe4，仅独立离线新增。两组独立审查进行中，不代表可用或生产接入。
