@@ -1102,14 +1102,14 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-465 | [真实城区地块与街道的源数据合同](tasks/VW-465-paper-layered-city-district-plan-source.md) |
-| READY | VW-466 | [自动生成底图与玩家可编辑图层](tasks/VW-466-paper-layered-city-editable-layer-composition.md) |
-| READY | VW-467 | [拖动旋转街区选区时保持边界关系](tasks/VW-467-paper-layered-city-rigid-region-move.md) |
-| READY | VW-468 | [不同布局图层的局部拼接与拓扑变化](tasks/VW-468-paper-layered-city-topology-changing-merge.md) |
-| READY | VW-469 | [道路变化后地块、入口和建筑朝向重新关联](tasks/VW-469-paper-layered-city-parcel-and-frontage.md) |
-| READY | VW-470 | [街区再生成时地标与玩家编辑保留](tasks/VW-470-paper-layered-city-anchored-region-assignment.md) |
-| READY | VW-471 | [城市局部编辑的重新生成范围与预算](tasks/VW-471-paper-layered-city-dirty-region-budget.md) |
-| READY | VW-472 | [真实城市分层编辑的一键独立验收](tasks/VW-472-paper-layered-city-independent-district-edit-gate.md) |
+| REVISE | VW-465 | [真实城区地块与街道的源数据合同](tasks/VW-465-paper-layered-city-district-plan-source.md) |
+| REVISE | VW-466 | [自动生成底图与玩家可编辑图层](tasks/VW-466-paper-layered-city-editable-layer-composition.md) |
+| REVISE | VW-467 | [拖动旋转街区选区时保持边界关系](tasks/VW-467-paper-layered-city-rigid-region-move.md) |
+| REVISE | VW-468 | [不同布局图层的局部拼接与拓扑变化](tasks/VW-468-paper-layered-city-topology-changing-merge.md) |
+| REVISE | VW-469 | [道路变化后地块、入口和建筑朝向重新关联](tasks/VW-469-paper-layered-city-parcel-and-frontage.md) |
+| PARTIAL | VW-470 | [街区再生成时地标与玩家编辑保留](tasks/VW-470-paper-layered-city-anchored-region-assignment.md) |
+| PARTIAL | VW-471 | [城市局部编辑的重新生成范围与预算](tasks/VW-471-paper-layered-city-dirty-region-budget.md) |
+| REVISE | VW-472 | [真实城市分层编辑的一键独立验收](tasks/VW-472-paper-layered-city-independent-district-edit-gate.md) |
 
 
 **18:20 回执登记**：VW442–448 七项原件+报告，固定main9b03fe4，7/7字节与SHA精确，7个独立目录，各由两组Sol隔离复验；尚未结案，无生产变更。
@@ -1329,3 +1329,29 @@ Paul Merrell（2023），*Example-Based Procedural Modeling Using Graph Grammars
 | READY | VW-542 | [局部语法与装饰构件的语义挂接](tasks/VW-542-paper-example-graph-grammar-style-aware-decoration-rules.md) |
 | READY | VW-543 | [有界随机变体与玩家锁定约束](tasks/VW-543-paper-example-graph-grammar-bounded-rule-variation-and-user-locks.md) |
 | READY | VW-544 | [范例语法多样性与真实来源的独立门禁](tasks/VW-544-paper-example-graph-grammar-independent-graph-grammar-acceptance.md) |
+
+
+**22:50 VW465–472 分层都市独立结案**：8/8原件、候选tree匹配，15/15原样测试（提交报告8/8为文件数），470/471 PARTIAL，其余6 REVISE。原任务均已记录明确差距。真实城市生成与独立A/B/A，不改生产，GPU/实战WAIT_INPUT。
+- 465：真实47地块、274街景、20672建筑构件；实际接口缺x、31个合法null cornerYaw被拒，须转换却伪造yaw和覆盖seed。伪ghost、illegal block、几何hash、道路来源、seed改999仍过。修复源绑定及原始字段适配，真实整区再测试。
+- 466：普通覆盖保留16/29未编辑、撤销可恢复；但受保护邻地重叠230.198822/228.565894m²仍通过，任意allow_override_protected绕过，重复layer ID和嵌套对象别名导致base变化。应验证实际空间拓扑和保护权限且隔离复制。
+- 467：实际逆变换误差7.11e-15m、未编辑15/28保留，但与引擎yaw相差53.858°，端口/源丢失，未知ID静默，det=1剪切、非均匀缩放、NaN仍过。修复引擎坐标约定与完整刚体矩阵、源/边界约束。
+- 468：实际88/140边，普通Fraction独立13558对0差；共线端点误判重叠、1mm交叉误判分离、重复ID/NaN可过；缺真正的分割、邻接、增删及保留拓扑。须完整编辑实例和拓扑对照。
+- 469：实际两seed60楼，坐标yaw sin/cos与候选cos/sin不一致，正确沿街45/60被拒；10km远路、相切与负宽仍connected。用实际入口/人行道关系、引擎yaw，拒绝无效距离/宽度，独立复核。
+- 470：30/30基本key绑定有用，但真实30锚位置改变最大.427m、16类变化，跨世界移动1000m仍BOUND、重复ID覆盖，分割静默；只部分可用，须约束源和拆迁身份。
+- 471：实际10/30/30地块闭包1476/3123/3173与BFS一致；漏边丢388/388/579而不告警，NaN预算绕过，limit1仍遍历全部，未真实重建；仅遍历内核部分可用。
+- 472：真实A/B/A 12,641/13,311/12,641构件、151692/159732/151692三角，A1/A2独立6缓冲相同；但deepcopy伪A2、错base或垃圾B、零覆盖、NaN/零楼均PASS。须独立全过程、7缓冲/身份、源和负例门禁。
+
+### 论文研究第47批：静态稀疏显示索引（22:50）
+
+Sylvain Lefebvre、Hugues Hoppe（2006），*Perfect Spatial Hashing*，ACM TOG 25(3):579–588，DOI 10.1145/1141911.1141926，[作者与论文](https://hhoppe.com/proj/perfecthash/)。静态稀疏图形记录紧凑查询；区别占用DAG及几何空间层级。不改原向量、碰撞、生产；完整键校验、版本和构建成本须实测。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-545 | [眼睛真实静态稀疏查询键合同](tasks/VW-545-paper-perfect-spatial-hash-actual-static-sparse-key-contract.md) |
+| READY | VW-546 | [有限域无冲突偏移表构建](tasks/VW-546-paper-perfect-spatial-hash-bounded-offset-table-construction.md) |
+| READY | VW-547 | [缺失键判定与完整负载回读](tasks/VW-547-paper-perfect-spatial-hash-membership-and-exact-payload.md) |
+| READY | VW-548 | [空间相干查询与访问局部性实测](tasks/VW-548-paper-perfect-spatial-hash-spatial-locality-trace.md) |
+| READY | VW-549 | [二进制偏移表与记录表编码](tasks/VW-549-paper-perfect-spatial-hash-binary-table-codec.md) |
+| READY | VW-550 | [静态快照版本失效与安全重建](tasks/VW-550-paper-perfect-spatial-hash-revision-and-immutable-snapshot.md) |
+| READY | VW-551 | [构建成本与内存盈亏点](tasks/VW-551-paper-perfect-spatial-hash-build-memory-cost.md) |
+| READY | VW-552 | [真实只读稀疏索引独立验收门禁](tasks/VW-552-paper-perfect-spatial-hash-independent-real-sparse-index-gate.md) |
