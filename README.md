@@ -516,14 +516,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-299 | [论文拆解：实际街景投影阴影链路与锯齿来源审计](tasks/VW-299-paper-vsm-shadow-path-audit.md) |
-| RECEIVED | VW-300 | [论文拆解：阴影深度一阶二阶矩与加权分布真值](tasks/VW-300-paper-vsm-depth-moments-reference.md) |
-| RECEIVED | VW-301 | [论文拆解：单侧概率上界及逐样本遮蔽真值](tasks/VW-301-paper-vsm-visibility-bound-oracle.md) |
-| RECEIVED | VW-302 | [论文拆解：可过滤深度矩纹理与多尺度采样原型](tasks/VW-302-paper-vsm-moment-filtering.md) |
-| RECEIVED | VW-303 | [论文拆解：隔墙漏光与多深度混合的独立失败地图](tasks/VW-303-paper-vsm-light-bleeding-counterexamples.md) |
-| RECEIVED | VW-304 | [论文拆解：深度方差精度、偏移与自遮蔽反例](tasks/VW-304-paper-vsm-precision-bias-contract.md) |
-| RECEIVED | VW-305 | [论文拆解：WebGL2双通道矩纹理能力与成本隔离探针](tasks/VW-305-paper-vsm-webgl-moments-capability.md) |
-| RECEIVED | VW-306 | [论文拆解：都市实时投影边缘、漏光及成本独立A/B门禁](tasks/VW-306-paper-vsm-shadow-quality-independent-gate.md) |
+| PARTIAL | VW-299 | [论文拆解：实际街景投影阴影链路与锯齿来源审计](tasks/VW-299-paper-vsm-shadow-path-audit.md) |
+| PREP_REVIEWED | VW-300 | [论文拆解：阴影深度一阶二阶矩与加权分布真值](tasks/VW-300-paper-vsm-depth-moments-reference.md) |
+| PREP_REVIEWED | VW-301 | [论文拆解：单侧概率上界及逐样本遮蔽真值](tasks/VW-301-paper-vsm-visibility-bound-oracle.md) |
+| PREP_REVIEWED | VW-302 | [论文拆解：可过滤深度矩纹理与多尺度采样原型](tasks/VW-302-paper-vsm-moment-filtering.md) |
+| PARTIAL | VW-303 | [论文拆解：隔墙漏光与多深度混合的独立失败地图](tasks/VW-303-paper-vsm-light-bleeding-counterexamples.md) |
+| PARTIAL | VW-304 | [论文拆解：深度方差精度、偏移与自遮蔽反例](tasks/VW-304-paper-vsm-precision-bias-contract.md) |
+| REVISE | VW-305 | [论文拆解：WebGL2双通道矩纹理能力与成本隔离探针](tasks/VW-305-paper-vsm-webgl-moments-capability.md) |
+| PARTIAL | VW-306 | [论文拆解：都市实时投影边缘、漏光及成本独立A/B门禁](tasks/VW-306-paper-vsm-shadow-quality-independent-gate.md) |
 
 ## 论文研究第17批（Shewchuk, 1997）
 
@@ -531,14 +531,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-307 | [论文拆解：建筑几何编译中的浮点符号判断实际链路审查](tasks/VW-307-paper-robust-predicates-numeric-predicate-audit.md) |
-| RECEIVED | VW-308 | [论文拆解：输入浮点位值与独立精确有理数真值](tasks/VW-308-paper-robust-predicates-exact-input-number-oracle.md) |
-| RECEIVED | VW-309 | [论文拆解：按误差界升级精度的基础算术及分支合同](tasks/VW-309-paper-robust-predicates-certified-filter-arithmetic.md) |
-| RECEIVED | VW-310 | [论文拆解：二维点对有向边的稳健左右判定](tasks/VW-310-paper-robust-predicates-orient2d-adaptive.md) |
-| RECEIVED | VW-311 | [论文拆解：三维点对平面的稳健侧向与共面判定](tasks/VW-311-paper-robust-predicates-orient3d-adaptive.md) |
-| RECEIVED | VW-312 | [论文拆解：平面三角化的圆内/共圆判定与退化分支](tasks/VW-312-paper-robust-predicates-incircle-delaunay-oracle.md) |
-| RECEIVED | VW-313 | [论文拆解：稳健符号组合的轮廓交叉与洞口证据门禁](tasks/VW-313-paper-robust-predicates-predicate-composition-oracle.md) |
-| RECEIVED | VW-314 | [论文拆解：自适应符号判断的跨语言等价及性能门禁](tasks/VW-314-paper-robust-predicates-precision-independent-benchmark.md) |
+| PARTIAL | VW-307 | [论文拆解：建筑几何编译中的浮点符号判断实际链路审查](tasks/VW-307-paper-robust-predicates-numeric-predicate-audit.md) |
+| PREP_REVIEWED | VW-308 | [论文拆解：输入浮点位值与独立精确有理数真值](tasks/VW-308-paper-robust-predicates-exact-input-number-oracle.md) |
+| PREP_REVIEWED | VW-309 | [论文拆解：按误差界升级精度的基础算术及分支合同](tasks/VW-309-paper-robust-predicates-certified-filter-arithmetic.md) |
+| PARTIAL | VW-310 | [论文拆解：二维点对有向边的稳健左右判定](tasks/VW-310-paper-robust-predicates-orient2d-adaptive.md) |
+| PARTIAL | VW-311 | [论文拆解：三维点对平面的稳健侧向与共面判定](tasks/VW-311-paper-robust-predicates-orient3d-adaptive.md) |
+| PARTIAL | VW-312 | [论文拆解：平面三角化的圆内/共圆判定与退化分支](tasks/VW-312-paper-robust-predicates-incircle-delaunay-oracle.md) |
+| PARTIAL | VW-313 | [论文拆解：稳健符号组合的轮廓交叉与洞口证据门禁](tasks/VW-313-paper-robust-predicates-predicate-composition-oracle.md) |
+| REVISE | VW-314 | [论文拆解：自适应符号判断的跨语言等价及性能门禁](tasks/VW-314-paper-robust-predicates-precision-independent-benchmark.md) |
 
 ## 论文研究第18批（Qin et al., 2008）
 
@@ -546,14 +546,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-315 | [论文拆解：向量式立面图案的现有材质链路审查](tasks/VW-315-paper-vector-texture-surface-mask-audit.md) |
-| RECEIVED | VW-316 | [论文拆解：分辨率无关的二维路径及局部坐标合同](tasks/VW-316-paper-vector-texture-parametric-path-contract.md) |
-| RECEIVED | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
-| RECEIVED | VW-318 | [论文拆解：采样点到曲线的最近距离及可验证误差](tasks/VW-318-paper-vector-texture-curve-distance-reference.md) |
-| RECEIVED | VW-319 | [论文拆解：二维路径分区与保守候选访问](tasks/VW-319-paper-vector-texture-path-cell-candidates.md) |
-| RECEIVED | VW-320 | [论文拆解：斜视角与缩放下的解析边缘覆盖率](tasks/VW-320-paper-vector-texture-anisotropic-coverage.md) |
-| RECEIVED | VW-321 | [论文拆解：多层向量遮罩与表面角色的材质组合](tasks/VW-321-paper-vector-texture-layered-matte-material.md) |
-| RECEIVED | VW-322 | [论文拆解：向量图案清晰度、资源与成本独立A/B验收](tasks/VW-322-paper-vector-texture-vector-texture-independent-gate.md) |
+| PARTIAL | VW-315 | [论文拆解：向量式立面图案的现有材质链路审查](tasks/VW-315-paper-vector-texture-surface-mask-audit.md) |
+| PARTIAL | VW-316 | [论文拆解：分辨率无关的二维路径及局部坐标合同](tasks/VW-316-paper-vector-texture-parametric-path-contract.md) |
+| REVISE | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
+| PREP_REVIEWED | VW-318 | [论文拆解：采样点到曲线的最近距离及可验证误差](tasks/VW-318-paper-vector-texture-curve-distance-reference.md) |
+| PARTIAL | VW-319 | [论文拆解：二维路径分区与保守候选访问](tasks/VW-319-paper-vector-texture-path-cell-candidates.md) |
+| PARTIAL | VW-320 | [论文拆解：斜视角与缩放下的解析边缘覆盖率](tasks/VW-320-paper-vector-texture-anisotropic-coverage.md) |
+| PARTIAL | VW-321 | [论文拆解：多层向量遮罩与表面角色的材质组合](tasks/VW-321-paper-vector-texture-layered-matte-material.md) |
+| PARTIAL | VW-322 | [论文拆解：向量图案清晰度、资源与成本独立A/B验收](tasks/VW-322-paper-vector-texture-vector-texture-independent-gate.md) |
 
 
 ### 论文任务独立复验（09:30）
@@ -658,3 +658,8 @@ Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transp
 **11:14补充**：315–322八份返工已收齐、原件校验一致，原基线 b93a871，独立复核中。284–291、292–298 R2 已复核完成。
 - 284–291：8/8精确树、30/30原测试。285–289受限球谐基/投影/漫反射卷积/线性混合/有限光照组合可复用；真实均光π、低阶二次解析误差低，但窄亮源误差大，不能遮挡/局部灯替代。284静态源、290静态格式预算、291有限proxy诊断部分可用，伪证明和实际GPU仍未验。
 - 292–298：7/7精确树、22/22原测试。293–297受限可信输入身份/字节差分/有限缓存/成本模型/固定选择规则可用；294独立705组字节往返全部精确，自制局部修改压缩差分79B vs全压4301B，但编码8.794ms vs0.671ms，交换次序差分可能更大，真实WS未知。292静态源部分可留，298乱序/旧序与负预算门禁仍误通过，REVISE；务必以真实传输记录独立验证。
+
+**11:16**：最后三组24项R2独立复核完成。
+- 299–306：8/8精确树、22/22原单测，300有限加权矩、301合法概率界、302二维矩滤波可复用；299遗漏真实city/finish调用，303漏光压制亦可错误压暗可见部位，304有限精度诊断，306模拟CPU参考可留但不能保证画面，305能力自报未进行真实GL验证。
+- 307–314：8/8精确树、32/32原单测。308 IEEE binary64精确解码3000位型与行列式、309外向区间与精确回退1000独立数值（748 fast/252 fallback）通过。310/311/312的精确核心分别300/220/160例独立对照可保留；原自适应快速分支仍在有限下溢反例中错误返回符号，**禁止使用这些 FAST 路径**。313有限有效线段/环仅保留受限模块，退化环仍缺门禁；314漏掉真正下溢故REVISE。307仅源码扫描非运行证据。真实编译器接入另验。
+- 315–322：8/8精确树、23/23原单测。318有限二次曲线最近距离区间核心可复用；315静态清单、316路径基础、319网格、320覆盖率、321线性合成、322离线对比保留部分，分别存真实适用边界。317离散采样漏尖点，不能做适用域门禁。真实GPU/像素/硬件导数未验。
