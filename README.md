@@ -849,14 +849,14 @@ Bruno Lévy、Sylvain Petitjean、Nicolas Ray、Jérôme Maillot (2002), *Least 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-388 | [真实显示UV与材质重复来源审计](tasks/VW-388-paper-lscm-uv-source.md) |
-| READY | VW-389 | [按构件和特征边划分可展开表面](tasks/VW-389-paper-lscm-chart-boundaries.md) |
-| READY | VW-390 | [单三角局部坐标及保角残差公式](tasks/VW-390-paper-lscm-triangle-conformal-energy.md) |
-| READY | VW-391 | [有限chart锚定最小二乘求解](tasks/VW-391-paper-lscm-anchored-least-squares.md) |
-| READY | VW-392 | [UV全局重叠与折叠独立门禁](tasks/VW-392-paper-lscm-uv-injectivity.md) |
-| READY | VW-393 | [米制纹理密度与图集坐标分离](tasks/VW-393-paper-lscm-world-scale-material.md) |
-| READY | VW-394 | [有界纹理图集打包和边缘隔离](tasks/VW-394-paper-lscm-atlas-packing.md) |
-| READY | VW-395 | [真实建筑UV连续性与成本独立对照](tasks/VW-395-paper-lscm-independent-uv-benchmark.md) |
+| RECEIVED | VW-388 | [真实显示UV与材质重复来源审计](tasks/VW-388-paper-lscm-uv-source.md) |
+| RECEIVED | VW-389 | [按构件和特征边划分可展开表面](tasks/VW-389-paper-lscm-chart-boundaries.md) |
+| RECEIVED | VW-390 | [单三角局部坐标及保角残差公式](tasks/VW-390-paper-lscm-triangle-conformal-energy.md) |
+| RECEIVED | VW-391 | [有限chart锚定最小二乘求解](tasks/VW-391-paper-lscm-anchored-least-squares.md) |
+| RECEIVED | VW-392 | [UV全局重叠与折叠独立门禁](tasks/VW-392-paper-lscm-uv-injectivity.md) |
+| RECEIVED | VW-393 | [米制纹理密度与图集坐标分离](tasks/VW-393-paper-lscm-world-scale-material.md) |
+| RECEIVED | VW-394 | [有界纹理图集打包和边缘隔离](tasks/VW-394-paper-lscm-atlas-packing.md) |
+| RECEIVED | VW-395 | [真实建筑UV连续性与成本独立对照](tasks/VW-395-paper-lscm-independent-uv-benchmark.md) |
 
 
 **14:24 五项返工复验结案**：231/235 2/2精确tree、25/25原测，总五份53/53。231 PARTIAL：真实40/40整面删除已拒、旧单端缝/90°硬折/非边均拒；stale features可放不存在边，NaN/181°阈值导致四面体塌成重叠面仍allowed，非法cost归零。235 PARTIAL（数学/合成），整体验收门禁仍未过：1500二次型参考误差2.84e−14、合成74→54和20→15面积材料精确；所谓真实JSON取不存在w/h而默认12×6合成条带，窗口设在墙外，ID虚构。独立真实城市10quad原20→20且不改数组亦误报倒面，0.03/0.06m边缘封堵0.06/0.12m²、跨5m不同身份互换、虚构成员及小重叠PASS。不得称真实减量。GPU/像素WAIT_INPUT，无生产改动。213项68 PREP_REVIEWED/121 PARTIAL/8 REVISE/16 READY。
