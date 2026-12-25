@@ -478,8 +478,8 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PREP_REVIEWED | VW-279 | [论文拆解：三角连接关系的遍历事件编码原型](tasks/VW-279-paper-edgebreaker-topology-traversal-symbols.md) |
 | PARTIAL | VW-280 | [论文拆解：拓扑事件流的独立解码与完整往返门禁](tasks/VW-280-paper-edgebreaker-independent-topology-decoder.md) |
 | PARTIAL | VW-281 | [论文拆解：几何属性与构件身份原样恢复的旁路合同](tasks/VW-281-paper-edgebreaker-attribute-id-sidecar.md) |
-| REVISE | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
-| REVISE | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
+| RECEIVED | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
+| RECEIVED | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
 
 ## 论文研究第14批（Ramamoorthi & Hanrahan, 2001）
 
@@ -548,7 +548,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | --- | --- | --- |
 | PARTIAL | VW-315 | [论文拆解：向量式立面图案的现有材质链路审查](tasks/VW-315-paper-vector-texture-surface-mask-audit.md) |
 | PARTIAL | VW-316 | [论文拆解：分辨率无关的二维路径及局部坐标合同](tasks/VW-316-paper-vector-texture-parametric-path-contract.md) |
-| REVISE | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
+| RECEIVED | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
 | PREP_REVIEWED | VW-318 | [论文拆解：采样点到曲线的最近距离及可验证误差](tasks/VW-318-paper-vector-texture-curve-distance-reference.md) |
 | PARTIAL | VW-319 | [论文拆解：二维路径分区与保守候选访问](tasks/VW-319-paper-vector-texture-path-cell-candidates.md) |
 | PARTIAL | VW-320 | [论文拆解：斜视角与缩放下的解析边缘覆盖率](tasks/VW-320-paper-vector-texture-anisotropic-coverage.md) |
@@ -606,7 +606,7 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 
 **建筑挤出离线整合前置：** 183/184＋186/187 的受限组合已形成单栋矩形离线证明；实战仍未接入。新增 VW-339 专门处理真实最终立面的材质闭环及缩放边界，185/188 独立门禁保持原任务。
 
-| REVISE | VW-339 | [真实立面周长与连续材质周期适配](tasks/VW-339-facade-texture-closed-loop-adaptation.md) |
+| RECEIVED | VW-339 | [真实立面周长与连续材质周期适配](tasks/VW-339-facade-texture-closed-loop-adaptation.md) |
 
 **第20批独立复核补充（335–338）**：原件树与9项原单测匹配，但尚未达到合同。335保留同材质直边不同分辨率线性滤波，需修四边、角点及无效数据/明确材质隔断；336保留主轴采样，补二维足迹积分与严格采样预算；337保留有界载荷LRU，补版本/延迟及零字节条目与元数据整体预算；338须独立读取真实候选输出、计算接缝/污染/资源差异并拒绝伪造报告，不能只校验自报字段。浏览器/GPU未验，均不接主线。
 
@@ -631,8 +631,8 @@ Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transp
 | PARTIAL | VW-343 | [论文拆解：深度权重与颜色近似误差研究](tasks/VW-343-paper-oit-depth-weight-study.md) |
 | PARTIAL | VW-344 | [论文拆解：累加纹理精度与内存预算](tasks/VW-344-paper-oit-precision-storage-budget.md) |
 | PARTIAL | VW-345 | [论文拆解：不透明深度、遮罩与透明边界契约](tasks/VW-345-paper-oit-opaque-cutout-boundary.md) |
-| REVISE | VW-346 | [论文拆解：WebGL2能力探测、pass和回退](tasks/VW-346-paper-oit-webgl2-capability-budget.md) |
-| REVISE | VW-347 | [论文拆解：独立透明合成画面与成本验收](tasks/VW-347-paper-oit-independent-composite-gate.md) |
+| RECEIVED | VW-346 | [论文拆解：WebGL2能力探测、pass和回退](tasks/VW-346-paper-oit-webgl2-capability-budget.md) |
+| RECEIVED | VW-347 | [论文拆解：独立透明合成画面与成本验收](tasks/VW-347-paper-oit-independent-composite-gate.md) |
 
 **建筑联合工具落库（10:54）**：VW183–188受限离线准备工具已按用户批准合入产品 main `b93a871c35bd0dce1042d9039769348a818dca87`，唯一10个新增docs/tests/tools（不是游戏功能）。原形/拆层/重叠/材质门槛保持上述范围，未改变实战入口、未默认开启。新任务以最新main为准，旧任务仍按原固定基线独立复验后再整合。
 
@@ -710,7 +710,7 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 | PARTIAL | VW-360 | [射线参数、轴深、裁剪与背面语义](tasks/VW-360-paper-watertight-ray-clipping-depth.md) |
 | PREP_REVIEWED | VW-361 | [有限宽容的显示包围盒与候选漏检](tasks/VW-361-paper-watertight-ray-bounds-conservatism.md) |
 | PARTIAL | VW-362 | [同边多命中的稳定身份归并](tasks/VW-362-paper-watertight-ray-shared-boundary-ownership.md) |
-| REVISE | VW-363 | [独立真实烘焙边缝回归与成本验收](tasks/VW-363-paper-watertight-ray-independent-regression.md) |
+| RECEIVED | VW-363 | [独立真实烘焙边缝回归与成本验收](tasks/VW-363-paper-watertight-ray-independent-regression.md) |
 
 
 **12:24 材质返工回执**：212–219八份独立补丁原件校验SHA及字节匹配，固定原基线 `7a505ccd`。正在独立复核真实材质源码、随机晶格、分布变换、反差、通道、mip及重复诊断；仍不等同真实GPU或视觉验收。
@@ -749,7 +749,7 @@ Tero Karras (2012), *Maximizing Parallelism in the Construction of BVHs, Octrees
 | PREP_REVIEWED | VW-367 | [自底向上合并真实包围盒](tasks/VW-367-paper-linear-bvh-bounds-reduction.md) |
 | PARTIAL | VW-368 | [可序列化BVH节点和身份表](tasks/VW-368-paper-linear-bvh-packed-layout.md) |
 | PARTIAL | VW-369 | [显示变化时重建/有限节点更新](tasks/VW-369-paper-linear-bvh-rebuild-refit.md) |
-| REVISE | VW-370 | [层次索引查询候选正确性](tasks/VW-370-paper-linear-bvh-candidate-query.md) |
+| RECEIVED | VW-370 | [层次索引查询候选正确性](tasks/VW-370-paper-linear-bvh-candidate-query.md) |
 | PARTIAL | VW-371 | [真实建筑规模构树和查询成本对照](tasks/VW-371-paper-linear-bvh-build-query-benchmark.md) |
 
 
@@ -808,3 +808,6 @@ Niloy J. Mitra、Leonidas J. Guibas、Mark Pauly (2006), *Partial and Approximat
 
 
 **13:31 八项集中返工独立完成**：8/8精确tree、44/44随补丁原始测试（报告部分声称更大的累计测试数并非各独立补丁自带，不能混算）。224/225/227 REVISE：旧UNKNOWN节点/百万米长尺度交叉/旧内支路反例修复，但224有限极端坐标NaN与4e−7m线段被圆整零长、近平行假重叠；225桥接双环仍重复节点/反向临街边、偏移1e12单位方块面积误到134,217,728m²；227 NaN容差或近端点真实交叉仍能假PASS、极端有限输入崩溃。231 PARTIAL：上版40/40真实quad误删全部修复、硬折与开口拦截改善，但单端seam/外轮廓移动和不同断开网格非边收缩仍放。235 PARTIAL：真4×4 QEM独立1500平方距合格，合成74→54（三角−27.03%），实际10个quad20→20无收益；门禁仍放错误材质、反屋顶、栏杆90%面积丢失、窗封17.5%且大坐标不稳。256/258/259 PARTIAL：跨层、部分共墙及重排ID、较大叠洞/溢出修复，但小面积重叠/gap被容差吞、搜索漏后续房间、门窗/实际来源缺失，语义楼层与通行门禁不足。真实实战、GPU未验。不合入原件、不改变生产。
+
+
+**13:33 八项定向返工再次收到**：282/283/317/339/346/347/363/370独立patch及报告119,362B，SHA/字节一致，固定原始 `149ce7a`，已交Sol/Astra四组独立复验。346/347实机GPU缺输入，339重点验证是否真正合并R3坐标/R4材质修复。生产未改。
