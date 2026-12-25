@@ -472,14 +472,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| REVISE | VW-276 | [论文拆解：网格传输和连接索引的真实字节审计](tasks/VW-276-paper-edgebreaker-connectivity-wire-audit.md) |
-| REVISE | VW-277 | [论文拆解：连通性压缩适用网格的分类与反例](tasks/VW-277-paper-edgebreaker-mesh-domain-classifier.md) |
-| REVISE | VW-278 | [论文拆解：角点邻接表与紧凑无损身份映射](tasks/VW-278-paper-edgebreaker-adjacent-corner-table.md) |
-| REVISE | VW-279 | [论文拆解：三角连接关系的遍历事件编码原型](tasks/VW-279-paper-edgebreaker-topology-traversal-symbols.md) |
-| REVISE | VW-280 | [论文拆解：拓扑事件流的独立解码与完整往返门禁](tasks/VW-280-paper-edgebreaker-independent-topology-decoder.md) |
-| REVISE | VW-281 | [论文拆解：几何属性与构件身份原样恢复的旁路合同](tasks/VW-281-paper-edgebreaker-attribute-id-sidecar.md) |
-| REVISE | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
-| REVISE | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
+| RECEIVED | VW-276 | [论文拆解：网格传输和连接索引的真实字节审计](tasks/VW-276-paper-edgebreaker-connectivity-wire-audit.md) |
+| RECEIVED | VW-277 | [论文拆解：连通性压缩适用网格的分类与反例](tasks/VW-277-paper-edgebreaker-mesh-domain-classifier.md) |
+| RECEIVED | VW-278 | [论文拆解：角点邻接表与紧凑无损身份映射](tasks/VW-278-paper-edgebreaker-adjacent-corner-table.md) |
+| RECEIVED | VW-279 | [论文拆解：三角连接关系的遍历事件编码原型](tasks/VW-279-paper-edgebreaker-topology-traversal-symbols.md) |
+| RECEIVED | VW-280 | [论文拆解：拓扑事件流的独立解码与完整往返门禁](tasks/VW-280-paper-edgebreaker-independent-topology-decoder.md) |
+| RECEIVED | VW-281 | [论文拆解：几何属性与构件身份原样恢复的旁路合同](tasks/VW-281-paper-edgebreaker-attribute-id-sidecar.md) |
+| RECEIVED | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
+| RECEIVED | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
 
 ## 论文研究第14批（Ramamoorthi & Hanrahan, 2001）
 
@@ -751,3 +751,6 @@ Tero Karras (2012), *Maximizing Parallelism in the Construction of BVHs, Octrees
 | READY | VW-369 | [显示变化时重建/有限节点更新](tasks/VW-369-paper-linear-bvh-rebuild-refit.md) |
 | READY | VW-370 | [层次索引查询候选正确性](tasks/VW-370-paper-linear-bvh-candidate-query.md) |
 | READY | VW-371 | [真实建筑规模构树和查询成本对照](tasks/VW-371-paper-linear-bvh-build-query-benchmark.md) |
+
+
+**12:52 第13批压缩返工回执**：276–283八个独立补丁与报告，共82,009B，原件SHA/字节匹配，固定 `149ce7a`，新增离线tools及测试，开始独立复验。真实WS传输/GPU与浏览器耗时仍WAIT_INPUT。
