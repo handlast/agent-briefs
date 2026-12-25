@@ -16,3 +16,8 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 - 仅新增 `tools/vw_layered_city_472/`、`tests/test_vw_layered_city_472.*`、`docs/research/VW-472-LAYERED-CITY.md` 独立必要文件；不改生产、原工具、不推、不自行派代理，不依赖其他新候选。
 - 固定真实基线，提供源文件hash与调用链、真实原始输入/输出字节和SHA、独立正反例、复跑命令和CPU数据。仅离线设计；实际游戏碰撞、导航、玩家UI、联机、硬件GPU未测明确WAIT_INPUT。任何显示诊断不能反写权威几何。
 - 每项独立纯文本patch、报告、SHA与字节，4–10项合并一次由所有者人工确认发送；不打ZIP、不含私人文件。
+
+
+## 22:50 独立验收：REVISE
+真实A/B/A 12,641/13,311/12,641构件、151692/159732/151692三角，A1/A2独立6缓冲相同；但deepcopy伪A2、错base或垃圾B、零覆盖、NaN/零楼均PASS。须独立全过程、7缓冲/身份、源和负例门禁。
+独立候选树精确匹配，原样测试通过；未修改生产，GPU/实战 WAIT_INPUT。保留有用内核，以上差距未解决前不要宣称整项通过。
