@@ -703,17 +703,20 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-356 | [真实显示三角形与射线查询入口](tasks/VW-356-paper-watertight-ray-geometry-source.md) |
-| READY | VW-357 | [射线坐标变换与极端输入合同](tasks/VW-357-paper-watertight-ray-ray-coordinate-transform.md) |
-| READY | VW-358 | [共享边与尖角无漏判边测试](tasks/VW-358-paper-watertight-ray-edge-predicate.md) |
-| READY | VW-359 | [原始位型精确射线三角形真值](tasks/VW-359-paper-watertight-ray-exact-ray-oracle.md) |
-| READY | VW-360 | [射线参数、轴深、裁剪与背面语义](tasks/VW-360-paper-watertight-ray-clipping-depth.md) |
-| READY | VW-361 | [有限宽容的显示包围盒与候选漏检](tasks/VW-361-paper-watertight-ray-bounds-conservatism.md) |
-| READY | VW-362 | [同边多命中的稳定身份归并](tasks/VW-362-paper-watertight-ray-shared-boundary-ownership.md) |
-| READY | VW-363 | [独立真实烘焙边缝回归与成本验收](tasks/VW-363-paper-watertight-ray-independent-regression.md) |
+| RECEIVED | VW-356 | [真实显示三角形与射线查询入口](tasks/VW-356-paper-watertight-ray-geometry-source.md) |
+| RECEIVED | VW-357 | [射线坐标变换与极端输入合同](tasks/VW-357-paper-watertight-ray-ray-coordinate-transform.md) |
+| RECEIVED | VW-358 | [共享边与尖角无漏判边测试](tasks/VW-358-paper-watertight-ray-edge-predicate.md) |
+| RECEIVED | VW-359 | [原始位型精确射线三角形真值](tasks/VW-359-paper-watertight-ray-exact-ray-oracle.md) |
+| RECEIVED | VW-360 | [射线参数、轴深、裁剪与背面语义](tasks/VW-360-paper-watertight-ray-clipping-depth.md) |
+| RECEIVED | VW-361 | [有限宽容的显示包围盒与候选漏检](tasks/VW-361-paper-watertight-ray-bounds-conservatism.md) |
+| RECEIVED | VW-362 | [同边多命中的稳定身份归并](tasks/VW-362-paper-watertight-ray-shared-boundary-ownership.md) |
+| RECEIVED | VW-363 | [独立真实烘焙边缝回归与成本验收](tasks/VW-363-paper-watertight-ray-independent-regression.md) |
 
 
 **12:24 材质返工回执**：212–219八份独立补丁原件校验SHA及字节匹配，固定原基线 `7a505ccd`。正在独立复核真实材质源码、随机晶格、分布变换、反差、通道、mip及重复诊断；仍不等同真实GPU或视觉验收。
 
 
 **12:26 212–219 R2独立复验结束**：8/8精确tree、16/16原测。213仅显式严格布尔路由、214有限共享顶点连续晶格PREP：20,000重建、60,000合法偏移、10,404跨边相邻最大缝1.73e−7；实际物理UV来源仍待验证。212真实5源仅静态，215单调连续LUT内区1000例往返≤1.05e−14但重复/常量/尾部/NaN失效，216独立标准化混合100组误差4.44e−16却不保偏态直方图/相关信号/色域，217旋转UV100组精确却错通道内容和NaN通过，218偶数mip与双线性100组误差≤1.11e−16但奇数尺寸链断、贴片跨边跳0.126–0.404，以上PARTIAL。219有限自相关指标留，空/常量/NaN误判改善，真实2D保真门禁缺失，REVISE。真实画面/原生GPU WAIT_INPUT，未改产品。
+
+
+**12:33 第23批回执**：356–363八份独立补丁原件及报告收到，SHA256/字节全部一致，固定基线 `149ce7a`，仅新增docs/tests/tools；独立复验中，外部没有真实GPU/实战帧，保持WAIT_INPUT。
