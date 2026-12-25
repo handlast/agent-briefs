@@ -927,3 +927,18 @@ Jonathan Ragan-Kelley, Connelly Barnes, Andrew Adams, Sylvain Paris, Frédo Dura
 - 396 PARTIAL：7入口/归档版本真实匹配，实际工作树源码变更而HEAD不变仍PASS，伪CLI/commit/schema/任意RUNTIME等可过；限索引。397 REVISE：真实poly/origin/yaw/z/role/UV缺失，伪hash/非法阶段/空batch可过，伪parent_tag绕权威。398 REVISE：真387件与独立bake位置/index吻合，但将LOD tier当材质导致387/387错误，range错1000/伪ID/混world也PASS。399 PARTIAL：200随机合法DAG拓扑顺序正确，但NaN预算、伪类型、命令字段、analysis写权威及display→analysis→SourceAsset可过，仅纯DAG保留。
 - 400 PARTIAL：4真实capture原始SHA可重跑，但hook两项丢payload/真实字段，伪camera/id/triangles/元hash仍share；变更实际源码候选仍PASS而原CHK拒。401 PARTIAL：3原CLI适配实际重跑，parse overhead .918/1.113/.526ms；伪PLAYER_READY/错hash/FAIL仍VERIFIED，缺字段直接异常，未适配实际可用的facade/depth。402 PARTIAL：正常FAIL/UNKNOWN/WAIT_INPUT回退有效，但空阶段、旧摘要、重复stage、伪rev、闭包篡改旧snapshot仍可commit，非实际强门禁。403 REVISE：真A1/A2捕获hash一致但无B执行、extrusion仅capture，与nw_01身份交集10/387、numeric交集0、facade交集133、depth同UID/pos但不同相机/快照；空输入/seed999仍OFFLINE_PREP。必须真实同源且不兼容时WAIT_INPUT，不能虚称全链。
 - 404 REVISE：Python hook真实10仓内reads，少报9个仍PASS，工具名不同还EQUIVALENT；Node24真实立面源与旧快照hash一致，未OS级trace。405 PARTIAL：实际归档DAG共享capture一次、纯不可变任务调度顺序正确；readonly=False可并发、共享可变串/并结果1/0、失败后兄弟仍运行、取消仅启动前。406 PARTIAL：纯显式同步回调有效，但源变后旧缓存仍PASS、捕捉自环后PASS、source遮住task；缺真实动态依赖/恢复追踪。407 REVISE：伪hash/非法unit/role/rev/duplicate ID通过、int/str键及tuple/list碰撞，真实源改变不自动失效。408 PARTIAL：150合法DAG失效闭包0差；乱序/缺依赖/循环/新边/同ID/空hash负rev仍CUT。409 REVISE：实际崩溃后重试VERSION_ALREADY_EXISTS、两个进程共用.current.tmp导致假PASS及异常；旧rev覆盖新rev、{}manifest被接受、1B预算实际残留1463B。410 PARTIAL：200合法账面贪心0差，但实际60500B文件未回收，live handle 50000B；负计数、NaN和同key同时keep/evict可过。411 REVISE：真实原工具独立clean与合法重复一致，实际grammar/layout源码变更原工具拒绝/WAIT_INPUT，候选warm仍HIT且exec0；只缓存元数据非实际23492B结果，无实际变更B和独立fresh numeric。所有GPU/实战未知，9 PARTIAL、7 REVISE；7项已在原任务逐份补齐失败原因及返工验收。236项71PREP/139PARTIAL/19REVISE/7READY，0 RECEIVED。未改生产。
+
+
+### 论文研究第31批：现有编译器/眼睛的有限转换验证（15:50）
+
+Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), *Alive2: Bounded Translation Validation for LLVM*, PLDI 2021, DOI [10.1145/3453483.3454030](https://doi.org/10.1145/3453483.3454030)，[作者论文页](https://web.tecnico.ulisboa.pt/nuno.lopes/pubs.php?id=alive2-pldi21)。借鉴对具体转换的有限独立语义验证、可复现反例、预算及未知边界；针对现有形状编译、VEC1前后端及眼睛原函数，不使用LLVM/Alive2框架，不重复工具注册/缓存或单次源自比。严格单一事实源，有限覆盖不是全域证明，固定产品基线 `10a9fb36c11c9680e0d15a9a3065eeae7227d437`，仅独立离线研究，不改生产或实战。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-419 | [向量编译转换的有限适用域与证据合同](tasks/VW-419-paper-translation-validation-bounded-domain-contract.md) |
+| READY | VW-420 | [编译器格点形状旋转镜像的有界等价](tasks/VW-420-paper-translation-validation-lattice-transform.md) |
+| READY | VW-421 | [占用格到物理尺寸和真实表面的边界验证](tasks/VW-421-paper-translation-validation-physical-bounds-refinement.md) |
+| READY | VW-422 | [后端向量增量转换的有限逐槽等价门禁](tasks/VW-422-paper-translation-validation-delta-kernel-equivalence.md) |
+| READY | VW-423 | [前端场景JSON与VEC1提交状态机有界验证](tasks/VW-423-paper-translation-validation-scene-transition-refinement.md) |
+| READY | VW-424 | [眼睛投影记录与分页的有界无损验证](tasks/VW-424-paper-translation-validation-eye-projection-refinement.md) |
+| READY | VW-425 | [通用有界失败反例最小化与独立回放](tasks/VW-425-paper-translation-validation-counterexample-minimizer.md) |
