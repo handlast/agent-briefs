@@ -593,10 +593,10 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 
 | 状态 | 编号 | 任务 |
 |---|---|---|
-| RECEIVED | VW-331 | [论文拆解：逐面纹理适用性与真实材质调用链](tasks/VW-331-paper-ptex-existing-consumer.md) |
-| RECEIVED | VW-332 | [论文拆解：局部面坐标及有向边转换](tasks/VW-332-paper-ptex-face-local-frame.md) |
-| RECEIVED | VW-333 | [论文拆解：邻接拓扑、边界与材质隔断](tasks/VW-333-paper-ptex-adjacency-graph.md) |
-| RECEIVED | VW-334 | [论文拆解：按表面尺度分配各面纹理分辨率](tasks/VW-334-paper-ptex-resolution-budget.md) |
+| REVISE | VW-331 | [论文拆解：逐面纹理适用性与真实材质调用链](tasks/VW-331-paper-ptex-existing-consumer.md) |
+| REVISE | VW-332 | [论文拆解：局部面坐标及有向边转换](tasks/VW-332-paper-ptex-face-local-frame.md) |
+| REVISE | VW-333 | [论文拆解：邻接拓扑、边界与材质隔断](tasks/VW-333-paper-ptex-adjacency-graph.md) |
+| REVISE | VW-334 | [论文拆解：按表面尺度分配各面纹理分辨率](tasks/VW-334-paper-ptex-resolution-budget.md) |
 | REVISE | VW-335 | [论文拆解：不同分辨率邻面的边缘连续滤波](tasks/VW-335-paper-ptex-cross-edge-filter.md) |
 | REVISE | VW-336 | [论文拆解：远景多面覆盖与各向异性取样](tasks/VW-336-paper-ptex-minification-footprint.md) |
 | REVISE | VW-337 | [论文拆解：逐面纹理页、层级缓存与稳定更新](tasks/VW-337-paper-ptex-face-page-residency.md) |
@@ -609,3 +609,5 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 | READY | VW-339 | [真实立面周长与连续材质周期适配](tasks/VW-339-facade-texture-closed-loop-adaptation.md) |
 
 **第20批独立复核补充（335–338）**：原件树与9项原单测匹配，但尚未达到合同。335保留同材质直边不同分辨率线性滤波，需修四边、角点及无效数据/明确材质隔断；336保留主轴采样，补二维足迹积分与严格采样预算；337保留有界载荷LRU，补版本/延迟及零字节条目与元数据整体预算；338须独立读取真实候选输出、计算接缝/污染/资源差异并拒绝伪造报告，不能只校验自报字段。浏览器/GPU未验，均不接主线。
+
+**第20批独立复核补充（331–334）**：4项候选树匹配，9/10原单测通过，331真实纹理源未能独立取得（WAIT_INPUT，不算通过）；其余保留受限内核。331补真实面数据/活调用证据；332保留64种有向边配对、1088点独立映射零误差，拒绝自交/非有限与非法边号；333保留30组规则拓扑，修量化假邻接、重合面和重复ID；334保留150组预算内分配，但补非负成本与合法上下界、长宽比分辨率和mip成本。全8项原件树匹配、18/19原单测通过、1缺输入，不等于实际渲染验收。全部REVISE，保留可用子内核。
