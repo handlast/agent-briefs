@@ -1261,3 +1261,19 @@ Zina H. Cigolle、Sam Donow、Daniel Evangelakos、Michael Mara、Morgan McGuire
 - 462：缺目标/角色错误/占用能拒；真实中心歧义与旧身份仍被当valid，跨源与重复调用需修。
 - 463：基础重复ID和旧revision、声明scope核对通过；同ID异payload被忽略，伪正确scope可写错楼、任意字段/ghost/NaN/bool revision等通过。仅普通账本核心。
 - 464：真实独立A1/A2七缓冲确能一致，seed17 B真有差；但gate B只改字典role，伪A2、假源、删件、重签非法index仍PASS。必须重新验真实几何与完整来源，继续REVISE。
+
+
+### 论文研究第44批：协作自由建造的编辑提议一致性（21:20）
+
+Marc Shapiro、Nuno Preguiça、Carlos Baquero、Marek Zawirski（2011），*Conflict-Free Replicated Data Types*，SSS 2011, LNCS 6976:386–400，DOI 10.1007/978-3-642-24550-3_29，[作者页面](https://cbaquero.github.io/web/papers/conflict-free-replicated-data-types/)。研究联机前置的离线编辑提议收敛、因果与冲突保留，区别于292–298展示差分、457–464单机编辑账本与481–488持久命名。固定main9b03fe4，不改变权威建筑或真实网络协议；一致性不等于几何合法。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-521 | [联机建造草稿的真实数据源与权威边界](tasks/VW-521-paper-crdt-replica-boundary-audit.md) |
+| READY | VW-522 | [单调增长的协作编辑提议集合](tasks/VW-522-paper-crdt-monotone-proposal-state.md) |
+| READY | VW-523 | [装饰编辑提议的观察删除语义](tasks/VW-523-paper-crdt-observed-remove-decoration-set.md) |
+| READY | VW-524 | [同一字段同时修改的冲突保留](tasks/VW-524-paper-crdt-concurrent-field-multivalue.md) |
+| READY | VW-525 | [断线与乱序的离线因果传递模拟器](tasks/VW-525-paper-crdt-causal-delivery-simulator.md) |
+| READY | VW-526 | [协作建筑关系的端点一致与冲突门禁](tasks/VW-526-paper-crdt-graph-reference-conflict-gate.md) |
+| READY | VW-527 | [协作历史、重连与元数据预算](tasks/VW-527-paper-crdt-replica-history-rejoin-budget.md) |
+| READY | VW-528 | [联机编辑草稿的独立收敛与单一事实门禁](tasks/VW-528-paper-crdt-independent-convergence-and-authority-gate.md) |
