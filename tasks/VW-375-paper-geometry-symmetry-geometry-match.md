@@ -16,3 +16,10 @@ Niloy J. Mitra、Leonidas J. Guibas、Mark Pauly (2006), *Partial and Approximat
 - 只新增 `tools/vw_geometry_symmetry_375/`、`tests/test_vw_geometry_symmetry_375.*`、`docs/research/VW-375-GEOMETRY-SYMMETRY.md` 中必要文件。独立任务，不依赖其他未回执候选，不自行派代理、不推送、不改生产。
 - 精确基线和候选tree、实际源码及数据SHA/字节、明确合同、独立真值/反例原始输出、复跑命令与成本实测。缺真实源或硬件标WAIT_INPUT，合成夹具和实际数据分开。
 - 每项独立纯文本 `VW-375.patch` 同时附SHA256/实际字节和测试报告，4–10项合并一次用户人工确认回执；不含ZIP、私人配置和原始敏感日志。
+
+
+## 2026-12-25 独立复核退回修订（REVISE｜Helium）
+- **未通过原因**：24个真实成员自比全部误判PARTIAL；拓扑缺失、重复及非刚体变形仍能EXACT。
+- **返工验收**：按实际原始mesh进行双向覆盖、面/索引关联和刚性变换约束，真实自比全部可信EXACT，缺面/重复/非刚体/属性不符明确非精确；独立确认UV法线和材质、稳定ID，不能用bbox或近邻平均误差替代。
+- 继续原编号，保留原范围与旧测试，交新独立文本patch、实际SHA256/字节、精确基线/候选tree及独立反例复跑。遵守单一事实源：实际几何、材质、UV、成员及修订版本必须可追溯；禁止重签旧快照或拿自报值当独立真值。不改生产、不推送。
+- [原独立复验记录与任务状态](../README.md)；最新状态以README为准。
