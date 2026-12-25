@@ -823,14 +823,14 @@ Wenzel Jakob、Marco Tarini、Daniele Panozzo、Olga Sorkine-Hornung (2015), *In
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-380 | [真实显示表面与特征边来源](tasks/VW-380-paper-field-aligned-mesh-surface-source.md) |
+| PARTIAL | VW-380 | [真实显示表面与特征边来源](tasks/VW-380-paper-field-aligned-mesh-surface-source.md) |
 | PREP_REVIEWED | VW-381 | [表面方向场与旋转等价数学](tasks/VW-381-paper-field-aligned-mesh-orientation-field.md) |
 | PREP_REVIEWED | VW-382 | [局部方向场平滑与硬约束](tasks/VW-382-paper-field-aligned-mesh-field-relaxation.md) |
 | PARTIAL | VW-383 | [可控平面位置场与尺寸约束](tasks/VW-383-paper-field-aligned-mesh-position-field.md) |
 | PARTIAL | VW-384 | [尖角洞口与原始身份约束契约](tasks/VW-384-paper-field-aligned-mesh-feature-constraint.md) |
 | PARTIAL | VW-385 | [受限平面方向对齐图元提取](tasks/VW-385-paper-field-aligned-mesh-local-mesh-extract.md) |
-| RECEIVED | VW-386 | [网格质量和原成员追溯](tasks/VW-386-paper-field-aligned-mesh-provenance-and-quality.md) |
-| RECEIVED | VW-387 | [真实建筑方向对齐和表面质量对照](tasks/VW-387-paper-field-aligned-mesh-independent-field-benchmark.md) |
+| PARTIAL | VW-386 | [网格质量和原成员追溯](tasks/VW-386-paper-field-aligned-mesh-provenance-and-quality.md) |
+| PARTIAL | VW-387 | [真实建筑方向对齐和表面质量对照](tasks/VW-387-paper-field-aligned-mesh-independent-field-benchmark.md) |
 
 
 **13:56 VW-339离线单件周期工具已获主人确切批准并落库**：产品main `c1bf8aabb8893e168044746fff799ec3ca75ca82` 仅新增四个文档/工具/测试，实际树 `fd7849c83594f168f82425748f0ad9de96a6c631`；独立索引文档提交 `10a9fb36c11c9680e0d15a9a3065eeae7227d437` 为当前main。3892真实构件底边与既往独立烘焙吻合、7784次整数N独立复算零差、21个非法输入拒绝，严限单件矩形与已知6材质、纯数学期数诊断。完整连续立面研究339仍PARTIAL；不授权缩放、不改生产几何/UV/碰撞/游戏行为。新任务以最新main为准、旧任务严格依原固定base。
@@ -898,3 +898,6 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 | READY | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
 | READY | VW-410 | [增量工具缓存容量与保留预算](tasks/VW-410-paper-build-tools-bounded-retention.md) |
 | READY | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
+
+
+**15:04 VW380/386/387 对单一事实源的定向返工独立复验**：3/3精确SHA/tree，8/8原测试。三项均PARTIAL，仍不可接生产。380：两真实seed 823成员、9876三角、29628角转Float32逐角全匹配真实Three bake，823语义slot匹配，原真实CPU613008/690624B计数一致，默认盒已消除。实际Float32包围盒813/823内缩最大0.953µm；索引边与几何折边不同，aCol/aUv/aSem其他字段/LOD/街景实例漏查，重复ID、伪hash、蝴蝶/反绕/非流形与1e8坐标退化仍valid。386：500独立3D循环绕序比较零差、四组4644/12972/5232/9540实际mesh自比与逆排列过，旧错位100m+77m、删重、反绕和外来材质拒；但同一成员已知材质互换、UV/owner丢失仍PASS，精准4.5m²两面各重叠仅3m²而漏/增1.5m²仍过，等覆盖换对角线false FAIL，NaN normal tolerance放过倒面，限同拓扑诊断。387：四组位置A hash及actual/A/B定向三角+成员多重集零差、A2==A、B!=A，实际pos+index 167184→92880、466992→259440、188352→104640、343440→190800B；真实full原613008/1712304/690624/1259280B，所有新焊接位置均存在多法线+UV属性冲突，未保存aCol/aUv/aSem/normal/LOD，真实index次序不同，身份字符串也未缩。替换真实color/role/emis/seed导致真实属性变却B hash不变。不能声称全属性/显存/真实GPU减量；候选仅位置几何。真GPU/像素/实战WAIT_INPUT，无生产改动。累计229项71PREP/130PARTIAL/12REVISE/16READY。
