@@ -16,3 +16,7 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 - 只新增 `tools/vw_translation_validation_424/`、`tests/test_vw_translation_validation_424.*`、`docs/research/VW-424-TRANSLATION-VALIDATION.md` 中必要文件，实际原始入口只读，不推送、不自行派代理。
 - 精确基线/候选tree，真实源码、输入输出SHA/字节、定义枚举域/边界/超时/状态、独立oracle及可复跑正负例、实际CPU成本。真实GPU/像素/实战未验标WAIT_INPUT；不把有界核验当形式化全域证明。
 - 独立纯文本 `VW-424.patch` 附SHA256/字节及报告，4–10项一次人工确认回执，不打ZIP/合并patch，不含私人日志配置。
+
+
+## 2026-12-25 17:05 独立复验：REVISE
+固定10a9fb36的补丁SHA/bytes/tree匹配。原1/1；真实基线makeShapeEye读取360单元（非浏览器）、360/52页，8cap真截断8/2页，旧capture过期。候选原记录没有id/capture_id直输FAIL；手拼ID后位置改999、尺寸负/材质9000、混帧重标、截8/360当无损、倒序/巨页/空页均PASS。需消费真实API捕获、源帧/页cursor/记录内容/字节与截断、非零整体覆盖，伪造与遗漏拒绝。 未接生产、GPU与实战WAIT_INPUT。只按该编号返工；不得把合成测试替代真实入口验证。交完整独立文本patch及复验报告。
