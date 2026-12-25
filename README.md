@@ -970,14 +970,14 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-426 | [都市与实战材质法线现有调用链](tasks/VW-426-paper-surface-gradient-actual-bump-source.md) |
-| RECEIVED | VW-427 | [世界空间表面梯度与扰动法线数学](tasks/VW-427-paper-surface-gradient-surface-gradient.md) |
-| RECEIVED | VW-428 | [不同UV与法线贴图转换的一致性](tasks/VW-428-paper-surface-gradient-normal-map-basis.md) |
-| RECEIVED | VW-429 | [基础材质与细节法线的同空间叠加](tasks/VW-429-paper-surface-gradient-layer-composition.md) |
-| RECEIVED | VW-430 | [三轴世界投影法线细节的连续性](tasks/VW-430-paper-surface-gradient-triplanar-continuity.md) |
-| RECEIVED | VW-431 | [都市材质的多尺度微细节参数草稿](tasks/VW-431-paper-surface-gradient-material-layer-style.md) |
-| RECEIVED | VW-432 | [法线细节远近衰减及真实着色成本](tasks/VW-432-paper-surface-gradient-detail-lod-budget.md) |
-| RECEIVED | VW-433 | [真实建筑法线层效果及同机位独立验收](tasks/VW-433-paper-surface-gradient-independent-bump-ab.md) |
+| REVISE | VW-426 | [都市与实战材质法线现有调用链](tasks/VW-426-paper-surface-gradient-actual-bump-source.md) |
+| PARTIAL | VW-427 | [世界空间表面梯度与扰动法线数学](tasks/VW-427-paper-surface-gradient-surface-gradient.md) |
+| REVISE | VW-428 | [不同UV与法线贴图转换的一致性](tasks/VW-428-paper-surface-gradient-normal-map-basis.md) |
+| PARTIAL | VW-429 | [基础材质与细节法线的同空间叠加](tasks/VW-429-paper-surface-gradient-layer-composition.md) |
+| PARTIAL | VW-430 | [三轴世界投影法线细节的连续性](tasks/VW-430-paper-surface-gradient-triplanar-continuity.md) |
+| PARTIAL | VW-431 | [都市材质的多尺度微细节参数草稿](tasks/VW-431-paper-surface-gradient-material-layer-style.md) |
+| PARTIAL | VW-432 | [法线细节远近衰减及真实着色成本](tasks/VW-432-paper-surface-gradient-detail-lod-budget.md) |
+| REVISE | VW-433 | [真实建筑法线层效果及同机位独立验收](tasks/VW-433-paper-surface-gradient-independent-bump-ab.md) |
 
 
 **16:50 第三轮返工回执**：VW409/177/178/180/181/182 六项已取得独立原件与报告；哈希/字节均与声明一致，固定main 10a9fb3，三组原生Sol独立验收中，未改生产。
@@ -988,14 +988,14 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-434 | [都市及实战粗糙度与高光真实调用链](tasks/VW-434-paper-microfacet-actual-roughness-consumers.md) |
-| RECEIVED | VW-435 | [微表面法线分布及面积归一化](tasks/VW-435-paper-microfacet-ndf-projected-area.md) |
-| RECEIVED | VW-436 | [Smith 遮蔽项与可见投影面积独立真值](tasks/VW-436-paper-microfacet-smith-visible-projection.md) |
-| RECEIVED | VW-437 | [联合遮挡与掠角高光稳定性](tasks/VW-437-paper-microfacet-joint-masking-shadowing.md) |
-| RECEIVED | VW-438 | [高光能量与反射一致性独立验证](tasks/VW-438-paper-microfacet-energy-reciprocity-oracle.md) |
-| RECEIVED | VW-439 | [都市材质角色的可控粗糙度与反射参数](tasks/VW-439-paper-microfacet-material-role-parameters.md) |
-| RECEIVED | VW-440 | [微表面着色独立实现成本与能力探针](tasks/VW-440-paper-microfacet-shader-cost-and-capability.md) |
-| RECEIVED | VW-441 | [真实都市微表面显示同机位独立 A/B/A](tasks/VW-441-paper-microfacet-independent-material-ab.md) |
+| REVISE | VW-434 | [都市及实战粗糙度与高光真实调用链](tasks/VW-434-paper-microfacet-actual-roughness-consumers.md) |
+| PARTIAL | VW-435 | [微表面法线分布及面积归一化](tasks/VW-435-paper-microfacet-ndf-projected-area.md) |
+| PARTIAL | VW-436 | [Smith 遮蔽项与可见投影面积独立真值](tasks/VW-436-paper-microfacet-smith-visible-projection.md) |
+| PARTIAL | VW-437 | [联合遮挡与掠角高光稳定性](tasks/VW-437-paper-microfacet-joint-masking-shadowing.md) |
+| PARTIAL | VW-438 | [高光能量与反射一致性独立验证](tasks/VW-438-paper-microfacet-energy-reciprocity-oracle.md) |
+| REVISE | VW-439 | [都市材质角色的可控粗糙度与反射参数](tasks/VW-439-paper-microfacet-material-role-parameters.md) |
+| PARTIAL | VW-440 | [微表面着色独立实现成本与能力探针](tasks/VW-440-paper-microfacet-shader-cost-and-capability.md) |
+| REVISE | VW-441 | [真实都市微表面显示同机位独立 A/B/A](tasks/VW-441-paper-microfacet-independent-material-ab.md) |
 
 
 **16:53 R3 六项独立结案**：6/6精确SHA/bytes/tree，87/87原测通过，六项仍REVISE（保留有效有限核心，不进入生产）。 VW-409：7/7。原10种常规损坏已能fail-closed，16并发正常，597B拒而598B允许的预算边界有效。严重新反例：真实子进程在原子pointer成功替换之后、pending marker清除之前崩溃；丢失pointer后cleanup PASS却删除已提交v1；真实v2 postcommit crash后人工回v1，cleanup又删已提交v2；错hash、错revision marker也能删合法v2。  VW-177：23/23。原公寓正例实际底层覆盖40/40/42.4691/42.5%均低于最低45%，目标68%超过开口上界；商办目标78%>56.2963%上界，仍只记录底层比不使用判定。新12非法假PASS，复制同一玻璃异ID使38.63%虚增77.26%；假bay/宿主、浮门、穿楼板、巨mullion/错误kind/layer/50m深度。  VW-178：12/12；旧11/12非法已拒，仍上层假外门绕过楼梯。新15非法PASS、2崩溃：0.01×0.01门自报宽1.6、无几何门/廊、错误/无zone连接、窗外非邻接廊、远离楼梯或0.01×0.01平台、错误zone/16.9级、假井道层号反向井底、建筑外家具、重叠zone、地下假外门、非有限zone及缺bounds。  VW-180：16/16；原跨scene同名add→undo→redo A/B/A/B正确，拖动分历史，NaN/None tombstone及0.1m层拒。仍旧generation=1重放通过，删除复生同名墙可用旧generation=2移动；不同scene同位置不同building地块相互串扰。初始重复canonical覆盖，move undo缺成员仍成功并改状态，删除无dirty范围。  VW-181：22/22；旧悬空、未知宿主、假巨门、EXTRUDE撞楼/NaN、pending soft篡改已拦。缩矮支撑后上层浮0.8m仍过、宿主变矮门超出仍过；假的DELETE bridge、连接指定远target但碰别栋仍过；自报wall_width=100使超细边柱通过，重复门位置未检，ADD_FLOOR NaN崩、未知roof先VALID后KeyError、pending合法高度篡改仍提交、offgrid override通过。  VW-182：7/7；已真实调用权威compile_shape，虚高低count/offgrid/重复门连接/实体占用重叠反例改善。真实frame(6,8,1,door=True)=20格，孔x=.4..1.6,y=0..2.4与真实格0相交，却L3整盒错误OPENING_BLOCKED拒合法门。NaN层高/标高、伪source、非法角色、4元origin、无门、未知opening、无几何梯、楼层重叠/相隔100m、door='false'强制true仍过；NaN顶点崩，摘要漏kind/door/cell_byte/door_no_sill/target_scene。 各编号已逐文追加最新复验原因、限制与修复门槛并读回。当前论文259项71 PREP_REVIEWED/153 PARTIAL/12 REVISE/23 READY；早期另5 REVISE。产品main未改。
@@ -1010,3 +1010,8 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 
 **17:07 第33批回执**：VW434–441 八项原件+报告，8/8实际SHA/字节匹配，固定main10a9fb3，32新增路径，2组原生Sol独立验收中。未改生产。
+
+
+**17:11 第32批表面梯度独立结案**：8/8精确、8/8原测，3REVISE/5PARTIAL。 VW-426 REVISE：原1/1；漏扫实际city/finish shaders.mjs bumpN及调用，全部文件缺失或纯注释假源均ok。需真实源码、hash/语法/实际调用者、真实角色和属性，拒空或伪源，不能以token或文件存在作为调用验证。  VW-427 PARTIAL：独立真实city3栋+finish两样本2323构件27844三角，世界梯度独立Gram解与shader CPU镜像最大2.52e−6，规范T/B约2.49e−16。108斜面UV双基非单位非正交，错直接用偏差.020948；NaN/零n、零T/B、Inf、eps NaN和背面法线仍接受。仅合法有界正交切线公式，非GPU。  VW-428 REVISE：4096固定XY简单旋转零错但同角度正逆自证、无候选真实basis。4506真实镜像UV及1324斜面无可验证输入，U翻转不调整局部斜率偏差0.6。需真实aUv/normal/position独立导出TBN、镜像手性/退化/不同基准帧明确转换及错误拒绝，禁止仅自建反算。  VW-429 PARTIAL：独立180真实城市材料三角，CPU复合法线误差≤1.42e−15、屏幕切向镜像0。但有限浮点调序1→0、溢出Inf true，bool/法线平行/异源未验、3崩。严格有限同源合理权重的公式可留。  VW-430 PARTIAL：1000普通随机单位向量独立权重误差≤7.78e−16，真实1060斜面缺切向投影最高normal component .04168；变权高度真导数.2候选0，既有live UV阈值两侧高度跳.000595m。无镜像空间，NaN/Inf、超幂异常。只保留有界权重数学，不等于接缝消除。  VW-431 PARTIAL：四草稿验证数字，真都市24角色仅concrete/glass名字匹配，brick需CLADDING、metal_trim无源；finish17角色0直接匹配，实际live64槽未接。bool/极端尺度/未知材质假几何过，None崩。仅美术参数候选，未真实着色。  VW-432 PARTIAL：10001普通样本距离smoothstep单调，但实际city/finish shader使用像素足迹 fp 而非12/48m，真实seed11城12641件151692三角，58有效射线中同距离改分辨率26权重变；CPU候选/HD MAE .337275、44/58差>.1、20本应关闭仍保留细节。skip仅bool无cost，旧shader实际即fade0仍调用；仅候选距离公式，不替换现行着色。  VW-433 REVISE：固定z轴合成正弦B，A2仅重复第一个A前8项hash，不重新运行；全512 B改成10或第9点NaN仍PASS，单样本、bool通过。无真实源/相机/三维构件/材质/帧/pixel/定位，CPU list loop非GPU或公平着色。必须真实相同seed/源与机位三次独立A/B/A、完整像素/几何/ROI采集、控制normal-only并检查坏源/NaN/局部差异；缺输入WAIT。
+
+**17:11 第33批微表面独立结案**：8/8精确、8/8原测，3REVISE/5PARTIAL。 VW-434 REVISE：原1/1；实际3目标0正则命中、空目录仍ok/OFFLINE_PREP，漏city/finish shaders与vector_renderer真实消费者。真实三栋1802件21624面，aSem/role匹配，finish两栋及live64槽有55映射9旁路。需确实核对生产rough/spec/metal着色实际源码与调用/真实数据，源hash、无文件或假注释必须拒。  VW-435 PARTIAL：原1/1；1000普通GGX点公式高精度正确；低alpha归一错误 .001得1.0683、.0001=.2420、1e-6=2.728e-5而真1，alpha1e-10正视抛，>1 cosine/bool过。仅普通有限域点函数；积分需变量替换/自适应及独立收敛。  VW-436 PARTIAL：原1/1；30独立投影斜率积分 maxabs1.46e−16，c1e−200抛、1e−160真4e−160返回0、alpha1e200真可表示却0、非法alpha绕过早退。仅有界正域核心，需稳定数值与输入校验。  VW-437 PARTIAL：原1/1；40独立联合遮蔽积分相关G2 maxabs2.52e−16、互易差2.22e−16、separable≤correlated40/40。极值同G1，separable负alpha、0、NaN及inf、两者cos>1/bool接受。仅普通合法有界公式，非完整门禁。  VW-438 PARTIAL：原1/1；3000独立微面方向稳定Smith相对误差2.05e−13、互易3.10e−15，24独立半球积分.014988–.850614皆≤1、F0=1掠角通过。NaN/Inf、微小alpha抛、cos>1/不可能半向量仍接受；仅合法单次高光核心，非完整漫反/透射/实际shader。  VW-439 REVISE：原1/1；真三都市1802件16实际角色，字面4候选仅concrete+glass=263/1802配，brick/brushed_metal无实际role→sem适配。实际city混凝土 .86/.04、玻璃 .09/.24/.06、金属 .36/.34/.62，与候选参数定义不同且实际为经验pow非GGX。候选参数美术草稿非校准；需真实角色/材质槽/合法参数映射、拒不认识的角色和bool/None，玻璃透射不混同反射，保持实际源属性并分别标现行/候选。  VW-440 PARTIAL：原1/1；可留D函数有限CPU计时，4096调用1.60–2.48ms非完整BRDF或真实GL；无编译、FBO、读回/timer能力，非法bool/float/NaN/极值错误。显式WAIT原生GPU，不能称完整shader性能。  VW-441 REVISE：原1/1；同一A数组前8项重hash冒充A2，无独立实际三次运行/真实source、camera、frame、完整pixel/局部误差；尾部改123 hash不变，单样本/bool过。需真实同源实际入口、同机位独立A1/B/A2全帧与材质身份/几何/回退，非法像素/掉面/错帧/假源严格拒，GPU未有输入保持WAIT。 六项REVISE已逐任务写明最新返工理由并回读；本次三批23个原测试通过，10REVISE/13PARTIAL，无生产改动。论文259项71PREP_REVIEWED/166PARTIAL/22REVISE/0READY，早期另5REVISE。
