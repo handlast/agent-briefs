@@ -536,3 +536,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-312 | [论文拆解：平面三角化的圆内/共圆判定与退化分支](tasks/VW-312-paper-robust-predicates-incircle-delaunay-oracle.md) |
 | READY | VW-313 | [论文拆解：稳健符号组合的轮廓交叉与洞口证据门禁](tasks/VW-313-paper-robust-predicates-predicate-composition-oracle.md) |
 | READY | VW-314 | [论文拆解：自适应符号判断的跨语言等价及性能门禁](tasks/VW-314-paper-robust-predicates-precision-independent-benchmark.md) |
+
+## 论文研究第18批（Qin et al., 2008）
+
+[Precise vector textures for real-time 3D rendering, DOI 10.1145/1342250.1342281](https://cs.uwaterloo.ca/~csk/publications/)。借鉴路径距离和边缘覆盖，研究都市建筑表面图案放大与斜视时的清晰度；现已核对作者摘要，算法适用域需验证，仅自制二维显示图案，不修改真实构件或碰撞。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-315 | [论文拆解：向量式立面图案的现有材质链路审查](tasks/VW-315-paper-vector-texture-surface-mask-audit.md) |
+| READY | VW-316 | [论文拆解：分辨率无关的二维路径及局部坐标合同](tasks/VW-316-paper-vector-texture-parametric-path-contract.md) |
+| READY | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
+| READY | VW-318 | [论文拆解：采样点到曲线的最近距离及可验证误差](tasks/VW-318-paper-vector-texture-curve-distance-reference.md) |
+| READY | VW-319 | [论文拆解：二维路径分区与保守候选访问](tasks/VW-319-paper-vector-texture-path-cell-candidates.md) |
+| READY | VW-320 | [论文拆解：斜视角与缩放下的解析边缘覆盖率](tasks/VW-320-paper-vector-texture-anisotropic-coverage.md) |
+| READY | VW-321 | [论文拆解：多层向量遮罩与表面角色的材质组合](tasks/VW-321-paper-vector-texture-layered-matte-material.md) |
+| READY | VW-322 | [论文拆解：向量图案清晰度、资源与成本独立A/B验收](tasks/VW-322-paper-vector-texture-vector-texture-independent-gate.md) |
