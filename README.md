@@ -695,3 +695,19 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 
 
 **12:18 独立复验 348–351（第22批全部结束）**：4/4精确tree、10/10原测；实际CPU烘焙3楼387/1081/334构件+街道137，四扇区16次 A/B/A和细节模式69,804三角归属零差、索引恢复；但348多draw/实例身份冲突、偏移和负值接受，PARTIAL。349 独立32/64位各25,009合法对编码一致，32实际小端字节一致；解码保留字段需预检、64实际打包API未交，有限合法值核心PREP。350 独立CPU射线与透视光栅6161像素分类零差、深度≤2.66e−15，远裁面用径向距离导致误判，背面/无效输入须预检，仅有限双面预裁剪核心PREP。351 真实CPU几何80三角1040内部点反投影最大位置6.07e−14m/UV2.13e−14，几何法线同buffer；缺真实着色法线/材质查表、非法重心/NaN仍接受，有限正w合法内点核心PREP。共8原件17/17 stock、3受限预验/3部分/2返工；不接运行时，真实GPU与实战眼睛仍WAIT_INPUT。
+
+
+### 论文研究第23批：共享边/尖角可靠射线相交（12:20）
+
+Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Intersection*, JCGT 2(1):65–82，[出版方](https://jcgt.org/published/0002/01/05/)。按标题和永久定位去重，未核实 DOI。借鉴射线坐标对齐、共享边一致性与保守搜索；针对眼睛与编译器离线几何证据，避免把几何数值误判当画面缺失，不改生产碰撞/物理/技能。基线 `149ce7a9807f399219a0905b68eff081053c9367`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-356 | [真实显示三角形与射线查询入口](tasks/VW-356-paper-watertight-ray-geometry-source.md) |
+| READY | VW-357 | [射线坐标变换与极端输入合同](tasks/VW-357-paper-watertight-ray-ray-coordinate-transform.md) |
+| READY | VW-358 | [共享边与尖角无漏判边测试](tasks/VW-358-paper-watertight-ray-edge-predicate.md) |
+| READY | VW-359 | [原始位型精确射线三角形真值](tasks/VW-359-paper-watertight-ray-exact-ray-oracle.md) |
+| READY | VW-360 | [射线参数、轴深、裁剪与背面语义](tasks/VW-360-paper-watertight-ray-clipping-depth.md) |
+| READY | VW-361 | [有限宽容的显示包围盒与候选漏检](tasks/VW-361-paper-watertight-ray-bounds-conservatism.md) |
+| READY | VW-362 | [同边多命中的稳定身份归并](tasks/VW-362-paper-watertight-ray-shared-boundary-ownership.md) |
+| READY | VW-363 | [独立真实烘焙边缝回归与成本验收](tasks/VW-363-paper-watertight-ray-independent-regression.md) |
