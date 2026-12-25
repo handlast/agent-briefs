@@ -28,3 +28,7 @@
 - **仍未通过**：部分非法能力拦截修复，但自填live_gl_verified及renderer仍ACTIVE，空renderer、字符串false、超大MRT、0 attachments、缺FBO/读回与floatBlend=false仍激活，无实际GL。
 - **返工门槛**：仅可信真实上下文探测/成功FBO和读回可启用，缺任何真实前提保守回退；全部伪字段拒，真实环境缺则WAIT_INPUT。
 - 沿原编号、原范围，补独立反例并复跑原测试，交实际证据、精确基线/候选tree及独立文本patch SHA256/字节。生产不改、不推；实际GPU/实战缺输入WAIT_INPUT。
+
+
+## 2026-12-25 17:31 最新返工独立复核：REVISE
+原固定基线10a9fb36；候选原件、字节、SHA与tree匹配。3/3。FBO缺失/真损失回退；纯Python自报RTX/伪GL/伪context、[None,None]/重复附件、context_lost=1/'true'等9种仍激活。需真实已运行WebGL2上下文、实际完整FBO及同一读回、原探针输入/输出/上下文绑定，伪字段不能激活，无法取得GL标WAIT。 仅按上述具体失败条件继续返工，不重写已验证核心，不新增生产实现；GPU/实战WAIT_INPUT。提交独立纯文本patch与真实复现报告。
