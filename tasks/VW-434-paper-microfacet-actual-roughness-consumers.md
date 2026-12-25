@@ -16,3 +16,7 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 - 只新增独立必要文件 `tools/vw_microfacet_434/`、`tests/test_vw_microfacet_434.*`、`docs/research/VW-434-MICROFACET.md`，不改原工具或生产、不推产品、不自行派代理，不依赖未回候选。
 - 精确基线与候选tree、实际源路径/身份/输入输出SHA及字节、独立正反例、适用域与失败回退、CPU测量；原生GPU/实际像素与实战均按独立真实证据，否则WAIT_INPUT，不用合成性能冒充。
 - 独立纯文本 `VW-434.patch` 附SHA256、字节及报告，4–10项合并一次所有者人工确认回执，不打ZIP，不合并、不交私人日志和配置。
+
+
+## 2026-12-25 17:11 独立复验：REVISE
+固定10a9fb36，原1/1与精确SHA/bytes/tree匹配。原1/1；实际3目标0正则命中、空目录仍ok/OFFLINE_PREP，漏city/finish shaders与vector_renderer真实消费者。真实三栋1802件21624面，aSem/role匹配，finish两栋及live64槽有55映射9旁路。需确实核对生产rough/spec/metal着色实际源码与调用/真实数据，源hash、无文件或假注释必须拒。 仅按该编号补实证、不改生产或推送，真实GPU与实战WAIT_INPUT，交原始独立文本patch。
