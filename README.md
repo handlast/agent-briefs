@@ -294,12 +294,12 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-183 | [论文拆解：轮廓驱动的通用挤出型材合同](tasks/VW-183-paper-procedural-extrusion-profile-contract.md) |
-| RECEIVED | VW-184 | [论文拆解：扫掠推进的独立几何雏形](tasks/VW-184-paper-procedural-extrusion-sweep-prototype.md) |
-| RECEIVED | VW-185 | [论文拆解：扫掠外形拓扑与量化独立验收](tasks/VW-185-paper-procedural-extrusion-manifold-oracle.md) |
-| RECEIVED | VW-186 | [论文深化：剖面编辑与边缘身份持久化](tasks/VW-186-paper-extrusion-profile-edit-lineage.md) |
-| RECEIVED | VW-187 | [论文深化：扫掠表面材质坐标连续性](tasks/VW-187-paper-extrusion-surface-material-coordinates.md) |
-| RECEIVED | VW-188 | [论文深化：几何事件调度与大楼群计算预算](tasks/VW-188-paper-extrusion-event-cost-budget.md) |
+| REVISE | VW-183 | [论文拆解：轮廓驱动的通用挤出型材合同](tasks/VW-183-paper-procedural-extrusion-profile-contract.md) |
+| REVISE | VW-184 | [论文拆解：扫掠推进的独立几何雏形](tasks/VW-184-paper-procedural-extrusion-sweep-prototype.md) |
+| REVISE | VW-185 | [论文拆解：扫掠外形拓扑与量化独立验收](tasks/VW-185-paper-procedural-extrusion-manifold-oracle.md) |
+| REVISE | VW-186 | [论文深化：剖面编辑与边缘身份持久化](tasks/VW-186-paper-extrusion-profile-edit-lineage.md) |
+| REVISE | VW-187 | [论文深化：扫掠表面材质坐标连续性](tasks/VW-187-paper-extrusion-surface-material-coordinates.md) |
+| REVISE | VW-188 | [论文深化：几何事件调度与大楼群计算预算](tasks/VW-188-paper-extrusion-event-cost-budget.md) |
 
 
 ## 论文研究第02批（Bittner et al., 2004）
@@ -308,13 +308,13 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-189 | [论文拆解：层次遮挡剔除与现引擎调用链](tasks/VW-189-paper-chc-engine-visibility-audit.md) |
-| RECEIVED | VW-190 | [论文拆解：可见性层次与保守包围盒](tasks/VW-190-paper-chc-hierarchy-bounds-draft.md) |
-| RECEIVED | VW-191 | [论文拆解：异步查询队列与时间连贯性](tasks/VW-191-paper-chc-async-query-state-machine.md) |
-| RECEIVED | VW-192 | [论文拆解：合法遮挡体与反例判定](tasks/VW-192-paper-chc-occluder-conservative-contract.md) |
-| RECEIVED | VW-193 | [论文深化：相机急转与动态场景失效](tasks/VW-193-paper-chc-dynamic-invalidation-contract.md) |
-| RECEIVED | VW-194 | [论文深化：WebGL2查询能力与成本测量合同](tasks/VW-194-paper-chc-webgl-capability-budget.md) |
-| RECEIVED | VW-195 | [论文深化：正式场景可见性 A/B 验收和性能判据](tasks/VW-195-paper-chc-visibility-independent-benchmark.md) |
+| REVISE | VW-189 | [论文拆解：层次遮挡剔除与现引擎调用链](tasks/VW-189-paper-chc-engine-visibility-audit.md) |
+| REVISE | VW-190 | [论文拆解：可见性层次与保守包围盒](tasks/VW-190-paper-chc-hierarchy-bounds-draft.md) |
+| REVISE | VW-191 | [论文拆解：异步查询队列与时间连贯性](tasks/VW-191-paper-chc-async-query-state-machine.md) |
+| REVISE | VW-192 | [论文拆解：合法遮挡体与反例判定](tasks/VW-192-paper-chc-occluder-conservative-contract.md) |
+| REVISE | VW-193 | [论文深化：相机急转与动态场景失效](tasks/VW-193-paper-chc-dynamic-invalidation-contract.md) |
+| REVISE | VW-194 | [论文深化：WebGL2查询能力与成本测量合同](tasks/VW-194-paper-chc-webgl-capability-budget.md) |
+| REVISE | VW-195 | [论文深化：正式场景可见性 A/B 验收和性能判据](tasks/VW-195-paper-chc-visibility-independent-benchmark.md) |
 
 ## 论文研究第03批（Losasso & Hoppe, 2004）
 
@@ -322,14 +322,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-196 | [论文拆解：大地图分层缓存的真实调用链与适用边界](tasks/VW-196-paper-clipmap-applicability-audit.md) |
-| RECEIVED | VW-197 | [论文拆解：多层世界坐标窗口与环形槽寻址](tasks/VW-197-paper-clipmap-nested-window-addressing.md) |
-| RECEIVED | VW-198 | [论文拆解：移动窗口的增量更新与条带真值](tasks/VW-198-paper-clipmap-incremental-strip-refill.md) |
-| RECEIVED | VW-199 | [论文拆解：远近层预过滤与采样误差](tasks/VW-199-paper-clipmap-filtered-pyramid-sampling.md) |
-| RECEIVED | VW-200 | [论文拆解：不同精度地面连接无裂缝的独立验收](tasks/VW-200-paper-clipmap-seam-morph-oracle.md) |
-| RECEIVED | VW-201 | [论文拆解：地表绘制缓存版本和过期结果回收](tasks/VW-201-paper-clipmap-versioned-cache-lifecycle.md) |
-| RECEIVED | VW-202 | [论文拆解：新增区域逐帧预算与长帧控制](tasks/VW-202-paper-clipmap-bounded-update-scheduler.md) |
-| RECEIVED | VW-203 | [论文拆解：大地图缓存增量的独立 A/B 性能与画质门禁](tasks/VW-203-paper-clipmap-streaming-independent-benchmark.md) |
+| REVISE | VW-196 | [论文拆解：大地图分层缓存的真实调用链与适用边界](tasks/VW-196-paper-clipmap-applicability-audit.md) |
+| REVISE | VW-197 | [论文拆解：多层世界坐标窗口与环形槽寻址](tasks/VW-197-paper-clipmap-nested-window-addressing.md) |
+| REVISE | VW-198 | [论文拆解：移动窗口的增量更新与条带真值](tasks/VW-198-paper-clipmap-incremental-strip-refill.md) |
+| REVISE | VW-199 | [论文拆解：远近层预过滤与采样误差](tasks/VW-199-paper-clipmap-filtered-pyramid-sampling.md) |
+| REVISE | VW-200 | [论文拆解：不同精度地面连接无裂缝的独立验收](tasks/VW-200-paper-clipmap-seam-morph-oracle.md) |
+| REVISE | VW-201 | [论文拆解：地表绘制缓存版本和过期结果回收](tasks/VW-201-paper-clipmap-versioned-cache-lifecycle.md) |
+| REVISE | VW-202 | [论文拆解：新增区域逐帧预算与长帧控制](tasks/VW-202-paper-clipmap-bounded-update-scheduler.md) |
+| REVISE | VW-203 | [论文拆解：大地图缓存增量的独立 A/B 性能与画质门禁](tasks/VW-203-paper-clipmap-streaming-independent-benchmark.md) |
 
 ## 论文研究第04批（Olsson, Billeter & Assarsson, 2012）
 
@@ -337,14 +337,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-204 | [论文拆解：现有夜景假光与多灯分组适用链路](tasks/VW-204-paper-clustered-shading-light-consumer-audit.md) |
-| RECEIVED | VW-205 | [论文拆解：三维光照分区的深度切片与坐标合同](tasks/VW-205-paper-clustered-shading-view-depth-cluster-address.md) |
-| RECEIVED | VW-206 | [论文拆解：局部光源与分区的保守相交测试](tasks/VW-206-paper-clustered-shading-conservative-volume-assignment.md) |
-| RECEIVED | VW-207 | [论文拆解：稳定灯光身份与紧凑索引表](tasks/VW-207-paper-clustered-shading-packed-light-lists.md) |
-| RECEIVED | VW-208 | [论文拆解：表面法线筛灯的保守约束](tasks/VW-208-paper-clustered-shading-normal-cone-culling.md) |
-| RECEIVED | VW-209 | [论文拆解：多灯成本封顶、重复与溢出可解释退化](tasks/VW-209-paper-clustered-shading-light-budget-overflow.md) |
-| RECEIVED | VW-210 | [论文拆解：WebGL2灯表读取及兼容性隔离探针](tasks/VW-210-paper-clustered-shading-webgl-light-list-capability.md) |
-| RECEIVED | VW-211 | [论文拆解：都市多光源分组的质量和性能独立门禁](tasks/VW-211-paper-clustered-shading-night-light-independent-benchmark.md) |
+| REVISE | VW-204 | [论文拆解：现有夜景假光与多灯分组适用链路](tasks/VW-204-paper-clustered-shading-light-consumer-audit.md) |
+| REVISE | VW-205 | [论文拆解：三维光照分区的深度切片与坐标合同](tasks/VW-205-paper-clustered-shading-view-depth-cluster-address.md) |
+| REVISE | VW-206 | [论文拆解：局部光源与分区的保守相交测试](tasks/VW-206-paper-clustered-shading-conservative-volume-assignment.md) |
+| REVISE | VW-207 | [论文拆解：稳定灯光身份与紧凑索引表](tasks/VW-207-paper-clustered-shading-packed-light-lists.md) |
+| REVISE | VW-208 | [论文拆解：表面法线筛灯的保守约束](tasks/VW-208-paper-clustered-shading-normal-cone-culling.md) |
+| REVISE | VW-209 | [论文拆解：多灯成本封顶、重复与溢出可解释退化](tasks/VW-209-paper-clustered-shading-light-budget-overflow.md) |
+| REVISE | VW-210 | [论文拆解：WebGL2灯表读取及兼容性隔离探针](tasks/VW-210-paper-clustered-shading-webgl-light-list-capability.md) |
+| REVISE | VW-211 | [论文拆解：都市多光源分组的质量和性能独立门禁](tasks/VW-211-paper-clustered-shading-night-light-independent-benchmark.md) |
 
 ## 论文研究第05批（Heitz & Neyret, 2018）
 
@@ -352,8 +352,8 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-212 | [论文拆解：材质网格/重复来源定位与适用边界](tasks/VW-212-paper-stochastic-texture-material-repeat-audit.md) |
-| RECEIVED | VW-213 | [论文拆解：随机与规则材料的适配判据](tasks/VW-213-paper-stochastic-texture-stochastic-material-classifier.md) |
+| REVISE | VW-212 | [论文拆解：材质网格/重复来源定位与适用边界](tasks/VW-212-paper-stochastic-texture-material-repeat-audit.md) |
+| REVISE | VW-213 | [论文拆解：随机与规则材料的适配判据](tasks/VW-213-paper-stochastic-texture-stochastic-material-classifier.md) |
 | WAIT_PATCH | VW-214 | [论文拆解：三角域随机贴片采样与连续坐标](tasks/VW-214-paper-stochastic-texture-world-coordinate-patch-sampler.md) |
 | WAIT_PATCH | VW-215 | [论文拆解：样例色彩分布变换与还原](tasks/VW-215-paper-stochastic-texture-histogram-transform.md) |
 | WAIT_PATCH | VW-216 | [论文拆解：多贴片混合中的反差保留公式与反例](tasks/VW-216-paper-stochastic-texture-contrast-preserving-blend.md) |
@@ -558,4 +558,9 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 ### 论文任务独立复验（09:30）
 
-VW-220～258、260～322：102项随附单测通过，尚不满足各自任务的完整验收门槛，标为 REVISE。请按原任务逐项补齐实际调用链及可复跑的独立算法/正负例，不能只交硬编码审计结果、数值范围检查、计数或与任务无关的耗时。缺环境或数据明确标 WAIT_INPUT。VW-183～213 已收到并在复验；214～219及259仍需独立文本附件，请拆小批次发送，不需重做。
+VW-220～258、260～322：102项随附单测通过，尚不满足各自任务的完整验收门槛，标为 REVISE。请按原任务逐项补齐实际调用链及可复跑的独立算法/正负例，不能只交硬编码审计结果、数值范围检查、计数或与任务无关的耗时。缺环境或数据明确标 WAIT_INPUT。VW-183～213 也已独立复验并标 REVISE；214～219及259仍需独立文本附件，请拆小批次发送，不需重做。
+
+
+### 第一～五批修订优先点
+
+保留已有实质原型，不重新从零编写。183～188：验证边与轮廓完整一致、非退化、外表面绕序与闭合、量化后几何不塌缩、撤销不重用异义身份、真实相邻表面UV接缝以及队列预分配预算。189～195：独立复核真实可见性路径，拒绝无效代数与过期查询；历史经撤销重用时不能隐藏新表面，需实际A/B/A或诚实WAIT_INPUT。196～203：保留198进入网格集合原型（独立2418例正确），补离开集合、真实字节与路线实验，缓存异步版本及容量严格有界。204～213：实际光源和材质消费者证据、索引范围/唯一性、宽法线包络保守性及能量/画质误差，不能仅传布尔值或计数。先解决架构与实质算法，交独立正负例；不修改生产。
