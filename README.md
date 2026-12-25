@@ -815,3 +815,19 @@ Niloy J. Mitra、Leonidas J. Guibas、Mark Pauly (2006), *Partial and Approximat
 
 **13:35 八项定向返工验完**：8/8精确tree，22/24原测通过，346/347各1原测实际失败。282 PARTIAL：截断/空包/尾垃圾/跨codec/18MiB超限拒绝，仍跨同codec不同count、混合旧新事务提交与重放，30k pending约2.15MB元数据漏计；283 REVISE：原索引摘要改变码流，但不可用摘要逆推出索引，仍无真正CLERS解码；真实城市场景全部fallback，位置索引原837696B/zlib173387B/候选358491B。317 REVISE：旧尖点和升阶峰修复，新共线三次真尖点t1/3仍IN_DOMAIN、近似升阶漏峰；363 REVISE旧空/全miss/unknown拦截，但9/10 miss且伪计数/重复/退化三角仍过，无真正独立A/B/A。346/347 REVISE：原测试0/2，实际假verified/假GL/FBO及自报来源、双全零/非法像素/NaN阈值仍过，GPU WAIT_INPUT。370 PARTIAL：4000独立Fraction232真命中0漏、833额外，旧最小次正规/缩父/孤儿/0预算正确；但重复ID、负epsilon仍漏、10k叶budget1实读79995节点记录，需将全树校验放构建并完整计费。
 - 339 R5 PARTIAL：恢复真实3D底边与六周期映射、正常整数N 5000穷举0差、跨楼隔离。原900最大周长误差0.008879mm，真实30栋12641源件/3892有周期件最大周长误差0.013096mm，假设2%阈值1763件与独立真值一致，无误放/误拒。但769候选带中641不连通，33组132对重叠，源自交/非矩形仍被转矩形，禁止作为真实连续立面门禁。拟只冻结正确单件提取/材质周期/N及建筑身份的离线工具，独立复验后再请求批准，未推产品。
+
+
+### 论文研究第26批：特征方向对齐与局部表面网格（13:50）
+
+Wenzel Jakob、Marco Tarini、Daniele Panozzo、Olga Sorkine-Hornung (2015), *Instant Field-Aligned Meshes*, ACM TOG 34(6), Article 189, DOI [10.1145/2816795.2818078](https://doi.org/10.1145/2816795.2818078)，[ETH](https://igl.ethz.ch/projects/instant-meshes/)。参考方向场、位置场和特征边对齐，分析向量编译器显示表面质量，不等于QEM减面；仅原始几何可追溯的离线有限研究，不改变生产及游戏权威。基线 `149ce7a9807f399219a0905b68eff081053c9367`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-380 | [真实显示表面与特征边来源](tasks/VW-380-paper-field-aligned-mesh-surface-source.md) |
+| READY | VW-381 | [表面方向场与旋转等价数学](tasks/VW-381-paper-field-aligned-mesh-orientation-field.md) |
+| READY | VW-382 | [局部方向场平滑与硬约束](tasks/VW-382-paper-field-aligned-mesh-field-relaxation.md) |
+| READY | VW-383 | [可控平面位置场与尺寸约束](tasks/VW-383-paper-field-aligned-mesh-position-field.md) |
+| READY | VW-384 | [尖角洞口与原始身份约束契约](tasks/VW-384-paper-field-aligned-mesh-feature-constraint.md) |
+| READY | VW-385 | [受限平面方向对齐图元提取](tasks/VW-385-paper-field-aligned-mesh-local-mesh-extract.md) |
+| READY | VW-386 | [网格质量和原成员追溯](tasks/VW-386-paper-field-aligned-mesh-provenance-and-quality.md) |
+| READY | VW-387 | [真实建筑方向对齐和表面质量对照](tasks/VW-387-paper-field-aligned-mesh-independent-field-benchmark.md) |
