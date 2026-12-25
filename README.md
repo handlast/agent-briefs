@@ -1062,3 +1062,19 @@ Ingo Wald, Solomon Boulos, Peter Shirley (2007), *Ray Tracing Deformable Scenes 
 - VW-441 REVISE：2/2。假自签4像素、负/NaN像素、NaN A2、mask可漏炸白/truthy、假tri_count、同圆整SHA改值、不同camera均过。须实际独立真实A1/B/A2、源/帧/camera与全部几何绑定、原始像素全bytehash、有效严格mask/ROI与回退、错误来源拒；无实际渲染WAIT。 独立Mesa EGL/GLES3.2 llvmpipe真实编译实际隔离片段，128×128完整RGBA32F真实baked metal三角115像素；A1/A2重新draw+readPixels字节同、B不同、mask同，B未tone map线性radiance峰2.73972不代表整场炸白，候选441正确拒绝设定1.5。可留该实际软件验证证据，不等原生GPU/WebGL/真实城市。
 
 论文266项72PREP_REVIEWED/172PARTIAL/15REVISE/7READY；早期另3REVISE。main9b03fe4只含AGY R3离线工具链，Neon视觉候选仍独立未合。
+
+
+### 主人新方向（17:34）：通用多构件扩展与游戏技能局部破坏；论文第35批
+
+Matthias Müller, Nuttapong Chentanez, Tae-Yong Kim (2013), *Real Time Dynamic Fracture with Volumetric Approximate Convex Decompositions*, ACM TOG 32(4), [DOI10.1145/2461912.2461934](https://doi.org/10.1145/2461912.2461934)，[作者论文](https://matthias-research.github.io/pages/publications/fractureSG2013.pdf)。先扩通用参数化构件族与组合语法，非逐件建模，然后让不同抽象虚构技能作用形状通过同一游戏参数合同产生局部碎片，保持未受作用的原构件与身份。参考实际主线R3与既有VW136–143/149–156，非现实工程破坏或武器模拟，全部独立离线草稿，不改生产。固定main `9b03fe4767bcee809bf2a7d79878bca23d84a215`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-449 | [现代都市可组合构件库存与实际缺口](tasks/VW-449-urban-component-fracture-existing-city-component-inventory.md) |
+| READY | VW-450 | [不同轮廓尺寸与旋转的通用都市构件草稿](tasks/VW-450-urban-component-fracture-variable-city-component-primitives.md) |
+| READY | VW-451 | [可进入都市室内构件组合与真实承托合同](tasks/VW-451-urban-component-fracture-interior-support-compatible-components.md) |
+| READY | VW-452 | [真实构件材质与游戏碎片显示数据合同](tasks/VW-452-urban-component-fracture-render-material-fracture-contract.md) |
+| READY | VW-453 | [抽象游戏技能形状与构件局部变化合同](tasks/VW-453-urban-component-fracture-abstract-skill-effect-kernels.md) |
+| READY | VW-454 | [自由多边形游戏碎片的局部分解原型](tasks/VW-454-urban-component-fracture-local-fragment-decomposition.md) |
+| READY | VW-455 | [游戏碎片连通与未受影响构件保护](tasks/VW-455-urban-component-fracture-connected-fragment-islands.md) |
+| READY | VW-456 | [一栋真实都市构件破碎后的独立复验门槛](tasks/VW-456-urban-component-fracture-one-building-demolition-acceptance.md) |
