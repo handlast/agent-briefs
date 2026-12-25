@@ -276,12 +276,12 @@
 | PREP_REVIEWED | VW-174 | [通用建筑约束语法与优先级](tasks/VW-174-building-constraint-grammar-schema-priority.md) |
 | PREP_REVIEWED | VW-175 | [任意轮廓与高低错落楼体约束](tasks/VW-175-building-footprint-massing-constraints.md) |
 | PREP_REVIEWED | VW-176 | [墙体、屋顶和转角自动收口规则](tasks/VW-176-building-wall-roof-junction-constraints.md) |
-| RECEIVED | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
-| RECEIVED | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
+| REVISE | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
+| REVISE | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
 | PARTIAL | VW-179 | [跨建筑类型风格一致性的软约束](tasks/VW-179-building-role-style-consistency-constraints.md) |
-| RECEIVED | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
-| RECEIVED | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
-| RECEIVED | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
+| REVISE | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
+| REVISE | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
+| REVISE | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
 
 
 ### 蜂群批量回执（减少人工确认）
@@ -895,7 +895,7 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 | PARTIAL | VW-406 | [动态依赖发现与过期结果拒绝](tasks/VW-406-paper-build-tools-dynamic-dependencies.md) |
 | PARTIAL | VW-407 | [内容寻址缓存键与依赖版本失效](tasks/VW-407-paper-build-tools-content-key.md) |
 | PARTIAL | VW-408 | [输出不变时的增量截断与证据保真](tasks/VW-408-paper-build-tools-early-cutoff.md) |
-| RECEIVED | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
+| REVISE | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
 | PARTIAL | VW-410 | [增量工具缓存容量与保留预算](tasks/VW-410-paper-build-tools-bounded-retention.md) |
 | PARTIAL | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
 
@@ -996,3 +996,6 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 | READY | VW-439 | [都市材质角色的可控粗糙度与反射参数](tasks/VW-439-paper-microfacet-material-role-parameters.md) |
 | READY | VW-440 | [微表面着色独立实现成本与能力探针](tasks/VW-440-paper-microfacet-shader-cost-and-capability.md) |
 | READY | VW-441 | [真实都市微表面显示同机位独立 A/B/A](tasks/VW-441-paper-microfacet-independent-material-ab.md) |
+
+
+**16:53 R3 六项独立结案**：6/6精确SHA/bytes/tree，87/87原测通过，六项仍REVISE（保留有效有限核心，不进入生产）。 VW-409：7/7。原10种常规损坏已能fail-closed，16并发正常，597B拒而598B允许的预算边界有效。严重新反例：真实子进程在原子pointer成功替换之后、pending marker清除之前崩溃；丢失pointer后cleanup PASS却删除已提交v1；真实v2 postcommit crash后人工回v1，cleanup又删已提交v2；错hash、错revision marker也能删合法v2。  VW-177：23/23。原公寓正例实际底层覆盖40/40/42.4691/42.5%均低于最低45%，目标68%超过开口上界；商办目标78%>56.2963%上界，仍只记录底层比不使用判定。新12非法假PASS，复制同一玻璃异ID使38.63%虚增77.26%；假bay/宿主、浮门、穿楼板、巨mullion/错误kind/layer/50m深度。  VW-178：12/12；旧11/12非法已拒，仍上层假外门绕过楼梯。新15非法PASS、2崩溃：0.01×0.01门自报宽1.6、无几何门/廊、错误/无zone连接、窗外非邻接廊、远离楼梯或0.01×0.01平台、错误zone/16.9级、假井道层号反向井底、建筑外家具、重叠zone、地下假外门、非有限zone及缺bounds。  VW-180：16/16；原跨scene同名add→undo→redo A/B/A/B正确，拖动分历史，NaN/None tombstone及0.1m层拒。仍旧generation=1重放通过，删除复生同名墙可用旧generation=2移动；不同scene同位置不同building地块相互串扰。初始重复canonical覆盖，move undo缺成员仍成功并改状态，删除无dirty范围。  VW-181：22/22；旧悬空、未知宿主、假巨门、EXTRUDE撞楼/NaN、pending soft篡改已拦。缩矮支撑后上层浮0.8m仍过、宿主变矮门超出仍过；假的DELETE bridge、连接指定远target但碰别栋仍过；自报wall_width=100使超细边柱通过，重复门位置未检，ADD_FLOOR NaN崩、未知roof先VALID后KeyError、pending合法高度篡改仍提交、offgrid override通过。  VW-182：7/7；已真实调用权威compile_shape，虚高低count/offgrid/重复门连接/实体占用重叠反例改善。真实frame(6,8,1,door=True)=20格，孔x=.4..1.6,y=0..2.4与真实格0相交，却L3整盒错误OPENING_BLOCKED拒合法门。NaN层高/标高、伪source、非法角色、4元origin、无门、未知opening、无几何梯、楼层重叠/相隔100m、door='false'强制true仍过；NaN顶点崩，摘要漏kind/door/cell_byte/door_no_sill/target_scene。 各编号已逐文追加最新复验原因、限制与修复门槛并读回。当前论文259项71 PREP_REVIEWED/153 PARTIAL/12 REVISE/23 READY；早期另5 REVISE。产品main未改。
