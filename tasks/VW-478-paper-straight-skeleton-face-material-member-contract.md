@@ -1,0 +1,18 @@
+# VW-478｜直骨架自动屋顶：屋脊、坡面和檐口生成向量构件与材质映射
+
+状态：READY（由所有者指派后领取）
+固定产品main：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world），tree `0738805e6b949020a3b9575502c6ccff714609ed`。
+
+## 来源与范围
+Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skeleton for Polygons*，Journal of Universal Computer Science 1(12):752–761，[DOI 10.3217/jucs-001-12-0752](https://doi.org/10.3217/jucs-001-12-0752)，[期刊全文](https://www.jucs.org/jucs_1_12/a_novel_type_of/Aichholzer_O.html)，[TU Graz 机构页](https://publications.ist.tugraz.at/abstracts/aaag-ntsp-95/index.html)。借鉴多边形边界内移生成屋脊、边塌缩和凹角分裂事件、坡面对应边界。原创实施、不复制论文原图及代码；只研究游戏几何生成，不作现实建筑工程保证。区别VW176墙屋顶收口约束、457–464建筑语义编辑、465–472街区布局。本批支持自由轮廓自动生成屋顶，将来乡村与城市共用形状规则，合法平顶保持现行方案，不改生产。
+
+## 独立工作
+从真实 city roof/source 及R3 bake七缓冲提取实际语义，定义坡面候选的多边形/薄几何表达、源面与材质、真实UV米尺度、法线、屋面身份。用已有可表示的向量多边形候选适配，不为每种房屋编写特例；如果当前编译器不能表示斜面则适配器只返回不支持与原因。
+
+## 验收与反例
+保持生成边ID/构件ID关联，边界几何、UV连续、法线、正确材质角色独立核验；测试旋转、篡改材质、丢三角/LOD重复/假源。旧平屋顶和设备不改，不以显示面替代碰撞实体。
+
+## 交付
+- 仅新增 `tools/vw_straight_skeleton_478/`、`tests/test_vw_straight_skeleton_478.*`、`docs/research/VW-478-STRAIGHT-SKELETON.md` 独立必要文件；不改生产、原工具、不推、不自行派代理，不依赖其他新候选。
+- 固定真实基线/源文件hash及调用链、实际原始输入/输出字节和SHA、独立正反例、复跑命令与CPU实测。不能把论文复杂度或合成数据冒充真实引擎性能；未来玩家编辑、WebGL、原生GPU、生产碰撞、联机未实测明确WAIT_INPUT。
+- 每项独立纯文本patch、报告、SHA与字节，4–10项合并一次由所有者人工确认发送；不打ZIP、不含私人文件。
