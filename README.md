@@ -882,3 +882,19 @@ Chris Lattner et al. (2021), *MLIR: Scaling Compiler Infrastructure for Domain S
 
 
 **14:48 第27批VW388–395独立复验**：8/8精确SHA/tree、14/14原测。真实Node bake nw_01 387件、9288顶点UV、4644三角、14 roles/8 semantics。388 REVISE：58B只是id/partCount/default材质统计，未读UV。389 PARTIAL：真实4644三角分2322个双三角chart，各4边，但焊接闭盒/NaN阈值返回0边闭chart，无可展开证明。390 REVISE：面积公式漏边长因子，实际4644三角CR残差误差≤6.3e−12但面积偏148.48m²、能量偏437.99；774反射。391 PARTIAL：2322实际平面chart求解，独立最大CR1.14e−11，1935正向原UV复原≤8.26e−11m，387翻转差至32.4052m；全锚点分支假零残差、非法索引/NaN可过。392 REVISE：30/30精确嵌套重叠反例漏判，交换三角顺序改变结果、极值NaN仍PASS。393 PARTIAL：局部米制转换有效，真实49共面同角色邻接首对同一点UV[1.62,10.09]与[0,0]，断缝未解决；NaN等非法值仍SEPARATED。394 PREP仅合法整数基础shelf，160组158成功布局无边界/gap错误；每侧2px需4px时只有2px，零/NaN图集及半像素非法输入仍过，未验mip。395 REVISE：387/387实际源件无size/dim/material，均默认盒；74304B正是原有真实aUv大小，不是新增优化实测，所谓A/B/A同字符串、无B。实际真实CPU bake 169.26ms单次，不是GPU；原报告0.243ms仅默认值计数。真实像素/GPU/实战WAIT_INPUT，无生产变更。1PREP/3PARTIAL/4REVISE；累计221项71PREP/127PARTIAL/15REVISE/8READY。
+
+
+### 论文研究第29批：通用工具链依赖、增量重建与缓存（14:50）
+
+Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la carte: Theory and practice*, Journal of Functional Programming 30, e11, DOI [10.1017/S0956796820000088](https://doi.org/10.1017/S0956796820000088)，[作者与全文](https://simon.peytonjones.org/build-systems-a-la-carte-theory-and-practice/)。借鉴调度与重算分离、动态依赖与增量验证，集中解决已有工具重复抓取/重算、缓存失效和证据来源错配；不同于396–403的接口和单次链路。原工具保留，所有前后端遵守单一事实源，禁止默认几何/UV或旧快照冒充当前真值。固定产品基线 `10a9fb36c11c9680e0d15a9a3065eeae7227d437`；仅离线、独立原型，未改生产或实战。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-404 | [现有工具真实读取依赖与版本足迹](tasks/VW-404-paper-build-tools-dependency-footprint.md) |
+| READY | VW-405 | [确定性依赖执行与共享计算调度](tasks/VW-405-paper-build-tools-scheduler.md) |
+| READY | VW-406 | [动态依赖发现与过期结果拒绝](tasks/VW-406-paper-build-tools-dynamic-dependencies.md) |
+| READY | VW-407 | [内容寻址缓存键与依赖版本失效](tasks/VW-407-paper-build-tools-content-key.md) |
+| READY | VW-408 | [输出不变时的增量截断与证据保真](tasks/VW-408-paper-build-tools-early-cutoff.md) |
+| READY | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
+| READY | VW-410 | [增量工具缓存容量与保留预算](tasks/VW-410-paper-build-tools-bounded-retention.md) |
+| READY | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
