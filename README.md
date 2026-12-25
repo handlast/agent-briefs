@@ -1313,3 +1313,19 @@ Viktor Kämpe、Erik Sintorn、Ulf Assarsson（2013），*High Resolution Sparse
 | READY | VW-534 | [共享数据中的空间路径及观察来源](tasks/VW-534-paper-sparse-voxel-dag-spatial-path-and-provenance.md) |
 | READY | VW-535 | [分区构建、共享率和资源预算](tasks/VW-535-paper-sparse-voxel-dag-chunk-build-memory-budget.md) |
 | READY | VW-536 | [真实静态场景派生占用的独立A/B/A](tasks/VW-536-paper-sparse-voxel-dag-independent-occupancy-ab-gate.md) |
+
+
+### 论文研究第46批：从范例学习非网格图语法（22:20）
+
+Paul Merrell（2023），*Example-Based Procedural Modeling Using Graph Grammars*，ACM TOG 42(4)，DOI 10.1145/3592119，[作者项目与论文](https://paulmerrell.org/grammar/)。从自行生成的建筑范例学习局部连接规则和连续几何候选，区别既有语法交互编辑、都市分层、持久命名。先研究平面立面与轮廓的有限域，不等价于整体建筑功能或任意3D生成；固定main9b03fe4，不改生产。原始向量权威不写回。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-537 | [从真实向量建筑提取范例关系图](tasks/VW-537-paper-example-graph-grammar-actual-example-graph.md) |
+| READY | VW-538 | [可复用构件原语和连接端口提取](tasks/VW-538-paper-example-graph-grammar-primitive-interface-extraction.md) |
+| READY | VW-539 | [局部相似的规范化匹配](tasks/VW-539-paper-example-graph-grammar-local-similarity-canonical.md) |
+| READY | VW-540 | [含闭环的图语法规则推导](tasks/VW-540-paper-example-graph-grammar-cycle-aware-rule-induction.md) |
+| READY | VW-541 | [角度图的非网格几何落位](tasks/VW-541-paper-example-graph-grammar-angle-graph-coordinate-fit.md) |
+| READY | VW-542 | [局部语法与装饰构件的语义挂接](tasks/VW-542-paper-example-graph-grammar-style-aware-decoration-rules.md) |
+| READY | VW-543 | [有界随机变体与玩家锁定约束](tasks/VW-543-paper-example-graph-grammar-bounded-rule-variation-and-user-locks.md) |
+| READY | VW-544 | [范例语法多样性与真实来源的独立门禁](tasks/VW-544-paper-example-graph-grammar-independent-graph-grammar-acceptance.md) |
