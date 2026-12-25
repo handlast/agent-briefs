@@ -849,14 +849,14 @@ Bruno Lévy、Sylvain Petitjean、Nicolas Ray、Jérôme Maillot (2002), *Least 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-388 | [真实显示UV与材质重复来源审计](tasks/VW-388-paper-lscm-uv-source.md) |
+| PARTIAL | VW-388 | [真实显示UV与材质重复来源审计](tasks/VW-388-paper-lscm-uv-source.md) |
 | PARTIAL | VW-389 | [按构件和特征边划分可展开表面](tasks/VW-389-paper-lscm-chart-boundaries.md) |
-| RECEIVED | VW-390 | [单三角局部坐标及保角残差公式](tasks/VW-390-paper-lscm-triangle-conformal-energy.md) |
+| PARTIAL | VW-390 | [单三角局部坐标及保角残差公式](tasks/VW-390-paper-lscm-triangle-conformal-energy.md) |
 | PARTIAL | VW-391 | [有限chart锚定最小二乘求解](tasks/VW-391-paper-lscm-anchored-least-squares.md) |
-| RECEIVED | VW-392 | [UV全局重叠与折叠独立门禁](tasks/VW-392-paper-lscm-uv-injectivity.md) |
+| PARTIAL | VW-392 | [UV全局重叠与折叠独立门禁](tasks/VW-392-paper-lscm-uv-injectivity.md) |
 | PARTIAL | VW-393 | [米制纹理密度与图集坐标分离](tasks/VW-393-paper-lscm-world-scale-material.md) |
 | PREP_REVIEWED | VW-394 | [有界纹理图集打包和边缘隔离](tasks/VW-394-paper-lscm-atlas-packing.md) |
-| RECEIVED | VW-395 | [真实建筑UV连续性与成本独立对照](tasks/VW-395-paper-lscm-independent-uv-benchmark.md) |
+| REVISE | VW-395 | [真实建筑UV连续性与成本独立对照](tasks/VW-395-paper-lscm-independent-uv-benchmark.md) |
 
 
 **14:24 五项返工复验结案**：231/235 2/2精确tree、25/25原测，总五份53/53。231 PARTIAL：真实40/40整面删除已拒、旧单端缝/90°硬折/非边均拒；stale features可放不存在边，NaN/181°阈值导致四面体塌成重叠面仍allowed，非法cost归零。235 PARTIAL（数学/合成），整体验收门禁仍未过：1500二次型参考误差2.84e−14、合成74→54和20→15面积材料精确；所谓真实JSON取不存在w/h而默认12×6合成条带，窗口设在墙外，ID虚构。独立真实城市10quad原20→20且不改数组亦误报倒面，0.03/0.06m边缘封堵0.06/0.12m²、跨5m不同身份互换、虚构成员及小重叠PASS。不得称真实减量。GPU/像素WAIT_INPUT，无生产改动。213项68 PREP_REVIEWED/121 PARTIAL/8 REVISE/16 READY。
@@ -914,13 +914,13 @@ Jonathan Ragan-Kelley, Connelly Barnes, Andrew Adams, Sylvain Paris, Frédo Dura
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-412 | [实际研发工具的数据循环与内存访问画像](tasks/VW-412-paper-halide-actual-loop-footprint.md) |
-| RECEIVED | VW-413 | [局部数据区域及依赖边界推导](tasks/VW-413-paper-halide-region-propagation.md) |
-| RECEIVED | VW-414 | [局部深度/法线分块及邻域重叠](tasks/VW-414-paper-halide-tile-halo.md) |
-| RECEIVED | VW-415 | [真实构件数据单次遍历与中间数组缩减](tasks/VW-415-paper-halide-scan-fusion.md) |
-| RECEIVED | VW-416 | [确定性分块统计与并行归并](tasks/VW-416-paper-halide-ordered-reduction.md) |
-| RECEIVED | VW-417 | [局部重复计算与中间存储取舍](tasks/VW-417-paper-halide-recompute-storage.md) |
-| RECEIVED | VW-418 | [真实工具计算组织方式的独立A/B/A验收](tasks/VW-418-paper-halide-schedule-benchmark.md) |
+| PARTIAL | VW-412 | [实际研发工具的数据循环与内存访问画像](tasks/VW-412-paper-halide-actual-loop-footprint.md) |
+| PARTIAL | VW-413 | [局部数据区域及依赖边界推导](tasks/VW-413-paper-halide-region-propagation.md) |
+| REVISE | VW-414 | [局部深度/法线分块及邻域重叠](tasks/VW-414-paper-halide-tile-halo.md) |
+| REVISE | VW-415 | [真实构件数据单次遍历与中间数组缩减](tasks/VW-415-paper-halide-scan-fusion.md) |
+| PARTIAL | VW-416 | [确定性分块统计与并行归并](tasks/VW-416-paper-halide-ordered-reduction.md) |
+| REVISE | VW-417 | [局部重复计算与中间存储取舍](tasks/VW-417-paper-halide-recompute-storage.md) |
+| REVISE | VW-418 | [真实工具计算组织方式的独立A/B/A验收](tasks/VW-418-paper-halide-schedule-benchmark.md) |
 
 
 **15:26 第28/29批396–411独立验收结案**：16/16精确SHA/bytes/tree，39/39新增原始测试（14+10+8+7）。Node24.24/Python3.12可实际复跑五套原归档工具，38/38原测试、8/8原CLI，另独立63源码pin、9/9原CLI；先前Node18的两个capture版本阻塞已排除，真实GPU/像素/实战仍WAIT_INPUT。真实原数据分别为CHC387件4644tri768ray/737hit、depth4225样本/436严格法线、facade30栋12641件/3892有效矩形、extrusion30选定、numeric 263/1827定向。五套工具可分别复跑，不等于同一源整栋全链路已成功。
@@ -945,3 +945,8 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 
 
 **15:52 两批回执**：VW412–418七份/报告48,094B、388/390/392/395四份定向返工/报告90,932B，全部独立SHA/字节与报告匹配，固定产品基线10a9fb36，只新增独立docs/tests/tools。按四组原生Sol复跑真实原工具（本机Node24）与独立负例，未改生产。最新状态243项71PREP/139PARTIAL/15REVISE/11RECEIVED/7READY。
+
+
+**15:58 第30批412–418独立验收结案**：7/7 exact、11/11原测，独立固定62/63源码blob，Node24实际归档depth/extrusion/facade及其它原CLI 9/9可运行。412 PARTIAL仅静态AST；候选2178读/3.7ms为手写合成，真实raster p50 46.781ms、独立tracemalloc峰2,388,776B、27864位置读取及16460像素循环；真实3栋30件135对/12重叠。413 PARTIAL：1000有限矩形、真实400区域min/8层零差，原验证全图越halo仍MATCH、非法NaN半径/非整数通过。414 REVISE：8450次全图调用非tile；原436严格真实法线 vs候选1038，281共有全超0.001°、max57.135°，额外757/漏155。415 REVISE：真实facade3892/3892与extrusion30/30均MISSING_MATERIAL，两个自写简化函数并未调用原工具；投影15568→3892读不保真实几何/身份，不同ID/位置/角度同hash、真实owner/yaw/退化漏。416 PARTIAL：真实投影133/3892件各50独立乱序分块零差，极端[1e16,1,1]不同chunk结果不等仍PASS，NaN/负/无身份等可过，非真并行。417 REVISE：合成sqrt，前策略中间数组未释放、源在tracemalloc之外，非完整峰值，fsum与朴素n262144差0.008159637；真实独立深度子阶段三组同语义可相等但非候选。418 REVISE：65²合成、仅总和、A2复用源；真实反射错位2490/3969内点仍ok（sum仅2.91e−11），随机热26次p50 full1.268/tile1.327ms无提速结论。四个REVISE已逐原任务补失败与验收，三PARTIAL限内核。
+
+**15:58 第27批四项UV R2独立验收**：4/4 exact，20/20原测。388 PARTIAL：真实两seed六栋3165成员/75960顶点/37980三角五属性与index原始位型和真实role都匹配，旧58B桩实质修复；但LOD tier-local offsets直接读取compact index，漏18252/重复18252/错成员19428真实三角，首栋接缝键4500→2332（非像素缝），伪hash/身份/空范围仍过。390 PARTIAL：37980真实面+1000独立100位Decimal普通比例测试全对，最大面积/CR/能量误差5.6844e−14/3.4281e−14/1.7054e−13；旧面积75vs7.5、反射及极小普通面已修，超极端有限比例仍误拒/除零，非法bool/索引/零UV仍ok。392 PARTIAL：30/30旧嵌套、2379独立精确交集含1550正例零差，唯一ID顺序不变；非法重复/空NaN id、bool、混合元数据、过大整数仍异常或假PASS，限合法binary64精确核。395 REVISE：真实A/B UV数组及独立A2全原属性稳定，默认盒已修，但933/1802成员错误读取LOD局部范围、10152/21624真三角漏并重复同数，846未变却100% adopted；独立全真实B出现7648零面积（A0）、1912非零反绕、3824正面积重叠对、532原连续同角色/法线边被裂开，真实能量三栋2.191×/2.950×/2.369×。原完整CPU 2,854,368B，候选A遗漏518,976B aCol，额外345,984B仅并存。真实源码变更后伪pin仍允许；严禁作为当前UV替换。四任务原文件已补本轮结论与门禁。GPU/像素/实战均WAIT_INPUT，无生产修改。合计11份31/31原测，6 PARTIAL、5 REVISE。243项71PREP/145PARTIAL/20REVISE/7READY，0 RECEIVED。
