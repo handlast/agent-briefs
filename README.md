@@ -487,14 +487,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-284 | [论文拆解：现有假光、环境光和材质消费链路审计](tasks/VW-284-paper-irradiance-sh-ambient-path-audit.md) |
-| RECEIVED | VW-285 | [论文拆解：球面环境光自制样本与立体角积分真值](tasks/VW-285-paper-irradiance-sh-solid-angle-sampling.md) |
-| RECEIVED | VW-286 | [论文拆解：九维球谐表示的基函数与坐标约定](tasks/VW-286-paper-irradiance-sh-sh-nine-basis-contract.md) |
-| RECEIVED | VW-287 | [论文拆解：低频漫反射卷积与法线着色公式原型](tasks/VW-287-paper-irradiance-sh-diffuse-convolution-evaluator.md) |
-| RECEIVED | VW-288 | [论文拆解：日夜预设的线性系数混合与缓存身份](tasks/VW-288-paper-irradiance-sh-day-night-coefficient-blend.md) |
-| RECEIVED | VW-289 | [论文拆解：方向性环境填充光与现有材质/遮蔽组合合同](tasks/VW-289-paper-irradiance-sh-material-composition-contract.md) |
-| RECEIVED | VW-290 | [论文拆解：九系数着色的数据上传及隔离WebGL性能探针](tasks/VW-290-paper-irradiance-sh-shader-resource-capability.md) |
-| RECEIVED | VW-291 | [论文拆解：都市漫反射环境填充光质量及成本独立验收](tasks/VW-291-paper-irradiance-sh-environment-light-independent-gate.md) |
+| PARTIAL | VW-284 | [论文拆解：现有假光、环境光和材质消费链路审计](tasks/VW-284-paper-irradiance-sh-ambient-path-audit.md) |
+| PREP_REVIEWED | VW-285 | [论文拆解：球面环境光自制样本与立体角积分真值](tasks/VW-285-paper-irradiance-sh-solid-angle-sampling.md) |
+| PREP_REVIEWED | VW-286 | [论文拆解：九维球谐表示的基函数与坐标约定](tasks/VW-286-paper-irradiance-sh-sh-nine-basis-contract.md) |
+| PREP_REVIEWED | VW-287 | [论文拆解：低频漫反射卷积与法线着色公式原型](tasks/VW-287-paper-irradiance-sh-diffuse-convolution-evaluator.md) |
+| PREP_REVIEWED | VW-288 | [论文拆解：日夜预设的线性系数混合与缓存身份](tasks/VW-288-paper-irradiance-sh-day-night-coefficient-blend.md) |
+| PREP_REVIEWED | VW-289 | [论文拆解：方向性环境填充光与现有材质/遮蔽组合合同](tasks/VW-289-paper-irradiance-sh-material-composition-contract.md) |
+| PARTIAL | VW-290 | [论文拆解：九系数着色的数据上传及隔离WebGL性能探针](tasks/VW-290-paper-irradiance-sh-shader-resource-capability.md) |
+| PARTIAL | VW-291 | [论文拆解：都市漫反射环境填充光质量及成本独立验收](tasks/VW-291-paper-irradiance-sh-environment-light-independent-gate.md) |
 
 ## 论文研究第15批（Mogul et al., 1997）
 
@@ -502,13 +502,13 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-292 | [论文拆解：真实状态传输中可复用旧版本的比例审查](tasks/VW-292-paper-http-delta-wire-trace-eligibility.md) |
-| RECEIVED | VW-293 | [论文拆解：差分数据基线版本与接收方确认的离线合同](tasks/VW-293-paper-http-delta-base-identity-contract.md) |
-| RECEIVED | VW-294 | [论文拆解：字节级差分与普通压缩的四路独立样机](tasks/VW-294-paper-http-delta-byte-delta-codec-comparison.md) |
-| RECEIVED | VW-295 | [论文拆解：多个候选旧版本保留的资源与收益折中](tasks/VW-295-paper-http-delta-baseline-cache-cost.md) |
-| RECEIVED | VW-296 | [论文拆解：传输差分的实际总延迟与带宽盈亏模型](tasks/VW-296-paper-http-delta-end-to-end-time-model.md) |
-| RECEIVED | VW-297 | [论文拆解：按数据类型和成本选择完整或差分的离线规则](tasks/VW-297-paper-http-delta-adaptive-format-selector.md) |
-| RECEIVED | VW-298 | [论文拆解：差分传输完整性及总流量的独立回放验收](tasks/VW-298-paper-http-delta-delta-independent-replay-gate.md) |
+| PARTIAL | VW-292 | [论文拆解：真实状态传输中可复用旧版本的比例审查](tasks/VW-292-paper-http-delta-wire-trace-eligibility.md) |
+| PREP_REVIEWED | VW-293 | [论文拆解：差分数据基线版本与接收方确认的离线合同](tasks/VW-293-paper-http-delta-base-identity-contract.md) |
+| PREP_REVIEWED | VW-294 | [论文拆解：字节级差分与普通压缩的四路独立样机](tasks/VW-294-paper-http-delta-byte-delta-codec-comparison.md) |
+| PREP_REVIEWED | VW-295 | [论文拆解：多个候选旧版本保留的资源与收益折中](tasks/VW-295-paper-http-delta-baseline-cache-cost.md) |
+| PREP_REVIEWED | VW-296 | [论文拆解：传输差分的实际总延迟与带宽盈亏模型](tasks/VW-296-paper-http-delta-end-to-end-time-model.md) |
+| PREP_REVIEWED | VW-297 | [论文拆解：按数据类型和成本选择完整或差分的离线规则](tasks/VW-297-paper-http-delta-adaptive-format-selector.md) |
+| REVISE | VW-298 | [论文拆解：差分传输完整性及总流量的独立回放验收](tasks/VW-298-paper-http-delta-delta-independent-replay-gate.md) |
 
 ## 论文研究第16批（Donnelly & Lauritzen, 2006）
 
@@ -546,14 +546,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| REVISE | VW-315 | [论文拆解：向量式立面图案的现有材质链路审查](tasks/VW-315-paper-vector-texture-surface-mask-audit.md) |
-| REVISE | VW-316 | [论文拆解：分辨率无关的二维路径及局部坐标合同](tasks/VW-316-paper-vector-texture-parametric-path-contract.md) |
-| REVISE | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
-| REVISE | VW-318 | [论文拆解：采样点到曲线的最近距离及可验证误差](tasks/VW-318-paper-vector-texture-curve-distance-reference.md) |
-| REVISE | VW-319 | [论文拆解：二维路径分区与保守候选访问](tasks/VW-319-paper-vector-texture-path-cell-candidates.md) |
-| REVISE | VW-320 | [论文拆解：斜视角与缩放下的解析边缘覆盖率](tasks/VW-320-paper-vector-texture-anisotropic-coverage.md) |
-| REVISE | VW-321 | [论文拆解：多层向量遮罩与表面角色的材质组合](tasks/VW-321-paper-vector-texture-layered-matte-material.md) |
-| REVISE | VW-322 | [论文拆解：向量图案清晰度、资源与成本独立A/B验收](tasks/VW-322-paper-vector-texture-vector-texture-independent-gate.md) |
+| RECEIVED | VW-315 | [论文拆解：向量式立面图案的现有材质链路审查](tasks/VW-315-paper-vector-texture-surface-mask-audit.md) |
+| RECEIVED | VW-316 | [论文拆解：分辨率无关的二维路径及局部坐标合同](tasks/VW-316-paper-vector-texture-parametric-path-contract.md) |
+| RECEIVED | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
+| RECEIVED | VW-318 | [论文拆解：采样点到曲线的最近距离及可验证误差](tasks/VW-318-paper-vector-texture-curve-distance-reference.md) |
+| RECEIVED | VW-319 | [论文拆解：二维路径分区与保守候选访问](tasks/VW-319-paper-vector-texture-path-cell-candidates.md) |
+| RECEIVED | VW-320 | [论文拆解：斜视角与缩放下的解析边缘覆盖率](tasks/VW-320-paper-vector-texture-anisotropic-coverage.md) |
+| RECEIVED | VW-321 | [论文拆解：多层向量遮罩与表面角色的材质组合](tasks/VW-321-paper-vector-texture-layered-matte-material.md) |
+| RECEIVED | VW-322 | [论文拆解：向量图案清晰度、资源与成本独立A/B验收](tasks/VW-322-paper-vector-texture-vector-texture-independent-gate.md) |
 
 
 ### 论文任务独立复验（09:30）
@@ -654,3 +654,7 @@ Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transp
 - 268–275 R2（21/21原单测）：270有限关系评分300组误差≤1.11e−15，271局部坐标软视觉评分，274固定有限图增量评分600次对照误差≤4.37e−11，100件4950边中位增量0.062ms vs 全量1.763ms（约28.4倍，仅离线评分）。268/269/272/273/275保留静态家具数据、旋转AABB、身份事务、候选生成、离散BFS（41472组闭包零差）；269检查顺序会漏判、275非法布局仍通过，禁止作为实际碰撞/通行门禁。全73份本轮新来件独立复核结束，不改生产或实机断言。
 
 **11:12新增回执与主线记录**：284–291、292–298、299–306、307–314共31份独立原件，字节/SHA匹配，均以产品提交 `b93a871` 为原始固定基线，正由Sol复核。主线 `2891b6b` 已按批准归档遮挡离线诊断工具（11文件），真实运行时剔除未启用；`caaf1f5` 增加统一研发工具索引，README与AGENTS均有接手入口。新任务基线查最新main，旧回执仍按原基线复验，不能凭新main状态替代原件校验。
+
+**11:14补充**：315–322八份返工已收齐、原件校验一致，原基线 b93a871，独立复核中。284–291、292–298 R2 已复核完成。
+- 284–291：8/8精确树、30/30原测试。285–289受限球谐基/投影/漫反射卷积/线性混合/有限光照组合可复用；真实均光π、低阶二次解析误差低，但窄亮源误差大，不能遮挡/局部灯替代。284静态源、290静态格式预算、291有限proxy诊断部分可用，伪证明和实际GPU仍未验。
+- 292–298：7/7精确树、22/22原测试。293–297受限可信输入身份/字节差分/有限缓存/成本模型/固定选择规则可用；294独立705组字节往返全部精确，自制局部修改压缩差分79B vs全压4301B，但编码8.794ms vs0.671ms，交换次序差分可能更大，真实WS未知。292静态源部分可留，298乱序/旧序与负预算门禁仍误通过，REVISE；务必以真实传输记录独立验证。
