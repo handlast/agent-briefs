@@ -1297,3 +1297,19 @@ Marc Shapiro、Nuno Preguiça、Carlos Baquero、Marek Zawirski（2011），*Con
 - 503：真实两seed×1/30栋×20轮；所谓subcall其实整楼重算，真实ne_01 1081件cx+3/baseY+1 guard不变但position/UV/member变化，NaN与负加速比通过；禁止宣称实战提速。504：真实387/423/440/387，A摘要可重复，但复制A1改token、假source/ghost/错seed/memberCount0/负bytes仍PASS。实测网络/GPU/生产WAIT。
 
 **21:30 五批汇总**：VW473–512 全40/40原件/tree验证（481–488同时复核精确组合tree），原样131/151单测通过，20项环境路径报错；24 PARTIAL、16 REVISE，16项原任务已逐条补具体返工原因。未合入产品main，无生产改动。
+
+
+### 论文研究第45批：眼睛的静态派生占用压缩（21:50）
+
+Viktor Kämpe、Erik Sintorn、Ulf Assarsson（2013），*High Resolution Sparse Voxel DAGs*，ACM TOG 32(4), Article 101，DOI 10.1145/2461912.2462024，[机构记录](https://research.chalmers.se/publication/182658)。研究二值占用数据的相同子树共享，原始向量与材质不变；区别三角层级、几何共享和连接压缩。空间实例与共享节点分离；栅格误差和压缩误差分开。不改生产或原始几何、碰撞、权威，也不声称有现成GPU收益。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-529 | [眼睛的真实静态建筑占用数据合同](tasks/VW-529-paper-sparse-voxel-dag-actual-source-occupancy-contract.md) |
+| READY | VW-530 | [向量表面到二值占用采样的独立真值](tasks/VW-530-paper-sparse-voxel-dag-surface-sampling-oracle.md) |
+| READY | VW-531 | [稀疏八叉树占用基线](tasks/VW-531-paper-sparse-voxel-dag-octree-occupancy-reference.md) |
+| READY | VW-532 | [自底向上相同子树合并](tasks/VW-532-paper-sparse-voxel-dag-bottom-up-subtree-sharing.md) |
+| READY | VW-533 | [紧凑节点表与独立完整解码](tasks/VW-533-paper-sparse-voxel-dag-packed-node-table-and-decoder.md) |
+| READY | VW-534 | [共享数据中的空间路径及观察来源](tasks/VW-534-paper-sparse-voxel-dag-spatial-path-and-provenance.md) |
+| READY | VW-535 | [分区构建、共享率和资源预算](tasks/VW-535-paper-sparse-voxel-dag-chunk-build-memory-budget.md) |
+| READY | VW-536 | [真实静态场景派生占用的独立A/B/A](tasks/VW-536-paper-sparse-voxel-dag-independent-occupancy-ab-gate.md) |
