@@ -337,14 +337,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-204 | [论文拆解：现有夜景假光与多灯分组适用链路](tasks/VW-204-paper-clustered-shading-light-consumer-audit.md) |
-| RECEIVED | VW-205 | [论文拆解：三维光照分区的深度切片与坐标合同](tasks/VW-205-paper-clustered-shading-view-depth-cluster-address.md) |
-| RECEIVED | VW-206 | [论文拆解：局部光源与分区的保守相交测试](tasks/VW-206-paper-clustered-shading-conservative-volume-assignment.md) |
-| RECEIVED | VW-207 | [论文拆解：稳定灯光身份与紧凑索引表](tasks/VW-207-paper-clustered-shading-packed-light-lists.md) |
-| RECEIVED | VW-208 | [论文拆解：表面法线筛灯的保守约束](tasks/VW-208-paper-clustered-shading-normal-cone-culling.md) |
-| RECEIVED | VW-209 | [论文拆解：多灯成本封顶、重复与溢出可解释退化](tasks/VW-209-paper-clustered-shading-light-budget-overflow.md) |
-| RECEIVED | VW-210 | [论文拆解：WebGL2灯表读取及兼容性隔离探针](tasks/VW-210-paper-clustered-shading-webgl-light-list-capability.md) |
-| RECEIVED | VW-211 | [论文拆解：都市多光源分组的质量和性能独立门禁](tasks/VW-211-paper-clustered-shading-night-light-independent-benchmark.md) |
+| PARTIAL | VW-204 | [论文拆解：现有夜景假光与多灯分组适用链路](tasks/VW-204-paper-clustered-shading-light-consumer-audit.md) |
+| PREP_REVIEWED | VW-205 | [论文拆解：三维光照分区的深度切片与坐标合同](tasks/VW-205-paper-clustered-shading-view-depth-cluster-address.md) |
+| PREP_REVIEWED | VW-206 | [论文拆解：局部光源与分区的保守相交测试](tasks/VW-206-paper-clustered-shading-conservative-volume-assignment.md) |
+| PREP_REVIEWED | VW-207 | [论文拆解：稳定灯光身份与紧凑索引表](tasks/VW-207-paper-clustered-shading-packed-light-lists.md) |
+| PARTIAL | VW-208 | [论文拆解：表面法线筛灯的保守约束](tasks/VW-208-paper-clustered-shading-normal-cone-culling.md) |
+| PARTIAL | VW-209 | [论文拆解：多灯成本封顶、重复与溢出可解释退化](tasks/VW-209-paper-clustered-shading-light-budget-overflow.md) |
+| PARTIAL | VW-210 | [论文拆解：WebGL2灯表读取及兼容性隔离探针](tasks/VW-210-paper-clustered-shading-webgl-light-list-capability.md) |
+| PARTIAL | VW-211 | [论文拆解：都市多光源分组的质量和性能独立门禁](tasks/VW-211-paper-clustered-shading-night-light-independent-benchmark.md) |
 
 ## 论文研究第05批（Heitz & Neyret, 2018）
 
@@ -412,14 +412,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-244 | [论文拆解：真实渲染索引、顶点变换与排序边界审查](tasks/VW-244-paper-triangle-order-draw-index-authority-audit.md) |
-| RECEIVED | VW-245 | [论文拆解：顶点复用缓存的独立模拟与指标](tasks/VW-245-paper-triangle-order-vertex-cache-simulator.md) |
-| RECEIVED | VW-246 | [论文拆解：相邻三角形排序的最小离线候选](tasks/VW-246-paper-triangle-order-adjacency-reorder-draft.md) |
-| RECEIVED | VW-247 | [论文拆解：不透明表面重复绘制的参考计数器](tasks/VW-247-paper-triangle-order-opaque-overdraw-reference.md) |
-| RECEIVED | VW-248 | [论文拆解：三角批内重排时缓存复用与过绘折中](tasks/VW-248-paper-triangle-order-cluster-order-tradeoff.md) |
-| RECEIVED | VW-249 | [论文拆解：三角形置换的材质、身份及显示等价门禁](tasks/VW-249-paper-triangle-order-permutation-provenance-gate.md) |
-| RECEIVED | VW-250 | [论文拆解：网格重排结果的缓存、失效与主线程成本](tasks/VW-250-paper-triangle-order-reorder-cache-cost-lifecycle.md) |
-| RECEIVED | VW-251 | [论文拆解：真实三角顺序优化的独立性能和画面A/B](tasks/VW-251-paper-triangle-order-index-reorder-independent-ab.md) |
+| PARTIAL | VW-244 | [论文拆解：真实渲染索引、顶点变换与排序边界审查](tasks/VW-244-paper-triangle-order-draw-index-authority-audit.md) |
+| PREP_REVIEWED | VW-245 | [论文拆解：顶点复用缓存的独立模拟与指标](tasks/VW-245-paper-triangle-order-vertex-cache-simulator.md) |
+| PARTIAL | VW-246 | [论文拆解：相邻三角形排序的最小离线候选](tasks/VW-246-paper-triangle-order-adjacency-reorder-draft.md) |
+| PARTIAL | VW-247 | [论文拆解：不透明表面重复绘制的参考计数器](tasks/VW-247-paper-triangle-order-opaque-overdraw-reference.md) |
+| REVISE | VW-248 | [论文拆解：三角批内重排时缓存复用与过绘折中](tasks/VW-248-paper-triangle-order-cluster-order-tradeoff.md) |
+| REVISE | VW-249 | [论文拆解：三角形置换的材质、身份及显示等价门禁](tasks/VW-249-paper-triangle-order-permutation-provenance-gate.md) |
+| PARTIAL | VW-250 | [论文拆解：网格重排结果的缓存、失效与主线程成本](tasks/VW-250-paper-triangle-order-reorder-cache-cost-lifecycle.md) |
+| PARTIAL | VW-251 | [论文拆解：真实三角顺序优化的独立性能和画面A/B](tasks/VW-251-paper-triangle-order-index-reorder-independent-ab.md) |
 
 ## 论文研究第10批（Merrell, Schkufza & Koltun, 2010）
 
@@ -427,14 +427,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-252 | [论文拆解：建筑需求到房间布局的真实接口审查](tasks/VW-252-paper-building-layout-program-consumer-audit.md) |
-| RECEIVED | VW-253 | [论文拆解：建筑功能需求的概率模型与可解释输出](tasks/VW-253-paper-building-layout-program-probability.md) |
-| RECEIVED | VW-254 | [论文拆解：楼层面积分配与不可行需求的前置验证](tasks/VW-254-paper-building-layout-area-budget-feasibility.md) |
-| RECEIVED | VW-255 | [论文拆解：房间邻接、功能分区及成本函数](tasks/VW-255-paper-building-layout-adjacency-objective.md) |
-| RECEIVED | VW-256 | [论文拆解：随机优化的可逆布局编辑与接受规则](tasks/VW-256-paper-building-layout-layout-search-mutations.md) |
-| RECEIVED | VW-257 | [论文拆解：多层功能角色分配及共享核心预留](tasks/VW-257-paper-building-layout-floor-allocation-stacking.md) |
-| RECEIVED | VW-258 | [论文拆解：平面方案输出到向量构件的中性接口](tasks/VW-258-paper-building-layout-layout-canonical-vector-handoff.md) |
-| RECEIVED | VW-259 | [论文拆解：室内自动布局的随机搜索质量与真实性门禁](tasks/VW-259-paper-building-layout-layout-search-independent-gate.md) |
+| PARTIAL | VW-252 | [论文拆解：建筑需求到房间布局的真实接口审查](tasks/VW-252-paper-building-layout-program-consumer-audit.md) |
+| PARTIAL | VW-253 | [论文拆解：建筑功能需求的概率模型与可解释输出](tasks/VW-253-paper-building-layout-program-probability.md) |
+| PARTIAL | VW-254 | [论文拆解：楼层面积分配与不可行需求的前置验证](tasks/VW-254-paper-building-layout-area-budget-feasibility.md) |
+| PARTIAL | VW-255 | [论文拆解：房间邻接、功能分区及成本函数](tasks/VW-255-paper-building-layout-adjacency-objective.md) |
+| REVISE | VW-256 | [论文拆解：随机优化的可逆布局编辑与接受规则](tasks/VW-256-paper-building-layout-layout-search-mutations.md) |
+| REVISE | VW-257 | [论文拆解：多层功能角色分配及共享核心预留](tasks/VW-257-paper-building-layout-floor-allocation-stacking.md) |
+| REVISE | VW-258 | [论文拆解：平面方案输出到向量构件的中性接口](tasks/VW-258-paper-building-layout-layout-canonical-vector-handoff.md) |
+| REVISE | VW-259 | [论文拆解：室内自动布局的随机搜索质量与真实性门禁](tasks/VW-259-paper-building-layout-layout-search-independent-gate.md) |
 
 ## 论文研究第11批（McGuire, Mara & Luebke, 2012）
 
@@ -457,14 +457,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-268 | [论文拆解：现有家具模板和真实房间关系审查](tasks/VW-268-paper-furniture-layout-furniture-relationship-audit.md) |
-| RECEIVED | VW-269 | [论文拆解：家具用途对应的使用空间与方向约束](tasks/VW-269-paper-furniture-layout-semantic-use-clearance.md) |
-| RECEIVED | VW-270 | [论文拆解：功能组距离、朝向与关系评分](tasks/VW-270-paper-furniture-layout-functional-pairing-energy.md) |
-| RECEIVED | VW-271 | [论文拆解：室内视觉平衡与几何轴线的可解释软代价](tasks/VW-271-paper-furniture-layout-visual-composition-soft-energy.md) |
-| RECEIVED | VW-272 | [论文拆解：手工固定家具与可逆布局提议](tasks/VW-272-paper-furniture-layout-locked-objects-proposals.md) |
-| RECEIVED | VW-273 | [论文拆解：多个布局方案的随机采样与差异性](tasks/VW-273-paper-furniture-layout-stochastic-suggestions-diversity.md) |
-| RECEIVED | VW-274 | [论文拆解：家具方案生成的可取消任务与成本上界](tasks/VW-274-paper-furniture-layout-interactive-sampling-cost.md) |
-| RECEIVED | VW-275 | [论文拆解：功能可用、审美差异及候选多样性验收](tasks/VW-275-paper-furniture-layout-furniture-suggestions-independent-gate.md) |
+| PARTIAL | VW-268 | [论文拆解：现有家具模板和真实房间关系审查](tasks/VW-268-paper-furniture-layout-furniture-relationship-audit.md) |
+| PARTIAL | VW-269 | [论文拆解：家具用途对应的使用空间与方向约束](tasks/VW-269-paper-furniture-layout-semantic-use-clearance.md) |
+| PREP_REVIEWED | VW-270 | [论文拆解：功能组距离、朝向与关系评分](tasks/VW-270-paper-furniture-layout-functional-pairing-energy.md) |
+| PREP_REVIEWED | VW-271 | [论文拆解：室内视觉平衡与几何轴线的可解释软代价](tasks/VW-271-paper-furniture-layout-visual-composition-soft-energy.md) |
+| PARTIAL | VW-272 | [论文拆解：手工固定家具与可逆布局提议](tasks/VW-272-paper-furniture-layout-locked-objects-proposals.md) |
+| PARTIAL | VW-273 | [论文拆解：多个布局方案的随机采样与差异性](tasks/VW-273-paper-furniture-layout-stochastic-suggestions-diversity.md) |
+| PREP_REVIEWED | VW-274 | [论文拆解：家具方案生成的可取消任务与成本上界](tasks/VW-274-paper-furniture-layout-interactive-sampling-cost.md) |
+| PARTIAL | VW-275 | [论文拆解：功能可用、审美差异及候选多样性验收](tasks/VW-275-paper-furniture-layout-furniture-suggestions-independent-gate.md) |
 
 ## 论文研究第13批（Rossignac, 1999）
 
@@ -645,3 +645,10 @@ Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transp
 - 260–267 R2：8/8树、26/26原单测；261独立998透视+998正交反投影（有限、常规对称矩阵），262矩形min哨兵滤波587格零差，263正交有限平面法线200组误差≤1.48e−6度，266有限线性光照组合受限预验收。260静态清单、264/265局部遮蔽/滤波原型保留。267仍接受伪数组、负晕影，禁止作为门禁。
 - 339原件90例只是伪地块内缩，不是最终墙面，独立90/90周长差>1mm、最大2.577m且哈希随机；已用真正生成/烘焙数据90楼、900实际部件分析，760支持角色的单件固定期全部非整数闭合，≤2%试拟208/760，≤12%684/760，最大30%。未授权缩放，必须按最终连续墙面来源与真实材质周期修订，保持REVISE。
 - 340–347：8/8树、14/14原测试。341精确排序有限唯一身份样本、342常权/浮点累加、343权重误差研究、344内存估算保留受限数学；重复ID/零alpha、零权重/非有限、精度模拟与真实路由均需修。340误扫跨构造器，345错误路由，346未有真GL查询，347伪画面门禁，均REVISE，实际GPU未知。
+
+
+**11:05集中返工复验完成**：另32份精确树和原测试已匹配，保留如下受限成果：
+- 204–211 R2（17/17原单测）：205有限正深度切片/索引双射，206有限静态球-AABB1000组零差，207受限非负Uint32打包。208显式角度10201解析对照正确、旧接口仍误剔；209极端能量溢出；210真实GL未测；211仅模拟辐照度零差，分配本身仍全枚举。204仅静态来源清单。
+- 244–251 R2（15/15原单测）：245在固定合法索引/缓存配置900组FIFO/LRU真值正确；246、247、250、251可保留部分核心，但负/非有限/版本生命周期、真实三角覆盖与颜色应另修。249跨材质交换误判通过、248负代价与非法预算，保持REVISE。
+- 252–259 R2（17/17原单测）：252真实三份资料盘点，253–255有限概率/面积/共边软硬算子可留。256–259 NaN、重复ID/错误楼层共享墙与布局gate假通过，均需修。
+- 268–275 R2（21/21原单测）：270有限关系评分300组误差≤1.11e−15，271局部坐标软视觉评分，274固定有限图增量评分600次对照误差≤4.37e−11，100件4950边中位增量0.062ms vs 全量1.763ms（约28.4倍，仅离线评分）。268/269/272/273/275保留静态家具数据、旋转AABB、身份事务、候选生成、离散BFS（41472组闭包零差）；269检查顺序会漏判、275非法布局仍通过，禁止作为实际碰撞/通行门禁。全73份本轮新来件独立复核结束，不改生产或实机断言。
