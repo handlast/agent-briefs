@@ -20,7 +20,7 @@
       "额度成本及回归风险",
       "同分优先可逆小切片和已有编号"
     ],
-    "dispatch_policy": "Priority is not approval or readiness. No automatic dispatch, no renumbering, no relocation, no main/product changes. Select tasks explicitly before implementation.",
+    "dispatch_policy": "Priority is not acceptance or readiness. Dot does not automatically dispatch or start implementation. On 2026-12-26 owner separately authorized another agent to automatically pick eligible existing P0/P1 tasks; that designated agent must check latest index, status, dependencies and claims; skip already claimed, completed/released, blocked or unverified legacy tasks. No automatic P2/P3 work or unnumbered drafts. No renumbering, relocation, or product/main push.",
     "update_triggers": [
       "独立回执验收",
       "真实main与体验入口证据变化",
@@ -295,6 +295,10 @@
       "to": "P0",
       "reason": "Owner explicitly prioritizes paper 50 QuickCheck and all directly associated joint validation gates, after repeated unit-test passes but integrated false positives; blocked/acceptance statuses unchanged.",
       "unlock_condition": "real inputs, independent oracle, truthful coverage, replayable results; owner selects before implementation"
+    },
+    {
+      "date": "2026-12-26T01:05:31+08:00",
+      "reason": "Owner reports a separately authorized agent automatically picks P0/P1 tasks. Dot stays in research, priority, receipt and acceptance role; eligible queue only, no duplicate claims."
     }
   ],
   "research_priority_overrides": [
@@ -368,7 +372,7 @@
           ]
         }
       ],
-      "execution": "P0 is priority only; no implementation or dispatch without explicit selection."
+      "execution": "Unnumbered drafts remain planning only. Existing eligible numbered P0/P1 work may be picked by the owner's separately authorized agent, not automatically dispatched by Dot. Acceptance status and prerequisites remain binding."
     }
   ]
 }
