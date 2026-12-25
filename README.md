@@ -585,3 +585,19 @@ VW-220～258、260～322：102项随附单测通过，尚不满足各自任务�
 **10:12 第19批植物生成复核（VW-323～330）：** 八项均有实质算法或数据，47项随附单测通过，未满足完整离线合同。修订重点：323注释或移除树体仍误报调用；324反向边与叶簇ID冲突；325保留已独立验证的网格搜索（600组与暴力真值一致，访问84,000→14,442），修正过期索引、非有限输入与重合竞争点；326枝段穿过薄障碍物，节点预算须整数；327极端有限光值溢出；328保留实际向外绕序网格，解决枝环空隙/退化与叶片验证；329保留实际撤销/计时，修缓存键/容量；330必须读真实候选而非替代递归样本，验证环、孤立节点、相机投影与多样性。勿重复已验证算法，无GPU/实机结论。
 
 **10:13 第二轮遮挡剔除复核（VW-189～195）：** 七项修复确有实质，19项原单测通过；保留动态源码锚点、正常层级、非法代际拦截、深度保守规则、撤销代际单调、零容量拒绝和真实合成ID集合A/B/A。剩余阻断：189无查询证明仍跳过、190大坐标浮点消减误剔除（真值+0.5，计算−0.5）、191未发行查询可伪造结果且长期不重查、192零覆盖与反转矩形、193同key过期结果覆盖新结果及无界历史、194小数容量/丢失context仍标可用、195 pending+可见的陈旧标签被误剔除，合成真值与缓存同源。仅针对这些反例继续修订，实机与GPU仍未验。
+
+
+### 论文研究第20批：逐面纹理、邻面过滤与资源（10:20）
+
+Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Production Rendering*；[DOI 10.1111/j.1467-8659.2008.01253.x](https://doi.org/10.1111/j.1467-8659.2008.01253.x)，[Eurographics 原文](https://diglib.eg.org/items/3ff80cb9-c0b7-453f-b923-97285de930fa)。用途：静态构件面间取样和资源验证，区别已有UV相位、抗重复和矢量纹理研究。真实输入与候选不得由常量或替代样本冒充，保留已验证成果，缺输入/实验标PARTIAL或WAIT_INPUT。无生产改动。
+
+| 状态 | 编号 | 任务 |
+|---|---|---|
+| READY | VW-331 | [论文拆解：逐面纹理适用性与真实材质调用链](tasks/VW-331-paper-ptex-existing-consumer.md) |
+| READY | VW-332 | [论文拆解：局部面坐标及有向边转换](tasks/VW-332-paper-ptex-face-local-frame.md) |
+| READY | VW-333 | [论文拆解：邻接拓扑、边界与材质隔断](tasks/VW-333-paper-ptex-adjacency-graph.md) |
+| READY | VW-334 | [论文拆解：按表面尺度分配各面纹理分辨率](tasks/VW-334-paper-ptex-resolution-budget.md) |
+| READY | VW-335 | [论文拆解：不同分辨率邻面的边缘连续滤波](tasks/VW-335-paper-ptex-cross-edge-filter.md) |
+| READY | VW-336 | [论文拆解：远景多面覆盖与各向异性取样](tasks/VW-336-paper-ptex-minification-footprint.md) |
+| READY | VW-337 | [论文拆解：逐面纹理页、层级缓存与稳定更新](tasks/VW-337-paper-ptex-face-page-residency.md) |
+| READY | VW-338 | [论文拆解：接缝、保真与资源独立验收](tasks/VW-338-paper-ptex-independent-seam-gate.md) |
