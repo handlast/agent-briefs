@@ -794,14 +794,14 @@ Niloy J. Mitra、Leonidas J. Guibas、Mark Pauly (2006), *Partial and Approximat
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-372 | [真实构件重复来源、身份和属性审计](tasks/VW-372-paper-geometry-symmetry-repeat-source-audit.md) |
-| READY | VW-373 | [局部几何签名与重复候选筛选](tasks/VW-373-paper-geometry-symmetry-local-signature.md) |
-| READY | VW-374 | [局部匹配后的变换候选与聚类](tasks/VW-374-paper-geometry-symmetry-transform-vote.md) |
-| READY | VW-375 | [候选变换的几何一致性独立核对](tasks/VW-375-paper-geometry-symmetry-geometry-match.md) |
-| READY | VW-376 | [部分对称关系图与不可合并身份](tasks/VW-376-paper-geometry-symmetry-symmetry-graph.md) |
-| READY | VW-377 | [确证重复部件的模板共享资源预算](tasks/VW-377-paper-geometry-symmetry-template-cost.md) |
-| READY | VW-378 | [眼睛的可追溯重复结构摘要](tasks/VW-378-paper-geometry-symmetry-semantic-eye-summary.md) |
-| READY | VW-379 | [真实都市几何重复和资源成本验收](tasks/VW-379-paper-geometry-symmetry-independent-repeat-gate.md) |
+| RECEIVED | VW-372 | [真实构件重复来源、身份和属性审计](tasks/VW-372-paper-geometry-symmetry-repeat-source-audit.md) |
+| RECEIVED | VW-373 | [局部几何签名与重复候选筛选](tasks/VW-373-paper-geometry-symmetry-local-signature.md) |
+| RECEIVED | VW-374 | [局部匹配后的变换候选与聚类](tasks/VW-374-paper-geometry-symmetry-transform-vote.md) |
+| RECEIVED | VW-375 | [候选变换的几何一致性独立核对](tasks/VW-375-paper-geometry-symmetry-geometry-match.md) |
+| RECEIVED | VW-376 | [部分对称关系图与不可合并身份](tasks/VW-376-paper-geometry-symmetry-symmetry-graph.md) |
+| RECEIVED | VW-377 | [确证重复部件的模板共享资源预算](tasks/VW-377-paper-geometry-symmetry-template-cost.md) |
+| RECEIVED | VW-378 | [眼睛的可追溯重复结构摘要](tasks/VW-378-paper-geometry-symmetry-semantic-eye-summary.md) |
+| RECEIVED | VW-379 | [真实都市几何重复和资源成本验收](tasks/VW-379-paper-geometry-symmetry-independent-repeat-gate.md) |
 
 
 **13:29 八项集中定向返工收到**：224/225/227/231/235/256/258/259八个独立补丁及报告114,085B，SHA/字节完全匹配，固定 `149ce7a`，仅新增独立tools/tests。用户要求验收，已交Sol并行独立复核。
@@ -831,3 +831,8 @@ Wenzel Jakob、Marco Tarini、Daniele Panozzo、Olga Sorkine-Hornung (2015), *In
 | READY | VW-385 | [受限平面方向对齐图元提取](tasks/VW-385-paper-field-aligned-mesh-local-mesh-extract.md) |
 | READY | VW-386 | [网格质量和原成员追溯](tasks/VW-386-paper-field-aligned-mesh-provenance-and-quality.md) |
 | READY | VW-387 | [真实建筑方向对齐和表面质量对照](tasks/VW-387-paper-field-aligned-mesh-independent-field-benchmark.md) |
+
+
+**13:56 VW-339离线单件周期工具已获主人确切批准并落库**：产品main `c1bf8aabb8893e168044746fff799ec3ca75ca82` 仅新增四个文档/工具/测试，实际树 `fd7849c83594f168f82425748f0ad9de96a6c631`；独立索引文档提交 `10a9fb36c11c9680e0d15a9a3065eeae7227d437` 为当前main。3892真实构件底边与既往独立烘焙吻合、7784次整数N独立复算零差、21个非法输入拒绝，严限单件矩形与已知6材质、纯数学期数诊断。完整连续立面研究339仍PARTIAL；不授权缩放、不改生产几何/UV/碰撞/游戏行为。新任务以最新main为准、旧任务严格依原固定base。
+
+**13:56 几何对称第25批回执**：372–379八份独立补丁及报告98,383B，SHA/字节全匹配，按原 `149ce7a` 交Sol独立复核；实际像素、GPU和tokenizer仍待验证。
