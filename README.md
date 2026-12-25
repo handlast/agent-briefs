@@ -794,14 +794,14 @@ Niloy J. Mitra、Leonidas J. Guibas、Mark Pauly (2006), *Partial and Approximat
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-372 | [真实构件重复来源、身份和属性审计](tasks/VW-372-paper-geometry-symmetry-repeat-source-audit.md) |
-| RECEIVED | VW-373 | [局部几何签名与重复候选筛选](tasks/VW-373-paper-geometry-symmetry-local-signature.md) |
-| RECEIVED | VW-374 | [局部匹配后的变换候选与聚类](tasks/VW-374-paper-geometry-symmetry-transform-vote.md) |
-| RECEIVED | VW-375 | [候选变换的几何一致性独立核对](tasks/VW-375-paper-geometry-symmetry-geometry-match.md) |
-| RECEIVED | VW-376 | [部分对称关系图与不可合并身份](tasks/VW-376-paper-geometry-symmetry-symmetry-graph.md) |
-| RECEIVED | VW-377 | [确证重复部件的模板共享资源预算](tasks/VW-377-paper-geometry-symmetry-template-cost.md) |
-| RECEIVED | VW-378 | [眼睛的可追溯重复结构摘要](tasks/VW-378-paper-geometry-symmetry-semantic-eye-summary.md) |
-| RECEIVED | VW-379 | [真实都市几何重复和资源成本验收](tasks/VW-379-paper-geometry-symmetry-independent-repeat-gate.md) |
+| PARTIAL | VW-372 | [真实构件重复来源、身份和属性审计](tasks/VW-372-paper-geometry-symmetry-repeat-source-audit.md) |
+| PREP_REVIEWED | VW-373 | [局部几何签名与重复候选筛选](tasks/VW-373-paper-geometry-symmetry-local-signature.md) |
+| PREP_REVIEWED | VW-374 | [局部匹配后的变换候选与聚类](tasks/VW-374-paper-geometry-symmetry-transform-vote.md) |
+| REVISE | VW-375 | [候选变换的几何一致性独立核对](tasks/VW-375-paper-geometry-symmetry-geometry-match.md) |
+| PARTIAL | VW-376 | [部分对称关系图与不可合并身份](tasks/VW-376-paper-geometry-symmetry-symmetry-graph.md) |
+| PARTIAL | VW-377 | [确证重复部件的模板共享资源预算](tasks/VW-377-paper-geometry-symmetry-template-cost.md) |
+| PARTIAL | VW-378 | [眼睛的可追溯重复结构摘要](tasks/VW-378-paper-geometry-symmetry-semantic-eye-summary.md) |
+| REVISE | VW-379 | [真实都市几何重复和资源成本验收](tasks/VW-379-paper-geometry-symmetry-independent-repeat-gate.md) |
 
 
 **13:29 八项集中定向返工收到**：224/225/227/231/235/256/258/259八个独立补丁及报告114,085B，SHA/字节完全匹配，固定 `149ce7a`，仅新增独立tools/tests。用户要求验收，已交Sol并行独立复核。
@@ -836,3 +836,6 @@ Wenzel Jakob、Marco Tarini、Daniele Panozzo、Olga Sorkine-Hornung (2015), *In
 **13:56 VW-339离线单件周期工具已获主人确切批准并落库**：产品main `c1bf8aabb8893e168044746fff799ec3ca75ca82` 仅新增四个文档/工具/测试，实际树 `fd7849c83594f168f82425748f0ad9de96a6c631`；独立索引文档提交 `10a9fb36c11c9680e0d15a9a3065eeae7227d437` 为当前main。3892真实构件底边与既往独立烘焙吻合、7784次整数N独立复算零差、21个非法输入拒绝，严限单件矩形与已知6材质、纯数学期数诊断。完整连续立面研究339仍PARTIAL；不授权缩放、不改生产几何/UV/碰撞/游戏行为。新任务以最新main为准、旧任务严格依原固定base。
 
 **13:56 几何对称第25批回执**：372–379八份独立补丁及报告98,383B，SHA/字节全匹配，按原 `149ce7a` 交Sol独立复核；实际像素、GPU和tokenizer仍待验证。
+
+
+**14:00 第25批372–379独立复验完成**：8/8精确原件/tree、15/15原始单测。372 PARTIAL：两种子3栋真实1802/1828成员全部唯一精确模板；相对形状候选202/212组但每组真实aSem/世界UV不同，街景漏计。373 PREP仅有限闭合一致绕序签名，1500刚体/24真实平移零变化，开放面平移改变chirality；374 PREP仅合法刚体候选，2000三轴误差≤2.274e−13m，镜像需要独立非共面点/法线，非法容差仍须预检。375 REVISE：24真实成员自比全部误判PARTIAL，拓扑缺失、重复及非刚体仍EXACT。376 PARTIAL：1000有限连通组0差，但实际旋转循环误报漏报、3000空边诊断1251ms；377 PARTIAL：1000受限字段无损、混合估算116890B→实际162387B、缺真实UV/法线/旋转/预算回退；378 PARTIAL：1000独立记录恢复0差、122446B、token未知，实际预算182→192B，篡改重复及跨版本身份仍过。379 REVISE：真实30栋12641成员，0精确共享，生成JSON 4,345,876→6,140,900B(+41.3%)，真实CPU上传数组20,023,344B非GPU；10520局部近似件不能直接共享，伪hash/无效形状仍PASS。仅离线，真实GPU/像素/动态 WAIT_INPUT。禁止直接把近似形状替换为几何共享。总205项：68 PREP_REVIEWED/119 PARTIAL/10 REVISE/8 READY。
