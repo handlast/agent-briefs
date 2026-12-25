@@ -12,3 +12,9 @@
 ## 00:33 独立复核退回修订（Helium 负责）
 独立复核：原8/8通过但删除-undo后旧墓碑代号仍能移动；重复add_story(1)覆盖原层再undo导致19成员变14；负层高/NaN、跨scene同building_id串指、移动或删除宿主让窗悬空但缓存仍匹配、dirty仅新不含旧位置、hash忽略parent/structural。修完整(scene,building,member)索引、原子事务代号/代号高水位与墓碑、拒绝重复/非法参数、host依赖重新验证/失效、dirty合并前后范围、完整事务快照与几何hash区别；所有失败不修改状态。原大规模倍速纯估计、_key_for扫描N且增删全图重建，不称O(dirty)。实测不同N和dirty比例的CPU，GPU/WS未知。
 请直接在原编号独立草稿中追加最小修订/新负例并重新交回独立补丁、SHA256、精确当前基线/候选tree，原测试须复跑。若原系统无对应生产接口，明确 WAIT_INPUT；不要替换成假生产实现，不修改生产或实战支撑、碰撞及受限核心，不推。
+
+
+## 16:15 第二轮独立复验（REVISE）
+- **仍未通过原因**：单scene局部dirty和整数旧代号已修；跨scene同名undo先删5成员再抛，state/generation均变，跨scene coalesce后undo不能复原，NaN/None代号通过，0.1m层生成4反向AABB。
+- **再验收**：事务必须先完整预检、原子成功或无任何变化；跨场景identity、coalesce、undo/redo及代号高水位明确，失败严格相等，严格层高/有限整数代号及合法AABB。
+- 沿原编号小范围修订；复跑旧测试与独立反例，交独立文本patch/SHA256/字节、基线及候选tree、实际证据和适用域。不改生产、不推送；缺真实输入WAIT_INPUT。
