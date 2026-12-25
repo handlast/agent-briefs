@@ -294,12 +294,12 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| REVISE | VW-183 | [论文拆解：轮廓驱动的通用挤出型材合同](tasks/VW-183-paper-procedural-extrusion-profile-contract.md) |
-| REVISE | VW-184 | [论文拆解：扫掠推进的独立几何雏形](tasks/VW-184-paper-procedural-extrusion-sweep-prototype.md) |
-| REVISE | VW-185 | [论文拆解：扫掠外形拓扑与量化独立验收](tasks/VW-185-paper-procedural-extrusion-manifold-oracle.md) |
-| REVISE | VW-186 | [论文深化：剖面编辑与边缘身份持久化](tasks/VW-186-paper-extrusion-profile-edit-lineage.md) |
-| REVISE | VW-187 | [论文深化：扫掠表面材质坐标连续性](tasks/VW-187-paper-extrusion-surface-material-coordinates.md) |
-| REVISE | VW-188 | [论文深化：几何事件调度与大楼群计算预算](tasks/VW-188-paper-extrusion-event-cost-budget.md) |
+| RECEIVED | VW-183 | [论文拆解：轮廓驱动的通用挤出型材合同](tasks/VW-183-paper-procedural-extrusion-profile-contract.md) |
+| RECEIVED | VW-184 | [论文拆解：扫掠推进的独立几何雏形](tasks/VW-184-paper-procedural-extrusion-sweep-prototype.md) |
+| RECEIVED | VW-185 | [论文拆解：扫掠外形拓扑与量化独立验收](tasks/VW-185-paper-procedural-extrusion-manifold-oracle.md) |
+| RECEIVED | VW-186 | [论文深化：剖面编辑与边缘身份持久化](tasks/VW-186-paper-extrusion-profile-edit-lineage.md) |
+| RECEIVED | VW-187 | [论文深化：扫掠表面材质坐标连续性](tasks/VW-187-paper-extrusion-surface-material-coordinates.md) |
+| RECEIVED | VW-188 | [论文深化：几何事件调度与大楼群计算预算](tasks/VW-188-paper-extrusion-event-cost-budget.md) |
 
 
 ## 论文研究第02批（Bittner et al., 2004）
