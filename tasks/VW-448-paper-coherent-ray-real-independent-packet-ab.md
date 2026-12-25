@@ -1,6 +1,6 @@
 # VW-448｜同帧批量观察：真实城市批量观察与逐射线独立 A/B 验收
 
-状态：READY（由所有者指派后领取）
+状态：REVISE（独立验收后定向返工；仅原编号）
 产品固定基线：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world）。
 
 ## 来源与范围
@@ -16,3 +16,8 @@ Ingo Wald, Solomon Boulos, Peter Shirley (2007), *Ray Tracing Deformable Scenes 
 - 仅新增 `tools/vw_coherent_ray_448/`、`tests/test_vw_coherent_ray_448.*`、`docs/research/VW-448-COHERENT-RAY.md` 必要独立文件；不改生产/旧工具、不推产品、不依赖未回候选、不自行派代理。
 - 精确基线及候选tree、实际输入和输出SHA/字节、独立正反例及适用域/回退/实际CPU成本；未证屏幕/GPU/实战标WAIT_INPUT。
 - 单独纯文本 VW-448.patch 附SHA256/字节和报告，4–10项联合一次人工确认回执、不打ZIP、不含私人文件。
+
+
+## 2026-12-25 18:23 独立复验定向返工
+原2/2通过；实际独立A1(seed11)/A2全七缓冲和record一致、144 ray105 hit与独立oracle两路0差，seed17全144有119差。仅一个高空miss时异seed A1/B/A2却PASS；新rev B/A2、假world/source/hash、复用A1冒A2、重复ray_id、0 ray、NaN ray仍PASS。必须提供真实独立采集与完整 source/world/building/seed/revision/camera/7 buffer绑定、有覆盖且有实际命中的有效观测序列，逐射线独立真值、拒绝复用A1与假声明，不得仅以相同错误结果验证。
+固定原基线9b03fe4，继续仅独立离线补丁，真实GPU/实战WAIT_INPUT。不重复创建新任务。
