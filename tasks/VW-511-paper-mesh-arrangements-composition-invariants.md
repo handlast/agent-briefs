@@ -16,3 +16,8 @@ Qingnan Zhou, Eitan Grinspun, Denis Zorin, Alec Jacobson (2016), *Mesh Arrangeme
 - 仅新增 `tools/vw_mesh_arrangements_511/`、`tests/test_vw_mesh_arrangements_511.*`、`docs/research/VW-511-MESH-ARRANGEMENTS.md` 独立必要文件，不推远端，不改生产/原工具，不自行派代理。
 - 提供真实调用链、实际源文件hash、完整输入输出SHA/字节、独立正反例、复跑命令与CPU/适用域；未经实测的GPU、浏览器、实战及联机均注明WAIT_INPUT。观察/衍生显示不能反写权威源。
 - 每项独立纯文本patch、报告、SHA与字节；4–10项合并，由所有者人工确认发送，不打ZIP、不含私人文件。
+
+
+## 2026-12-25 独立复验：REVISE
+重叠壳、缺身份、零向量ray仍PASS。须逐原成员和完整面覆盖与独立几何真值，拒重叠或非法观察输入，明确不支持域。
+仅虚拟建筑显示几何离线研究，保留已验证内核，不改生产，按原编号补文本补丁和独立证明。
