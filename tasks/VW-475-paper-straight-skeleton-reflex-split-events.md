@@ -1,0 +1,18 @@
+# VW-475｜直骨架自动屋顶：L形和凹形建筑的内缩分裂事件
+
+状态：READY（由所有者指派后领取）
+固定产品main：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world），tree `0738805e6b949020a3b9575502c6ccff714609ed`。
+
+## 来源与范围
+Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skeleton for Polygons*，Journal of Universal Computer Science 1(12):752–761，[DOI 10.3217/jucs-001-12-0752](https://doi.org/10.3217/jucs-001-12-0752)，[期刊全文](https://www.jucs.org/jucs_1_12/a_novel_type_of/Aichholzer_O.html)，[TU Graz 机构页](https://publications.ist.tugraz.at/abstracts/aaag-ntsp-95/index.html)。借鉴多边形边界内移生成屋脊、边塌缩和凹角分裂事件、坡面对应边界。原创实施、不复制论文原图及代码；只研究游戏几何生成，不作现实建筑工程保证。区别VW176墙屋顶收口约束、457–464建筑语义编辑、465–472街区布局。本批支持自由轮廓自动生成屋顶，将来乡村与城市共用形状规则，合法平顶保持现行方案，不改生产。
+
+## 独立工作
+研究凹角内缩至非相邻边发生的分裂；做可独立运行的小型有界简单多边形候选，不默认全体一般形状可解。对原始边标签、分裂后两环、事件顺序、局部新邻接进行可验证更新，允许多事件同刻但必须明确合并处理或拒绝。
+
+## 验收与反例
+独立有解析/明确几何真值的L/T/U形、凹形碰撞端点、错误碰撞顺序、对称同刻、窄槽、自交、伪造事件。跨过真实凹角不得产生交叉/遗漏，未支持孔洞、自相交或复杂事件明确 WAIT。
+
+## 交付
+- 仅新增 `tools/vw_straight_skeleton_475/`、`tests/test_vw_straight_skeleton_475.*`、`docs/research/VW-475-STRAIGHT-SKELETON.md` 独立必要文件；不改生产、原工具、不推、不自行派代理，不依赖其他新候选。
+- 固定真实基线/源文件hash及调用链、实际原始输入/输出字节和SHA、独立正反例、复跑命令与CPU实测。不能把论文复杂度或合成数据冒充真实引擎性能；未来玩家编辑、WebGL、原生GPU、生产碰撞、联机未实测明确WAIT_INPUT。
+- 每项独立纯文本patch、报告、SHA与字节，4–10项合并一次由所有者人工确认发送；不打ZIP、不含私人文件。
