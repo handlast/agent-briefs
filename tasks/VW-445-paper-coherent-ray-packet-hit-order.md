@@ -1,6 +1,6 @@
 # VW-445｜同帧批量观察：共享遍历与每条射线独立最近可见构件
 
-状态：READY（由所有者指派后领取）
+状态：REVISE（独立验收后定向返工；仅原编号）
 产品固定基线：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world）。
 
 ## 来源与范围
@@ -16,3 +16,8 @@ Ingo Wald, Solomon Boulos, Peter Shirley (2007), *Ray Tracing Deformable Scenes 
 - 仅新增 `tools/vw_coherent_ray_445/`、`tests/test_vw_coherent_ray_445.*`、`docs/research/VW-445-COHERENT-RAY.md` 必要独立文件；不改生产/旧工具、不推产品、不依赖未回候选、不自行派代理。
 - 精确基线及候选tree、实际输入和输出SHA/字节、独立正反例及适用域/回退/实际CPU成本；未证屏幕/GPU/实战标WAIT_INPUT。
 - 单独纯文本 VW-445.patch 附SHA256/字节和报告，4–10项联合一次人工确认回执、不打ZIP、不含私人文件。
+
+
+## 2026-12-25 18:23 独立复验定向返工
+原4/4通过，真实387件4644三角，144固定视线独立 plane/oriented-edge oracle 105 hit 正反顺序0差，最大t误差5.33e-15。普通有界数值域核心可保留，但合法近等距链（t=5.00000004/5.00000012/5.00000020）4种访问顺序产生3种member ID；缺访问序列[]漏真实命中、负索引返回face=-1、bool和无限t_eps接受，微小真实三角被固定det阈值滤掉。需要以真实最近t定义一致、传递的tie集合和确定性身份规则，完整覆盖真实三角索引且拒非法输入；窄小/极端范围明确前置约束或独立精确回退。不能以两种遍历的普通样本通过解决顺序不变门禁。
+固定原基线9b03fe4，继续仅独立离线补丁，真实GPU/实战WAIT_INPUT。不重复创建新任务。
