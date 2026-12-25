@@ -16,3 +16,7 @@ Matthias Müller, Nuttapong Chentanez, Tae-Yong Kim (2013), *Real Time Dynamic F
 - 仅独立 `tools/vw_urban_components_453/`、`tests/test_vw_urban_components_453.*`、`docs/research/VW-453-URBAN-COMPONENTS.md` 必要文件；各编号可独立运行，不依赖未回候选，不自行派agent，不推产品。
 - 精确base/tree、真实源路径/身份/输入输出SHA与字节、独立可复现正反例、范围和失败回退，实际CPU测量；禁止伪造GPU/实战/截图，未测WAIT_INPUT。
 - 按编号独立纯文本patch，4–10项合并一次所有者人工确认发送。不打ZIP、不提交未授权私人数据。
+
+
+## 独立复验返工（12月25日 20:04 回执）
+状态：REVISE。两种独立原件均已复验。抽象游戏空间选择有普通AABB查询核心，但不能作为完整选择合同。扩展版真实两seed共61760组显示包围盒查询，四种模式分别得到103/126/102/103项、独立对比0差，p50 0.709ms；point与默认volume实际相同，NaN半宽静默空结果、无限厚度、倒置盒、重复ID、空输入与跨源记录仍被接受。返工只限通用虚拟图形选择合同：明确每个受支持模式的几何定义/适用域，合法有限输入、完整来源与唯一身份、独立几何真值，未支持的模式和混源拒绝或WAIT；不能把包围盒候选直接说成实际模型精确选中。不要做现实毁伤模型或武器分析。
