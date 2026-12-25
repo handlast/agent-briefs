@@ -1026,13 +1026,13 @@ Ingo Wald, Solomon Boulos, Peter Shirley (2007), *Ray Tracing Deformable Scenes 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-442 | [眼睛同帧多射线真实输入合同](tasks/VW-442-paper-coherent-ray-capture-query-contract.md) |
-| READY | VW-443 | [多射线包与空间盒的保守全未命中判定](tasks/VW-443-paper-coherent-ray-interval-packet-miss.md) |
-| READY | VW-444 | [首个活跃射线与共享节点访问候选](tasks/VW-444-paper-coherent-ray-first-active-ray.md) |
-| READY | VW-445 | [共享遍历与每条射线独立最近可见构件](tasks/VW-445-paper-coherent-ray-packet-hit-order.md) |
-| READY | VW-446 | [同帧观察射线分组的相关性与实际成本](tasks/VW-446-paper-coherent-ray-coherence-and-budget.md) |
-| READY | VW-447 | [相邻帧观察索引的身份边界和失效策略](tasks/VW-447-paper-coherent-ray-moving-capture-lifecycle.md) |
-| READY | VW-448 | [真实城市批量观察与逐射线独立 A/B 验收](tasks/VW-448-paper-coherent-ray-real-independent-packet-ab.md) |
+| RECEIVED | VW-442 | [眼睛同帧多射线真实输入合同](tasks/VW-442-paper-coherent-ray-capture-query-contract.md) |
+| RECEIVED | VW-443 | [多射线包与空间盒的保守全未命中判定](tasks/VW-443-paper-coherent-ray-interval-packet-miss.md) |
+| RECEIVED | VW-444 | [首个活跃射线与共享节点访问候选](tasks/VW-444-paper-coherent-ray-first-active-ray.md) |
+| RECEIVED | VW-445 | [共享遍历与每条射线独立最近可见构件](tasks/VW-445-paper-coherent-ray-packet-hit-order.md) |
+| RECEIVED | VW-446 | [同帧观察射线分组的相关性与实际成本](tasks/VW-446-paper-coherent-ray-coherence-and-budget.md) |
+| RECEIVED | VW-447 | [相邻帧观察索引的身份边界和失效策略](tasks/VW-447-paper-coherent-ray-moving-capture-lifecycle.md) |
+| RECEIVED | VW-448 | [真实城市批量观察与逐射线独立 A/B 验收](tasks/VW-448-paper-coherent-ray-real-independent-packet-ab.md) |
 
 
 **17:32 三批24项返修/扩展独立结案**：24/24原件sha/bytes/tree精确；162/162原测试通过，1限定PREP/13PARTIAL/10REVISE。十项REVISE逐任务写明并回读；其余保留可信有限核心，不表示完整功能已进入生产。
@@ -1110,3 +1110,21 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 | READY | VW-470 | [街区再生成时地标与玩家编辑保留](tasks/VW-470-paper-layered-city-anchored-region-assignment.md) |
 | READY | VW-471 | [城市局部编辑的重新生成范围与预算](tasks/VW-471-paper-layered-city-dirty-region-budget.md) |
 | READY | VW-472 | [真实城市分层编辑的一键独立验收](tasks/VW-472-paper-layered-city-independent-district-edit-gate.md) |
+
+
+**18:20 回执登记**：VW442–448 七项原件+报告，固定main9b03fe4，7/7字节与SHA精确，7个独立目录，各由两组Sol隔离复验；尚未结案，无生产变更。
+
+### 论文研究第38批：自由轮廓的直骨架自动屋顶（18:20）
+
+Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skeleton for Polygons*，J.UCS 1(12):752–761，[DOI10.3217/jucs-001-12-0752](https://doi.org/10.3217/jucs-001-12-0752)，[期刊原文](https://www.jucs.org/jucs_1_12/a_novel_type_of/Aichholzer_O.html)。多边形边界内缩生成屋脊及有来源的坡面；适用于通用自由建筑轮廓，不强制城市平顶变坡顶，区别176墙屋顶收口及457–472编辑层。固定main9b03fe4，只做离线，非生产。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-473 | [真实城市屋顶、斜屋顶与墙轮廓的输入合同](tasks/VW-473-paper-straight-skeleton-actual-roof-input.md) |
+| READY | VW-474 | [凸形建筑轮廓的同速内缩与屋脊原型](tasks/VW-474-paper-straight-skeleton-convex-wavefront.md) |
+| READY | VW-475 | [L形和凹形建筑的内缩分裂事件](tasks/VW-475-paper-straight-skeleton-reflex-split-events.md) |
+| READY | VW-476 | [屋顶内缩的共时事件、有限精度与退出策略](tasks/VW-476-paper-straight-skeleton-simultaneous-events.md) |
+| READY | VW-477 | [由二维屋脊图生成连续三维坡面](tasks/VW-477-paper-straight-skeleton-facet-lift.md) |
+| READY | VW-478 | [屋脊、坡面和檐口生成向量构件与材质映射](tasks/VW-478-paper-straight-skeleton-face-material-member-contract.md) |
+| READY | VW-479 | [拖动墙体后屋顶局部更新和保留身份](tasks/VW-479-paper-straight-skeleton-roof-edits-and-boundaries.md) |
+| READY | VW-480 | [自动屋顶独立几何验收与现有建筑兼容](tasks/VW-480-paper-straight-skeleton-independent-roof-acceptance.md) |
