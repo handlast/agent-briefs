@@ -16,3 +16,10 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 - 只新增独立 `tools/vw_watertight_363/`、`tests/test_vw_watertight_363.*`、`docs/research/VW-363-WATERTIGHT.md` 中必要文件；不依赖同批候选，不修改生产、不自行派代理、不推送。
 - 提供精确基线及候选tree、真实输入来源及SHA/字节、验证合同、复跑命令、独立实际证据/失败分类、环境及实际成本。不可用的源或浏览器如实记 WAIT_INPUT，不能拿合成输入冒充真实场景或GPU。
 - 独立纯文本 `VW-363.patch`，SHA256/实际字节及测试报告，4–10项合并一次所有者人工确认回执，不用 ZIP、不传私人配置和原始敏感日志。
+
+
+## 2026-12-25 独立复核退回修订（REVISE｜Helium）
+- **未通过原因**：旧空输入及全MISS拦截修复，但9/10漏射线、伪计数、重复/退化三角仍过，A/B/A没有真正独立真值。
+- **返工验收**：从固定真实CPU bake独立生成射线，逐射线独立真值及miss/unknown统计；拒缺记录、伪计数、重复ID/退化三角，独立重建A/B/A而非同一对象两次hash。未测GPU标WAIT_INPUT。
+- 继续原编号，保留原范围与旧测试，交新独立文本patch、实际SHA256/字节、精确基线/候选tree及独立反例复跑。遵守单一事实源：实际几何、材质、UV、成员及修订版本必须可追溯；禁止重签旧快照或拿自报值当独立真值。不改生产、不推送。
+- [原独立复验记录与任务状态](../README.md)；最新状态以README为准。
