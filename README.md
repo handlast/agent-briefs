@@ -1086,14 +1086,14 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| PARTIAL | VW-457 | [真实建筑生成层次与实例身份审计](tasks/VW-457-paper-interactive-grammar-hierarchy-real-source.md) |
-| REVISE | VW-458 | [跨编辑的精确构件定位地址](tasks/VW-458-paper-interactive-grammar-exact-instance-locator.md) |
-| REVISE | VW-459 | [楼层、立面、列与材质的语义选择器](tasks/VW-459-paper-interactive-grammar-semantic-multi-selector.md) |
-| PARTIAL | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
-| PARTIAL | VW-461 | [局部修改与全体规则分离、重新生成不丢修改](tasks/VW-461-paper-interactive-grammar-local-overrides-persistent-derivation.md) |
-| REVISE | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
-| REVISE | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
-| REVISE | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
+| RECEIVED | VW-457 | [真实建筑生成层次与实例身份审计](tasks/VW-457-paper-interactive-grammar-hierarchy-real-source.md) |
+| RECEIVED | VW-458 | [跨编辑的精确构件定位地址](tasks/VW-458-paper-interactive-grammar-exact-instance-locator.md) |
+| RECEIVED | VW-459 | [楼层、立面、列与材质的语义选择器](tasks/VW-459-paper-interactive-grammar-semantic-multi-selector.md) |
+| RECEIVED | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
+| RECEIVED | VW-461 | [局部修改与全体规则分离、重新生成不丢修改](tasks/VW-461-paper-interactive-grammar-local-overrides-persistent-derivation.md) |
+| RECEIVED | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
+| RECEIVED | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
+| RECEIVED | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
 
 
 ### 论文研究第37批：分层街区布局、自由编辑与重生成（17:50）
@@ -1247,3 +1247,6 @@ Zina H. Cigolle、Sam Donow、Daniel Evangelakos、Michael Mara、Morgan McGuire
 - VW-462 REVISE：真实+2m等距窗口按遍历顺序选win1或win2，+6m旧exact错误改绑定win2；跨楼、重复、多对一、未知角色照过。必须保留歧义待选，区别exact和授权语义锚点，原任务已登记。
 - VW-463 REVISE：旧rev比较拒绝，但同ID重放、当前rev旧窗身份、同目标冲突、中心歧义、ghost/跨owner、禁止字段/非法数仍过。需完整真实身份和命令合同，原任务已登记。
 - VW-464 REVISE：真实独立A1/A2 parts和七缓冲相等，B宽度+2m七缓冲全变；候选只哈希同一base两次，无真实B/A2接口，缺目标、伪源、空base、NaN照过。须独立真实完整重算与覆盖保留，原任务已登记。
+
+
+**21:02 第二版材料登记**：另有VW457–464八份不同SHA的独立扩展版，原件校验齐全，已安排两原复验组独立复核。上一版本结案记录保留，待新结论后再变更；不改生产。
