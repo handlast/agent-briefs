@@ -633,3 +633,5 @@ Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transp
 | READY | VW-345 | [论文拆解：不透明深度、遮罩与透明边界契约](tasks/VW-345-paper-oit-opaque-cutout-boundary.md) |
 | READY | VW-346 | [论文拆解：WebGL2能力探测、pass和回退](tasks/VW-346-paper-oit-webgl2-capability-budget.md) |
 | READY | VW-347 | [论文拆解：独立透明合成画面与成本验收](tasks/VW-347-paper-oit-independent-composite-gate.md) |
+
+**建筑联合工具落库（10:54）**：VW183–188受限离线准备工具已按用户批准合入产品 main `b93a871c35bd0dce1042d9039769348a818dca87`，唯一10个新增docs/tests/tools（不是游戏功能）。原形/拆层/重叠/材质门槛保持上述范围，未改变实战入口、未默认开启。新任务以最新main为准，旧任务仍按原固定基线独立复验后再整合。
