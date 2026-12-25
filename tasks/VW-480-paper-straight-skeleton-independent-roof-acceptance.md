@@ -16,3 +16,8 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 - 仅新增 `tools/vw_straight_skeleton_480/`、`tests/test_vw_straight_skeleton_480.*`、`docs/research/VW-480-STRAIGHT-SKELETON.md` 独立必要文件；不改生产、原工具、不推、不自行派代理，不依赖其他新候选。
 - 固定真实基线/源文件hash及调用链、实际原始输入/输出字节和SHA、独立正反例、复跑命令与CPU实测。不能把论文复杂度或合成数据冒充真实引擎性能；未来玩家编辑、WebGL、原生GPU、生产碰撞、联机未实测明确WAIT_INPUT。
 - 每项独立纯文本patch、报告、SHA与字节，4–10项合并一次由所有者人工确认发送；不打ZIP、不含私人文件。
+
+
+## 2026-12-25 独立复验：REVISE
+A/B/A只抓源元数据，几何验收固定合成10×6矩形；全体三角平移100m、倒绕、空/负时间、断开骨架、假footprint仍PASS。用独立实际生成屋顶三个版本、完整顶面与原材料来源，逐项拒绝反例。
+保留原有限内核；本次仅离线，禁止直接合入生产，提供原编号独立文本补丁及真实证据。
