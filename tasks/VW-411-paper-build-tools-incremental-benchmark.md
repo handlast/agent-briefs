@@ -16,3 +16,10 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 - 只新增 `tools/vw_build_tools_411/`、`tests/test_vw_build_tools_411.*`、`docs/research/VW-411-BUILD-TOOLS.md` 内必要文件；不修改已归档工具、不推送、不自行分派。严格区分实际源与合成夹具；真实工具结果必须通过原有合同。
 - 交明确源码/基线/候选tree SHA、实际输入/输出hash和字节、复跑命令、独立反例、真实成本、失败回退与支持域。仅在真实当前输入验证过的范围内声明通过。实际GPU/像素/实战缺输入标WAIT_INPUT。
 - 纯文本独立 `VW-411.patch` 附SHA256/字节及报告；每批4–10项合并一次人工确认回执，不打包ZIP、不含个人数据/日志。
+
+
+## 2026-12-25 独立复核退回修订（REVISE｜Helium）
+- **失败原因**：真实独立capture/numeric执行成功，但源grammar/layout字节变更时原归档工具分别拒绝pin或WAIT_INPUT，候选仍warm HIT且0执行；仅缓存{bytes,sha}统计，无实际输出，所谓A/B/A无变更B和独立fresh numeric。
+- **返工验收**：绑定读取内容、版本、工具与实际结果，真实源变更后正确失效并传播原工具拒绝/WAIT_INPUT；保存完整合法结果或安全重算，独立全量当前源为真值。真实至少两工具冷/热/变更/失败恢复，逐字段输出及真实资源成本，不伪从热缓存读取旧摘要。
+- 沿原编号和原范围，旧测试+独立反例均重跑，交精确基线/候选tree、独立文本patch/SHA256/字节及报告。缺真实输入标WAIT_INPUT，不改生产或原工具，不推送。
+- [独立复验总账本](../README.md)，最新状态以账本为准。
