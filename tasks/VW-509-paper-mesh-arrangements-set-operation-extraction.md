@@ -16,3 +16,8 @@ Qingnan Zhou, Eitan Grinspun, Denis Zorin, Alec Jacobson (2016), *Mesh Arrangeme
 - 仅新增 `tools/vw_mesh_arrangements_509/`、`tests/test_vw_mesh_arrangements_509.*`、`docs/research/VW-509-MESH-ARRANGEMENTS.md` 独立必要文件，不推远端，不改生产/原工具，不自行派代理。
 - 提供真实调用链、实际源文件hash、完整输入输出SHA/字节、独立正反例、复跑命令与CPU/适用域；未经实测的GPU、浏览器、实战及联机均注明WAIT_INPUT。观察/衍生显示不能反写权威源。
 - 每项独立纯文本patch、报告、SHA与字节；4–10项合并，由所有者人工确认发送，不打ZIP、不含私人文件。
+
+
+## 2026-12-25 独立复验：REVISE
+真实9对27组布尔体积最大差4.10e-14，但仅11/27结果闭合，通常贯穿洞union/difference有20开边。须独立验证实际输出面闭合、拓扑、洞边覆盖、朝向；不可仅以体积近似通过。
+仅虚拟建筑显示几何离线研究，保留已验证内核，不改生产，按原编号补文本补丁和独立证明。
