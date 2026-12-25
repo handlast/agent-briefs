@@ -22,3 +22,7 @@
 ## 2026-12-25 16:53 独立 R3 复验（最新，仍 REVISE）
 原件SHA、字节、固定基线10a9fb36与目标tree验证一致；以下为原生 Sol 复验实际发现，覆盖前轮结论，不需推倒重做。7/7；已真实调用权威compile_shape，虚高低count/offgrid/重复门连接/实体占用重叠反例改善。真实frame(6,8,1,door=True)=20格，孔x=.4..1.6,y=0..2.4与真实格0相交，却L3整盒错误OPENING_BLOCKED拒合法门。NaN层高/标高、伪source、非法角色、4元origin、无门、未知opening、无几何梯、楼层重叠/相隔100m、door='false'强制true仍过；NaN顶点崩，摘要漏kind/door/cell_byte/door_no_sill/target_scene。修复要求：L3/L4同真实编译占用/物理边界与连接，相同来源和全部属性身份、合法类型与几何可达绝不能由自报替代；用真实门框正例、反例及真实路线。
 只继续具体失败条件，不要扩大研究范围。未接生产，真实GPU/实战WAIT_INPUT；按原编号交独立纯文本patch、真实独立反例及报告。
+
+
+## 2026-12-25 17:31 最新返工独立复核：REVISE
+原固定基线10a9fb36；候选原件、字节、SHA与tree匹配。8/8。已真实compile_shape，R3 frame20格合法孔修复表面，但真实引擎格中心定义[-.5,.5]×.4，R4从格整数到下一格错半格。真合法x=.2..1.4孔不相交却FAIL，真实受右柱7格阻挡x=.6..2.0却PASS；假source、室外/1000m无solid梯、connector无几何仍过。必须使用真实LatticeShape.physical_bounds与占用中心一致边界，不另造半格，按每连接器真实格、楼层、几何连通独立核验；source真实绑定。 仅按上述具体失败条件继续返工，不重写已验证核心，不新增生产实现；GPU/实战WAIT_INPUT。提交独立纯文本patch与真实复现报告。
