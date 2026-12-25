@@ -16,3 +16,7 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 - 只新增独立必要文件 `tools/vw_microfacet_439/`、`tests/test_vw_microfacet_439.*`、`docs/research/VW-439-MICROFACET.md`，不改原工具或生产、不推产品、不自行派代理，不依赖未回候选。
 - 精确基线与候选tree、实际源路径/身份/输入输出SHA及字节、独立正反例、适用域与失败回退、CPU测量；原生GPU/实际像素与实战均按独立真实证据，否则WAIT_INPUT，不用合成性能冒充。
 - 独立纯文本 `VW-439.patch` 附SHA256、字节及报告，4–10项合并一次所有者人工确认回执，不打ZIP，不合并、不交私人日志和配置。
+
+
+## 2026-12-25 17:11 独立复验：REVISE
+固定10a9fb36，原1/1与精确SHA/bytes/tree匹配。原1/1；真三都市1802件16实际角色，字面4候选仅concrete+glass=263/1802配，brick/brushed_metal无实际role→sem适配。实际city混凝土 .86/.04、玻璃 .09/.24/.06、金属 .36/.34/.62，与候选参数定义不同且实际为经验pow非GGX。候选参数美术草稿非校准；需真实角色/材质槽/合法参数映射、拒不认识的角色和bool/None，玻璃透射不混同反射，保持实际源属性并分别标现行/候选。 仅按该编号补实证、不改生产或推送，真实GPU与实战WAIT_INPUT，交原始独立文本patch。
