@@ -16,3 +16,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 - 仅新增 `tools/vw_interactive_grammar_464/`、`tests/test_vw_interactive_grammar_464.*`、`docs/research/VW-464-INTERACTIVE-GRAMMAR.md` 独立必要文件；不改生产/原工具、不推、不自行派代理、不依赖未回候选。
 - 精确基线/tree、真实来源及全部必要身份和几何属性，输入输出SHA/字节、独立正反例、范围、错误恢复与CPU实测；浏览器、原生GPU、联机、实战未实测明确WAIT_INPUT。
 - 每项独立纯文本patch、报告及SHA与字节，4–10项合并一次所有者人工确认发送，不打ZIP、不含私人文件。
+
+
+## 独立复验返工（12月25日 20:53 回执）
+状态：REVISE。真实独立5次Node运行：A1/A2 parts+七缓冲逐字节相等，B宽度+2m七缓冲均变，独立真值拒删除A2成员。但候选对同一base哈希两次，既无真实B/A2接口也无真实源/身份，缺目标、假源、空base、全伪记录和NaN仍PASS。须独立真实A1/B/A2生成与七缓冲校验、显式修改范围及实际覆盖内容，真实B差异、A2恢复和合法语义覆盖保持均通过；伪A2、伪源码/重复/空/非法输入或越权操作拒。GPU/实战/联机仍WAIT。
