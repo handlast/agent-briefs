@@ -308,13 +308,13 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-189 | [论文拆解：层次遮挡剔除与现引擎调用链](tasks/VW-189-paper-chc-engine-visibility-audit.md) |
-| RECEIVED | VW-190 | [论文拆解：可见性层次与保守包围盒](tasks/VW-190-paper-chc-hierarchy-bounds-draft.md) |
-| RECEIVED | VW-191 | [论文拆解：异步查询队列与时间连贯性](tasks/VW-191-paper-chc-async-query-state-machine.md) |
-| RECEIVED | VW-192 | [论文拆解：合法遮挡体与反例判定](tasks/VW-192-paper-chc-occluder-conservative-contract.md) |
-| RECEIVED | VW-193 | [论文深化：相机急转与动态场景失效](tasks/VW-193-paper-chc-dynamic-invalidation-contract.md) |
-| RECEIVED | VW-194 | [论文深化：WebGL2查询能力与成本测量合同](tasks/VW-194-paper-chc-webgl-capability-budget.md) |
-| RECEIVED | VW-195 | [论文深化：正式场景可见性 A/B 验收和性能判据](tasks/VW-195-paper-chc-visibility-independent-benchmark.md) |
+| PARTIAL | VW-189 | [论文拆解：层次遮挡剔除与现引擎调用链](tasks/VW-189-paper-chc-engine-visibility-audit.md) |
+| PREP_REVIEWED | VW-190 | [论文拆解：可见性层次与保守包围盒](tasks/VW-190-paper-chc-hierarchy-bounds-draft.md) |
+| PREP_REVIEWED | VW-191 | [论文拆解：异步查询队列与时间连贯性](tasks/VW-191-paper-chc-async-query-state-machine.md) |
+| PREP_REVIEWED | VW-192 | [论文拆解：合法遮挡体与反例判定](tasks/VW-192-paper-chc-occluder-conservative-contract.md) |
+| PARTIAL | VW-193 | [论文深化：相机急转与动态场景失效](tasks/VW-193-paper-chc-dynamic-invalidation-contract.md) |
+| PREP_REVIEWED | VW-194 | [论文深化：WebGL2查询能力与成本测量合同](tasks/VW-194-paper-chc-webgl-capability-budget.md) |
+| PREP_REVIEWED | VW-195 | [论文深化：正式场景可见性 A/B 验收和性能判据](tasks/VW-195-paper-chc-visibility-independent-benchmark.md) |
 
 ## 论文研究第03批（Losasso & Hoppe, 2004）
 
@@ -615,3 +615,5 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 **R4建筑挤出受限离线通过（185–188）**：4/4树匹配、25/25原测试。185 的342组有实质交叠的4m对齐盒均拒绝，19组不交叠均通过，空ID拒绝；仅限此类盒体，不替代任意多边形碰撞真值。186保留已验证split/move/undo/合法模板替换，合并偏移语义仍禁用且模板每段须为正值。187完整整数周期条带，缺/重面拒绝，10处邻接零跳变，篡改可报告；需用明确误差阈值，不把非整数周期当无缝。188独立400/10000/20000/40000事件峰值6434/6480/6163/6187B，64队列、16样本、计数一致；20k由旧版约5.39MB降至6163B。枚举仍线性，实际使用需预先限制候选批量。183–188全部可进入明确受限离线整合准备，不是生产或实机验收。另189–195 R3及323–330 R2收齐，独立复核中。
 
 **第19批 R2独立复验**：8/8精确树、64/64随附测试。323静态来源64株/16树体重复正确，注释反例已修，死分支仍误报活调用；324反向边/重复叶ID修复，负叶数和版本/多根校验待补。325受限有限数值、固定快照与默认归一权重通过600组独立对照，最大误差1.67e−16，访问数84000→14442，但快照比较导致小规模实际耗时不一定更快；保留受限网格核心，禁止声明全面性能收益。326薄墙段相交修复，仍须拒绝全遮阴与零长枝。327极端有限光值归一修复，权重0的超亮项不能吞掉有效预算；328单枝闭合端盖及64/128/192三角有效，退化/接缝非整体焊接；329正确冷暖与普通LRU，预算缩小时必须即时执行；330已加载真326候选且相机方向有效，但非法几何、虚假seed多样性及缺独立网格/像素仍不达标。保留已验部分，后续仅针对残余缺口；不接入生产，不宣称GPU实测。
+
+**遮挡剔除 R3受限离线复核**：7/7精确树、26/26随附单测。190在1400组多尺度近边界独立有理数对照中零误剔除，仅有限三维合法AABB；191未发行伪造结果拒绝、过期重查，须调用方保持frame/generation/scene单调且视图变化失效；192的80组矩形/深度必要条件对照正确，不能替代独立可见性真值。194的64组能力真值正确，严格整数预算及context_lost不可用；195合成16枚举组合通过，pending/stale均保守绘制，真实物理遮挡像素仍待验证。189声明式证明非真实证明、193明确序号和8条有限历史可用但缺序号/撤销owner生命周期须修，均PARTIAL。其余五项仅受限离线PREP_REVIEWED，不直接启用运行时剔除，硬件查询及GPU未验。
