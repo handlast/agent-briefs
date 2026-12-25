@@ -16,3 +16,7 @@ Matthias Müller, Nuttapong Chentanez, Tae-Yong Kim (2013), *Real Time Dynamic F
 - 仅独立 `tools/vw_urban_components_452/`、`tests/test_vw_urban_components_452.*`、`docs/research/VW-452-URBAN-COMPONENTS.md` 必要文件；各编号可独立运行，不依赖未回候选，不自行派agent，不推产品。
 - 精确base/tree、真实源路径/身份/输入输出SHA与字节、独立可复现正反例、范围和失败回退，实际CPU测量；禁止伪造GPU/实战/截图，未测WAIT_INPUT。
 - 按编号独立纯文本patch，4–10项合并一次所有者人工确认发送。不打ZIP、不提交未授权私人数据。
+
+
+## 独立复验返工（12月25日 20:04 回执）
+状态：REVISE。扩展版实际读取R3三种glass/concrete/metal构件标签，映射cut_glass_edge/cut_concrete/cut_metal正确，错误标签能拒。仍未读取或验证实际position/normal/aCol/aUv/aSem/index/triangle_member的各构件属性；伪成员ID、非法色值/NaN albedo、假LOD/role、不同world/revision、无真实几何或伪UV/法线/index均接受，重复同一来源未区分输出身份。小版也只比较材料字符串，真R3输入即拒。保留映射表，但返工须提供实际可溯源显示面/属性与有效唯一身份的独立图形合同、完整真实源校验和错源/重复/非法缓冲反例。不得反向修改权威几何；GPU和生产仍WAIT_INPUT。
