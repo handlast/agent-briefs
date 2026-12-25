@@ -1179,14 +1179,14 @@ Umut A. Acar、Guy E. Blelloch、Matthias Blume、Robert Harper、Kanat Tangwong
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-497 | [真实都市生成器的数据与分支依赖审计](tasks/VW-497-paper-self-adjusting-actual-generator-trace.md) |
-| RECEIVED | VW-498 | [可变参数单元与内容身份合同](tasks/VW-498-paper-self-adjusting-data-cell-contract.md) |
-| RECEIVED | VW-499 | [条件分支改变后的依赖重建](tasks/VW-499-paper-self-adjusting-control-dependency.md) |
-| RECEIVED | VW-500 | [基于调用子迹的安全局部重用](tasks/VW-500-paper-self-adjusting-trace-reuse.md) |
-| RECEIVED | VW-501 | [传递变更的重算顺序与稳定输出](tasks/VW-501-paper-self-adjusting-change-queue.md) |
-| RECEIVED | VW-502 | [过期计算记录的生命周期与内存预算](tasks/VW-502-paper-self-adjusting-trace-lifecycle.md) |
-| RECEIVED | VW-503 | [单楼与街区局部编辑的增量性能折中](tasks/VW-503-paper-self-adjusting-granularity-benchmark.md) |
-| RECEIVED | VW-504 | [真实编辑序列与重算等价的独立验收](tasks/VW-504-paper-self-adjusting-independent-fresh-run-gate.md) |
+| PARTIAL | VW-497 | [真实都市生成器的数据与分支依赖审计](tasks/VW-497-paper-self-adjusting-actual-generator-trace.md) |
+| PARTIAL | VW-498 | [可变参数单元与内容身份合同](tasks/VW-498-paper-self-adjusting-data-cell-contract.md) |
+| PARTIAL | VW-499 | [条件分支改变后的依赖重建](tasks/VW-499-paper-self-adjusting-control-dependency.md) |
+| PARTIAL | VW-500 | [基于调用子迹的安全局部重用](tasks/VW-500-paper-self-adjusting-trace-reuse.md) |
+| PARTIAL | VW-501 | [传递变更的重算顺序与稳定输出](tasks/VW-501-paper-self-adjusting-change-queue.md) |
+| PARTIAL | VW-502 | [过期计算记录的生命周期与内存预算](tasks/VW-502-paper-self-adjusting-trace-lifecycle.md) |
+| REVISE | VW-503 | [单楼与街区局部编辑的增量性能折中](tasks/VW-503-paper-self-adjusting-granularity-benchmark.md) |
+| REVISE | VW-504 | [真实编辑序列与重算等价的独立验收](tasks/VW-504-paper-self-adjusting-independent-fresh-run-gate.md) |
 
 
 **20:04 回执登记**：VW449–456 八份独立文本patch与一份报告齐全、字节及SHA核对一致，固定main9b03fe4。已静态确认新增离线工具/测试/文档；独立复验进行中，不代表可接生产。
@@ -1290,3 +1290,10 @@ Marc Shapiro、Nuno Preguiça、Carlos Baquero、Marek Zawirski（2011），*Con
 **21:29 VW489–496、505–512 两组独立结案**：16/16原件与tree精确，68/68原测试；9 PARTIAL、7 REVISE，七原任务已逐项标原因。
 - 489 PARTIAL：真实387/795件3096/6360边坐标零差，伪源/跨世界/非共面仍合组；490 PARTIAL：406交点119格独立零差但重复ID混平面/退化假交；491 PARTIAL：9520格参数零差但bool/分数截断；492 REVISE：实际访问序列对，空/删subedges/伪role仍valid；493 REVISE：交叉计数40/30，交换配对仍PASS；494 REVISE：207/435窄构件h=.025安全，h=.05有50/57违规，0.035m净空缩为0仍SAFE；495 PARTIAL：独立同面638/534检查对比3160暴力零差，但NaN预算/重复ID；496 REVISE：A1实边80，B20/28 collapse，伪坐标/seed/楼仍PASS，A2未实际重生成。
 - 505 PARTIAL：两seed真实965件11580三角、六缓冲12/12与R3一致，但缺第七triangle_member，伪source/role/材质/反三角仍过；506 PARTIAL：965通过，交叉共面和>128面失效；507 PARTIAL：9真实矩形重叠体积最大差5.56e−17，但1e−7m正负间隙误判共面；508 PARTIAL：1930中心/外点0差但空三角/重复ID过；509 REVISE：27布尔结果仅11闭合、贯穿洞union/diff有20开边，体积近似不保证拓扑；510 PARTIAL：14475真实属性0差，NaN/伪ID/篡源仍过；511 REVISE：重叠壳/缺身份/零向量ray仍PASS；512 REVISE：真60件206→248局部全量hash一致，但A2 deepcopy、B未生成烘焙、ghost/重复及预算未门禁。均未改生产，GPU/实战仍WAIT_INPUT。
+
+
+**21:30 VW497–504 自调整计算独立结案**：8/8原件、tree精确，原样仅6/26通过，20报错（硬编码外部Three路径缺失，且两项断言Node18）。用原仓既有loader独立真实复验而不改候选。497–502 PARTIAL，503/504 REVISE（原文已标记）。
+- 497：2seed×10楼五型8505件全部7缓冲raw/proxy一致，但超集ghost读取/非法类别仍通过；498：跨seed覆盖、负宽、分数rev、palette别名；真实+2m后恢复原宽仍错误停在新宽；499：真实department→office 732、office inner614→department387，zone依赖动态正确，但ghost/假trace仍通过；500：真387→423冷/命中/编辑状态与新算全缓冲一致，但伪造position摘要和任意sourceSHA仍hit；501：真实三楼423/1081/334全量一致，重复ID覆盖、伪source、bool rev仍过；502：真实6轮5次清退/2活跃/0悬边，峰227729B，limit1仍2条、改pin摘要仍replay。
+- 503：真实两seed×1/30栋×20轮；所谓subcall其实整楼重算，真实ne_01 1081件cx+3/baseY+1 guard不变但position/UV/member变化，NaN与负加速比通过；禁止宣称实战提速。504：真实387/423/440/387，A摘要可重复，但复制A1改token、假source/ghost/错seed/memberCount0/负bytes仍PASS。实测网络/GPU/生产WAIT。
+
+**21:30 五批汇总**：VW473–512 全40/40原件/tree验证（481–488同时复核精确组合tree），原样131/151单测通过，20项环境路径报错；24 PARTIAL、16 REVISE，16项原任务已逐条补具体返工原因。未合入产品main，无生产改动。
