@@ -276,12 +276,12 @@
 | PREP_REVIEWED | VW-174 | [通用建筑约束语法与优先级](tasks/VW-174-building-constraint-grammar-schema-priority.md) |
 | PREP_REVIEWED | VW-175 | [任意轮廓与高低错落楼体约束](tasks/VW-175-building-footprint-massing-constraints.md) |
 | PREP_REVIEWED | VW-176 | [墙体、屋顶和转角自动收口规则](tasks/VW-176-building-wall-roof-junction-constraints.md) |
-| REVISE | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
-| REVISE | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
+| RECEIVED | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
+| RECEIVED | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
 | PARTIAL | VW-179 | [跨建筑类型风格一致性的软约束](tasks/VW-179-building-role-style-consistency-constraints.md) |
-| REVISE | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
-| REVISE | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
-| REVISE | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
+| RECEIVED | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
+| RECEIVED | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
+| RECEIVED | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
 
 
 ### 蜂群批量回执（减少人工确认）
@@ -895,7 +895,7 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 | PARTIAL | VW-406 | [动态依赖发现与过期结果拒绝](tasks/VW-406-paper-build-tools-dynamic-dependencies.md) |
 | PARTIAL | VW-407 | [内容寻址缓存键与依赖版本失效](tasks/VW-407-paper-build-tools-content-key.md) |
 | PARTIAL | VW-408 | [输出不变时的增量截断与证据保真](tasks/VW-408-paper-build-tools-early-cutoff.md) |
-| REVISE | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
+| RECEIVED | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
 | PARTIAL | VW-410 | [增量工具缓存容量与保留预算](tasks/VW-410-paper-build-tools-bounded-retention.md) |
 | PARTIAL | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
 
@@ -978,3 +978,21 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 | READY | VW-431 | [都市材质的多尺度微细节参数草稿](tasks/VW-431-paper-surface-gradient-material-layer-style.md) |
 | READY | VW-432 | [法线细节远近衰减及真实着色成本](tasks/VW-432-paper-surface-gradient-detail-lod-budget.md) |
 | READY | VW-433 | [真实建筑法线层效果及同机位独立验收](tasks/VW-433-paper-surface-gradient-independent-bump-ab.md) |
+
+
+**16:50 第三轮返工回执**：VW409/177/178/180/181/182 六项已取得独立原件与报告；哈希/字节均与声明一致，固定main 10a9fb3，三组原生Sol独立验收中，未改生产。
+
+### 论文研究第33批：都市材质微表面反射与掠角高光（16:50）
+
+Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-Based BRDFs*, JCGT 3(2):48–107，[出版原文](https://jcgt.org/published/0003/02/03/)。研究微表面可见面积、Smith遮挡及联合遮挡、反射能量和掠角高光，区别上一批表面梯度、场景AO/阴影。当前真实city/finish及tw_live_material_bridge已具rough/spec/metal与经验幂函数高光。仅独立数学、参考参数和诊断；Neon接替Opus负责实际美术，AGY负责工具链，不改生产或权威几何。固定main `10a9fb36c11c9680e0d15a9a3065eeae7227d437`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-434 | [都市及实战粗糙度与高光真实调用链](tasks/VW-434-paper-microfacet-actual-roughness-consumers.md) |
+| READY | VW-435 | [微表面法线分布及面积归一化](tasks/VW-435-paper-microfacet-ndf-projected-area.md) |
+| READY | VW-436 | [Smith 遮蔽项与可见投影面积独立真值](tasks/VW-436-paper-microfacet-smith-visible-projection.md) |
+| READY | VW-437 | [联合遮挡与掠角高光稳定性](tasks/VW-437-paper-microfacet-joint-masking-shadowing.md) |
+| READY | VW-438 | [高光能量与反射一致性独立验证](tasks/VW-438-paper-microfacet-energy-reciprocity-oracle.md) |
+| READY | VW-439 | [都市材质角色的可控粗糙度与反射参数](tasks/VW-439-paper-microfacet-material-role-parameters.md) |
+| READY | VW-440 | [微表面着色独立实现成本与能力探针](tasks/VW-440-paper-microfacet-shader-cost-and-capability.md) |
+| READY | VW-441 | [真实都市微表面显示同机位独立 A/B/A](tasks/VW-441-paper-microfacet-independent-material-ab.md) |
