@@ -18,3 +18,8 @@
 - **仍未通过原因**：冻结payload、三角拒修复；80m悬空、空场景未知host、50m门+自报100m宿主、假bridge id、EXTRUDE重叠均可提交；NaN抛、pending篡改后未复查override。
 - **再验收**：提交前以真实当前host/桥/体积几何及硬门禁统一再验证，拒悬空、重复、重叠、非法形状/参数/未知桥，软override不能绕硬规则；失败不改变旧状态或generation。
 - 沿原编号小范围修订；复跑旧测试与独立反例，交独立文本patch/SHA256/字节、基线及候选tree、实际证据和适用域。不改生产、不推送；缺真实输入WAIT_INPUT。
+
+
+## 2026-12-25 16:53 独立 R3 复验（最新，仍 REVISE）
+原件SHA、字节、固定基线10a9fb36与目标tree验证一致；以下为原生 Sol 复验实际发现，覆盖前轮结论，不需推倒重做。22/22；旧悬空、未知宿主、假巨门、EXTRUDE撞楼/NaN、pending soft篡改已拦。缩矮支撑后上层浮0.8m仍过、宿主变矮门超出仍过；假的DELETE bridge、连接指定远target但碰别栋仍过；自报wall_width=100使超细边柱通过，重复门位置未检，ADD_FLOOR NaN崩、未知roof先VALID后KeyError、pending合法高度篡改仍提交、offgrid override通过。修复要求：真实宿主/支持/连接ID及完整依赖图，所有变更重验下游，冻结pending hash、仅真正soft允许override；非法输入显式拒绝。
+只继续具体失败条件，不要扩大研究范围。未接生产，真实GPU/实战WAIT_INPUT；按原编号交独立纯文本patch、真实独立反例及报告。
