@@ -16,3 +16,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 - 仅新增 `tools/vw_interactive_grammar_459/`、`tests/test_vw_interactive_grammar_459.*`、`docs/research/VW-459-INTERACTIVE-GRAMMAR.md` 独立必要文件；不改生产/原工具、不推、不自行派代理、不依赖未回候选。
 - 精确基线/tree、真实来源及全部必要身份和几何属性，输入输出SHA/字节、独立正反例、范围、错误恢复与CPU实测；浏览器、原生GPU、联机、实战未实测明确WAIT_INPUT。
 - 每项独立纯文本patch、报告及SHA与字节，4–10项合并一次所有者人工确认发送，不打ZIP、不含私人文件。
+
+
+## 独立复验返工（12月25日 20:53 回执）
+状态：REVISE。真实六栋一层front玻璃独立几何/源标签筛选数量3/4/3/3/3/4，共20；直接用候选按实际R3记录语义筛选全部返回0；未知tag=None反选全部387，重复、别名及bool-int均接受。普通显式role过滤可留，但必须从真实生成层级/源记录构建受控楼层、立面、构件类别与材质字段，禁止未知字段/跨楼、重复，结果逐真实member ID和独立几何/源标签一致，未支持标WAIT。
