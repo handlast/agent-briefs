@@ -472,14 +472,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-276 | [论文拆解：网格传输和连接索引的真实字节审计](tasks/VW-276-paper-edgebreaker-connectivity-wire-audit.md) |
-| RECEIVED | VW-277 | [论文拆解：连通性压缩适用网格的分类与反例](tasks/VW-277-paper-edgebreaker-mesh-domain-classifier.md) |
-| RECEIVED | VW-278 | [论文拆解：角点邻接表与紧凑无损身份映射](tasks/VW-278-paper-edgebreaker-adjacent-corner-table.md) |
-| RECEIVED | VW-279 | [论文拆解：三角连接关系的遍历事件编码原型](tasks/VW-279-paper-edgebreaker-topology-traversal-symbols.md) |
-| RECEIVED | VW-280 | [论文拆解：拓扑事件流的独立解码与完整往返门禁](tasks/VW-280-paper-edgebreaker-independent-topology-decoder.md) |
-| RECEIVED | VW-281 | [论文拆解：几何属性与构件身份原样恢复的旁路合同](tasks/VW-281-paper-edgebreaker-attribute-id-sidecar.md) |
-| RECEIVED | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
-| RECEIVED | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
+| PREP_REVIEWED | VW-276 | [论文拆解：网格传输和连接索引的真实字节审计](tasks/VW-276-paper-edgebreaker-connectivity-wire-audit.md) |
+| PREP_REVIEWED | VW-277 | [论文拆解：连通性压缩适用网格的分类与反例](tasks/VW-277-paper-edgebreaker-mesh-domain-classifier.md) |
+| PREP_REVIEWED | VW-278 | [论文拆解：角点邻接表与紧凑无损身份映射](tasks/VW-278-paper-edgebreaker-adjacent-corner-table.md) |
+| PREP_REVIEWED | VW-279 | [论文拆解：三角连接关系的遍历事件编码原型](tasks/VW-279-paper-edgebreaker-topology-traversal-symbols.md) |
+| PARTIAL | VW-280 | [论文拆解：拓扑事件流的独立解码与完整往返门禁](tasks/VW-280-paper-edgebreaker-independent-topology-decoder.md) |
+| PARTIAL | VW-281 | [论文拆解：几何属性与构件身份原样恢复的旁路合同](tasks/VW-281-paper-edgebreaker-attribute-id-sidecar.md) |
+| REVISE | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
+| REVISE | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
 
 ## 论文研究第14批（Ramamoorthi & Hanrahan, 2001）
 
@@ -757,3 +757,6 @@ Tero Karras (2012), *Maximizing Parallelism in the Construction of BVHs, Octrees
 
 
 **12:54 道路及时间抗锯齿定向返工回执**：224–227/242–243六项独立原件及报告62,212B，SHA/字节均一致，固定原基线 `149ce7a`。Sol独立复验，真实GPU/实战帧WAIT_INPUT。
+
+
+**12:55 第13批276–283独立验完**：8/8精确tree、31/31原测。276实际JS VEC1头14,040组合与候选零差（108合法），真实CPU上传侧3,071,376B中索引279,216B仅9.09%，VEC1线上格式无连接索引字段不等于实际链路抓包。277 独立460拓扑分类全一致，真实三楼及街道原始网格均开放且组件多，禁止为压缩焊接异身份；278 48,240角点邻接对照无差，邻接表比原索引2.333倍，须严格合法输入；279 738闭合球拓扑、28,914事件独立编码一致，限一分量genus0，不是完整无损解码。四项PREP受限。280 自描述全FACE+序号7686三角往返零差但非CLERS压缩、pinch/空余点仍过；281 7311原始位型及ID置换零差但非法长度/越界吞数据，PARTIAL。282 截断流/空流/跨codec/超总16MiB仍commit，REVISE。283 不同原始索引同码流反例证明未无损；真实23,268三角全部fallback，位置/索引837,696B、直接zlib173,387B vs fallback+zlib358,491B，不能称压缩增益；REVISE。真实WS/GPU仍WAIT_INPUT，无生产改动。
