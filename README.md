@@ -703,10 +703,10 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-356 | [真实显示三角形与射线查询入口](tasks/VW-356-paper-watertight-ray-geometry-source.md) |
-| RECEIVED | VW-357 | [射线坐标变换与极端输入合同](tasks/VW-357-paper-watertight-ray-ray-coordinate-transform.md) |
-| RECEIVED | VW-358 | [共享边与尖角无漏判边测试](tasks/VW-358-paper-watertight-ray-edge-predicate.md) |
-| RECEIVED | VW-359 | [原始位型精确射线三角形真值](tasks/VW-359-paper-watertight-ray-exact-ray-oracle.md) |
+| PARTIAL | VW-356 | [真实显示三角形与射线查询入口](tasks/VW-356-paper-watertight-ray-geometry-source.md) |
+| PREP_REVIEWED | VW-357 | [射线坐标变换与极端输入合同](tasks/VW-357-paper-watertight-ray-ray-coordinate-transform.md) |
+| PREP_REVIEWED | VW-358 | [共享边与尖角无漏判边测试](tasks/VW-358-paper-watertight-ray-edge-predicate.md) |
+| PREP_REVIEWED | VW-359 | [原始位型精确射线三角形真值](tasks/VW-359-paper-watertight-ray-exact-ray-oracle.md) |
 | PARTIAL | VW-360 | [射线参数、轴深、裁剪与背面语义](tasks/VW-360-paper-watertight-ray-clipping-depth.md) |
 | REVISE | VW-361 | [有限宽容的显示包围盒与候选漏检](tasks/VW-361-paper-watertight-ray-bounds-conservatism.md) |
 | PARTIAL | VW-362 | [同边多命中的稳定身份归并](tasks/VW-362-paper-watertight-ray-shared-boundary-ownership.md) |
@@ -723,3 +723,6 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 
 
 **12:34 第二封集中返工**：201/298/314/317/330/337/338/339/353/355 十份独立修订原件及报告，SHA与字节匹配，固定原始基线 `149ce7a`，已交独立Sol/Astra复验。360–363本轮先验结束：4/4精确tree、7/7原测；360 2000独立点0分类差但非法方向/巨大有限数溢出，保留受限轴深核心(PARTIAL)；361 4000组精确盒真值15次漏检和1549假命中，REVISE；362 正常同深1000组合归并0差但不同面相近深度、重复/旧身份仍误并(PARTIAL)；363 空帧/缺计数/负值假PASS(REVISE)。356–359仍在复核，真实GPU未验。
+
+
+**12:36 第23批独立复验结束**：356–359 4/4精确tree、8/8原测。356真实CPU烘焙23,268三角形原Float32位型边统计匹配，33,980边/922跨件且>2 incidence，退化二次强制Float32等误判，不是拓扑连通，PARTIAL。357有限4500高精度参考xy误差≤2.08e−15、t≤2.99e−16但次正规/溢出与精确顶点舍入需回退；358原始2D位型20k边符号独立全对，2232共边闭集零双漏，但不能代替原3D位型；359 4000独立精确射线+100真实烘焙三角均零分类错，t浮点仍非精确分数，需验证零方向/极端参数。三项均仅限定离线核心PREP，不接实战。八项15/15原单测，3 PREP/3 PARTIAL/2 REVISE；十项集中返工独立复验中。
