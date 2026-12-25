@@ -786,3 +786,19 @@ Tero Karras (2012), *Maximizing Parallelism in the Construction of BVHs, Octrees
 
 
 **13:08 第24批364–371独立复验完成**：8/8精确tree、20/20原测。364 PARTIAL：真实1802构件匹配实际Float32顶点，1785个候选盒稍向内缩导致57579顶点角出现盒外，最大1.831e−6m；实际偏移1415不配、身份摘要不完整。365有限合法Morton排序20k bit对照0差、5k常规量化正确，极近半格可差1但不改真实几何，PREP；366合法前缀树1600组149665节点全部独立匹配、实际1802叶3603节点，验证器仍缺非法属性保护，PREP限自产树；367合法单根实际1802叶归并FIFO/LIFO/乱序全部精确，错误根/森林仍可过，PREP限验证单根。368 PARTIAL：真实1/10/30栋buffer实际59,405/704,064/1,947,339B（含ID及头），小端与往返正确，但非法标志/额外维和预算前分配漏。369 PARTIAL：1000独立更新查询0差、真实单楼10脏节点但旧帧及可变字典产生ghost。370 REVISE：有限普通查询0漏但次正规真命中漏、缩小root/孤儿树漏仍EXACT、0预算仍访问，非保守门禁。371 PARTIAL：实际生成静态30栋12,641件，三机位穷举/中分/Morton平均访问12641/526.33/348.33，独立生成盒查询0差；暖查询48.77/3.13/2.05ms、构树338.11/185.32ms，**只限离线生成盒**，真实Float32烘焙盒不保守且伪hash/重复ID可通过。真实GPU/动态实战未验，生产不改。
+
+
+### 论文研究第25批：真实部件局部对称、重复结构与精确模板（13:20）
+
+Niloy J. Mitra、Leonidas J. Guibas、Mark Pauly (2006), *Partial and Approximate Symmetry Detection for 3D Geometry*, ACM TOG 25(3):560–568，DOI [10.1145/1141911.1141924](https://doi.org/10.1145/1141911.1141924)，[作者](https://graphics.stanford.edu/~niloy/research/approx_symmetry/approx_symm_sig_06.html)。借鉴局部签名、变换候选及空间验证。帮助眼睛辨认现代都市重复构件、为向量编译器研究精确模板共享；近似关系仅描述不替换真实几何，不猜被遮挡/缺失物体，不改生产。基线 `149ce7a9807f399219a0905b68eff081053c9367`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-372 | [真实构件重复来源、身份和属性审计](tasks/VW-372-paper-geometry-symmetry-repeat-source-audit.md) |
+| READY | VW-373 | [局部几何签名与重复候选筛选](tasks/VW-373-paper-geometry-symmetry-local-signature.md) |
+| READY | VW-374 | [局部匹配后的变换候选与聚类](tasks/VW-374-paper-geometry-symmetry-transform-vote.md) |
+| READY | VW-375 | [候选变换的几何一致性独立核对](tasks/VW-375-paper-geometry-symmetry-geometry-match.md) |
+| READY | VW-376 | [部分对称关系图与不可合并身份](tasks/VW-376-paper-geometry-symmetry-symmetry-graph.md) |
+| READY | VW-377 | [确证重复部件的模板共享资源预算](tasks/VW-377-paper-geometry-symmetry-template-cost.md) |
+| READY | VW-378 | [眼睛的可追溯重复结构摘要](tasks/VW-378-paper-geometry-symmetry-semantic-eye-summary.md) |
+| READY | VW-379 | [真实都市几何重复和资源成本验收](tasks/VW-379-paper-geometry-symmetry-independent-repeat-gate.md) |
