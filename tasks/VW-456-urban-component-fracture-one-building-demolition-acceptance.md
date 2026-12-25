@@ -16,3 +16,7 @@ Matthias Müller, Nuttapong Chentanez, Tae-Yong Kim (2013), *Real Time Dynamic F
 - 仅独立 `tools/vw_urban_components_456/`、`tests/test_vw_urban_components_456.*`、`docs/research/VW-456-URBAN-COMPONENTS.md` 必要文件；各编号可独立运行，不依赖未回候选，不自行派agent，不推产品。
 - 精确base/tree、真实源路径/身份/输入输出SHA与字节、独立可复现正反例、范围和失败回退，实际CPU测量；禁止伪造GPU/实战/截图，未测WAIT_INPUT。
 - 按编号独立纯文本patch，4–10项合并一次所有者人工确认发送。不打ZIP、不提交未授权私人数据。
+
+
+## 独立复验返工（12月25日 20:04 回执）
+状态：REVISE。两种独立原件均已复验。扩展版确实独立重新采集 A1(seed11 387件/4644三角)、B(seed17 578件/6936三角)、A2(seed11)，A1/A2七缓冲逐字节一致。但复用A1冒A2、改role/geometry/index/world/revision、B错源/空/只改摘要、全伪空A均PASS；磁盘伪record改role/world并重签非法index仍PASS。小版只比较总量，异ID/负体积/重复ID/无ID等8类也假PASS。必须调用真实R3完整输入及合法索引校验、绑定真实源/世代/成员和七缓冲、验证非空及独立采集，逐成员属性/几何独立正确性和实际有区分的B；明确只读离线模型验证，非生产／原生GPU／游戏实测。
