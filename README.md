@@ -823,14 +823,14 @@ Wenzel Jakob、Marco Tarini、Daniele Panozzo、Olga Sorkine-Hornung (2015), *In
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-380 | [真实显示表面与特征边来源](tasks/VW-380-paper-field-aligned-mesh-surface-source.md) |
-| RECEIVED | VW-381 | [表面方向场与旋转等价数学](tasks/VW-381-paper-field-aligned-mesh-orientation-field.md) |
-| RECEIVED | VW-382 | [局部方向场平滑与硬约束](tasks/VW-382-paper-field-aligned-mesh-field-relaxation.md) |
-| RECEIVED | VW-383 | [可控平面位置场与尺寸约束](tasks/VW-383-paper-field-aligned-mesh-position-field.md) |
-| RECEIVED | VW-384 | [尖角洞口与原始身份约束契约](tasks/VW-384-paper-field-aligned-mesh-feature-constraint.md) |
-| RECEIVED | VW-385 | [受限平面方向对齐图元提取](tasks/VW-385-paper-field-aligned-mesh-local-mesh-extract.md) |
-| RECEIVED | VW-386 | [网格质量和原成员追溯](tasks/VW-386-paper-field-aligned-mesh-provenance-and-quality.md) |
-| RECEIVED | VW-387 | [真实建筑方向对齐和表面质量对照](tasks/VW-387-paper-field-aligned-mesh-independent-field-benchmark.md) |
+| REVISE | VW-380 | [真实显示表面与特征边来源](tasks/VW-380-paper-field-aligned-mesh-surface-source.md) |
+| PREP_REVIEWED | VW-381 | [表面方向场与旋转等价数学](tasks/VW-381-paper-field-aligned-mesh-orientation-field.md) |
+| PREP_REVIEWED | VW-382 | [局部方向场平滑与硬约束](tasks/VW-382-paper-field-aligned-mesh-field-relaxation.md) |
+| PARTIAL | VW-383 | [可控平面位置场与尺寸约束](tasks/VW-383-paper-field-aligned-mesh-position-field.md) |
+| PARTIAL | VW-384 | [尖角洞口与原始身份约束契约](tasks/VW-384-paper-field-aligned-mesh-feature-constraint.md) |
+| PARTIAL | VW-385 | [受限平面方向对齐图元提取](tasks/VW-385-paper-field-aligned-mesh-local-mesh-extract.md) |
+| REVISE | VW-386 | [网格质量和原成员追溯](tasks/VW-386-paper-field-aligned-mesh-provenance-and-quality.md) |
+| REVISE | VW-387 | [真实建筑方向对齐和表面质量对照](tasks/VW-387-paper-field-aligned-mesh-independent-field-benchmark.md) |
 
 
 **13:56 VW-339离线单件周期工具已获主人确切批准并落库**：产品main `c1bf8aabb8893e168044746fff799ec3ca75ca82` 仅新增四个文档/工具/测试，实际树 `fd7849c83594f168f82425748f0ad9de96a6c631`；独立索引文档提交 `10a9fb36c11c9680e0d15a9a3065eeae7227d437` 为当前main。3892真实构件底边与既往独立烘焙吻合、7784次整数N独立复算零差、21个非法输入拒绝，严限单件矩形与已知6材质、纯数学期数诊断。完整连续立面研究339仍PARTIAL；不授权缩放、不改生产几何/UV/碰撞/游戏行为。新任务以最新main为准、旧任务严格依原固定base。
@@ -876,3 +876,6 @@ Chris Lattner et al. (2021), *MLIR: Scaling Compiler Infrastructure for Domain S
 | READY | VW-401 | [统一已归档工具的只读分析适配器](tasks/VW-401-paper-mlir-toolchain-tool-adapters.md) |
 | READY | VW-402 | [通用阶段失败、回退与独立证据门禁](tasks/VW-402-paper-mlir-toolchain-failure-gate.md) |
 | READY | VW-403 | [真实单栋通用工具链独立端到端验收](tasks/VW-403-paper-mlir-toolchain-single-building-chain.md) |
+
+
+**14:46 第26批VW380–387独立复验**：8/8精确原件/tree，18/18原测通过；送审基线为当前10a9fb36（比任务初发149ce7a仅增加已批准离线工具与索引），独立检查真实源与Three bake。380 REVISE：120/120真实源缺center/size/material，默认原点单位盒，全部不符真实AABB，max26.869m；两seed387/436件4644/5232真实三角，伪盒边界/硬折统计失真。381 PREP仅同切平面有限旋转对称，4000独立误差≤2.254e−14；跨90°折面平行运输本应1却0。382 PREP限预检同平面图，250独立谐和解误差≤1.18e−9rad；未收敛、极值、重边需严格拒。383 PARTIAL：2500量化点oracle误差≤1.01e−14m，但实物轮廓0.5m网格186/387及211/436件零面积仍ALIGNED，0.1m仍47/387及62/436；不可替换权威几何。384 PARTIAL：500角度0差，真实4644硬边/2322软边分类同数但6966均无对应真实edge key；直接parts为0约束、空/伪ID/NaN/开口缺loop可过。385 PARTIAL：500矩形网格105146三角面积max7.11e−15，限二维轴对齐矩形，非法极值、复杂轮廓、洞、预算无门禁。386 REVISE：平移100m+抬77m、等面积重叠漏面、材质替换获PASS；真实4644原始三角自身被拒。387 REVISE：3真实场景387/795/436件皆使用1x1x1默认盒；真实首栋9288verts/4644tri CPU属性+索引613008B、position+index167184B，声称142416→133128B纯算术，没有真正候选mesh；A/B/A同一hash两次，非重建。真实GPU/像素/实战WAIT_INPUT，无生产修改。2 PREP/3 PARTIAL/3 REVISE。221项70PREP/124PARTIAL/11REVISE/8RECEIVED/8READY。
