@@ -16,3 +16,8 @@ Michael T. Goodrich, Leonidas J. Guibas, John Hershberger, Paul J. Tanenbaum (19
 - 仅新增 `tools/vw_snap_rounding_493/`、`tests/test_vw_snap_rounding_493.*`、`docs/research/VW-493-SNAP-ROUNDING.md` 等独立必要文件，不修改生产和归档工具，不推远端，不自行派代理。
 - 提供实际源文件hash及调用链、完整原始输入输出SHA/字节、独立正反例、复跑命令、实际CPU与适用范围；未实际测浏览器、原生GPU、实战/联机，标为WAIT_INPUT。
 - 每项独立纯文本patch、报告、SHA与字节，4–10项合并一次由所有者人工确认发送；不打ZIP、不包含私人文件。
+
+
+## 2026-12-25 独立复验：REVISE
+真实交叉40/30，但交换交叉配对保持总数便PASS。须比较实际平面相交图、逐边关联及拓扑，数量相同不能替代拓扑。
+仅离线数值研究，不能把数学吸附格当作显示网格，不改生产，按原编号补文本补丁和真实独立证据。
