@@ -860,3 +860,19 @@ Bruno Lévy、Sylvain Petitjean、Nicolas Ray、Jérôme Maillot (2002), *Least 
 
 
 **14:24 五项返工复验结案**：231/235 2/2精确tree、25/25原测，总五份53/53。231 PARTIAL：真实40/40整面删除已拒、旧单端缝/90°硬折/非边均拒；stale features可放不存在边，NaN/181°阈值导致四面体塌成重叠面仍allowed，非法cost归零。235 PARTIAL（数学/合成），整体验收门禁仍未过：1500二次型参考误差2.84e−14、合成74→54和20→15面积材料精确；所谓真实JSON取不存在w/h而默认12×6合成条带，窗口设在墙外，ID虚构。独立真实城市10quad原20→20且不改数组亦误报倒面，0.03/0.06m边缘封堵0.06/0.12m²、跨5m不同身份互换、虚构成员及小重叠PASS。不得称真实减量。GPU/像素WAIT_INPUT，无生产改动。213项68 PREP_REVIEWED/121 PARTIAL/8 REVISE/16 READY。
+
+
+### 论文研究第28批：通用工具链与多级中间表示（14:28，主人明确提前发布）
+
+Chris Lattner et al. (2021), *MLIR: Scaling Compiler Infrastructure for Domain Specific Computation*, IEEE/ACM CGO pp.2–14, DOI [10.1109/CGO51591.2021.9370308](https://doi.org/10.1109/CGO51591.2021.9370308)，[Google Research](https://research.google/pubs/mlir-scaling-compiler-infrastructure-for-domain-specific-computation/)，[LLVM官方文档](https://mlir.llvm.org/getting_started/Faq/)。借鉴可组合的类型/处理步骤与中间数据契约，优先整合准确已入库工具而非增加同类计算器。统一明确阶段、身份、来源、版本、适用域、失败回退和证据强度；保留既有工具原始固定输入和校验；不引入整体框架、不改变生产、显示优化不能改物理权威；真实单栋仅按实证级别声明。产品基线 `10a9fb36c11c9680e0d15a9a3065eeae7227d437`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-396 | [通用补丁工具注册表与兼容性清单](tasks/VW-396-paper-mlir-toolchain-registry.md) |
+| READY | VW-397 | [通用多阶段中间数据合同](tasks/VW-397-paper-mlir-toolchain-typed-ir.md) |
+| READY | VW-398 | [通用逐阶段源身份与误差追溯](tasks/VW-398-paper-mlir-toolchain-provenance.md) |
+| READY | VW-399 | [通用处理步骤声明与验证器](tasks/VW-399-paper-mlir-toolchain-pass-contract.md) |
+| READY | VW-400 | [统一实际数据捕获适配接口](tasks/VW-400-paper-mlir-toolchain-capture-adapter.md) |
+| READY | VW-401 | [统一已归档工具的只读分析适配器](tasks/VW-401-paper-mlir-toolchain-tool-adapters.md) |
+| READY | VW-402 | [通用阶段失败、回退与独立证据门禁](tasks/VW-402-paper-mlir-toolchain-failure-gate.md) |
+| READY | VW-403 | [真实单栋通用工具链独立端到端验收](tasks/VW-403-paper-mlir-toolchain-single-building-chain.md) |
