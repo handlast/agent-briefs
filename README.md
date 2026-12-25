@@ -1355,3 +1355,19 @@ Sylvain Lefebvre、Hugues Hoppe（2006），*Perfect Spatial Hashing*，ACM TOG 
 | READY | VW-550 | [静态快照版本失效与安全重建](tasks/VW-550-paper-perfect-spatial-hash-revision-and-immutable-snapshot.md) |
 | READY | VW-551 | [构建成本与内存盈亏点](tasks/VW-551-paper-perfect-spatial-hash-build-memory-cost.md) |
 | READY | VW-552 | [真实只读稀疏索引独立验收门禁](tasks/VW-552-paper-perfect-spatial-hash-independent-real-sparse-index-gate.md) |
+
+
+### 论文研究第48批：多视图深度样本与静态预览（23:20）
+
+Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*Layered Depth Images*，SIGGRAPH '98:231–242，DOI 10.1145/280814.280882，[作者机构与论文](https://grail.cs.washington.edu/projects/ldi/)。从真正渲染过的多机位可见像素构建静态显示样本，研究视点变化下的重投影和显示误差。不将推断当眼睛真实观察，不改变权威或生产，不用于实战、碰撞和定位。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-553 | [固定机位深度图实际来源与坐标合同](tasks/VW-553-paper-layered-depth-images-actual-pinned-view-depth-source.md) |
+| READY | VW-554 | [像素反投影与多视图坐标变换](tasks/VW-554-paper-layered-depth-images-depth-reprojection-coordinate-reference.md) |
+| READY | VW-555 | [多次可见采样的分层记录插入](tasks/VW-555-paper-layered-depth-images-visible-sample-layer-insertion.md) |
+| READY | VW-556 | [变长深度层的紧凑表示与独立解码](tasks/VW-556-paper-layered-depth-images-packed-variable-layer-image.md) |
+| READY | VW-557 | [视图变换后的采样覆盖范围与缺口标记](tasks/VW-557-paper-layered-depth-images-resampling-footprint-and-coverage.md) |
+| READY | VW-558 | [静态显示预览的深度顺序与合成对照](tasks/VW-558-paper-layered-depth-images-preview-layer-ordering-composite.md) |
+| READY | VW-559 | [静态多视图缓存的误差和资源盈亏点](tasks/VW-559-paper-layered-depth-images-view-reuse-resource-budget.md) |
+| READY | VW-560 | [新机位静态预览的独立证据门禁](tasks/VW-560-paper-layered-depth-images-independent-new-view-evidence-gate.md) |
