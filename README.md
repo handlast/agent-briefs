@@ -682,10 +682,13 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 | RECEIVED | VW-349 | [紧凑可见身份编码与完整代价](tasks/VW-349-paper-visibility-buffer-id-codec.md) |
 | RECEIVED | VW-350 | [独立可见性采样真值](tasks/VW-350-paper-visibility-buffer-visibility-oracle.md) |
 | RECEIVED | VW-351 | [按可见三角形恢复位置法线材质](tasks/VW-351-paper-visibility-buffer-attribute-reconstruction.md) |
-| RECEIVED | VW-352 | [有界可见身份摘要与模型输入预算](tasks/VW-352-paper-visibility-buffer-tile-summary.md) |
-| RECEIVED | VW-353 | [同帧可见性快照与失效合同](tasks/VW-353-paper-visibility-buffer-snapshot-validity.md) |
-| RECEIVED | VW-354 | [WebGL2整数身份缓冲能力与读回成本](tasks/VW-354-paper-visibility-buffer-webgl-readback.md) |
-| RECEIVED | VW-355 | [可见身份眼睛对照与独立验收](tasks/VW-355-paper-visibility-buffer-independent-eye-gate.md) |
+| PARTIAL | VW-352 | [有界可见身份摘要与模型输入预算](tasks/VW-352-paper-visibility-buffer-tile-summary.md) |
+| REVISE | VW-353 | [同帧可见性快照与失效合同](tasks/VW-353-paper-visibility-buffer-snapshot-validity.md) |
+| PARTIAL | VW-354 | [WebGL2整数身份缓冲能力与读回成本](tasks/VW-354-paper-visibility-buffer-webgl-readback.md) |
+| REVISE | VW-355 | [可见身份眼睛对照与独立验收](tasks/VW-355-paper-visibility-buffer-independent-eye-gate.md) |
 
 
 **12:14 回执**：348–355八份独立补丁与报告收到，SHA256及字节全部匹配，固定原始main `149ce7a`，合计50,512B补丁；仅独立新增docs/tests/tools。已交独立复验。提交者未有真实浏览器/GPU/实战帧；此部分 WAIT_INPUT，不能把离线结果误认为真实眼睛已接入。
+
+
+**12:17 独立复验 352–355**：4/4精确tree、7/7原测。352 有限tile统计100组2488格正确，但截断隐去小目标，长ID/总字节无界，PARTIAL；353 50k键缓存驻留256且实测约90KB，但旧token淘汰后复活、未签发/跨场景等错误提交，REVISE。354 有限4016B整数读回字节比对准确，能力声明仍可伪造，实际WebGL2 WAIT_INPUT，PARTIAL。355 假A/B/A（0/15正确、负tokens、重复无帧hash）仍PASS，REVISE/实帧WAIT_INPUT。不能将原PASS转成可用眼睛；348–351仍在审。
