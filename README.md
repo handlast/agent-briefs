@@ -1120,14 +1120,14 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-473 | [真实城市屋顶、斜屋顶与墙轮廓的输入合同](tasks/VW-473-paper-straight-skeleton-actual-roof-input.md) |
-| RECEIVED | VW-474 | [凸形建筑轮廓的同速内缩与屋脊原型](tasks/VW-474-paper-straight-skeleton-convex-wavefront.md) |
-| RECEIVED | VW-475 | [L形和凹形建筑的内缩分裂事件](tasks/VW-475-paper-straight-skeleton-reflex-split-events.md) |
-| RECEIVED | VW-476 | [屋顶内缩的共时事件、有限精度与退出策略](tasks/VW-476-paper-straight-skeleton-simultaneous-events.md) |
-| RECEIVED | VW-477 | [由二维屋脊图生成连续三维坡面](tasks/VW-477-paper-straight-skeleton-facet-lift.md) |
-| RECEIVED | VW-478 | [屋脊、坡面和檐口生成向量构件与材质映射](tasks/VW-478-paper-straight-skeleton-face-material-member-contract.md) |
-| RECEIVED | VW-479 | [拖动墙体后屋顶局部更新和保留身份](tasks/VW-479-paper-straight-skeleton-roof-edits-and-boundaries.md) |
-| RECEIVED | VW-480 | [自动屋顶独立几何验收与现有建筑兼容](tasks/VW-480-paper-straight-skeleton-independent-roof-acceptance.md) |
+| PARTIAL | VW-473 | [真实城市屋顶、斜屋顶与墙轮廓的输入合同](tasks/VW-473-paper-straight-skeleton-actual-roof-input.md) |
+| PARTIAL | VW-474 | [凸形建筑轮廓的同速内缩与屋脊原型](tasks/VW-474-paper-straight-skeleton-convex-wavefront.md) |
+| REVISE | VW-475 | [L形和凹形建筑的内缩分裂事件](tasks/VW-475-paper-straight-skeleton-reflex-split-events.md) |
+| PARTIAL | VW-476 | [屋顶内缩的共时事件、有限精度与退出策略](tasks/VW-476-paper-straight-skeleton-simultaneous-events.md) |
+| PARTIAL | VW-477 | [由二维屋脊图生成连续三维坡面](tasks/VW-477-paper-straight-skeleton-facet-lift.md) |
+| REVISE | VW-478 | [屋脊、坡面和檐口生成向量构件与材质映射](tasks/VW-478-paper-straight-skeleton-face-material-member-contract.md) |
+| REVISE | VW-479 | [拖动墙体后屋顶局部更新和保留身份](tasks/VW-479-paper-straight-skeleton-roof-edits-and-boundaries.md) |
+| REVISE | VW-480 | [自动屋顶独立几何验收与现有建筑兼容](tasks/VW-480-paper-straight-skeleton-independent-roof-acceptance.md) |
 
 
 **18:24 眼睛同帧批量射线独立验收结案**：7/7原件字节、SHA、固定基线补丁tree均精确，26/26原测通过；6 REVISE，1 PARTIAL。CPU离线，未改生产，原生GPU/实战待验证。
@@ -1147,14 +1147,14 @@ Rafael Bidarra, Paulos J. Nyirenda, Willem F. Bronsvoort (2005), *A Feature-Base
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-481 | [权威构件、设计特征与实际可见面身份审计](tasks/VW-481-paper-feature-naming-feature-boundary-audit.md) |
-| RECEIVED | VW-482 | [持久参数特征面与局部支撑平面合同](tasks/VW-482-paper-feature-naming-parametric-supporting-faces.md) |
-| RECEIVED | VW-483 | [两参数面交线与真实有限边的可追溯标识](tasks/VW-483-paper-feature-naming-feature-intersection-edges.md) |
-| RECEIVED | VW-484 | [同名边界多个候选的参数域半空间消歧](tasks/VW-484-paper-feature-naming-halfspace-reference.md) |
-| RECEIVED | VW-485 | [参数面边界拆分合并后的来源与覆盖追溯](tasks/VW-485-paper-feature-naming-feature-lineage.md) |
-| RECEIVED | VW-486 | [三角重排与细分后眼睛读取同一参数面](tasks/VW-486-paper-feature-naming-tessellation-invariant-readout.md) |
-| RECEIVED | VW-487 | [眼睛观察与编译器编辑的两类身份消费合同](tasks/VW-487-paper-feature-naming-exact-vs-feature-consumer.md) |
-| RECEIVED | VW-488 | [真实参数面、边界和眼睛身份独立A/B/A验收](tasks/VW-488-paper-feature-naming-independent-feature-reference-ab.md) |
+| PARTIAL | VW-481 | [权威构件、设计特征与实际可见面身份审计](tasks/VW-481-paper-feature-naming-feature-boundary-audit.md) |
+| PARTIAL | VW-482 | [持久参数特征面与局部支撑平面合同](tasks/VW-482-paper-feature-naming-parametric-supporting-faces.md) |
+| PARTIAL | VW-483 | [两参数面交线与真实有限边的可追溯标识](tasks/VW-483-paper-feature-naming-feature-intersection-edges.md) |
+| PARTIAL | VW-484 | [同名边界多个候选的参数域半空间消歧](tasks/VW-484-paper-feature-naming-halfspace-reference.md) |
+| PARTIAL | VW-485 | [参数面边界拆分合并后的来源与覆盖追溯](tasks/VW-485-paper-feature-naming-feature-lineage.md) |
+| REVISE | VW-486 | [三角重排与细分后眼睛读取同一参数面](tasks/VW-486-paper-feature-naming-tessellation-invariant-readout.md) |
+| REVISE | VW-487 | [眼睛观察与编译器编辑的两类身份消费合同](tasks/VW-487-paper-feature-naming-exact-vs-feature-consumer.md) |
+| REVISE | VW-488 | [真实参数面、边界和眼睛身份独立A/B/A验收](tasks/VW-488-paper-feature-naming-independent-feature-reference-ab.md) |
 
 
 ### 论文研究第40批：有限精度轮廓与自由建造的拓扑可靠性（19:20）
@@ -1280,3 +1280,8 @@ Marc Shapiro、Nuno Preguiça、Carlos Baquero、Marek Zawirski（2011），*Con
 
 
 **21:24 回执登记**：VW-473～512 五批共40份独立文本patch及5份报告，已核对全部附件原件字节、SHA256及新增文件范围，均匹配；固定产品main9b03fe4。五组独立复验按屋顶、持续特征命名、吸附舍入、自调整计算、网格排列并行进行；当前只是 RECEIVED，不表示验收或实战接入。旧VW465～472及513～528仍按原状态管理。
+
+
+**21:28 VW473–488 前两组独立结案（16/16原件与树核对、57/57原测）**：9 PARTIAL、7 REVISE（已逐原任务登记），不改生产。
+- 473 PARTIAL：真实两seed 60楼81平顶面精确，乡村斜屋顶footprint少0.84m、假来源/NaN仍过；474 PARTIAL：81矩形屋脊时间正确，删除节点线段仍PASS；475 REVISE：L/T/U骨架不连通仍PASS；476 PARTIAL：有限精确时间排序，伪/空事件与非法epsilon仍过；477 PARTIAL：81轮廓面积/高度误差近零但平移100m、倒绕、重复面仍过；478 REVISE：非法范围、法线、索引、UV、材质仍PASS；479 REVISE：改变坡度而state hash不变；480 REVISE：只真抓元数据，实际几何固定合成10×6m，平移100m仍通过。
+- 481 PARTIAL：真实4644三角owner零差、最大坐标误差9.477e-7m，但空faces/假源仍ok；482 PARTIAL：真win1六面准确，宽度变后同ID移动，假hash/自交接受；483 PARTIAL：实际3.4399787m边有效，跨世界及无来源仍过；484 PARTIAL：假候选可歧义/真实多候选误判，伪ID仍RESOLVED；485 PARTIAL：矩形拆分面积可用，同关系重复、跨world、错误revision删除仍过；486 REVISE：位移100m/换材质/重复半面仍ok；487 REVISE：真实错三角、非法anchor、旧rev与expected ID绕过；488 REVISE：仅取一次源、A2重复、改origin/yaw/poly仍同state。组合tree 1ed718782ce805868ac050ade8ff0dd037120efe 精确。GPU、编辑器、游戏实测仍WAIT_INPUT。
