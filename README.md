@@ -823,14 +823,14 @@ Wenzel Jakob、Marco Tarini、Daniele Panozzo、Olga Sorkine-Hornung (2015), *In
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| REVISE | VW-380 | [真实显示表面与特征边来源](tasks/VW-380-paper-field-aligned-mesh-surface-source.md) |
+| RECEIVED | VW-380 | [真实显示表面与特征边来源](tasks/VW-380-paper-field-aligned-mesh-surface-source.md) |
 | PREP_REVIEWED | VW-381 | [表面方向场与旋转等价数学](tasks/VW-381-paper-field-aligned-mesh-orientation-field.md) |
 | PREP_REVIEWED | VW-382 | [局部方向场平滑与硬约束](tasks/VW-382-paper-field-aligned-mesh-field-relaxation.md) |
 | PARTIAL | VW-383 | [可控平面位置场与尺寸约束](tasks/VW-383-paper-field-aligned-mesh-position-field.md) |
 | PARTIAL | VW-384 | [尖角洞口与原始身份约束契约](tasks/VW-384-paper-field-aligned-mesh-feature-constraint.md) |
 | PARTIAL | VW-385 | [受限平面方向对齐图元提取](tasks/VW-385-paper-field-aligned-mesh-local-mesh-extract.md) |
-| REVISE | VW-386 | [网格质量和原成员追溯](tasks/VW-386-paper-field-aligned-mesh-provenance-and-quality.md) |
-| REVISE | VW-387 | [真实建筑方向对齐和表面质量对照](tasks/VW-387-paper-field-aligned-mesh-independent-field-benchmark.md) |
+| RECEIVED | VW-386 | [网格质量和原成员追溯](tasks/VW-386-paper-field-aligned-mesh-provenance-and-quality.md) |
+| RECEIVED | VW-387 | [真实建筑方向对齐和表面质量对照](tasks/VW-387-paper-field-aligned-mesh-independent-field-benchmark.md) |
 
 
 **13:56 VW-339离线单件周期工具已获主人确切批准并落库**：产品main `c1bf8aabb8893e168044746fff799ec3ca75ca82` 仅新增四个文档/工具/测试，实际树 `fd7849c83594f168f82425748f0ad9de96a6c631`；独立索引文档提交 `10a9fb36c11c9680e0d15a9a3065eeae7227d437` 为当前main。3892真实构件底边与既往独立烘焙吻合、7784次整数N独立复算零差、21个非法输入拒绝，严限单件矩形与已知6材质、纯数学期数诊断。完整连续立面研究339仍PARTIAL；不授权缩放、不改生产几何/UV/碰撞/游戏行为。新任务以最新main为准、旧任务严格依原固定base。
