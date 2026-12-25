@@ -678,10 +678,10 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-348 | [真实绘制三角形与构件身份溯源](tasks/VW-348-paper-visibility-buffer-draw-provenance.md) |
-| RECEIVED | VW-349 | [紧凑可见身份编码与完整代价](tasks/VW-349-paper-visibility-buffer-id-codec.md) |
-| RECEIVED | VW-350 | [独立可见性采样真值](tasks/VW-350-paper-visibility-buffer-visibility-oracle.md) |
-| RECEIVED | VW-351 | [按可见三角形恢复位置法线材质](tasks/VW-351-paper-visibility-buffer-attribute-reconstruction.md) |
+| PARTIAL | VW-348 | [真实绘制三角形与构件身份溯源](tasks/VW-348-paper-visibility-buffer-draw-provenance.md) |
+| PREP_REVIEWED | VW-349 | [紧凑可见身份编码与完整代价](tasks/VW-349-paper-visibility-buffer-id-codec.md) |
+| PREP_REVIEWED | VW-350 | [独立可见性采样真值](tasks/VW-350-paper-visibility-buffer-visibility-oracle.md) |
+| PREP_REVIEWED | VW-351 | [按可见三角形恢复位置法线材质](tasks/VW-351-paper-visibility-buffer-attribute-reconstruction.md) |
 | PARTIAL | VW-352 | [有界可见身份摘要与模型输入预算](tasks/VW-352-paper-visibility-buffer-tile-summary.md) |
 | REVISE | VW-353 | [同帧可见性快照与失效合同](tasks/VW-353-paper-visibility-buffer-snapshot-validity.md) |
 | PARTIAL | VW-354 | [WebGL2整数身份缓冲能力与读回成本](tasks/VW-354-paper-visibility-buffer-webgl-readback.md) |
@@ -692,3 +692,6 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 
 
 **12:17 独立复验 352–355**：4/4精确tree、7/7原测。352 有限tile统计100组2488格正确，但截断隐去小目标，长ID/总字节无界，PARTIAL；353 50k键缓存驻留256且实测约90KB，但旧token淘汰后复活、未签发/跨场景等错误提交，REVISE。354 有限4016B整数读回字节比对准确，能力声明仍可伪造，实际WebGL2 WAIT_INPUT，PARTIAL。355 假A/B/A（0/15正确、负tokens、重复无帧hash）仍PASS，REVISE/实帧WAIT_INPUT。不能将原PASS转成可用眼睛；348–351仍在审。
+
+
+**12:18 独立复验 348–351（第22批全部结束）**：4/4精确tree、10/10原测；实际CPU烘焙3楼387/1081/334构件+街道137，四扇区16次 A/B/A和细节模式69,804三角归属零差、索引恢复；但348多draw/实例身份冲突、偏移和负值接受，PARTIAL。349 独立32/64位各25,009合法对编码一致，32实际小端字节一致；解码保留字段需预检、64实际打包API未交，有限合法值核心PREP。350 独立CPU射线与透视光栅6161像素分类零差、深度≤2.66e−15，远裁面用径向距离导致误判，背面/无效输入须预检，仅有限双面预裁剪核心PREP。351 真实CPU几何80三角1040内部点反投影最大位置6.07e−14m/UV2.13e−14，几何法线同buffer；缺真实着色法线/材质查表、非法重心/NaN仍接受，有限正w合法内点核心PREP。共8原件17/17 stock、3受限预验/3部分/2返工；不接运行时，真实GPU与实战眼睛仍WAIT_INPUT。
