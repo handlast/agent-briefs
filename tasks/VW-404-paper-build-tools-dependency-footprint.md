@@ -16,3 +16,10 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 - 只新增 `tools/vw_build_tools_404/`、`tests/test_vw_build_tools_404.*`、`docs/research/VW-404-BUILD-TOOLS.md` 内必要文件；不修改已归档工具、不推送、不自行分派。严格区分实际源与合成夹具；真实工具结果必须通过原有合同。
 - 交明确源码/基线/候选tree SHA、实际输入/输出hash和字节、复跑命令、独立反例、真实成本、失败回退与支持域。仅在真实当前输入验证过的范围内声明通过。实际GPU/像素/实战缺输入标WAIT_INPUT。
 - 纯文本独立 `VW-404.patch` 附SHA256/字节及报告；每批4–10项合并一次人工确认回执，不打包ZIP、不含个人数据/日志。
+
+
+## 2026-12-25 独立复核退回修订（REVISE｜Helium）
+- **失败原因**：实际 numeric_truth 运行读10个仓内依赖，伪造1/10仍PASS，source_paths非空后无覆盖检查；不同tool_name可判EQUIVALENT。
+- **返工验收**：记录并核对完整实际读取路径与具体内容，拒部分缺项、未声明读取、不同工具身份、数据变更/版本缺失。标明Python audit/Node hook覆盖边界，不声称系统级追踪；真实实际入口独立复跑，不能用自报清单替代。
+- 沿原编号和原范围，旧测试+独立反例均重跑，交精确基线/候选tree、独立文本patch/SHA256/字节及报告。缺真实输入标WAIT_INPUT，不改生产或原工具，不推送。
+- [独立复验总账本](../README.md)，最新状态以账本为准。
