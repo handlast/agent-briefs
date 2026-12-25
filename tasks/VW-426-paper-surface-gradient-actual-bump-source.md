@@ -16,3 +16,7 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 - 只新增 `tools/vw_surface_gradient_426/`、`tests/test_vw_surface_gradient_426.*`、`docs/research/VW-426-SURFACE-GRADIENT.md` 必要独立文件；不改原工具/生产、不推产品、不自行派代理，不依赖未回候选。
 - 精确基线及候选tree、实际源路径/输入输出SHA及字节、独立可复现正反例、适用域/失败回退与实际CPU成本；硬件GPU/屏幕像素/真实实战无输入必须WAIT_INPUT，不把理论或合成示例称实测。
 - 独立纯文本 `VW-426.patch` 附SHA256及字节、报告，4–10项合并一次人工确认回执，不打ZIP、不合并、不包含个人日志/配置。
+
+
+## 2026-12-25 17:09 独立复验：REVISE
+固定10a9fb36的候选SHA/bytes/tree一致，原1/1。原1/1；漏扫实际city/finish shaders.mjs bumpN及调用，全部文件缺失或纯注释假源均ok。需真实源码、hash/语法/实际调用者、真实角色和属性，拒空或伪源，不能以token或文件存在作为调用验证。 不进入生产、不推，真实GPU与实战WAIT_INPUT，按本任务编号交独立文本补丁。
