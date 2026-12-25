@@ -849,14 +849,14 @@ Bruno Lévy、Sylvain Petitjean、Nicolas Ray、Jérôme Maillot (2002), *Least 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-388 | [真实显示UV与材质重复来源审计](tasks/VW-388-paper-lscm-uv-source.md) |
-| RECEIVED | VW-389 | [按构件和特征边划分可展开表面](tasks/VW-389-paper-lscm-chart-boundaries.md) |
-| RECEIVED | VW-390 | [单三角局部坐标及保角残差公式](tasks/VW-390-paper-lscm-triangle-conformal-energy.md) |
-| RECEIVED | VW-391 | [有限chart锚定最小二乘求解](tasks/VW-391-paper-lscm-anchored-least-squares.md) |
-| RECEIVED | VW-392 | [UV全局重叠与折叠独立门禁](tasks/VW-392-paper-lscm-uv-injectivity.md) |
-| RECEIVED | VW-393 | [米制纹理密度与图集坐标分离](tasks/VW-393-paper-lscm-world-scale-material.md) |
-| RECEIVED | VW-394 | [有界纹理图集打包和边缘隔离](tasks/VW-394-paper-lscm-atlas-packing.md) |
-| RECEIVED | VW-395 | [真实建筑UV连续性与成本独立对照](tasks/VW-395-paper-lscm-independent-uv-benchmark.md) |
+| REVISE | VW-388 | [真实显示UV与材质重复来源审计](tasks/VW-388-paper-lscm-uv-source.md) |
+| PARTIAL | VW-389 | [按构件和特征边划分可展开表面](tasks/VW-389-paper-lscm-chart-boundaries.md) |
+| REVISE | VW-390 | [单三角局部坐标及保角残差公式](tasks/VW-390-paper-lscm-triangle-conformal-energy.md) |
+| PARTIAL | VW-391 | [有限chart锚定最小二乘求解](tasks/VW-391-paper-lscm-anchored-least-squares.md) |
+| REVISE | VW-392 | [UV全局重叠与折叠独立门禁](tasks/VW-392-paper-lscm-uv-injectivity.md) |
+| PARTIAL | VW-393 | [米制纹理密度与图集坐标分离](tasks/VW-393-paper-lscm-world-scale-material.md) |
+| PREP_REVIEWED | VW-394 | [有界纹理图集打包和边缘隔离](tasks/VW-394-paper-lscm-atlas-packing.md) |
+| REVISE | VW-395 | [真实建筑UV连续性与成本独立对照](tasks/VW-395-paper-lscm-independent-uv-benchmark.md) |
 
 
 **14:24 五项返工复验结案**：231/235 2/2精确tree、25/25原测，总五份53/53。231 PARTIAL：真实40/40整面删除已拒、旧单端缝/90°硬折/非边均拒；stale features可放不存在边，NaN/181°阈值导致四面体塌成重叠面仍allowed，非法cost归零。235 PARTIAL（数学/合成），整体验收门禁仍未过：1500二次型参考误差2.84e−14、合成74→54和20→15面积材料精确；所谓真实JSON取不存在w/h而默认12×6合成条带，窗口设在墙外，ID虚构。独立真实城市10quad原20→20且不改数组亦误报倒面，0.03/0.06m边缘封堵0.06/0.12m²、跨5m不同身份互换、虚构成员及小重叠PASS。不得称真实减量。GPU/像素WAIT_INPUT，无生产改动。213项68 PREP_REVIEWED/121 PARTIAL/8 REVISE/16 READY。
@@ -879,3 +879,6 @@ Chris Lattner et al. (2021), *MLIR: Scaling Compiler Infrastructure for Domain S
 
 
 **14:46 第26批VW380–387独立复验**：8/8精确原件/tree，18/18原测通过；送审基线为当前10a9fb36（比任务初发149ce7a仅增加已批准离线工具与索引），独立检查真实源与Three bake。380 REVISE：120/120真实源缺center/size/material，默认原点单位盒，全部不符真实AABB，max26.869m；两seed387/436件4644/5232真实三角，伪盒边界/硬折统计失真。381 PREP仅同切平面有限旋转对称，4000独立误差≤2.254e−14；跨90°折面平行运输本应1却0。382 PREP限预检同平面图，250独立谐和解误差≤1.18e−9rad；未收敛、极值、重边需严格拒。383 PARTIAL：2500量化点oracle误差≤1.01e−14m，但实物轮廓0.5m网格186/387及211/436件零面积仍ALIGNED，0.1m仍47/387及62/436；不可替换权威几何。384 PARTIAL：500角度0差，真实4644硬边/2322软边分类同数但6966均无对应真实edge key；直接parts为0约束、空/伪ID/NaN/开口缺loop可过。385 PARTIAL：500矩形网格105146三角面积max7.11e−15，限二维轴对齐矩形，非法极值、复杂轮廓、洞、预算无门禁。386 REVISE：平移100m+抬77m、等面积重叠漏面、材质替换获PASS；真实4644原始三角自身被拒。387 REVISE：3真实场景387/795/436件皆使用1x1x1默认盒；真实首栋9288verts/4644tri CPU属性+索引613008B、position+index167184B，声称142416→133128B纯算术，没有真正候选mesh；A/B/A同一hash两次，非重建。真实GPU/像素/实战WAIT_INPUT，无生产修改。2 PREP/3 PARTIAL/3 REVISE。221项70PREP/124PARTIAL/11REVISE/8RECEIVED/8READY。
+
+
+**14:48 第27批VW388–395独立复验**：8/8精确SHA/tree、14/14原测。真实Node bake nw_01 387件、9288顶点UV、4644三角、14 roles/8 semantics。388 REVISE：58B只是id/partCount/default材质统计，未读UV。389 PARTIAL：真实4644三角分2322个双三角chart，各4边，但焊接闭盒/NaN阈值返回0边闭chart，无可展开证明。390 REVISE：面积公式漏边长因子，实际4644三角CR残差误差≤6.3e−12但面积偏148.48m²、能量偏437.99；774反射。391 PARTIAL：2322实际平面chart求解，独立最大CR1.14e−11，1935正向原UV复原≤8.26e−11m，387翻转差至32.4052m；全锚点分支假零残差、非法索引/NaN可过。392 REVISE：30/30精确嵌套重叠反例漏判，交换三角顺序改变结果、极值NaN仍PASS。393 PARTIAL：局部米制转换有效，真实49共面同角色邻接首对同一点UV[1.62,10.09]与[0,0]，断缝未解决；NaN等非法值仍SEPARATED。394 PREP仅合法整数基础shelf，160组158成功布局无边界/gap错误；每侧2px需4px时只有2px，零/NaN图集及半像素非法输入仍过，未验mip。395 REVISE：387/387实际源件无size/dim/material，均默认盒；74304B正是原有真实aUv大小，不是新增优化实测，所谓A/B/A同字符串、无B。实际真实CPU bake 169.26ms单次，不是GPU；原报告0.243ms仅默认值计数。真实像素/GPU/实战WAIT_INPUT，无生产变更。1PREP/3PARTIAL/4REVISE；累计221项71PREP/127PARTIAL/15REVISE/8READY。
