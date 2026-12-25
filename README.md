@@ -593,14 +593,14 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 
 | 状态 | 编号 | 任务 |
 |---|---|---|
-| REVISE | VW-331 | [论文拆解：逐面纹理适用性与真实材质调用链](tasks/VW-331-paper-ptex-existing-consumer.md) |
-| REVISE | VW-332 | [论文拆解：局部面坐标及有向边转换](tasks/VW-332-paper-ptex-face-local-frame.md) |
-| REVISE | VW-333 | [论文拆解：邻接拓扑、边界与材质隔断](tasks/VW-333-paper-ptex-adjacency-graph.md) |
-| REVISE | VW-334 | [论文拆解：按表面尺度分配各面纹理分辨率](tasks/VW-334-paper-ptex-resolution-budget.md) |
-| REVISE | VW-335 | [论文拆解：不同分辨率邻面的边缘连续滤波](tasks/VW-335-paper-ptex-cross-edge-filter.md) |
-| REVISE | VW-336 | [论文拆解：远景多面覆盖与各向异性取样](tasks/VW-336-paper-ptex-minification-footprint.md) |
-| REVISE | VW-337 | [论文拆解：逐面纹理页、层级缓存与稳定更新](tasks/VW-337-paper-ptex-face-page-residency.md) |
-| REVISE | VW-338 | [论文拆解：接缝、保真与资源独立验收](tasks/VW-338-paper-ptex-independent-seam-gate.md) |
+| RECEIVED | VW-331 | [论文拆解：逐面纹理适用性与真实材质调用链](tasks/VW-331-paper-ptex-existing-consumer.md) |
+| RECEIVED | VW-332 | [论文拆解：局部面坐标及有向边转换](tasks/VW-332-paper-ptex-face-local-frame.md) |
+| RECEIVED | VW-333 | [论文拆解：邻接拓扑、边界与材质隔断](tasks/VW-333-paper-ptex-adjacency-graph.md) |
+| RECEIVED | VW-334 | [论文拆解：按表面尺度分配各面纹理分辨率](tasks/VW-334-paper-ptex-resolution-budget.md) |
+| RECEIVED | VW-335 | [论文拆解：不同分辨率邻面的边缘连续滤波](tasks/VW-335-paper-ptex-cross-edge-filter.md) |
+| RECEIVED | VW-336 | [论文拆解：远景多面覆盖与各向异性取样](tasks/VW-336-paper-ptex-minification-footprint.md) |
+| RECEIVED | VW-337 | [论文拆解：逐面纹理页、层级缓存与稳定更新](tasks/VW-337-paper-ptex-face-page-residency.md) |
+| RECEIVED | VW-338 | [论文拆解：接缝、保真与资源独立验收](tasks/VW-338-paper-ptex-independent-seam-gate.md) |
 
 **10:24 第三轮建筑挤出复核与整合准备：** 6个精确候选树一致，32个随附单测通过。183/184 已通过受限离线原型审查（有限简单直角轮廓、统一退台/平屋顶）：独立12份矩形合同、24份矩形挤出和3份L形体积对照。186 部分身份内核可用（合法初始段、split/move/undo；merge/replace须先修）；187 完整整数贴图周期的矩形条带可用（不把缺面/不完整邻接当通过）。两项标 PARTIAL，保留这些已验部分。185 仍漏判4m对齐盒的12.8/2.56/5.76m³交叠，空身份也需拒绝；188 队列64上限正确，但拒绝日志无限增长（固定声明6144B下实际追踪峰值随400→20000事件约82KB→5.39MB），应改为受限聚合计数/有限例子或独立限额流式日志。185/188 继续独立 REVISE，不当生产门禁。现在仅有受限离线整合准备资格；真实运行接入、碰撞一致性、像素及GPU仍未验，保持主线不动。
 
@@ -663,3 +663,5 @@ Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transp
 - 299–306：8/8精确树、22/22原单测，300有限加权矩、301合法概率界、302二维矩滤波可复用；299遗漏真实city/finish调用，303漏光压制亦可错误压暗可见部位，304有限精度诊断，306模拟CPU参考可留但不能保证画面，305能力自报未进行真实GL验证。
 - 307–314：8/8精确树、32/32原单测。308 IEEE binary64精确解码3000位型与行列式、309外向区间与精确回退1000独立数值（748 fast/252 fallback）通过。310/311/312的精确核心分别300/220/160例独立对照可保留；原自适应快速分支仍在有限下溢反例中错误返回符号，**禁止使用这些 FAST 路径**。313有限有效线段/环仅保留受限模块，退化环仍缺门禁；314漏掉真正下溢故REVISE。307仅源码扫描非运行证据。真实编译器接入另验。
 - 315–322：8/8精确树、23/23原单测。318有限二次曲线最近距离区间核心可复用；315静态清单、316路径基础、319网格、320覆盖率、321线性合成、322离线对比保留部分，分别存真实适用边界。317离散采样漏尖点，不能做适用域门禁。真实GPU/像素/硬件导数未验。
+
+**11:18**：331–338 R2八份独立返工收到，按原基线b93a871，SHA/字节一致，Sol复核中。深度与法线联合封装已独立通过固定展示子集的离线诊断复跑，真实图形/实战权威输入仍待验证；准备仅归档工具，尚未批准合入。
