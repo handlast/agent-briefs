@@ -962,3 +962,19 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 
 
 **16:18 第三批8项最新返工独立结案**：8/8 exact SHA/bytes/tree、32/32原测。225 PARTIAL：60组1–6层嵌套及网格1/4/16/49面正确、旧三层64/tiny/交叉修复，2500有理交点及200图1845割边零差；内环添对角线净地应64却28、共享顶点外环丢、T/共线未分段可过、先round导致1.4e−12面丢、极值溢出。317 PARTIAL：70普通曲线极值独立准确、旧尖点和近升阶修复；低采样真峰.22315644却.0933333，阈值误IN_DOMAIN，新极小近升阶真峰1.7024873e19却1.5509566e19，非法阈值/样本仍可过。283 REVISE：CLRS 8/32/128/512面全部返回0tri却lossless TRUE，digest符号篡改仍过，RAW任意索引可过；真实1802构件21624tri均fallback333174B对zlib160176B，漏其他属性2075904B。346 REVISE：旧bool/float/未verified改善，但伪GL字段、缺FBO/读回、无附件/字符串false等仍ACTIVE，无真实GL。347 REVISE：双零/NaN修复，但复制ref/伪来源、错误值/错帧/局部大误差仍PASS，独立红蓝次序错位全像素MAE .1667过。363 REVISE：真实60组540射线/1080判定独立Fraction零差，CPU窄域核心可保留；实际验收可选记录缺省、9/10漏自报0仍过、异ID重复/NaN/退化/空数组仍过。375 REVISE：24/24真实自比、刚体/镜像过，明显剪切/缩放拒；接口不接收拓扑，24/24删面保留顶点仍EXACT，0%法线覆盖及NaN平移仍EXACT。379 REVISE：30栋12641成员151692tri、真实20,023,344B CPU上传数组，0真实全属性共享，10520形状近似成员原UV/语义不同；JSON4,345,876→6,140,900B(+41.3%)；伪来源与属性变更仍可报698→606B零误差，但重烘焙aSem差27。6等最新失败已逐原任务补且读回；前14件的6个REVISE亦已补原任务，所有未生产改动。累计243项71PREP/153PARTIAL/12REVISE/7READY，早期另5REVISE。
+
+
+### 论文研究第32批：都市表面梯度法线合成与材质细节（16:20）
+
+Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, Journal of Computer Graphics Techniques 9(3):60–90，[出版全文及资料](https://jcgt.org/published/0009/03/04/)。借鉴统一世界表面梯度、分层凹凸细节及三平面投影；当前引擎已有bumpN/twBumpN，需先复用并诊断现行显示，而不是重造。与LSCM UV重排或深度重建区别，不修改真实几何/UV，不改变物理法线或权威观察。用户另委托Opus独立前端美术、AGY工具链封装，本批仅Helium数学与独立参考，不限制美术创意。固定基线 `10a9fb36c11c9680e0d15a9a3065eeae7227d437`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-426 | [都市与实战材质法线现有调用链](tasks/VW-426-paper-surface-gradient-actual-bump-source.md) |
+| READY | VW-427 | [世界空间表面梯度与扰动法线数学](tasks/VW-427-paper-surface-gradient-surface-gradient.md) |
+| READY | VW-428 | [不同UV与法线贴图转换的一致性](tasks/VW-428-paper-surface-gradient-normal-map-basis.md) |
+| READY | VW-429 | [基础材质与细节法线的同空间叠加](tasks/VW-429-paper-surface-gradient-layer-composition.md) |
+| READY | VW-430 | [三轴世界投影法线细节的连续性](tasks/VW-430-paper-surface-gradient-triplanar-continuity.md) |
+| READY | VW-431 | [都市材质的多尺度微细节参数草稿](tasks/VW-431-paper-surface-gradient-material-layer-style.md) |
+| READY | VW-432 | [法线细节远近衰减及真实着色成本](tasks/VW-432-paper-surface-gradient-detail-lod-budget.md) |
+| READY | VW-433 | [真实建筑法线层效果及同机位独立验收](tasks/VW-433-paper-surface-gradient-independent-bump-ab.md) |
