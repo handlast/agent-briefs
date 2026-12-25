@@ -617,3 +617,19 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 **第19批 R2独立复验**：8/8精确树、64/64随附测试。323静态来源64株/16树体重复正确，注释反例已修，死分支仍误报活调用；324反向边/重复叶ID修复，负叶数和版本/多根校验待补。325受限有限数值、固定快照与默认归一权重通过600组独立对照，最大误差1.67e−16，访问数84000→14442，但快照比较导致小规模实际耗时不一定更快；保留受限网格核心，禁止声明全面性能收益。326薄墙段相交修复，仍须拒绝全遮阴与零长枝。327极端有限光值归一修复，权重0的超亮项不能吞掉有效预算；328单枝闭合端盖及64/128/192三角有效，退化/接缝非整体焊接；329正确冷暖与普通LRU，预算缩小时必须即时执行；330已加载真326候选且相机方向有效，但非法几何、虚假seed多样性及缺独立网格/像素仍不达标。保留已验部分，后续仅针对残余缺口；不接入生产，不宣称GPU实测。
 
 **遮挡剔除 R3受限离线复核**：7/7精确树、26/26随附单测。190在1400组多尺度近边界独立有理数对照中零误剔除，仅有限三维合法AABB；191未发行伪造结果拒绝、过期重查，须调用方保持frame/generation/scene单调且视图变化失效；192的80组矩形/深度必要条件对照正确，不能替代独立可见性真值。194的64组能力真值正确，严格整数预算及context_lost不可用；195合成16枚举组合通过，pending/stale均保守绘制，真实物理遮挡像素仍待验证。189声明式证明非真实证明、193明确序号和8条有限历史可用但缺序号/撤销owner生命周期须修，均PARTIAL。其余五项仅受限离线PREP_REVIEWED，不直接启用运行时剔除，硬件查询及GPU未验。
+
+
+### 论文研究第21批：透明层加权合成与背景透过率（10:50）
+
+Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transparency*, JCGT 2(2):122–141，[出版方永久定位](https://jcgt.org/published/0002/02/09/)。出版方未提供已核实 DOI，按题名/定位去重。借鉴有界流式透明合成，精确背景透过率不等于精确颜色排序；仅针对普通非折射透明显示。八项协同但独立交付，不改变生产或物理权威。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-340 | [论文拆解：真实透明材质消费路径与适用边界](tasks/VW-340-paper-oit-existing-transparency-consumer.md) |
+| READY | VW-341 | [论文拆解：精确排序透明合成真值](tasks/VW-341-paper-oit-sorted-over-reference.md) |
+| READY | VW-342 | [论文拆解：加权累加与精确背景透过率](tasks/VW-342-paper-oit-weighted-accumulation.md) |
+| READY | VW-343 | [论文拆解：深度权重与颜色近似误差研究](tasks/VW-343-paper-oit-depth-weight-study.md) |
+| READY | VW-344 | [论文拆解：累加纹理精度与内存预算](tasks/VW-344-paper-oit-precision-storage-budget.md) |
+| READY | VW-345 | [论文拆解：不透明深度、遮罩与透明边界契约](tasks/VW-345-paper-oit-opaque-cutout-boundary.md) |
+| READY | VW-346 | [论文拆解：WebGL2能力探测、pass和回退](tasks/VW-346-paper-oit-webgl2-capability-budget.md) |
+| READY | VW-347 | [论文拆解：独立透明合成画面与成本验收](tasks/VW-347-paper-oit-independent-composite-gate.md) |
