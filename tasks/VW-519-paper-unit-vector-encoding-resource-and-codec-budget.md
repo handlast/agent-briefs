@@ -16,3 +16,7 @@ Zina H. Cigolle, Sam Donow, Daniel Evangelakos, Michael Mara, Morgan McGuire, Qu
 - 只新增 `tools/vw_unit_vector_encoding_519/`、`tests/test_vw_unit_vector_encoding_519.*`、`docs/research/VW-519-UNIT-VECTOR-ENCODING.md` 等必要独立文件，不改原工具/生产，不推，不自行派代理。
 - 提供真实调用链、源hash、原始输入输出SHA/字节、独立正反例、复跑及实际CPU；没有实测GPU、浏览器与真实游戏则WAIT_INPUT。派生编码绝不反写权威数据。
 - 每项独立纯文本patch、报告、SHA和字节；4–10项合并一次由所有者人工确认发送，不打ZIP，不含私人文件。
+
+
+## 2026-12-26 00:48 独立复验：PARTIAL
+固定9b03fe4补丁SHA、字节、独立候选tree匹配，原2/2单测通过。真实23160条全有效normal.f32 277920B→49231B与8bit实际pack一致；80%有效掩码实际39967B却仍算49231；负header及小数count给出负总字节。仅可信全有效CPU字节估算，不是实际上传或GPU收益。 未接生产，真实GPU/像素/实战WAIT_INPUT；只保留明确受限的离线成果，不自动派返修。
