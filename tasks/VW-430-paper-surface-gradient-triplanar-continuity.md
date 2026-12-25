@@ -1,0 +1,18 @@
+# VW-430｜都市材质表面细节：三轴世界投影法线细节的连续性
+
+状态：READY（由所有者指派后领取）
+产品固定基线：`10a9fb36c11c9680e0d15a9a3065eeae7227d437`（handlast/vector-world）。
+
+## 来源与范围
+Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, Journal of Computer Graphics Techniques 9(3):60–90，[出版全文及资料](https://jcgt.org/published/0009/03/04/)。参考表面梯度统一不同局部高度/法线细节、组合多个坐标系及体积式投影的思想，只做独立原创研究，不复制原文、图像、示例源码或资源。 用户要求前端建筑表现优化；Opus负责独立美术创作，AGY负责上下游工具封装，本批只做可选数学/原型/真实诊断。先查现有[研发索引](https://github.com/handlast/vector-world/blob/10a9fb36c11c9680e0d15a9a3065eeae7227d437/docs/RESEARCH_TOOL_INDEX.md)及当前shader。区别LSCM UV重排、旧独立深度法线与材质噪声，不修改真实几何/UV/碰撞/破坏/眼睛权威、不重新造现有bumpN。保持单一事实源，真实构件与全局LOD range/role/属性/源版本一致；着色衍生法线不等于真实几何法线，缺证据标WAIT_INPUT。
+
+## 独立工作
+研究真实都市墙面、转角、斜顶或非规则构件的世界空间三平面细节投影；参数按真实role和真实局部法线选取，三轴梯度在同一空间合成。只作为可选显示层，非结构砖缝/真实UV替换，明确木纹方向/玻璃等不适用。
+
+## 验收与反例
+同一真实共面相邻构件、三轴转角、对称反向和斜面，独立检查边缘同一点梯度/法线连续性及权重一致；不同材质语义不强行连续，显式排除跨尖角/空洞/碎裂边的伪修复。近零权重/退化/非法方向安全回退。
+
+## 交付
+- 只新增 `tools/vw_surface_gradient_430/`、`tests/test_vw_surface_gradient_430.*`、`docs/research/VW-430-SURFACE-GRADIENT.md` 必要独立文件；不改原工具/生产、不推产品、不自行派代理，不依赖未回候选。
+- 精确基线及候选tree、实际源路径/输入输出SHA及字节、独立可复现正反例、适用域/失败回退与实际CPU成本；硬件GPU/屏幕像素/真实实战无输入必须WAIT_INPUT，不把理论或合成示例称实测。
+- 独立纯文本 `VW-430.patch` 附SHA256及字节、报告，4–10项合并一次人工确认回执，不打ZIP、不合并、不包含个人日志/配置。
