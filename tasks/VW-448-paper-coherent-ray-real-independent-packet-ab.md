@@ -21,3 +21,8 @@ Ingo Wald, Solomon Boulos, Peter Shirley (2007), *Ray Tracing Deformable Scenes 
 ## 2026-12-25 18:23 独立复验定向返工
 原2/2通过；实际独立A1(seed11)/A2全七缓冲和record一致、144 ray105 hit与独立oracle两路0差，seed17全144有119差。仅一个高空miss时异seed A1/B/A2却PASS；新rev B/A2、假world/source/hash、复用A1冒A2、重复ray_id、0 ray、NaN ray仍PASS。必须提供真实独立采集与完整 source/world/building/seed/revision/camera/7 buffer绑定、有覆盖且有实际命中的有效观测序列，逐射线独立真值、拒绝复用A1与假声明，不得仅以相同错误结果验证。
 固定原基线9b03fe4，继续仅独立离线补丁，真实GPU/实战WAIT_INPUT。不重复创建新任务。
+
+
+## 2026-12-25 18:24 独立复验定向返工
+追加独立真实共享对角线50条射线反例：50/50 A/B同样错误但PASS，例如core/main同t=5.00000075 face4/5应取4却5，front/cornerL face28变成left/cornerR 988。根因是在tie比较前先圆整t，必须保留原精度求全局nearest、固定tie (member_id,face_idx)，仅输出时圆整；独立oracle须核实每一真实共享边，不得只A/B相等。
+固定原基线9b03fe4，继续仅独立离线补丁，真实GPU/实战WAIT_INPUT。不重复创建新任务。
