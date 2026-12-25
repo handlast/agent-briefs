@@ -296,10 +296,10 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | --- | --- | --- |
 | PREP_REVIEWED | VW-183 | [论文拆解：轮廓驱动的通用挤出型材合同](tasks/VW-183-paper-procedural-extrusion-profile-contract.md) |
 | PREP_REVIEWED | VW-184 | [论文拆解：扫掠推进的独立几何雏形](tasks/VW-184-paper-procedural-extrusion-sweep-prototype.md) |
-| REVISE | VW-185 | [论文拆解：扫掠外形拓扑与量化独立验收](tasks/VW-185-paper-procedural-extrusion-manifold-oracle.md) |
-| PARTIAL | VW-186 | [论文深化：剖面编辑与边缘身份持久化](tasks/VW-186-paper-extrusion-profile-edit-lineage.md) |
-| PARTIAL | VW-187 | [论文深化：扫掠表面材质坐标连续性](tasks/VW-187-paper-extrusion-surface-material-coordinates.md) |
-| REVISE | VW-188 | [论文深化：几何事件调度与大楼群计算预算](tasks/VW-188-paper-extrusion-event-cost-budget.md) |
+| PREP_REVIEWED | VW-185 | [论文拆解：扫掠外形拓扑与量化独立验收](tasks/VW-185-paper-procedural-extrusion-manifold-oracle.md) |
+| PREP_REVIEWED | VW-186 | [论文深化：剖面编辑与边缘身份持久化](tasks/VW-186-paper-extrusion-profile-edit-lineage.md) |
+| PREP_REVIEWED | VW-187 | [论文深化：扫掠表面材质坐标连续性](tasks/VW-187-paper-extrusion-surface-material-coordinates.md) |
+| PREP_REVIEWED | VW-188 | [论文深化：几何事件调度与大楼群计算预算](tasks/VW-188-paper-extrusion-event-cost-budget.md) |
 
 
 ## 论文研究第02批（Bittner et al., 2004）
@@ -308,13 +308,13 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| REVISE | VW-189 | [论文拆解：层次遮挡剔除与现引擎调用链](tasks/VW-189-paper-chc-engine-visibility-audit.md) |
-| REVISE | VW-190 | [论文拆解：可见性层次与保守包围盒](tasks/VW-190-paper-chc-hierarchy-bounds-draft.md) |
-| REVISE | VW-191 | [论文拆解：异步查询队列与时间连贯性](tasks/VW-191-paper-chc-async-query-state-machine.md) |
-| REVISE | VW-192 | [论文拆解：合法遮挡体与反例判定](tasks/VW-192-paper-chc-occluder-conservative-contract.md) |
-| REVISE | VW-193 | [论文深化：相机急转与动态场景失效](tasks/VW-193-paper-chc-dynamic-invalidation-contract.md) |
-| REVISE | VW-194 | [论文深化：WebGL2查询能力与成本测量合同](tasks/VW-194-paper-chc-webgl-capability-budget.md) |
-| REVISE | VW-195 | [论文深化：正式场景可见性 A/B 验收和性能判据](tasks/VW-195-paper-chc-visibility-independent-benchmark.md) |
+| RECEIVED | VW-189 | [论文拆解：层次遮挡剔除与现引擎调用链](tasks/VW-189-paper-chc-engine-visibility-audit.md) |
+| RECEIVED | VW-190 | [论文拆解：可见性层次与保守包围盒](tasks/VW-190-paper-chc-hierarchy-bounds-draft.md) |
+| RECEIVED | VW-191 | [论文拆解：异步查询队列与时间连贯性](tasks/VW-191-paper-chc-async-query-state-machine.md) |
+| RECEIVED | VW-192 | [论文拆解：合法遮挡体与反例判定](tasks/VW-192-paper-chc-occluder-conservative-contract.md) |
+| RECEIVED | VW-193 | [论文深化：相机急转与动态场景失效](tasks/VW-193-paper-chc-dynamic-invalidation-contract.md) |
+| RECEIVED | VW-194 | [论文深化：WebGL2查询能力与成本测量合同](tasks/VW-194-paper-chc-webgl-capability-budget.md) |
+| RECEIVED | VW-195 | [论文深化：正式场景可见性 A/B 验收和性能判据](tasks/VW-195-paper-chc-visibility-independent-benchmark.md) |
 
 ## 论文研究第03批（Losasso & Hoppe, 2004）
 
@@ -571,14 +571,14 @@ VW-220～258、260～322：102项随附单测通过，尚不满足各自任务�
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| REVISE | VW-323 | [论文拆解：真实街景植物输入、显示和资源用途审计](tasks/VW-323-paper-selforg-tree-vegetation-consumer-audit.md) |
-| REVISE | VW-324 | [论文拆解：通用有向枝条与芽点的中性数据结构](tasks/VW-324-paper-selforg-tree-tree-branch-schema.md) |
-| REVISE | VW-325 | [论文拆解：树冠空间竞争与低成本环境取样](tasks/VW-325-paper-selforg-tree-space-light-competition.md) |
-| REVISE | VW-326 | [论文拆解：芽点选择与受限枝条生长方向算法](tasks/VW-326-paper-selforg-tree-bud-growth-proposals.md) |
-| REVISE | VW-327 | [论文拆解：分支生长资源与形态风格的可解释约束](tasks/VW-327-paper-selforg-tree-resource-allocation.md) |
-| REVISE | VW-328 | [论文拆解：枝条扫掠和叶簇的可复用显示几何](tasks/VW-328-paper-selforg-tree-branch-leaf-geometry.md) |
-| REVISE | VW-329 | [论文拆解：生成树的稳定身份、局部编辑与批量生成预算](tasks/VW-329-paper-selforg-tree-stable-edit-and-budget.md) |
-| REVISE | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
+| RECEIVED | VW-323 | [论文拆解：真实街景植物输入、显示和资源用途审计](tasks/VW-323-paper-selforg-tree-vegetation-consumer-audit.md) |
+| RECEIVED | VW-324 | [论文拆解：通用有向枝条与芽点的中性数据结构](tasks/VW-324-paper-selforg-tree-tree-branch-schema.md) |
+| RECEIVED | VW-325 | [论文拆解：树冠空间竞争与低成本环境取样](tasks/VW-325-paper-selforg-tree-space-light-competition.md) |
+| RECEIVED | VW-326 | [论文拆解：芽点选择与受限枝条生长方向算法](tasks/VW-326-paper-selforg-tree-bud-growth-proposals.md) |
+| RECEIVED | VW-327 | [论文拆解：分支生长资源与形态风格的可解释约束](tasks/VW-327-paper-selforg-tree-resource-allocation.md) |
+| RECEIVED | VW-328 | [论文拆解：枝条扫掠和叶簇的可复用显示几何](tasks/VW-328-paper-selforg-tree-branch-leaf-geometry.md) |
+| RECEIVED | VW-329 | [论文拆解：生成树的稳定身份、局部编辑与批量生成预算](tasks/VW-329-paper-selforg-tree-stable-edit-and-budget.md) |
+| RECEIVED | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
 
 **10:11 第二轮建筑挤出复核（VW-183～188）：** 六项新版有真实修复（无效轮廓、面绕序、底盖、整体翻面、量化塌缩、普通撤销身份、采样接缝检测、队列容量）。仍应针对性修订：183/184微尺度自交、184重复步ID及零高度、185交叠实体与独立内翻壳、186预存退役ID及撤销后修订号、187闭环接缝与空/NaN输入、188非整数预算与被拒事件全枚举；勿重新做已验证修复。189～195新版、323～330首版均已收到，复核中。无生产接入声明。
 
@@ -611,3 +611,5 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 **第20批独立复核补充（335–338）**：原件树与9项原单测匹配，但尚未达到合同。335保留同材质直边不同分辨率线性滤波，需修四边、角点及无效数据/明确材质隔断；336保留主轴采样，补二维足迹积分与严格采样预算；337保留有界载荷LRU，补版本/延迟及零字节条目与元数据整体预算；338须独立读取真实候选输出、计算接缝/污染/资源差异并拒绝伪造报告，不能只校验自报字段。浏览器/GPU未验，均不接主线。
 
 **第20批独立复核补充（331–334）**：4项候选树匹配，9/10原单测通过，331真实纹理源未能独立取得（WAIT_INPUT，不算通过）；其余保留受限内核。331补真实面数据/活调用证据；332保留64种有向边配对、1088点独立映射零误差，拒绝自交/非有限与非法边号；333保留30组规则拓扑，修量化假邻接、重合面和重复ID；334保留150组预算内分配，但补非负成本与合法上下界、长宽比分辨率和mip成本。全8项原件树匹配、18/19原单测通过、1缺输入，不等于实际渲染验收。全部REVISE，保留可用子内核。
+
+**R4建筑挤出受限离线通过（185–188）**：4/4树匹配、25/25原测试。185 的342组有实质交叠的4m对齐盒均拒绝，19组不交叠均通过，空ID拒绝；仅限此类盒体，不替代任意多边形碰撞真值。186保留已验证split/move/undo/合法模板替换，合并偏移语义仍禁用且模板每段须为正值。187完整整数周期条带，缺/重面拒绝，10处邻接零跳变，篡改可报告；需用明确误差阈值，不把非整数周期当无缝。188独立400/10000/20000/40000事件峰值6434/6480/6163/6187B，64队列、16样本、计数一致；20k由旧版约5.39MB降至6163B。枚举仍线性，实际使用需预先限制候选批量。183–188全部可进入明确受限离线整合准备，不是生产或实机验收。另189–195 R3及323–330 R2收齐，独立复核中。
