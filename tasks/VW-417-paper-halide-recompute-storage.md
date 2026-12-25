@@ -16,3 +16,10 @@ Jonathan Ragan-Kelley, Connelly Barnes, Andrew Adams, Sylvain Paris, Frédo Dura
 - 只新增 `tools/vw_halide_417/`、`tests/test_vw_halide_417.*`、`docs/research/VW-417-HALIDE.md` 中必要文件。独立离线原型，不改生产、原工具、权威、碰撞、破坏或真实眼睛，不推送、不自行派代理。
 - 基线/精确候选tree、真实来源路径及SHA/字节、原始输出和独立反例、复跑命令、实际CPU/内存及未知边界。保留原执行路径，优化失败安全回退，不用减检查换速度。
 - 独立纯文本 `VW-417.patch` 附SHA256/实际字节、报告，4–10项合并一次所有者人工确认回执。不含ZIP、合并补丁、原始私人日志或配置。
+
+
+## 2026-12-25 独立复核退回修订（REVISE｜Helium）
+- **失败原因**：仅合成sqrt，无真实归档输入；A中间数组在B期间仍存活，源数据在trace外，非完整峰值；fsum对naive n262144差0.008159637，非法bool/float边界。独立真实depth unproject可相等但不是候选。
+- **返工验收**：选择原深度/法线真实输入阶段，保持相同算法和求和，独立验证逐结果与来源，分别测完整峰值、实际内存存活/中间数组及真实CPU成本，正确释放各策略临时状态；明确非法输入与溢出，不能用synthetic收益当工具收益。
+- 沿原编号及原范围，旧测试和独立负例复跑，交新精确基线、候选tree、独立纯文本patch SHA256/实际字节及报告。遵守SSOT，不改生产、原工具或权威，不推送；真实GPU/实战缺输入WAIT_INPUT。
+- [独立复验总账本](../README.md)，最新状态以账本为准。
