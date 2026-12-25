@@ -735,3 +735,19 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 - 339 REVISE：前版空间坐标根因已修；900实际构件3600烘焙底边匹配、最大周长误差0.008879mm，限轴向矩形单件底周可保留。239正确已知周期vs实际770，漏531（precast89/stone276/tile166），且未验证整栋连续立面、非法拓扑仍过、N选择错误，禁止未经批准缩放。
 - 353 REVISE：签发消费、跨键等修复，5万键约106.7KB峰、未消费churn峰167.8KB，但旧未消费token因缓存淘汰复活或同摘要水位未更新仍覆盖，1000乱序出现33分类差。355 PARTIAL：默认0/15、负tokens、错序拒绝，双边重复机位、空答案、改阈值0与frame来源不一致仍通过，非实帧门禁。
 全十项6 PARTIAL/4 REVISE，18个新原件均独立复验完；未改生产。真实实战/原生GPU仍需独立实际验收。
+
+
+### 论文研究第24批：空间键排序与层次包围盒构造（12:50）
+
+Tero Karras (2012), *Maximizing Parallelism in the Construction of BVHs, Octrees, and k-d Trees*, High-Performance Graphics 2012, 33–37，DOI [10.2312/EGGH/HPG12/033-037](https://doi.org/10.2312/EGGH/HPG12/033-037)，[Eurographics](https://diglib.eg.org/items/71edb707-2be1-4d84-8e25-9162cd9a59e9)。借鉴空间键与前缀层级组织，面向眼睛与编译器的只读几何候选索引，非新的生产索引、碰撞或GPU性能承诺。基线 `149ce7a9807f399219a0905b68eff081053c9367`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-364 | [真实显示空间索引与幂等输入合同](tasks/VW-364-paper-linear-bvh-source-snapshot.md) |
+| READY | VW-365 | [空间排序键与量化碰撞](tasks/VW-365-paper-linear-bvh-morton-key.md) |
+| READY | VW-366 | [二叉前缀树施工与拓扑真值](tasks/VW-366-paper-linear-bvh-radix-tree.md) |
+| READY | VW-367 | [自底向上合并真实包围盒](tasks/VW-367-paper-linear-bvh-bounds-reduction.md) |
+| READY | VW-368 | [可序列化BVH节点和身份表](tasks/VW-368-paper-linear-bvh-packed-layout.md) |
+| READY | VW-369 | [显示变化时重建/有限节点更新](tasks/VW-369-paper-linear-bvh-rebuild-refit.md) |
+| READY | VW-370 | [层次索引查询候选正确性](tasks/VW-370-paper-linear-bvh-candidate-query.md) |
+| READY | VW-371 | [真实建筑规模构树和查询成本对照](tasks/VW-371-paper-linear-bvh-build-query-benchmark.md) |
