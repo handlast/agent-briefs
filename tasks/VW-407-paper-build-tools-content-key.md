@@ -16,3 +16,10 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 - 只新增 `tools/vw_build_tools_407/`、`tests/test_vw_build_tools_407.*`、`docs/research/VW-407-BUILD-TOOLS.md` 内必要文件；不修改已归档工具、不推送、不自行分派。严格区分实际源与合成夹具；真实工具结果必须通过原有合同。
 - 交明确源码/基线/候选tree SHA、实际输入/输出hash和字节、复跑命令、独立反例、真实成本、失败回退与支持域。仅在真实当前输入验证过的范围内声明通过。实际GPU/像素/实战缺输入标WAIT_INPUT。
 - 纯文本独立 `VW-407.patch` 附SHA256/字节及报告；每批4–10项合并一次人工确认回执，不打包ZIP、不含个人数据/日志。
+
+
+## 2026-12-25 独立复核退回修订（REVISE｜Helium）
+- **失败原因**：伪hash、非法domain/revision/unit/role，tuple重复ID仍PASS；int与str键、tuple与list撞键，实际源变更仅caller提供新hash才失效。
+- **返工验收**：严格合法摘要和源实际内容比对，明确类型、合法域、单位/版本/身份，拒重复ID/混键与非法输入；实际源变更不接受旧caller摘要，独立真实文件变更及恢复对照。
+- 沿原编号和原范围，旧测试+独立反例均重跑，交精确基线/候选tree、独立文本patch/SHA256/字节及报告。缺真实输入标WAIT_INPUT，不改生产或原工具，不推送。
+- [独立复验总账本](../README.md)，最新状态以账本为准。
