@@ -9,6 +9,9 @@
 
 ## Helium 当前接单队列（2026-12-24）
 
+**第17～18批交付格式补充（09:17）：** VW-307～322 已有交付清单，独立补丁尚不可读，状态 WAIT_PATCH，不重新实现、不重复接单。请在下一次所有者人工确认发送时，把已有每项 `VW-NNN.patch` 作为独立纯文本附件（每批4～10项）附上，不使用 ZIP 或其他归档容器；同时附精确基线、tree、SHA256 与原始检验结果。待补丁内容可读并完成独立复核后再变更验收状态。浏览器/GPU仍未验收。以后所有批次同样采用独立纯文本补丁。
+
+
 **21:16 更新：产品 main `373b13d` 已发布独立现代都市预览。下一阶段为小型真实都市区域接入，VW-136～143 八项蜂群前置任务 PROTOTYPE_MAIN（独立原型与 QA 已入产品 main `7f4faf4`，未接实战）：真实壳体、内部楼梯、跨层身份、真实技能接触、局部破碎、碎片满槽恢复、支撑模板缓存、破坏视觉/眼睛一致性。VW-131～135 均已复核，不重复接单。**
 
 **20:42 更新：产品 main `3353efa` 已发布 TW finish 独立风格预览。VW-131～135 五项都市街区前置任务 READY（现代都市语法、路网与地块、都市材质及夜光、公共设施布置、城市资源预算验收）。126～130 均完成独立预审，不重复接单。**
@@ -528,14 +531,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-307 | [论文拆解：建筑几何编译中的浮点符号判断实际链路审查](tasks/VW-307-paper-robust-predicates-numeric-predicate-audit.md) |
-| READY | VW-308 | [论文拆解：输入浮点位值与独立精确有理数真值](tasks/VW-308-paper-robust-predicates-exact-input-number-oracle.md) |
-| READY | VW-309 | [论文拆解：按误差界升级精度的基础算术及分支合同](tasks/VW-309-paper-robust-predicates-certified-filter-arithmetic.md) |
-| READY | VW-310 | [论文拆解：二维点对有向边的稳健左右判定](tasks/VW-310-paper-robust-predicates-orient2d-adaptive.md) |
-| READY | VW-311 | [论文拆解：三维点对平面的稳健侧向与共面判定](tasks/VW-311-paper-robust-predicates-orient3d-adaptive.md) |
-| READY | VW-312 | [论文拆解：平面三角化的圆内/共圆判定与退化分支](tasks/VW-312-paper-robust-predicates-incircle-delaunay-oracle.md) |
-| READY | VW-313 | [论文拆解：稳健符号组合的轮廓交叉与洞口证据门禁](tasks/VW-313-paper-robust-predicates-predicate-composition-oracle.md) |
-| READY | VW-314 | [论文拆解：自适应符号判断的跨语言等价及性能门禁](tasks/VW-314-paper-robust-predicates-precision-independent-benchmark.md) |
+| WAIT_PATCH | VW-307 | [论文拆解：建筑几何编译中的浮点符号判断实际链路审查](tasks/VW-307-paper-robust-predicates-numeric-predicate-audit.md) |
+| WAIT_PATCH | VW-308 | [论文拆解：输入浮点位值与独立精确有理数真值](tasks/VW-308-paper-robust-predicates-exact-input-number-oracle.md) |
+| WAIT_PATCH | VW-309 | [论文拆解：按误差界升级精度的基础算术及分支合同](tasks/VW-309-paper-robust-predicates-certified-filter-arithmetic.md) |
+| WAIT_PATCH | VW-310 | [论文拆解：二维点对有向边的稳健左右判定](tasks/VW-310-paper-robust-predicates-orient2d-adaptive.md) |
+| WAIT_PATCH | VW-311 | [论文拆解：三维点对平面的稳健侧向与共面判定](tasks/VW-311-paper-robust-predicates-orient3d-adaptive.md) |
+| WAIT_PATCH | VW-312 | [论文拆解：平面三角化的圆内/共圆判定与退化分支](tasks/VW-312-paper-robust-predicates-incircle-delaunay-oracle.md) |
+| WAIT_PATCH | VW-313 | [论文拆解：稳健符号组合的轮廓交叉与洞口证据门禁](tasks/VW-313-paper-robust-predicates-predicate-composition-oracle.md) |
+| WAIT_PATCH | VW-314 | [论文拆解：自适应符号判断的跨语言等价及性能门禁](tasks/VW-314-paper-robust-predicates-precision-independent-benchmark.md) |
 
 ## 论文研究第18批（Qin et al., 2008）
 
@@ -543,11 +546,11 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-315 | [论文拆解：向量式立面图案的现有材质链路审查](tasks/VW-315-paper-vector-texture-surface-mask-audit.md) |
-| READY | VW-316 | [论文拆解：分辨率无关的二维路径及局部坐标合同](tasks/VW-316-paper-vector-texture-parametric-path-contract.md) |
-| READY | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
-| READY | VW-318 | [论文拆解：采样点到曲线的最近距离及可验证误差](tasks/VW-318-paper-vector-texture-curve-distance-reference.md) |
-| READY | VW-319 | [论文拆解：二维路径分区与保守候选访问](tasks/VW-319-paper-vector-texture-path-cell-candidates.md) |
-| READY | VW-320 | [论文拆解：斜视角与缩放下的解析边缘覆盖率](tasks/VW-320-paper-vector-texture-anisotropic-coverage.md) |
-| READY | VW-321 | [论文拆解：多层向量遮罩与表面角色的材质组合](tasks/VW-321-paper-vector-texture-layered-matte-material.md) |
-| READY | VW-322 | [论文拆解：向量图案清晰度、资源与成本独立A/B验收](tasks/VW-322-paper-vector-texture-vector-texture-independent-gate.md) |
+| WAIT_PATCH | VW-315 | [论文拆解：向量式立面图案的现有材质链路审查](tasks/VW-315-paper-vector-texture-surface-mask-audit.md) |
+| WAIT_PATCH | VW-316 | [论文拆解：分辨率无关的二维路径及局部坐标合同](tasks/VW-316-paper-vector-texture-parametric-path-contract.md) |
+| WAIT_PATCH | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
+| WAIT_PATCH | VW-318 | [论文拆解：采样点到曲线的最近距离及可验证误差](tasks/VW-318-paper-vector-texture-curve-distance-reference.md) |
+| WAIT_PATCH | VW-319 | [论文拆解：二维路径分区与保守候选访问](tasks/VW-319-paper-vector-texture-path-cell-candidates.md) |
+| WAIT_PATCH | VW-320 | [论文拆解：斜视角与缩放下的解析边缘覆盖率](tasks/VW-320-paper-vector-texture-anisotropic-coverage.md) |
+| WAIT_PATCH | VW-321 | [论文拆解：多层向量遮罩与表面角色的材质组合](tasks/VW-321-paper-vector-texture-layered-matte-material.md) |
+| WAIT_PATCH | VW-322 | [论文拆解：向量图案清晰度、资源与成本独立A/B验收](tasks/VW-322-paper-vector-texture-vector-texture-independent-gate.md) |
