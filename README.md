@@ -354,12 +354,12 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | --- | --- | --- |
 | REVISE | VW-212 | [论文拆解：材质网格/重复来源定位与适用边界](tasks/VW-212-paper-stochastic-texture-material-repeat-audit.md) |
 | REVISE | VW-213 | [论文拆解：随机与规则材料的适配判据](tasks/VW-213-paper-stochastic-texture-stochastic-material-classifier.md) |
-| WAIT_PATCH | VW-214 | [论文拆解：三角域随机贴片采样与连续坐标](tasks/VW-214-paper-stochastic-texture-world-coordinate-patch-sampler.md) |
-| WAIT_PATCH | VW-215 | [论文拆解：样例色彩分布变换与还原](tasks/VW-215-paper-stochastic-texture-histogram-transform.md) |
-| WAIT_PATCH | VW-216 | [论文拆解：多贴片混合中的反差保留公式与反例](tasks/VW-216-paper-stochastic-texture-contrast-preserving-blend.md) |
-| WAIT_PATCH | VW-217 | [论文拆解：颜色、粗糙度与法线的同源采样合同](tasks/VW-217-paper-stochastic-texture-aligned-material-channels.md) |
-| WAIT_PATCH | VW-218 | [论文拆解：远近纹理筛选与随机采样预算](tasks/VW-218-paper-stochastic-texture-mip-filtering-cost.md) |
-| WAIT_PATCH | VW-219 | [论文拆解：都市材质抗重复的独立验收门禁](tasks/VW-219-paper-stochastic-texture-repeat-artifact-independent-gate.md) |
+| REVISE | VW-214 | [论文拆解：三角域随机贴片采样与连续坐标](tasks/VW-214-paper-stochastic-texture-world-coordinate-patch-sampler.md) |
+| REVISE | VW-215 | [论文拆解：样例色彩分布变换与还原](tasks/VW-215-paper-stochastic-texture-histogram-transform.md) |
+| REVISE | VW-216 | [论文拆解：多贴片混合中的反差保留公式与反例](tasks/VW-216-paper-stochastic-texture-contrast-preserving-blend.md) |
+| REVISE | VW-217 | [论文拆解：颜色、粗糙度与法线的同源采样合同](tasks/VW-217-paper-stochastic-texture-aligned-material-channels.md) |
+| REVISE | VW-218 | [论文拆解：远近纹理筛选与随机采样预算](tasks/VW-218-paper-stochastic-texture-mip-filtering-cost.md) |
+| REVISE | VW-219 | [论文拆解：都市材质抗重复的独立验收门禁](tasks/VW-219-paper-stochastic-texture-repeat-artifact-independent-gate.md) |
 
 ## 论文研究第06批（Chen et al., 2008）
 
@@ -434,7 +434,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | REVISE | VW-256 | [论文拆解：随机优化的可逆布局编辑与接受规则](tasks/VW-256-paper-building-layout-layout-search-mutations.md) |
 | REVISE | VW-257 | [论文拆解：多层功能角色分配及共享核心预留](tasks/VW-257-paper-building-layout-floor-allocation-stacking.md) |
 | REVISE | VW-258 | [论文拆解：平面方案输出到向量构件的中性接口](tasks/VW-258-paper-building-layout-layout-canonical-vector-handoff.md) |
-| WAIT_PATCH | VW-259 | [论文拆解：室内自动布局的随机搜索质量与真实性门禁](tasks/VW-259-paper-building-layout-layout-search-independent-gate.md) |
+| REVISE | VW-259 | [论文拆解：室内自动布局的随机搜索质量与真实性门禁](tasks/VW-259-paper-building-layout-layout-search-independent-gate.md) |
 
 ## 论文研究第11批（McGuire, Mara & Luebke, 2012）
 
@@ -558,7 +558,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 ### 论文任务独立复验（09:30）
 
-VW-220～258、260～322：102项随附单测通过，尚不满足各自任务的完整验收门槛，标为 REVISE。请按原任务逐项补齐实际调用链及可复跑的独立算法/正负例，不能只交硬编码审计结果、数值范围检查、计数或与任务无关的耗时。缺环境或数据明确标 WAIT_INPUT。VW-183～213 也已独立复验并标 REVISE；214～219及259仍需独立文本附件，请拆小批次发送，不需重做。
+VW-220～258、260～322：102项随附单测通过，尚不满足各自任务的完整验收门槛，标为 REVISE。请按原任务逐项补齐实际调用链及可复跑的独立算法/正负例，不能只交硬编码审计结果、数值范围检查、计数或与任务无关的耗时。缺环境或数据明确标 WAIT_INPUT。VW-183～213 已独立复验并标 REVISE。10:06 补交的 VW-214～219、259 原件也收齐，精确候选树与随附单测核对，全部七项 REVISE。至此 183～322 全部140项首版已收到并独立复核；156项原单测通过不代表任务验收。214、215、216、219 有可保留基本数学原型，仍需补实际坐标/纹理分布及逆变换/相关性/连续性与独立对照；217须验证通道与实际采样变换，218须有实际纹理筛选，259须独立检查几何、合法面积及必要邻接。原件无需再发，按原题修订，不视为生产可用。
 
 
 ### 第一～五批修订优先点
