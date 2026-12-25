@@ -352,14 +352,14 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| REVISE | VW-212 | [论文拆解：材质网格/重复来源定位与适用边界](tasks/VW-212-paper-stochastic-texture-material-repeat-audit.md) |
-| REVISE | VW-213 | [论文拆解：随机与规则材料的适配判据](tasks/VW-213-paper-stochastic-texture-stochastic-material-classifier.md) |
-| REVISE | VW-214 | [论文拆解：三角域随机贴片采样与连续坐标](tasks/VW-214-paper-stochastic-texture-world-coordinate-patch-sampler.md) |
-| REVISE | VW-215 | [论文拆解：样例色彩分布变换与还原](tasks/VW-215-paper-stochastic-texture-histogram-transform.md) |
-| REVISE | VW-216 | [论文拆解：多贴片混合中的反差保留公式与反例](tasks/VW-216-paper-stochastic-texture-contrast-preserving-blend.md) |
-| REVISE | VW-217 | [论文拆解：颜色、粗糙度与法线的同源采样合同](tasks/VW-217-paper-stochastic-texture-aligned-material-channels.md) |
-| REVISE | VW-218 | [论文拆解：远近纹理筛选与随机采样预算](tasks/VW-218-paper-stochastic-texture-mip-filtering-cost.md) |
-| REVISE | VW-219 | [论文拆解：都市材质抗重复的独立验收门禁](tasks/VW-219-paper-stochastic-texture-repeat-artifact-independent-gate.md) |
+| RECEIVED | VW-212 | [论文拆解：材质网格/重复来源定位与适用边界](tasks/VW-212-paper-stochastic-texture-material-repeat-audit.md) |
+| RECEIVED | VW-213 | [论文拆解：随机与规则材料的适配判据](tasks/VW-213-paper-stochastic-texture-stochastic-material-classifier.md) |
+| RECEIVED | VW-214 | [论文拆解：三角域随机贴片采样与连续坐标](tasks/VW-214-paper-stochastic-texture-world-coordinate-patch-sampler.md) |
+| RECEIVED | VW-215 | [论文拆解：样例色彩分布变换与还原](tasks/VW-215-paper-stochastic-texture-histogram-transform.md) |
+| RECEIVED | VW-216 | [论文拆解：多贴片混合中的反差保留公式与反例](tasks/VW-216-paper-stochastic-texture-contrast-preserving-blend.md) |
+| RECEIVED | VW-217 | [论文拆解：颜色、粗糙度与法线的同源采样合同](tasks/VW-217-paper-stochastic-texture-aligned-material-channels.md) |
+| RECEIVED | VW-218 | [论文拆解：远近纹理筛选与随机采样预算](tasks/VW-218-paper-stochastic-texture-mip-filtering-cost.md) |
+| RECEIVED | VW-219 | [论文拆解：都市材质抗重复的独立验收门禁](tasks/VW-219-paper-stochastic-texture-repeat-artifact-independent-gate.md) |
 
 ## 论文研究第06批（Chen et al., 2008）
 
@@ -711,3 +711,6 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 | READY | VW-361 | [有限宽容的显示包围盒与候选漏检](tasks/VW-361-paper-watertight-ray-bounds-conservatism.md) |
 | READY | VW-362 | [同边多命中的稳定身份归并](tasks/VW-362-paper-watertight-ray-shared-boundary-ownership.md) |
 | READY | VW-363 | [独立真实烘焙边缝回归与成本验收](tasks/VW-363-paper-watertight-ray-independent-regression.md) |
+
+
+**12:24 材质返工回执**：212–219八份独立补丁原件校验SHA及字节匹配，固定原基线 `7a505ccd`。正在独立复核真实材质源码、随机晶格、分布变换、反差、通道、mip及重复诊断；仍不等同真实GPU或视觉验收。
