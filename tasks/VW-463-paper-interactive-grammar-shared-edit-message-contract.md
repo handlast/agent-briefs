@@ -16,3 +16,18 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 - 仅新增 `tools/vw_interactive_grammar_463/`、`tests/test_vw_interactive_grammar_463.*`、`docs/research/VW-463-INTERACTIVE-GRAMMAR.md` 独立必要文件；不改生产/原工具、不推、不自行派代理、不依赖未回候选。
 - 精确基线/tree、真实来源及全部必要身份和几何属性，输入输出SHA/字节、独立正反例、范围、错误恢复与CPU实测；浏览器、原生GPU、联机、实战未实测明确WAIT_INPUT。
 - 每项独立纯文本patch、报告及SHA与字节，4–10项合并一次所有者人工确认发送，不打ZIP、不含私人文件。
+
+
+## 18:45 独立真实生成器补充反例（原编号，非新任务）
+固定产品main `9b03fe4767bcee809bf2a7d79878bca23d84a215`，Node24.24.0 实际重新执行 `planDistrict(11,1).lots[0]`（nw_01，frontageW=14.743406224530188m），只修改 frontageW 再调用 `generateBuilding({...lot, frontageW:lot.frontageW+delta},11)`。滤出 parts 中 ID 匹配 `/main/f1/front/win数字` 的件，取两个相邻角点X的平均，注意建筑局部X而非世界X：
+
+| 宽度变化(m) | 总构件数 | 窗中心局部X(m)，按win0..排序 |
+| --- | --- | --- |
+| 0 | 387 | -4.587352, 0, 4.587352 |
+| +1 | 387 | -4.898635, 0, 4.898635 |
+| +2 | 423 | -5.822029, -1.880426, 1.880426, 5.822029 |
+| +6 | 471 | -7.800667, -3.808681, 0, 3.808681, 7.800667 |
+| 重跑0 | 387 | -4.587352, 0, 4.587352 |
+
+增加一条真实迟到消息：旧rev的exact `nw_01/main/f1/front/win1`，到+2m新版本时同名仍在但位置已经变更。旧exact命令须拒绝或明确重新授权，不自动转换为中心semantic命令；新rev中心semantic若两个候选同距，也须显式冲突且两者不改。+6m唯一中心win2仍需合法当前rev和明确语义意图。此仅离线命令序列，非联机实测。
+仅真实离线输入反例，不称当前编辑器、碰撞或网络已实现；此处参数变化并非对现行地块实际编辑。与已有验收合同一起复跑，不重复领取、不修改产品main。
