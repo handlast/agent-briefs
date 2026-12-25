@@ -294,12 +294,12 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-183 | [论文拆解：轮廓驱动的通用挤出型材合同](tasks/VW-183-paper-procedural-extrusion-profile-contract.md) |
-| RECEIVED | VW-184 | [论文拆解：扫掠推进的独立几何雏形](tasks/VW-184-paper-procedural-extrusion-sweep-prototype.md) |
-| RECEIVED | VW-185 | [论文拆解：扫掠外形拓扑与量化独立验收](tasks/VW-185-paper-procedural-extrusion-manifold-oracle.md) |
-| RECEIVED | VW-186 | [论文深化：剖面编辑与边缘身份持久化](tasks/VW-186-paper-extrusion-profile-edit-lineage.md) |
-| RECEIVED | VW-187 | [论文深化：扫掠表面材质坐标连续性](tasks/VW-187-paper-extrusion-surface-material-coordinates.md) |
-| RECEIVED | VW-188 | [论文深化：几何事件调度与大楼群计算预算](tasks/VW-188-paper-extrusion-event-cost-budget.md) |
+| PREP_REVIEWED | VW-183 | [论文拆解：轮廓驱动的通用挤出型材合同](tasks/VW-183-paper-procedural-extrusion-profile-contract.md) |
+| PREP_REVIEWED | VW-184 | [论文拆解：扫掠推进的独立几何雏形](tasks/VW-184-paper-procedural-extrusion-sweep-prototype.md) |
+| REVISE | VW-185 | [论文拆解：扫掠外形拓扑与量化独立验收](tasks/VW-185-paper-procedural-extrusion-manifold-oracle.md) |
+| PARTIAL | VW-186 | [论文深化：剖面编辑与边缘身份持久化](tasks/VW-186-paper-extrusion-profile-edit-lineage.md) |
+| PARTIAL | VW-187 | [论文深化：扫掠表面材质坐标连续性](tasks/VW-187-paper-extrusion-surface-material-coordinates.md) |
+| REVISE | VW-188 | [论文深化：几何事件调度与大楼群计算预算](tasks/VW-188-paper-extrusion-event-cost-budget.md) |
 
 
 ## 论文研究第02批（Bittner et al., 2004）
@@ -601,3 +601,5 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 | READY | VW-336 | [论文拆解：远景多面覆盖与各向异性取样](tasks/VW-336-paper-ptex-minification-footprint.md) |
 | READY | VW-337 | [论文拆解：逐面纹理页、层级缓存与稳定更新](tasks/VW-337-paper-ptex-face-page-residency.md) |
 | READY | VW-338 | [论文拆解：接缝、保真与资源独立验收](tasks/VW-338-paper-ptex-independent-seam-gate.md) |
+
+**10:24 第三轮建筑挤出复核与整合准备：** 6个精确候选树一致，32个随附单测通过。183/184 已通过受限离线原型审查（有限简单直角轮廓、统一退台/平屋顶）：独立12份矩形合同、24份矩形挤出和3份L形体积对照。186 部分身份内核可用（合法初始段、split/move/undo；merge/replace须先修）；187 完整整数贴图周期的矩形条带可用（不把缺面/不完整邻接当通过）。两项标 PARTIAL，保留这些已验部分。185 仍漏判4m对齐盒的12.8/2.56/5.76m³交叠，空身份也需拒绝；188 队列64上限正确，但拒绝日志无限增长（固定声明6144B下实际追踪峰值随400→20000事件约82KB→5.39MB），应改为受限聚合计数/有限例子或独立限额流式日志。185/188 继续独立 REVISE，不当生产门禁。现在仅有受限离线整合准备资格；真实运行接入、碰撞一致性、像素及GPU仍未验，保持主线不动。
