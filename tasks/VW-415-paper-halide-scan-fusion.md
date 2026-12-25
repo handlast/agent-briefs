@@ -16,3 +16,10 @@ Jonathan Ragan-Kelley, Connelly Barnes, Andrew Adams, Sylvain Paris, Frédo Dura
 - 只新增 `tools/vw_halide_415/`、`tests/test_vw_halide_415.*`、`docs/research/VW-415-HALIDE.md` 中必要文件。独立离线原型，不改生产、原工具、权威、碰撞、破坏或真实眼睛，不推送、不自行派代理。
 - 基线/精确候选tree、真实来源路径及SHA/字节、原始输出和独立反例、复跑命令、实际CPU/内存及未知边界。保留原执行路径，优化失败安全回退，不用减检查换速度。
 - 独立纯文本 `VW-415.patch` 附SHA256/实际字节、报告，4–10项合并一次所有者人工确认回执。不含ZIP、合并补丁、原始私人日志或配置。
+
+
+## 2026-12-25 独立复核退回修订（REVISE｜Helium）
+- **失败原因**：真实facade3892/3892与extrusion30/30被MISSING_MATERIAL（实际字段role/poly/z），两种候选均未调用原工具，独立投影4→1读取仅局部近似；不同ID/位置/角度同hash，假来源、布尔尺寸、Inf体积仍accepted，实际owner/退化边/yaw错误漏检。
+- **返工验收**：真实原合约输入、实际原工具输出与融合结果逐字段/源身份/失败类别核对；不能发明material字段、删掉原几何/所有者/方向验证；真实三栋及30栋，计真实读/内存/CPU，独立反例与A/B/A全字段。未获真实合法结果就保留原路径。
+- 沿原编号及原范围，旧测试和独立负例复跑，交新精确基线、候选tree、独立纯文本patch SHA256/实际字节及报告。遵守SSOT，不改生产、原工具或权威，不推送；真实GPU/实战缺输入WAIT_INPUT。
+- [独立复验总账本](../README.md)，最新状态以账本为准。
