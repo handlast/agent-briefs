@@ -1078,3 +1078,19 @@ Matthias Müller, Nuttapong Chentanez, Tae-Yong Kim (2013), *Real Time Dynamic F
 | READY | VW-454 | [自由多边形游戏碎片的局部分解原型](tasks/VW-454-urban-component-fracture-local-fragment-decomposition.md) |
 | READY | VW-455 | [游戏碎片连通与未受影响构件保护](tasks/VW-455-urban-component-fracture-connected-fragment-islands.md) |
 | READY | VW-456 | [一栋真实都市构件破碎后的独立复验门槛](tasks/VW-456-urban-component-fracture-one-building-demolition-acceptance.md) |
+
+
+### 主人要求提前派发（17:42）：交互式建筑语法与自由建造，论文第36批
+
+Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of Grammars for Procedural Architecture*, ACM TOG 27(3):102:1–10，[DOI10.1145/1360612.1360701](https://doi.org/10.1145/1360612.1360701)，[TU Wien 原文](https://www.cg.tuwien.ac.at/research/publications/2008/LIPP-2008-IEV/)。研究独立的精确/语义定位、锚点、局部覆盖、规则变化后持久重建；为后续类 Tiny Glade 自由建筑交互和联机协作做基础（联机是项目自家扩展，并非声称论文实现）。区别近期构件扩展/游戏破碎和既有编辑事务约束，不改生产。固定产品main `9b03fe4767bcee809bf2a7d79878bca23d84a215`。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-457 | [真实建筑生成层次与实例身份审计](tasks/VW-457-paper-interactive-grammar-hierarchy-real-source.md) |
+| READY | VW-458 | [跨编辑的精确构件定位地址](tasks/VW-458-paper-interactive-grammar-exact-instance-locator.md) |
+| READY | VW-459 | [楼层、立面、列与材质的语义选择器](tasks/VW-459-paper-interactive-grammar-semantic-multi-selector.md) |
+| READY | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
+| READY | VW-461 | [局部修改与全体规则分离、重新生成不丢修改](tasks/VW-461-paper-interactive-grammar-local-overrides-persistent-derivation.md) |
+| READY | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
+| READY | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
+| READY | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
