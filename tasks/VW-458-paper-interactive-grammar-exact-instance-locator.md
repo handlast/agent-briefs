@@ -1,0 +1,18 @@
+# VW-458｜交互建筑语法与自由建造：跨编辑的精确构件定位地址
+
+状态：READY（由所有者指派后领取）
+固定产品main：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world）。
+
+## 来源与范围
+Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of Grammars for Procedural Architecture*, ACM TOG 27(3), 102:1–10，[DOI 10.1145/1360612.1360701](https://doi.org/10.1145/1360612.1360701)，[TU Wien 原文与项目](https://www.cg.tuwien.ac.at/research/publications/2008/LIPP-2008-IEV/)。核心思想是通过形状生成层次、精确定位和语义定位，保存对生成实例的局部修改，允许整体重新生成时保留用户单独定制，而不为每扇窗建立独立规则。不复制论文图/源码。结合用户公开学习Tiny Glade建造的目标，学公开开发理念而不猜闭源实现；黑客松前只为现有真实都市组件和统一SSOT准备可复用契约，不改玩法。与VW173–182几何编辑与约束门禁、449–456构件与游戏破碎区别，本组研究‘生成规则—玩家编辑—生成实体’持久绑定，后续多人是本项目扩展，不声称原论文实现联机。
+
+## 独立工作
+原创独立生成层级中的确定性定位地址，包含scene/lot、rule_revision、父路径中命名和索引、真实角色/ID。区分场景ID、稳定原始身份和临时渲染序号，真实同一成员精确查询，不以数组位置代替地址。
+
+## 验收与反例
+从实际当前R3真实建筑取得稳定身份，再对明确的生成树草稿做合法定位/反向查找；测试不同seed、同名规则、不同生成层级、重排LOD、重复/缺失/非法路径，不能自动猜或跨楼改；实际层级未存在标WAIT。
+
+## 交付
+- 仅新增 `tools/vw_interactive_grammar_458/`、`tests/test_vw_interactive_grammar_458.*`、`docs/research/VW-458-INTERACTIVE-GRAMMAR.md` 独立必要文件；不改生产/原工具、不推、不自行派代理、不依赖未回候选。
+- 精确基线/tree、真实来源及全部必要身份和几何属性，输入输出SHA/字节、独立正反例、范围、错误恢复与CPU实测；浏览器、原生GPU、联机、实战未实测明确WAIT_INPUT。
+- 每项独立纯文本patch、报告及SHA与字节，4–10项合并一次所有者人工确认发送，不打ZIP、不含私人文件。
