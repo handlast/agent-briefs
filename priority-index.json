@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-26T00:50:00+08:00",
+  "updated_at": "2026-12-26T01:04:35+08:00",
   "snapshot": {
     "scope": "553 unique registered VW task files",
-    "briefs_commit": "4cb0c78d5dac52168cdaf400b15b27020ea42b6b",
+    "briefs_commit": "82bebef4025d06015a754594014529517549feea",
     "product_main": "9b03fe4767bcee809bf2a7d79878bca23d84a215",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -32,16 +32,16 @@
     "change_log_required": "record old priority, new priority, evidence, date, and unlock condition; no change merely for newer paper or larger number"
   },
   "counts": {
-    "P0": 9,
-    "P1": 58,
+    "P0": 14,
+    "P1": 54,
     "P2": 264,
-    "P3": 222
+    "P3": 221
   },
   "tier_ranges": {
-    "P0": "100 108 130 149 151 155 156 424-425",
-    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 258 348 353 355 403 419 421-423 450-451 455-456 460-464 481 486-488 494 504 509 511-512 537-538",
+    "P0": "100 108 130 149 151 155-156 424-425 464 472 488 504 512",
+    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 258 348 353 355 403 419 421-423 450-451 455-456 460-463 481 486-487 494 509 511 537-538",
     "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 339 349-352 354 356-363 388-402 404-411 420 426-441 449 452-454 457-459 482-485 505-508 510 513-520 529-530 539-544",
-    "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-227 236-251 276-306 315-338 340-347 364-387 412-418 442-448 465-480 489-493 495-503 521-528 531-536 545-560"
+    "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-227 236-251 276-306 315-338 340-347 364-387 412-418 442-448 465-471 473-480 489-493 495-503 521-528 531-536 545-560"
   },
   "blocked_status_overlay": {
     "current_readme": "39 88 148-149 151-156",
@@ -84,6 +84,27 @@
       "rank": 3,
       "tier": "P0",
       "primary_vw": [
+        464,
+        472,
+        488,
+        504,
+        512
+      ],
+      "reuses": [
+        424,
+        425
+      ],
+      "why": "用户要求将QuickCheck关联的单测绿/联合失败门禁整体提至最高；同类问题统一收敛而非分别堆测试",
+      "next_gate": "真实独立采集的A1/B/A2；同源身份、版本、真实几何及完整属性、有效非零覆盖；拒假A2和无关B，复用公共真值/反例；仅离线诊断直到真实入口通过",
+      "cost": "medium",
+      "dependencies": [
+        "2: shared oracle/real samples; actual tool inputs and supported interfaces"
+      ]
+    },
+    {
+      "rank": 4,
+      "tier": "P0",
+      "primary_vw": [
         149
       ],
       "reuses": [
@@ -100,7 +121,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "tier": "P0",
       "primary_vw": [
         108,
@@ -111,11 +132,11 @@
       "cost": "medium",
       "dependencies": [
         "1",
-        "3 for new building"
+        "4 for new building"
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "tier": "P0",
       "primary_vw": [
         151,
@@ -130,11 +151,11 @@
       "next_gate": "现有room入口，上下层/返回、墙与家具负例；不支持多层则只核对底层、不夸大",
       "cost": "medium",
       "dependencies": [
-        "3"
+        "4"
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "tier": "P0",
       "primary_vw": [
         156
@@ -143,11 +164,11 @@
       "next_gate": "逐一实际生效的模块及回退；缺证据WAIT_INPUT",
       "cost": "small",
       "dependencies": [
-        "3-5 and applicable verified 149-155"
+        "4-6 and applicable verified 149-155"
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "tier": "P1",
       "primary_vw": [
         153,
@@ -165,7 +186,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "tier": "P1",
       "primary_vw": [
         170,
@@ -182,7 +203,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "tier": "P1",
       "primary_vw": [
         59,
@@ -200,21 +221,23 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 11,
       "tier": "P1",
       "primary_vw": [
-        460,
-        464
+        460
       ],
-      "why": "真实建筑编辑稳定身份与独立验收",
-      "next_gate": "修对称歧义和实际独立A2、真实B、七缓冲",
+      "why": "真实建筑编辑稳定身份，复用P0公共验收",
+      "next_gate": "修实际+2m对称歧义，交独立P0门禁复核",
       "cost": "medium",
       "dependencies": [
         "offline actual generator"
+      ],
+      "reuses": [
+        464
       ]
     },
     {
-      "rank": 11,
+      "rank": 12,
       "tier": "P1",
       "primary_vw": [
         178,
@@ -224,12 +247,12 @@
       "next_gate": "149/151确定具体障碍后，只做真实缺口",
       "cost": "medium",
       "dependencies": [
-        "3",
-        "5"
+        "4",
+        "6"
       ]
     },
     {
-      "rank": 12,
+      "rank": 13,
       "tier": "P1",
       "primary_vw": [
         537,
@@ -256,6 +279,96 @@
       "from": "P2",
       "to": "P2",
       "reason": "independent actual normal capture, limited offline kernels; no native GPU/playtest evidence; receipt acceptance recorded separately"
+    },
+    {
+      "date": "2026-12-26T01:04:35+08:00",
+      "vw": "424 425 464 472 488 504 512",
+      "from": {
+        "424": "P0",
+        "425": "P0",
+        "464": "P1",
+        "472": "P3",
+        "488": "P1",
+        "504": "P1",
+        "512": "P1"
+      },
+      "to": "P0",
+      "reason": "Owner explicitly prioritizes paper 50 QuickCheck and all directly associated joint validation gates, after repeated unit-test passes but integrated false positives; blocked/acceptance statuses unchanged.",
+      "unlock_condition": "real inputs, independent oracle, truthful coverage, replayable results; owner selects before implementation"
+    }
+  ],
+  "research_priority_overrides": [
+    {
+      "paper_number": 50,
+      "title": "QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs",
+      "authors": "Koen Claessen, John Hughes",
+      "year": 2000,
+      "doi": "10.1145/351240.351266",
+      "source": "https://research.chalmers.se/en/publication/?id=237427",
+      "paper": "https://www.cs.tufts.edu/comp/150FP/archive/john-hughes/quick.pdf",
+      "priority": "P0",
+      "related_vw": [
+        424,
+        425,
+        464,
+        472,
+        488,
+        504,
+        512
+      ],
+      "scope": "单测通过但联合真实验收失效；性质测试、有效样本覆盖、独立数据真值与公共联合 A/B/A。现有编号优先，五块研究草稿同级，未新建编号。",
+      "drafts": [
+        {
+          "id": "QC-real-generator",
+          "rank": "P0",
+          "goal": "从实际建筑/眼睛入口生成可复现有界输入",
+          "maps_to": [
+            424,
+            425
+          ]
+        },
+        {
+          "id": "QC-boundary-coverage",
+          "rank": "P0",
+          "goal": "分桶覆盖有效、边界、截断、重复及非法输入，非空真实性",
+          "maps_to": [
+            424,
+            425
+          ]
+        },
+        {
+          "id": "QC-identity-version",
+          "rank": "P0",
+          "goal": "检查真实来源/身份/帧/版本及缺失错误",
+          "maps_to": [
+            424,
+            464,
+            472,
+            488
+          ]
+        },
+        {
+          "id": "QC-independent-oracle",
+          "rank": "P0",
+          "goal": "独立真实A1/B/A2和同源几何/属性，拒绝自比与伪A2",
+          "maps_to": [
+            464,
+            472,
+            488,
+            504,
+            512
+          ]
+        },
+        {
+          "id": "QC-counterexample-replay",
+          "rank": "P0",
+          "goal": "固定seed与失败反例可重放，允许UNKNOWN而非误判PASS",
+          "maps_to": [
+            425
+          ]
+        }
+      ],
+      "execution": "P0 is priority only; no implementation or dispatch without explicit selection."
     }
   ]
 }
