@@ -571,13 +571,15 @@ VW-220～258、260～322：102项随附单测通过，尚不满足各自任务�
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-323 | [论文拆解：真实街景植物输入、显示和资源用途审计](tasks/VW-323-paper-selforg-tree-vegetation-consumer-audit.md) |
-| RECEIVED | VW-324 | [论文拆解：通用有向枝条与芽点的中性数据结构](tasks/VW-324-paper-selforg-tree-tree-branch-schema.md) |
-| RECEIVED | VW-325 | [论文拆解：树冠空间竞争与低成本环境取样](tasks/VW-325-paper-selforg-tree-space-light-competition.md) |
-| RECEIVED | VW-326 | [论文拆解：芽点选择与受限枝条生长方向算法](tasks/VW-326-paper-selforg-tree-bud-growth-proposals.md) |
-| RECEIVED | VW-327 | [论文拆解：分支生长资源与形态风格的可解释约束](tasks/VW-327-paper-selforg-tree-resource-allocation.md) |
-| RECEIVED | VW-328 | [论文拆解：枝条扫掠和叶簇的可复用显示几何](tasks/VW-328-paper-selforg-tree-branch-leaf-geometry.md) |
-| RECEIVED | VW-329 | [论文拆解：生成树的稳定身份、局部编辑与批量生成预算](tasks/VW-329-paper-selforg-tree-stable-edit-and-budget.md) |
-| RECEIVED | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
+| REVISE | VW-323 | [论文拆解：真实街景植物输入、显示和资源用途审计](tasks/VW-323-paper-selforg-tree-vegetation-consumer-audit.md) |
+| REVISE | VW-324 | [论文拆解：通用有向枝条与芽点的中性数据结构](tasks/VW-324-paper-selforg-tree-tree-branch-schema.md) |
+| REVISE | VW-325 | [论文拆解：树冠空间竞争与低成本环境取样](tasks/VW-325-paper-selforg-tree-space-light-competition.md) |
+| REVISE | VW-326 | [论文拆解：芽点选择与受限枝条生长方向算法](tasks/VW-326-paper-selforg-tree-bud-growth-proposals.md) |
+| REVISE | VW-327 | [论文拆解：分支生长资源与形态风格的可解释约束](tasks/VW-327-paper-selforg-tree-resource-allocation.md) |
+| REVISE | VW-328 | [论文拆解：枝条扫掠和叶簇的可复用显示几何](tasks/VW-328-paper-selforg-tree-branch-leaf-geometry.md) |
+| REVISE | VW-329 | [论文拆解：生成树的稳定身份、局部编辑与批量生成预算](tasks/VW-329-paper-selforg-tree-stable-edit-and-budget.md) |
+| REVISE | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
 
 **10:11 第二轮建筑挤出复核（VW-183～188）：** 六项新版有真实修复（无效轮廓、面绕序、底盖、整体翻面、量化塌缩、普通撤销身份、采样接缝检测、队列容量）。仍应针对性修订：183/184微尺度自交、184重复步ID及零高度、185交叠实体与独立内翻壳、186预存退役ID及撤销后修订号、187闭环接缝与空/NaN输入、188非整数预算与被拒事件全枚举；勿重新做已验证修复。189～195新版、323～330首版均已收到，复核中。无生产接入声明。
+
+**10:12 第19批植物生成复核（VW-323～330）：** 八项均有实质算法或数据，47项随附单测通过，未满足完整离线合同。修订重点：323注释或移除树体仍误报调用；324反向边与叶簇ID冲突；325保留已独立验证的网格搜索（600组与暴力真值一致，访问84,000→14,442），修正过期索引、非有限输入与重合竞争点；326枝段穿过薄障碍物，节点预算须整数；327极端有限光值溢出；328保留实际向外绕序网格，解决枝环空隙/退化与叶片验证；329保留实际撤销/计时，修缓存键/容量；330必须读真实候选而非替代递归样本，验证环、孤立节点、相机投影与多样性。勿重复已验证算法，无GPU/实机结论。
