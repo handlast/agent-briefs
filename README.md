@@ -935,13 +935,13 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-419 | [向量编译转换的有限适用域与证据合同](tasks/VW-419-paper-translation-validation-bounded-domain-contract.md) |
-| READY | VW-420 | [编译器格点形状旋转镜像的有界等价](tasks/VW-420-paper-translation-validation-lattice-transform.md) |
-| READY | VW-421 | [占用格到物理尺寸和真实表面的边界验证](tasks/VW-421-paper-translation-validation-physical-bounds-refinement.md) |
-| READY | VW-422 | [后端向量增量转换的有限逐槽等价门禁](tasks/VW-422-paper-translation-validation-delta-kernel-equivalence.md) |
-| READY | VW-423 | [前端场景JSON与VEC1提交状态机有界验证](tasks/VW-423-paper-translation-validation-scene-transition-refinement.md) |
-| READY | VW-424 | [眼睛投影记录与分页的有界无损验证](tasks/VW-424-paper-translation-validation-eye-projection-refinement.md) |
-| READY | VW-425 | [通用有界失败反例最小化与独立回放](tasks/VW-425-paper-translation-validation-counterexample-minimizer.md) |
+| RECEIVED | VW-419 | [向量编译转换的有限适用域与证据合同](tasks/VW-419-paper-translation-validation-bounded-domain-contract.md) |
+| RECEIVED | VW-420 | [编译器格点形状旋转镜像的有界等价](tasks/VW-420-paper-translation-validation-lattice-transform.md) |
+| RECEIVED | VW-421 | [占用格到物理尺寸和真实表面的边界验证](tasks/VW-421-paper-translation-validation-physical-bounds-refinement.md) |
+| RECEIVED | VW-422 | [后端向量增量转换的有限逐槽等价门禁](tasks/VW-422-paper-translation-validation-delta-kernel-equivalence.md) |
+| RECEIVED | VW-423 | [前端场景JSON与VEC1提交状态机有界验证](tasks/VW-423-paper-translation-validation-scene-transition-refinement.md) |
+| RECEIVED | VW-424 | [眼睛投影记录与分页的有界无损验证](tasks/VW-424-paper-translation-validation-eye-projection-refinement.md) |
+| RECEIVED | VW-425 | [通用有界失败反例最小化与独立回放](tasks/VW-425-paper-translation-validation-counterexample-minimizer.md) |
 
 
 **15:52 两批回执**：VW412–418七份/报告48,094B、388/390/392/395四份定向返工/报告90,932B，全部独立SHA/字节与报告匹配，固定产品基线10a9fb36，只新增独立docs/tests/tools。按四组原生Sol复跑真实原工具（本机Node24）与独立负例，未改生产。最新状态243项71PREP/139PARTIAL/15REVISE/11RECEIVED/7READY。
@@ -999,3 +999,6 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 
 **16:53 R3 六项独立结案**：6/6精确SHA/bytes/tree，87/87原测通过，六项仍REVISE（保留有效有限核心，不进入生产）。 VW-409：7/7。原10种常规损坏已能fail-closed，16并发正常，597B拒而598B允许的预算边界有效。严重新反例：真实子进程在原子pointer成功替换之后、pending marker清除之前崩溃；丢失pointer后cleanup PASS却删除已提交v1；真实v2 postcommit crash后人工回v1，cleanup又删已提交v2；错hash、错revision marker也能删合法v2。  VW-177：23/23。原公寓正例实际底层覆盖40/40/42.4691/42.5%均低于最低45%，目标68%超过开口上界；商办目标78%>56.2963%上界，仍只记录底层比不使用判定。新12非法假PASS，复制同一玻璃异ID使38.63%虚增77.26%；假bay/宿主、浮门、穿楼板、巨mullion/错误kind/layer/50m深度。  VW-178：12/12；旧11/12非法已拒，仍上层假外门绕过楼梯。新15非法PASS、2崩溃：0.01×0.01门自报宽1.6、无几何门/廊、错误/无zone连接、窗外非邻接廊、远离楼梯或0.01×0.01平台、错误zone/16.9级、假井道层号反向井底、建筑外家具、重叠zone、地下假外门、非有限zone及缺bounds。  VW-180：16/16；原跨scene同名add→undo→redo A/B/A/B正确，拖动分历史，NaN/None tombstone及0.1m层拒。仍旧generation=1重放通过，删除复生同名墙可用旧generation=2移动；不同scene同位置不同building地块相互串扰。初始重复canonical覆盖，move undo缺成员仍成功并改状态，删除无dirty范围。  VW-181：22/22；旧悬空、未知宿主、假巨门、EXTRUDE撞楼/NaN、pending soft篡改已拦。缩矮支撑后上层浮0.8m仍过、宿主变矮门超出仍过；假的DELETE bridge、连接指定远target但碰别栋仍过；自报wall_width=100使超细边柱通过，重复门位置未检，ADD_FLOOR NaN崩、未知roof先VALID后KeyError、pending合法高度篡改仍提交、offgrid override通过。  VW-182：7/7；已真实调用权威compile_shape，虚高低count/offgrid/重复门连接/实体占用重叠反例改善。真实frame(6,8,1,door=True)=20格，孔x=.4..1.6,y=0..2.4与真实格0相交，却L3整盒错误OPENING_BLOCKED拒合法门。NaN层高/标高、伪source、非法角色、4元origin、无门、未知opening、无几何梯、楼层重叠/相隔100m、door='false'强制true仍过；NaN顶点崩，摘要漏kind/door/cell_byte/door_no_sill/target_scene。 各编号已逐文追加最新复验原因、限制与修复门槛并读回。当前论文259项71 PREP_REVIEWED/153 PARTIAL/12 REVISE/23 READY；早期另5 REVISE。产品main未改。
+
+
+**17:02 第31批七项回执**：VW419–425 原件及报告全齐，7项字节/SHA均匹配、固定main10a9fb3、28项新增独立工具/测试/文档。三组原生Sol独立验收，未改生产。GPU/实战 WAIT_INPUT。
