@@ -16,3 +16,8 @@ A1/A2不同进程或独立状态；B与C有实际非零差；故意丢失动态�
 - 只新增 `tools/vw_self_adjusting_504/`、`tests/test_vw_self_adjusting_504.*`、`docs/research/VW-504-SELF-ADJUSTING.md` 中必要独立文件。不得改生产或已归档工具、推远端、派其他代理，也不得反向修改权威源。
 - 提交实际调用链、源hash、原始输入输出SHA与字节、完整独立正反例、命令与CPU实测；未实测浏览器、原生GPU、实际游戏和联机明确WAIT_INPUT。
 - 每项独立纯文本patch、报告、SHA与字节；4–10项合并一次由所有者人工确认发送，不打ZIP、不含私人文件。
+
+
+## 2026-12-25 独立复验：REVISE
+真实独立过程387/423/440/387，A摘要相等，但复制A1改token、双方伪source、ghost lot、错误seed、memberCount0、position.bytes=-1均PASS。须独立真实生成、核验全缓冲和来源、不可由自报token/摘要替代。
+仅离线原型，不改生产，按原编号补独立文本补丁和实际复跑证明。
