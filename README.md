@@ -1201,3 +1201,19 @@ Umut A. Acar、Guy E. Blelloch、Matthias Blume、Robert Harper、Kanat Tangwong
 - VW-454 PARTIAL：小版965真实矩形二维裁剪0误差，扩展965个虚拟包围盒分区独立非重叠/总量/包含0差（0.0216ms p50）。但非法无界值、空ID、浮点/布尔片数仍接受，原生多边形与身份未实现；仅普通有界几何数据分组原型，不代表实际模型效果。
 - VW-455 PARTIAL：实际387个游戏ID标签+344人工抽象图边，扩展独立参考135标记节点/28岛一致，但未知标记、空ID、跨scene或重复节点接受。纯图连通内核有用，非真实构件关系或玩法验收。
 - VW-456 REVISE：扩展真实独立A1(seed11)/B(seed17)/A2(seed11)且A1/A2七缓冲一致，却可复用A1冒A2、伪改世界/版本/role/几何/index、错源或空B、全伪空A；磁盘重签非法index也PASS。小版八类伪总量输入照过。已在原任务登记必须严验完整真实源、来源与独立性。
+
+
+### 论文研究第42批：实体网格排列与通用3D组合造型（20:20）
+
+Qingnan Zhou、Eitan Grinspun、Denis Zorin、Alec Jacobson（2016），*Mesh Arrangements for Solid Geometry*, ACM TOG 35(4), Art.39，[DOI10.1145/2897824.2925901](https://doi.org/10.1145/2897824.2925901)，[Columbia/NYU研究页](https://www.cs.columbia.edu/cg/mesh-arrangements/)。通过几何边界关系和成员集合标签研究虚拟建筑造型的组合与门窗开口，限制闭合有界游戏几何，区别精确谓词、二维舍入、单棱柱；不承诺论文全部输入与生产性能。固定main9b03fe4，独立离线、不改生产。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-505 | [真实向量构件转三角网格的组合输入合同](tasks/VW-505-paper-mesh-arrangements-source-mesh-contract.md) |
+| READY | VW-506 | [闭合有向表面与输入适用域审计](tasks/VW-506-paper-mesh-arrangements-oriented-boundary-admission.md) |
+| READY | VW-507 | [相交构件表面的局部几何关系](tasks/VW-507-paper-mesh-arrangements-intersection-arrangement.md) |
+| READY | VW-508 | [受限闭合模型的空间单元来源标签](tasks/VW-508-paper-mesh-arrangements-winding-membership.md) |
+| READY | VW-509 | [多构件组合的并集交集与镂空显示边界](tasks/VW-509-paper-mesh-arrangements-set-operation-extraction.md) |
+| READY | VW-510 | [组合后内外显示面与原向量材质身份](tasks/VW-510-paper-mesh-arrangements-surface-provenance.md) |
+| READY | VW-511 | [真实模型组合的闭合性和可观察边界独立真值](tasks/VW-511-paper-mesh-arrangements-composition-invariants.md) |
+| READY | VW-512 | [组合模型规模、局部更新与独立A/B/A](tasks/VW-512-paper-mesh-arrangements-bounded-work-and-ab.md) |
