@@ -16,3 +16,10 @@ Chris Lattner 等 (2021), *MLIR: Scaling Compiler Infrastructure for Domain Spec
 - 仅新增 `tools/vw_toolchain_403/`、`tests/test_vw_toolchain_403.*`、`docs/research/VW-403-TOOLCHAIN.md` 中必要文件。各任务自行基于真实现有源码独立完成，可定义最小契约，不依赖同批候选、不自行派代理、不推送。
 - 原始工具不改；精确基线/候选tree、来源路径及SHA/字节、可复跑命令、独立正反例和实际成本、支持域/失败回退。严格区分工具、引擎及玩家可用，GPU/真实实战缺输入标WAIT_INPUT。
 - 独立纯文本 `VW-403.patch` 附SHA256及字节和报告，4–10项合并一次用户人工确认回执，不含ZIP、合并patch、私人配置/日志。
+
+
+## 2026-12-25 独立复核退回修订（REVISE｜Helium）
+- **失败原因**：真实A1/A2 CHC capture原始hash一致但未执行B（无CHC compose），extrusion仅capture；独立3栋30构件与nw_01身份交集仅10/387，numeric固定样本交集0，不能算同栋链路。实际Node24.24可运行facade/depth，候选固定WAIT_INPUT错误；真实facade交集133，depth同387 UID/pos hash但相机/快照不同。空extrusion/seed999反例仍OFFLINE_PREP TRUE。真正运行时GPU/实战仍WAIT_INPUT。
+- **返工验收**：执行每一个原工具真实入口及独立冷版本，至少三类输出对齐同一源版本与真实member交集，明确不兼容阶段为独立诊断/WAIT_INPUT，不能从交集外推全部。真实B执行并重新生成A2，对照源与完整结果；空/未知seed、伪hash、截断/错源必须拒或WAIT_INPUT；保留既有固定源校验，环境能力以实际探测，不能写死Node18结论。
+- 原编号独立小范围修订、旧测试+上述独立反例复跑，交精确候选tree及独立文本patch SHA256/实际字节与报告，不改生产、不推送。
+- [独立复验总账本](../README.md)，最新状态以账本为准。
