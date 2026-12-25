@@ -1155,3 +1155,19 @@ Rafael Bidarra, Paulos J. Nyirenda, Willem F. Bronsvoort (2005), *A Feature-Base
 | READY | VW-486 | [三角重排与细分后眼睛读取同一参数面](tasks/VW-486-paper-feature-naming-tessellation-invariant-readout.md) |
 | READY | VW-487 | [眼睛观察与编译器编辑的两类身份消费合同](tasks/VW-487-paper-feature-naming-exact-vs-feature-consumer.md) |
 | READY | VW-488 | [真实参数面、边界和眼睛身份独立A/B/A验收](tasks/VW-488-paper-feature-naming-independent-feature-reference-ab.md) |
+
+
+### 论文研究第40批：有限精度轮廓与自由建造的拓扑可靠性（19:20）
+
+Goodrich、Guibas、Hershberger、Tanenbaum（1997），*Snap Rounding Line Segments Efficiently in Two and Three Dimensions*，SoCG '97:284–293，[DOI10.1145/262839.262985](https://doi.org/10.1145/262839.262985)，[作者论文](https://ics.uci.edu/~goodrich/pubs/C-52.pdf)。研究二维线段有限精度近似、交点归并、边界关系与输出规模；对门窗/洞口/邻近边保留独立拒绝门禁，不把数值内部网格变成建筑外观网格。不研究真实3D工程，区别307–314精确谓词、473–480屋顶、481–488持久身份。固定main9b03fe4，独立离线、不改生产。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-489 | [真实建筑轮廓的同平面输入与舍入合同](tasks/VW-489-paper-snap-rounding-source-plane-contract.md) |
+| READY | VW-490 | [端点与交点触发格的精确真值](tasks/VW-490-paper-snap-rounding-critical-cell-oracle.md) |
+| READY | VW-491 | [格边界与线段-格相遇的保守分类](tasks/VW-491-paper-snap-rounding-cell-incidence.md) |
+| READY | VW-492 | [原线段到有序折线的来源保持](tasks/VW-492-paper-snap-rounding-ordered-polyline.md) |
+| READY | VW-493 | [舍入前后接合、交叉与环结构对照](tasks/VW-493-paper-snap-rounding-arrangement-topology.md) |
+| READY | VW-494 | [数值舍入不吞门窗和细窄构件的尺度门禁](tasks/VW-494-paper-snap-rounding-opening-clearance-gate.md) |
+| READY | VW-495 | [二维轮廓交点簇的事件与输出规模预算](tasks/VW-495-paper-snap-rounding-output-sensitive-budget.md) |
+| READY | VW-496 | [真实轮廓舍入几何一致性独立验收](tasks/VW-496-paper-snap-rounding-independent-ab-gate.md) |
