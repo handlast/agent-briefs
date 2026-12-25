@@ -16,3 +16,10 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 - 只新增 `tools/vw_build_tools_409/`、`tests/test_vw_build_tools_409.*`、`docs/research/VW-409-BUILD-TOOLS.md` 内必要文件；不修改已归档工具、不推送、不自行分派。严格区分实际源与合成夹具；真实工具结果必须通过原有合同。
 - 交明确源码/基线/候选tree SHA、实际输入/输出hash和字节、复跑命令、独立反例、真实成本、失败回退与支持域。仅在真实当前输入验证过的范围内声明通过。实际GPU/像素/实战缺输入标WAIT_INPUT。
 - 纯文本独立 `VW-409.patch` 附SHA256/字节及报告；每批4–10项合并一次人工确认回执，不打包ZIP、不含个人数据/日志。
+
+
+## 2026-12-25 独立复核退回修订（REVISE｜Helium）
+- **失败原因**：真实进程崩溃在rename后pointer前，旧v1保留但重试v2报VERSION_ALREADY_EXISTS；两个写者共用.current.tmp，v1假PASS实际v2、另一FileNotFound；旧rev1可覆盖rev80，{}伪manifest过，1B预算留下1463B。
+- **返工验收**：真实多进程隔离暂存/锁或compare-and-swap，单调版本、完整manifest/hash，原子提交点及重启恢复，幂等清理孤儿、实际目录字节/预算。重放崩溃点、竞争、旧版本、损坏manifest及残留，保证只暴露完整可证当前版本。
+- 沿原编号和原范围，旧测试+独立反例均重跑，交精确基线/候选tree、独立文本patch/SHA256/字节及报告。缺真实输入标WAIT_INPUT，不改生产或原工具，不推送。
+- [独立复验总账本](../README.md)，最新状态以账本为准。
