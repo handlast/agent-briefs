@@ -12,3 +12,8 @@
 ## 00:51 独立复核退回（Helium）
 原5/5、6正10负60随机全部通过但10个新增反例全L1–L6 PASS：空members/openings/connectors的空楼、相交庭院孔、二楼水平与标高远离且假connector、NaN坐标/负成员尺寸/负cell_count、负宽高未知开口、Ward used缺省0、40m立方体自报1格、重复source_id及重叠实体、关闭quantization绕过、NaN净空。6个正例实体均同一0.4×2.8×0.4m=7格，却虚报96~2400格，无真实门/楼梯。L5 hash不含openings/connectors/tier/预算，删楼梯/改单门宽hash不变；随机编辑仅clone并赋值快照，重复ID/非法NaN/--trials 0仍pass，非真实undo/redo；NEG10实际只验schema非undo。
 要求退回最小修订：实际编译成员量与声明严格隔离，空/未测UNKNOWN；几何孔洞、楼层实几何/宿主/梯必要条件、严格有限正值、强制前置门禁，独立真值不自证；与后续180/181修订合同逐步验编辑负控（失败无状态改变、完整hash、代号高水位/墓碑、UNDO/REDO严格验证），没有可靠前置时WAIT_INPUT；角色净空基于真实碰撞约束而非任意风格值，真实owner/走图/Ward负载仍WAIT_INPUT。状态 DRAFT_NOT_GATE_READY，原测试和全部新反例必须重跑，严禁伪生产接入、改受限核心或推送。
+
+## 16:15 第二轮独立复验（REVISE）
+- **仍未通过原因**：空成员和40m虚报1格拦截，但候选未实际调用compile_shape，只round乘积；真实frame(6,8,1)20格非48，过报100格、offgrid、无solid/假source/假kind、重复门/connector/重叠体积、NaN仍过或崩，6正例仅自报孤立墙。
+- **再验收**：必须实际调用编译器核体素集合、真实成员源及跨楼层必要几何，拒虚报或缺失、重复与非法；严格真实门梯/owner通行/碰撞若未接入则WAIT_INPUT。不得仅根据bbox乘积或自报连通判断。
+- 沿原编号小范围修订；复跑旧测试与独立反例，交独立文本patch/SHA256/字节、基线及候选tree、实际证据和适用域。不改生产、不推送；缺真实输入WAIT_INPUT。
