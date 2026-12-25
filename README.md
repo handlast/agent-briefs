@@ -1171,3 +1171,19 @@ Goodrich、Guibas、Hershberger、Tanenbaum（1997），*Snap Rounding Line Segm
 | READY | VW-494 | [数值舍入不吞门窗和细窄构件的尺度门禁](tasks/VW-494-paper-snap-rounding-opening-clearance-gate.md) |
 | READY | VW-495 | [二维轮廓交点簇的事件与输出规模预算](tasks/VW-495-paper-snap-rounding-output-sensitive-budget.md) |
 | READY | VW-496 | [真实轮廓舍入几何一致性独立验收](tasks/VW-496-paper-snap-rounding-independent-ab-gate.md) |
+
+
+### 论文研究第41批：自调整计算与编译器内部增量重算（19:50）
+
+Umut A. Acar、Guy E. Blelloch、Matthias Blume、Robert Harper、Kanat Tangwongsan（2009），*An Experimental Analysis of Self-Adjusting Computation*, ACM TOPLAS 32(1), Article 3，[DOI10.1145/1596527.1596530](https://doi.org/10.1145/1596527.1596530)，[CMU作者论文](https://www.cs.cmu.edu/~blelloch/papers/ABBHT09.pdf)。利用执行中实际读取、控制分支与可重用计算片段研究局部建筑编辑后的增量重算；区别404–411文件任务缓存、457–464语义定位及471街区范围。固定main9b03fe4，不改生产，不保证性能；用独立真实完整重算验收。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-497 | [真实都市生成器的数据与分支依赖审计](tasks/VW-497-paper-self-adjusting-actual-generator-trace.md) |
+| READY | VW-498 | [可变参数单元与内容身份合同](tasks/VW-498-paper-self-adjusting-data-cell-contract.md) |
+| READY | VW-499 | [条件分支改变后的依赖重建](tasks/VW-499-paper-self-adjusting-control-dependency.md) |
+| READY | VW-500 | [基于调用子迹的安全局部重用](tasks/VW-500-paper-self-adjusting-trace-reuse.md) |
+| READY | VW-501 | [传递变更的重算顺序与稳定输出](tasks/VW-501-paper-self-adjusting-change-queue.md) |
+| READY | VW-502 | [过期计算记录的生命周期与内存预算](tasks/VW-502-paper-self-adjusting-trace-lifecycle.md) |
+| READY | VW-503 | [单楼与街区局部编辑的增量性能折中](tasks/VW-503-paper-self-adjusting-granularity-benchmark.md) |
+| READY | VW-504 | [真实编辑序列与重算等价的独立验收](tasks/VW-504-paper-self-adjusting-independent-fresh-run-gate.md) |
