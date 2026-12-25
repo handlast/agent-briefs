@@ -23,3 +23,7 @@
 ## 2026-12-25 16:53 独立 R3 复验（最新，仍 REVISE）
 原件SHA、字节、固定基线10a9fb36与目标tree验证一致；以下为原生 Sol 复验实际发现，覆盖前轮结论，不需推倒重做。22/22；旧悬空、未知宿主、假巨门、EXTRUDE撞楼/NaN、pending soft篡改已拦。缩矮支撑后上层浮0.8m仍过、宿主变矮门超出仍过；假的DELETE bridge、连接指定远target但碰别栋仍过；自报wall_width=100使超细边柱通过，重复门位置未检，ADD_FLOOR NaN崩、未知roof先VALID后KeyError、pending合法高度篡改仍提交、offgrid override通过。修复要求：真实宿主/支持/连接ID及完整依赖图，所有变更重验下游，冻结pending hash、仅真正soft允许override；非法输入显式拒绝。
 只继续具体失败条件，不要扩大研究范围。未接生产，真实GPU/实战WAIT_INPUT；按原编号交独立纯文本patch、真实独立反例及报告。
+
+
+## 2026-12-25 17:31 最新返工独立复核：REVISE
+原固定基线10a9fb36；候选原件、字节、SHA与tree匹配。30/30。旧浮空、宿主缩矮、假bridge、重复、NaN、offgrid、仅payload篡改均拒。新offset100/-4、y_offset100、NaN、非法wall_face、5.2门在4.8边仍提交；EXTRUDE3.33非.4网格、DELETE1.9截断、payload和hash同时改仍提交。必须验证实际局部face与法向、真实门窗位置边界、完整finite整数/网格及不可由外部重签的pending版本；不以单一字段自报。 仅按上述具体失败条件继续返工，不重写已验证核心，不新增生产实现；GPU/实战WAIT_INPUT。提交独立纯文本patch与真实复现报告。
