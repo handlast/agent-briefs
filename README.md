@@ -1217,3 +1217,19 @@ Qingnan Zhou、Eitan Grinspun、Denis Zorin、Alec Jacobson（2016），*Mesh Ar
 | READY | VW-510 | [组合后内外显示面与原向量材质身份](tasks/VW-510-paper-mesh-arrangements-surface-provenance.md) |
 | READY | VW-511 | [真实模型组合的闭合性和可观察边界独立真值](tasks/VW-511-paper-mesh-arrangements-composition-invariants.md) |
 | READY | VW-512 | [组合模型规模、局部更新与独立A/B/A](tasks/VW-512-paper-mesh-arrangements-bounded-work-and-ab.md) |
+
+
+### 论文研究第43批：眼睛法线的单位方向编码（20:50）
+
+Zina H. Cigolle、Sam Donow、Daniel Evangelakos、Michael Mara、Morgan McGuire、Quirin Meyer（2014），*Survey of Efficient Representations for Independent Unit Vectors*, JCGT 3(2):1–30，[期刊原文](https://jcgt.org/published/0003/02/01/)。研究法线方向的压缩率、角误差、有效掩码和显示响应，与260–267法线采集、426–433法线生成、276–283连接压缩区别。只作原始值保留的可选派生数据，不改几何权威；固定main9b03fe4，不改生产、不声称GPU收益。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-513 | [真实眼睛与展示法线数据流审计](tasks/VW-513-paper-unit-vector-encoding-actual-normal-stream-audit.md) |
+| READY | VW-514 | [单位方向的八面体映射与解码](tasks/VW-514-paper-unit-vector-encoding-octahedral-map.md) |
+| READY | VW-515 | [等字节法线量化的候选选择](tasks/VW-515-paper-unit-vector-encoding-precise-quantization.md) |
+| READY | VW-516 | [紧凑二进制法线与观察有效掩码合同](tasks/VW-516-paper-unit-vector-encoding-binary-view-and-mask.md) |
+| READY | VW-517 | [真实法线压缩角度误差的独立真值](tasks/VW-517-paper-unit-vector-encoding-angular-error-oracle.md) |
+| READY | VW-518 | [法线压缩对都市材质显示的敏感性](tasks/VW-518-paper-unit-vector-encoding-display-sensitivity.md) |
+| READY | VW-519 | [实际法线缓冲与读取成本的位宽取舍](tasks/VW-519-paper-unit-vector-encoding-resource-and-codec-budget.md) |
+| READY | VW-520 | [真实法线派生层同源A/B/A独立验收](tasks/VW-520-paper-unit-vector-encoding-independent-normal-ab.md) |
