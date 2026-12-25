@@ -743,14 +743,14 @@ Tero Karras (2012), *Maximizing Parallelism in the Construction of BVHs, Octrees
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-364 | [真实显示空间索引与幂等输入合同](tasks/VW-364-paper-linear-bvh-source-snapshot.md) |
-| RECEIVED | VW-365 | [空间排序键与量化碰撞](tasks/VW-365-paper-linear-bvh-morton-key.md) |
-| RECEIVED | VW-366 | [二叉前缀树施工与拓扑真值](tasks/VW-366-paper-linear-bvh-radix-tree.md) |
-| RECEIVED | VW-367 | [自底向上合并真实包围盒](tasks/VW-367-paper-linear-bvh-bounds-reduction.md) |
-| RECEIVED | VW-368 | [可序列化BVH节点和身份表](tasks/VW-368-paper-linear-bvh-packed-layout.md) |
-| RECEIVED | VW-369 | [显示变化时重建/有限节点更新](tasks/VW-369-paper-linear-bvh-rebuild-refit.md) |
-| RECEIVED | VW-370 | [层次索引查询候选正确性](tasks/VW-370-paper-linear-bvh-candidate-query.md) |
-| RECEIVED | VW-371 | [真实建筑规模构树和查询成本对照](tasks/VW-371-paper-linear-bvh-build-query-benchmark.md) |
+| PARTIAL | VW-364 | [真实显示空间索引与幂等输入合同](tasks/VW-364-paper-linear-bvh-source-snapshot.md) |
+| PREP_REVIEWED | VW-365 | [空间排序键与量化碰撞](tasks/VW-365-paper-linear-bvh-morton-key.md) |
+| PREP_REVIEWED | VW-366 | [二叉前缀树施工与拓扑真值](tasks/VW-366-paper-linear-bvh-radix-tree.md) |
+| PREP_REVIEWED | VW-367 | [自底向上合并真实包围盒](tasks/VW-367-paper-linear-bvh-bounds-reduction.md) |
+| PARTIAL | VW-368 | [可序列化BVH节点和身份表](tasks/VW-368-paper-linear-bvh-packed-layout.md) |
+| PARTIAL | VW-369 | [显示变化时重建/有限节点更新](tasks/VW-369-paper-linear-bvh-rebuild-refit.md) |
+| REVISE | VW-370 | [层次索引查询候选正确性](tasks/VW-370-paper-linear-bvh-candidate-query.md) |
+| PARTIAL | VW-371 | [真实建筑规模构树和查询成本对照](tasks/VW-371-paper-linear-bvh-build-query-benchmark.md) |
 
 
 **12:52 第13批压缩返工回执**：276–283八个独立补丁与报告，共82,009B，原件SHA/字节匹配，固定 `149ce7a`，新增离线tools及测试，开始独立复验。真实WS传输/GPU与浏览器耗时仍WAIT_INPUT。
@@ -783,3 +783,6 @@ Tero Karras (2012), *Maximizing Parallelism in the Construction of BVHs, Octrees
 
 
 **13:05 BVH 第24批回执**：364–371八份独立原件及报告151,035B，原件SHA/字节符合报告，基线 `149ce7a`，仅独立docs/tests/tools；交独立Sol审查真实空间树与候选性能，浏览器、GPU、动态实战均未验。
+
+
+**13:08 第24批364–371独立复验完成**：8/8精确tree、20/20原测。364 PARTIAL：真实1802构件匹配实际Float32顶点，1785个候选盒稍向内缩导致57579顶点角出现盒外，最大1.831e−6m；实际偏移1415不配、身份摘要不完整。365有限合法Morton排序20k bit对照0差、5k常规量化正确，极近半格可差1但不改真实几何，PREP；366合法前缀树1600组149665节点全部独立匹配、实际1802叶3603节点，验证器仍缺非法属性保护，PREP限自产树；367合法单根实际1802叶归并FIFO/LIFO/乱序全部精确，错误根/森林仍可过，PREP限验证单根。368 PARTIAL：真实1/10/30栋buffer实际59,405/704,064/1,947,339B（含ID及头），小端与往返正确，但非法标志/额外维和预算前分配漏。369 PARTIAL：1000独立更新查询0差、真实单楼10脏节点但旧帧及可变字典产生ghost。370 REVISE：有限普通查询0漏但次正规真命中漏、缩小root/孤儿树漏仍EXACT、0预算仍访问，非保守门禁。371 PARTIAL：实际生成静态30栋12,641件，三机位穷举/中分/Morton平均访问12641/526.33/348.33，独立生成盒查询0差；暖查询48.77/3.13/2.05ms、构树338.11/185.32ms，**只限离线生成盒**，真实Float32烘焙盒不保守且伪hash/重复ID可通过。真实GPU/动态实战未验，生产不改。
