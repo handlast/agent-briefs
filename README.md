@@ -276,12 +276,12 @@
 | PREP_REVIEWED | VW-174 | [通用建筑约束语法与优先级](tasks/VW-174-building-constraint-grammar-schema-priority.md) |
 | PREP_REVIEWED | VW-175 | [任意轮廓与高低错落楼体约束](tasks/VW-175-building-footprint-massing-constraints.md) |
 | PREP_REVIEWED | VW-176 | [墙体、屋顶和转角自动收口规则](tasks/VW-176-building-wall-roof-junction-constraints.md) |
-| REVISE | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
-| REVISE | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
+| RECEIVED | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
+| RECEIVED | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
 | PARTIAL | VW-179 | [跨建筑类型风格一致性的软约束](tasks/VW-179-building-role-style-consistency-constraints.md) |
-| REVISE | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
-| REVISE | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
-| REVISE | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
+| RECEIVED | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
+| RECEIVED | VW-181 | [建筑编辑交互与实时约束反馈](tasks/VW-181-building-editor-gesture-constraint-feedback.md) |
+| RECEIVED | VW-182 | [统一建筑约束验收与反例矩阵](tasks/VW-182-building-constraint-independent-gate.md) |
 
 
 ### 蜂群批量回执（减少人工确认）
@@ -479,7 +479,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PARTIAL | VW-280 | [论文拆解：拓扑事件流的独立解码与完整往返门禁](tasks/VW-280-paper-edgebreaker-independent-topology-decoder.md) |
 | PARTIAL | VW-281 | [论文拆解：几何属性与构件身份原样恢复的旁路合同](tasks/VW-281-paper-edgebreaker-attribute-id-sidecar.md) |
 | PARTIAL | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
-| REVISE | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
+| RECEIVED | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
 
 ## 论文研究第14批（Ramamoorthi & Hanrahan, 2001）
 
@@ -631,8 +631,8 @@ Morgan McGuire、Louis Bavoil (2013), *Weighted Blended Order-Independent Transp
 | PARTIAL | VW-343 | [论文拆解：深度权重与颜色近似误差研究](tasks/VW-343-paper-oit-depth-weight-study.md) |
 | PARTIAL | VW-344 | [论文拆解：累加纹理精度与内存预算](tasks/VW-344-paper-oit-precision-storage-budget.md) |
 | PARTIAL | VW-345 | [论文拆解：不透明深度、遮罩与透明边界契约](tasks/VW-345-paper-oit-opaque-cutout-boundary.md) |
-| REVISE | VW-346 | [论文拆解：WebGL2能力探测、pass和回退](tasks/VW-346-paper-oit-webgl2-capability-budget.md) |
-| REVISE | VW-347 | [论文拆解：独立透明合成画面与成本验收](tasks/VW-347-paper-oit-independent-composite-gate.md) |
+| RECEIVED | VW-346 | [论文拆解：WebGL2能力探测、pass和回退](tasks/VW-346-paper-oit-webgl2-capability-budget.md) |
+| RECEIVED | VW-347 | [论文拆解：独立透明合成画面与成本验收](tasks/VW-347-paper-oit-independent-composite-gate.md) |
 
 **建筑联合工具落库（10:54）**：VW183–188受限离线准备工具已按用户批准合入产品 main `b93a871c35bd0dce1042d9039769348a818dca87`，唯一10个新增docs/tests/tools（不是游戏功能）。原形/拆层/重叠/材质门槛保持上述范围，未改变实战入口、未默认开启。新任务以最新main为准，旧任务仍按原固定基线独立复验后再整合。
 
@@ -710,7 +710,7 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 | PARTIAL | VW-360 | [射线参数、轴深、裁剪与背面语义](tasks/VW-360-paper-watertight-ray-clipping-depth.md) |
 | PREP_REVIEWED | VW-361 | [有限宽容的显示包围盒与候选漏检](tasks/VW-361-paper-watertight-ray-bounds-conservatism.md) |
 | PARTIAL | VW-362 | [同边多命中的稳定身份归并](tasks/VW-362-paper-watertight-ray-shared-boundary-ownership.md) |
-| REVISE | VW-363 | [独立真实烘焙边缝回归与成本验收](tasks/VW-363-paper-watertight-ray-independent-regression.md) |
+| RECEIVED | VW-363 | [独立真实烘焙边缝回归与成本验收](tasks/VW-363-paper-watertight-ray-independent-regression.md) |
 
 
 **12:24 材质返工回执**：212–219八份独立补丁原件校验SHA及字节匹配，固定原基线 `7a505ccd`。正在独立复核真实材质源码、随机晶格、分布变换、反差、通道、mip及重复诊断；仍不等同真实GPU或视觉验收。
@@ -797,11 +797,11 @@ Niloy J. Mitra、Leonidas J. Guibas、Mark Pauly (2006), *Partial and Approximat
 | PARTIAL | VW-372 | [真实构件重复来源、身份和属性审计](tasks/VW-372-paper-geometry-symmetry-repeat-source-audit.md) |
 | PREP_REVIEWED | VW-373 | [局部几何签名与重复候选筛选](tasks/VW-373-paper-geometry-symmetry-local-signature.md) |
 | PREP_REVIEWED | VW-374 | [局部匹配后的变换候选与聚类](tasks/VW-374-paper-geometry-symmetry-transform-vote.md) |
-| REVISE | VW-375 | [候选变换的几何一致性独立核对](tasks/VW-375-paper-geometry-symmetry-geometry-match.md) |
+| RECEIVED | VW-375 | [候选变换的几何一致性独立核对](tasks/VW-375-paper-geometry-symmetry-geometry-match.md) |
 | PARTIAL | VW-376 | [部分对称关系图与不可合并身份](tasks/VW-376-paper-geometry-symmetry-symmetry-graph.md) |
 | PARTIAL | VW-377 | [确证重复部件的模板共享资源预算](tasks/VW-377-paper-geometry-symmetry-template-cost.md) |
 | PARTIAL | VW-378 | [眼睛的可追溯重复结构摘要](tasks/VW-378-paper-geometry-symmetry-semantic-eye-summary.md) |
-| REVISE | VW-379 | [真实都市几何重复和资源成本验收](tasks/VW-379-paper-geometry-symmetry-independent-repeat-gate.md) |
+| RECEIVED | VW-379 | [真实都市几何重复和资源成本验收](tasks/VW-379-paper-geometry-symmetry-independent-repeat-gate.md) |
 
 
 **13:29 八项集中定向返工收到**：224/225/227/231/235/256/258/259八个独立补丁及报告114,085B，SHA/字节完全匹配，固定 `149ce7a`，仅新增独立tools/tests。用户要求验收，已交Sol并行独立复核。
@@ -895,7 +895,7 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 | PARTIAL | VW-406 | [动态依赖发现与过期结果拒绝](tasks/VW-406-paper-build-tools-dynamic-dependencies.md) |
 | PARTIAL | VW-407 | [内容寻址缓存键与依赖版本失效](tasks/VW-407-paper-build-tools-content-key.md) |
 | PARTIAL | VW-408 | [输出不变时的增量截断与证据保真](tasks/VW-408-paper-build-tools-early-cutoff.md) |
-| REVISE | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
+| RECEIVED | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
 | PARTIAL | VW-410 | [增量工具缓存容量与保留预算](tasks/VW-410-paper-build-tools-bounded-retention.md) |
 | PARTIAL | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
 
@@ -916,11 +916,11 @@ Jonathan Ragan-Kelley, Connelly Barnes, Andrew Adams, Sylvain Paris, Frédo Dura
 | --- | --- | --- |
 | PARTIAL | VW-412 | [实际研发工具的数据循环与内存访问画像](tasks/VW-412-paper-halide-actual-loop-footprint.md) |
 | PARTIAL | VW-413 | [局部数据区域及依赖边界推导](tasks/VW-413-paper-halide-region-propagation.md) |
-| REVISE | VW-414 | [局部深度/法线分块及邻域重叠](tasks/VW-414-paper-halide-tile-halo.md) |
-| REVISE | VW-415 | [真实构件数据单次遍历与中间数组缩减](tasks/VW-415-paper-halide-scan-fusion.md) |
+| RECEIVED | VW-414 | [局部深度/法线分块及邻域重叠](tasks/VW-414-paper-halide-tile-halo.md) |
+| RECEIVED | VW-415 | [真实构件数据单次遍历与中间数组缩减](tasks/VW-415-paper-halide-scan-fusion.md) |
 | PARTIAL | VW-416 | [确定性分块统计与并行归并](tasks/VW-416-paper-halide-ordered-reduction.md) |
-| REVISE | VW-417 | [局部重复计算与中间存储取舍](tasks/VW-417-paper-halide-recompute-storage.md) |
-| REVISE | VW-418 | [真实工具计算组织方式的独立A/B/A验收](tasks/VW-418-paper-halide-schedule-benchmark.md) |
+| RECEIVED | VW-417 | [局部重复计算与中间存储取舍](tasks/VW-417-paper-halide-recompute-storage.md) |
+| RECEIVED | VW-418 | [真实工具计算组织方式的独立A/B/A验收](tasks/VW-418-paper-halide-schedule-benchmark.md) |
 
 
 **15:26 第28/29批396–411独立验收结案**：16/16精确SHA/bytes/tree，39/39新增原始测试（14+10+8+7）。Node24.24/Python3.12可实际复跑五套原归档工具，38/38原测试、8/8原CLI，另独立63源码pin、9/9原CLI；先前Node18的两个capture版本阻塞已排除，真实GPU/像素/实战仍WAIT_INPUT。真实原数据分别为CHC387件4644tri768ray/737hit、depth4225样本/436严格法线、facade30栋12641件/3892有效矩形、extrusion30选定、numeric 263/1827定向。五套工具可分别复跑，不等于同一源整栋全链路已成功。
@@ -988,14 +988,14 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| REVISE | VW-434 | [都市及实战粗糙度与高光真实调用链](tasks/VW-434-paper-microfacet-actual-roughness-consumers.md) |
-| PARTIAL | VW-435 | [微表面法线分布及面积归一化](tasks/VW-435-paper-microfacet-ndf-projected-area.md) |
-| PARTIAL | VW-436 | [Smith 遮蔽项与可见投影面积独立真值](tasks/VW-436-paper-microfacet-smith-visible-projection.md) |
-| PARTIAL | VW-437 | [联合遮挡与掠角高光稳定性](tasks/VW-437-paper-microfacet-joint-masking-shadowing.md) |
-| PARTIAL | VW-438 | [高光能量与反射一致性独立验证](tasks/VW-438-paper-microfacet-energy-reciprocity-oracle.md) |
-| REVISE | VW-439 | [都市材质角色的可控粗糙度与反射参数](tasks/VW-439-paper-microfacet-material-role-parameters.md) |
-| PARTIAL | VW-440 | [微表面着色独立实现成本与能力探针](tasks/VW-440-paper-microfacet-shader-cost-and-capability.md) |
-| REVISE | VW-441 | [真实都市微表面显示同机位独立 A/B/A](tasks/VW-441-paper-microfacet-independent-material-ab.md) |
+| RECEIVED | VW-434 | [都市及实战粗糙度与高光真实调用链](tasks/VW-434-paper-microfacet-actual-roughness-consumers.md) |
+| RECEIVED | VW-435 | [微表面法线分布及面积归一化](tasks/VW-435-paper-microfacet-ndf-projected-area.md) |
+| RECEIVED | VW-436 | [Smith 遮蔽项与可见投影面积独立真值](tasks/VW-436-paper-microfacet-smith-visible-projection.md) |
+| RECEIVED | VW-437 | [联合遮挡与掠角高光稳定性](tasks/VW-437-paper-microfacet-joint-masking-shadowing.md) |
+| RECEIVED | VW-438 | [高光能量与反射一致性独立验证](tasks/VW-438-paper-microfacet-energy-reciprocity-oracle.md) |
+| RECEIVED | VW-439 | [都市材质角色的可控粗糙度与反射参数](tasks/VW-439-paper-microfacet-material-role-parameters.md) |
+| RECEIVED | VW-440 | [微表面着色独立实现成本与能力探针](tasks/VW-440-paper-microfacet-shader-cost-and-capability.md) |
+| RECEIVED | VW-441 | [真实都市微表面显示同机位独立 A/B/A](tasks/VW-441-paper-microfacet-independent-material-ab.md) |
 
 
 **16:53 R3 六项独立结案**：6/6精确SHA/bytes/tree，87/87原测通过，六项仍REVISE（保留有效有限核心，不进入生产）。 VW-409：7/7。原10种常规损坏已能fail-closed，16并发正常，597B拒而598B允许的预算边界有效。严重新反例：真实子进程在原子pointer成功替换之后、pending marker清除之前崩溃；丢失pointer后cleanup PASS却删除已提交v1；真实v2 postcommit crash后人工回v1，cleanup又删已提交v2；错hash、错revision marker也能删合法v2。  VW-177：23/23。原公寓正例实际底层覆盖40/40/42.4691/42.5%均低于最低45%，目标68%超过开口上界；商办目标78%>56.2963%上界，仍只记录底层比不使用判定。新12非法假PASS，复制同一玻璃异ID使38.63%虚增77.26%；假bay/宿主、浮门、穿楼板、巨mullion/错误kind/layer/50m深度。  VW-178：12/12；旧11/12非法已拒，仍上层假外门绕过楼梯。新15非法PASS、2崩溃：0.01×0.01门自报宽1.6、无几何门/廊、错误/无zone连接、窗外非邻接廊、远离楼梯或0.01×0.01平台、错误zone/16.9级、假井道层号反向井底、建筑外家具、重叠zone、地下假外门、非有限zone及缺bounds。  VW-180：16/16；原跨scene同名add→undo→redo A/B/A/B正确，拖动分历史，NaN/None tombstone及0.1m层拒。仍旧generation=1重放通过，删除复生同名墙可用旧generation=2移动；不同scene同位置不同building地块相互串扰。初始重复canonical覆盖，move undo缺成员仍成功并改状态，删除无dirty范围。  VW-181：22/22；旧悬空、未知宿主、假巨门、EXTRUDE撞楼/NaN、pending soft篡改已拦。缩矮支撑后上层浮0.8m仍过、宿主变矮门超出仍过；假的DELETE bridge、连接指定远target但碰别栋仍过；自报wall_width=100使超细边柱通过，重复门位置未检，ADD_FLOOR NaN崩、未知roof先VALID后KeyError、pending合法高度篡改仍提交、offgrid override通过。  VW-182：7/7；已真实调用权威compile_shape，虚高低count/offgrid/重复门连接/实体占用重叠反例改善。真实frame(6,8,1,door=True)=20格，孔x=.4..1.6,y=0..2.4与真实格0相交，却L3整盒错误OPENING_BLOCKED拒合法门。NaN层高/标高、伪source、非法角色、4元origin、无门、未知opening、无几何梯、楼层重叠/相隔100m、door='false'强制true仍过；NaN顶点崩，摘要漏kind/door/cell_byte/door_no_sill/target_scene。 各编号已逐文追加最新复验原因、限制与修复门槛并读回。当前论文259项71 PREP_REVIEWED/153 PARTIAL/12 REVISE/23 READY；早期另5 REVISE。产品main未改。
@@ -1015,3 +1015,21 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 **17:11 第32批表面梯度独立结案**：8/8精确、8/8原测，3REVISE/5PARTIAL。 VW-426 REVISE：原1/1；漏扫实际city/finish shaders.mjs bumpN及调用，全部文件缺失或纯注释假源均ok。需真实源码、hash/语法/实际调用者、真实角色和属性，拒空或伪源，不能以token或文件存在作为调用验证。  VW-427 PARTIAL：独立真实city3栋+finish两样本2323构件27844三角，世界梯度独立Gram解与shader CPU镜像最大2.52e−6，规范T/B约2.49e−16。108斜面UV双基非单位非正交，错直接用偏差.020948；NaN/零n、零T/B、Inf、eps NaN和背面法线仍接受。仅合法有界正交切线公式，非GPU。  VW-428 REVISE：4096固定XY简单旋转零错但同角度正逆自证、无候选真实basis。4506真实镜像UV及1324斜面无可验证输入，U翻转不调整局部斜率偏差0.6。需真实aUv/normal/position独立导出TBN、镜像手性/退化/不同基准帧明确转换及错误拒绝，禁止仅自建反算。  VW-429 PARTIAL：独立180真实城市材料三角，CPU复合法线误差≤1.42e−15、屏幕切向镜像0。但有限浮点调序1→0、溢出Inf true，bool/法线平行/异源未验、3崩。严格有限同源合理权重的公式可留。  VW-430 PARTIAL：1000普通随机单位向量独立权重误差≤7.78e−16，真实1060斜面缺切向投影最高normal component .04168；变权高度真导数.2候选0，既有live UV阈值两侧高度跳.000595m。无镜像空间，NaN/Inf、超幂异常。只保留有界权重数学，不等于接缝消除。  VW-431 PARTIAL：四草稿验证数字，真都市24角色仅concrete/glass名字匹配，brick需CLADDING、metal_trim无源；finish17角色0直接匹配，实际live64槽未接。bool/极端尺度/未知材质假几何过，None崩。仅美术参数候选，未真实着色。  VW-432 PARTIAL：10001普通样本距离smoothstep单调，但实际city/finish shader使用像素足迹 fp 而非12/48m，真实seed11城12641件151692三角，58有效射线中同距离改分辨率26权重变；CPU候选/HD MAE .337275、44/58差>.1、20本应关闭仍保留细节。skip仅bool无cost，旧shader实际即fade0仍调用；仅候选距离公式，不替换现行着色。  VW-433 REVISE：固定z轴合成正弦B，A2仅重复第一个A前8项hash，不重新运行；全512 B改成10或第9点NaN仍PASS，单样本、bool通过。无真实源/相机/三维构件/材质/帧/pixel/定位，CPU list loop非GPU或公平着色。必须真实相同seed/源与机位三次独立A/B/A、完整像素/几何/ROI采集、控制normal-only并检查坏源/NaN/局部差异；缺输入WAIT。
 
 **17:11 第33批微表面独立结案**：8/8精确、8/8原测，3REVISE/5PARTIAL。 VW-434 REVISE：原1/1；实际3目标0正则命中、空目录仍ok/OFFLINE_PREP，漏city/finish shaders与vector_renderer真实消费者。真实三栋1802件21624面，aSem/role匹配，finish两栋及live64槽有55映射9旁路。需确实核对生产rough/spec/metal着色实际源码与调用/真实数据，源hash、无文件或假注释必须拒。  VW-435 PARTIAL：原1/1；1000普通GGX点公式高精度正确；低alpha归一错误 .001得1.0683、.0001=.2420、1e-6=2.728e-5而真1，alpha1e-10正视抛，>1 cosine/bool过。仅普通有限域点函数；积分需变量替换/自适应及独立收敛。  VW-436 PARTIAL：原1/1；30独立投影斜率积分 maxabs1.46e−16，c1e−200抛、1e−160真4e−160返回0、alpha1e200真可表示却0、非法alpha绕过早退。仅有界正域核心，需稳定数值与输入校验。  VW-437 PARTIAL：原1/1；40独立联合遮蔽积分相关G2 maxabs2.52e−16、互易差2.22e−16、separable≤correlated40/40。极值同G1，separable负alpha、0、NaN及inf、两者cos>1/bool接受。仅普通合法有界公式，非完整门禁。  VW-438 PARTIAL：原1/1；3000独立微面方向稳定Smith相对误差2.05e−13、互易3.10e−15，24独立半球积分.014988–.850614皆≤1、F0=1掠角通过。NaN/Inf、微小alpha抛、cos>1/不可能半向量仍接受；仅合法单次高光核心，非完整漫反/透射/实际shader。  VW-439 REVISE：原1/1；真三都市1802件16实际角色，字面4候选仅concrete+glass=263/1802配，brick/brushed_metal无实际role→sem适配。实际city混凝土 .86/.04、玻璃 .09/.24/.06、金属 .36/.34/.62，与候选参数定义不同且实际为经验pow非GGX。候选参数美术草稿非校准；需真实角色/材质槽/合法参数映射、拒不认识的角色和bool/None，玻璃透射不混同反射，保持实际源属性并分别标现行/候选。  VW-440 PARTIAL：原1/1；可留D函数有限CPU计时，4096调用1.60–2.48ms非完整BRDF或真实GL；无编译、FBO、读回/timer能力，非法bool/float/NaN/极值错误。显式WAIT原生GPU，不能称完整shader性能。  VW-441 REVISE：原1/1；同一A数组前8项重hash冒充A2，无独立实际三次运行/真实source、camera、frame、完整pixel/局部误差；尾部改123 hash不变，单样本/bool过。需真实同源实际入口、同机位独立A1/B/A2全帧与材质身份/几何/回退，非法像素/掉面/错帧/假源严格拒，GPU未有输入保持WAIT。 六项REVISE已逐任务写明最新返工理由并回读；本次三批23个原测试通过，10REVISE/13PARTIAL，无生产改动。论文259项71PREP_REVIEWED/166PARTIAL/22REVISE/0READY，早期另5REVISE。
+
+**17:21 产品主线更新**：主人明确批准仅 AGY R3 单栋离线五工具封装，实际 main [9b03fe4767bcee809bf2a7d79878bca23d84a215](https://github.com/handlast/vector-world/commit/9b03fe4767bcee809bf2a7d79878bca23d84a215)，tree 0738805e6b949020a3b9575502c6ccff714609ed；65/65及真实A/B/A与16真实异常独立验收通过。16独立工具/文档/测试文件，未改游戏、碰撞、生产渲染。R3是可信本地存储的离线研发链，不是实战。
+
+**17:23 回执登记**：R4 177/178/180/181/182/409，283/346/347/363/375/379/414/415/417/418返工，434–441最新扩展版，三批24份原件+报告；全部字节/SHA匹配固定旧10a9fb3；独立验证进行中，旧版结论保留、不混用最新main。Neon视觉候选独立分支d55e2bb未合main。
+
+### 论文研究第34批：同帧批量眼睛射线共享节点（17:20）
+
+Ingo Wald, Solomon Boulos, Peter Shirley (2007), *Ray Tracing Deformable Scenes using Dynamic Bounding Volume Hierarchies*, ACM TOG 26(1)，DOI [10.1145/1189762.1206075](https://doi.org/10.1145/1189762.1206075)，[作者论文](https://www.sci.utah.edu/~wald/Publications/2007/BVH/download/togbvh.pdf)。参考相近射线组合、保守全miss排除与逐射线退路，区别早期单射线/静态LBVH/节点更新。当前固定main9b03fe4新增真实单栋R3可直接采集，眼睛仍只读提交记录；本批仅真实同帧只读观察和CPU诊断，不写权威或生产。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-442 | [眼睛同帧多射线真实输入合同](tasks/VW-442-paper-coherent-ray-capture-query-contract.md) |
+| READY | VW-443 | [多射线包与空间盒的保守全未命中判定](tasks/VW-443-paper-coherent-ray-interval-packet-miss.md) |
+| READY | VW-444 | [首个活跃射线与共享节点访问候选](tasks/VW-444-paper-coherent-ray-first-active-ray.md) |
+| READY | VW-445 | [共享遍历与每条射线独立最近可见构件](tasks/VW-445-paper-coherent-ray-packet-hit-order.md) |
+| READY | VW-446 | [同帧观察射线分组的相关性与实际成本](tasks/VW-446-paper-coherent-ray-coherence-and-budget.md) |
+| READY | VW-447 | [相邻帧观察索引的身份边界和失效策略](tasks/VW-447-paper-coherent-ray-moving-capture-lifecycle.md) |
+| READY | VW-448 | [真实城市批量观察与逐射线独立 A/B 验收](tasks/VW-448-paper-coherent-ray-real-independent-packet-ab.md) |
