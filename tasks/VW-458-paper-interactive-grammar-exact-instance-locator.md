@@ -20,3 +20,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 独立复验返工（12月25日 20:53 回执）
 状态：REVISE。真实六栋共3,130件/37,560三角；在1,982个可映射成员上，候选地址与真实ID同名0项、同seed重复地址525项（窗台/窗楣及竖框冲突）、跨seed重复145项。斜杠路径构造可制造相同地址；bool/NaN/非整数/空白接受。不能用楼层+列+role拼接当exact地址。返工要求实际合法完整member/owner/world/revision及生成层级、同层多个角色实例消歧、可逆编码解析，严格真实来源校验、重复/歧义拒绝。
+
+
+## 21:02 扩展版本独立复验（更新上一版判定）
+最新状态：PARTIAL。3,130/3,130真实member定位及逆序查找命中，跨seed及重复命中拒绝。rule_revision完全未参与resolve，旧revision/scene_revision、rev0/NaN/bool与伪源均仍命中，分隔符可造成key碰撞。保留有界真实ID定位内核；仍须严格revision/owner/源绑定及可逆地址编码。 GPU/编辑器实战/联机未验；不改生产。
