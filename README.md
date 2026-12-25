@@ -571,14 +571,14 @@ VW-220～258、260～322：102项随附单测通过，尚不满足各自任务�
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-323 | [论文拆解：真实街景植物输入、显示和资源用途审计](tasks/VW-323-paper-selforg-tree-vegetation-consumer-audit.md) |
-| RECEIVED | VW-324 | [论文拆解：通用有向枝条与芽点的中性数据结构](tasks/VW-324-paper-selforg-tree-tree-branch-schema.md) |
-| RECEIVED | VW-325 | [论文拆解：树冠空间竞争与低成本环境取样](tasks/VW-325-paper-selforg-tree-space-light-competition.md) |
-| RECEIVED | VW-326 | [论文拆解：芽点选择与受限枝条生长方向算法](tasks/VW-326-paper-selforg-tree-bud-growth-proposals.md) |
-| RECEIVED | VW-327 | [论文拆解：分支生长资源与形态风格的可解释约束](tasks/VW-327-paper-selforg-tree-resource-allocation.md) |
-| RECEIVED | VW-328 | [论文拆解：枝条扫掠和叶簇的可复用显示几何](tasks/VW-328-paper-selforg-tree-branch-leaf-geometry.md) |
-| RECEIVED | VW-329 | [论文拆解：生成树的稳定身份、局部编辑与批量生成预算](tasks/VW-329-paper-selforg-tree-stable-edit-and-budget.md) |
-| RECEIVED | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
+| PARTIAL | VW-323 | [论文拆解：真实街景植物输入、显示和资源用途审计](tasks/VW-323-paper-selforg-tree-vegetation-consumer-audit.md) |
+| PARTIAL | VW-324 | [论文拆解：通用有向枝条与芽点的中性数据结构](tasks/VW-324-paper-selforg-tree-tree-branch-schema.md) |
+| PREP_REVIEWED | VW-325 | [论文拆解：树冠空间竞争与低成本环境取样](tasks/VW-325-paper-selforg-tree-space-light-competition.md) |
+| PARTIAL | VW-326 | [论文拆解：芽点选择与受限枝条生长方向算法](tasks/VW-326-paper-selforg-tree-bud-growth-proposals.md) |
+| PARTIAL | VW-327 | [论文拆解：分支生长资源与形态风格的可解释约束](tasks/VW-327-paper-selforg-tree-resource-allocation.md) |
+| PARTIAL | VW-328 | [论文拆解：枝条扫掠和叶簇的可复用显示几何](tasks/VW-328-paper-selforg-tree-branch-leaf-geometry.md) |
+| PARTIAL | VW-329 | [论文拆解：生成树的稳定身份、局部编辑与批量生成预算](tasks/VW-329-paper-selforg-tree-stable-edit-and-budget.md) |
+| REVISE | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
 
 **10:11 第二轮建筑挤出复核（VW-183～188）：** 六项新版有真实修复（无效轮廓、面绕序、底盖、整体翻面、量化塌缩、普通撤销身份、采样接缝检测、队列容量）。仍应针对性修订：183/184微尺度自交、184重复步ID及零高度、185交叠实体与独立内翻壳、186预存退役ID及撤销后修订号、187闭环接缝与空/NaN输入、188非整数预算与被拒事件全枚举；勿重新做已验证修复。189～195新版、323～330首版均已收到，复核中。无生产接入声明。
 
@@ -613,3 +613,5 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 **第20批独立复核补充（331–334）**：4项候选树匹配，9/10原单测通过，331真实纹理源未能独立取得（WAIT_INPUT，不算通过）；其余保留受限内核。331补真实面数据/活调用证据；332保留64种有向边配对、1088点独立映射零误差，拒绝自交/非有限与非法边号；333保留30组规则拓扑，修量化假邻接、重合面和重复ID；334保留150组预算内分配，但补非负成本与合法上下界、长宽比分辨率和mip成本。全8项原件树匹配、18/19原单测通过、1缺输入，不等于实际渲染验收。全部REVISE，保留可用子内核。
 
 **R4建筑挤出受限离线通过（185–188）**：4/4树匹配、25/25原测试。185 的342组有实质交叠的4m对齐盒均拒绝，19组不交叠均通过，空ID拒绝；仅限此类盒体，不替代任意多边形碰撞真值。186保留已验证split/move/undo/合法模板替换，合并偏移语义仍禁用且模板每段须为正值。187完整整数周期条带，缺/重面拒绝，10处邻接零跳变，篡改可报告；需用明确误差阈值，不把非整数周期当无缝。188独立400/10000/20000/40000事件峰值6434/6480/6163/6187B，64队列、16样本、计数一致；20k由旧版约5.39MB降至6163B。枚举仍线性，实际使用需预先限制候选批量。183–188全部可进入明确受限离线整合准备，不是生产或实机验收。另189–195 R3及323–330 R2收齐，独立复核中。
+
+**第19批 R2独立复验**：8/8精确树、64/64随附测试。323静态来源64株/16树体重复正确，注释反例已修，死分支仍误报活调用；324反向边/重复叶ID修复，负叶数和版本/多根校验待补。325受限有限数值、固定快照与默认归一权重通过600组独立对照，最大误差1.67e−16，访问数84000→14442，但快照比较导致小规模实际耗时不一定更快；保留受限网格核心，禁止声明全面性能收益。326薄墙段相交修复，仍须拒绝全遮阴与零长枝。327极端有限光值归一修复，权重0的超亮项不能吞掉有效预算；328单枝闭合端盖及64/128/192三角有效，退化/接缝非整体焊接；329正确冷暖与普通LRU，预算缩小时必须即时执行；330已加载真326候选且相机方向有效，但非法几何、虚假seed多样性及缺独立网格/像素仍不达标。保留已验部分，后续仅针对残余缺口；不接入生产，不宣称GPU实测。
