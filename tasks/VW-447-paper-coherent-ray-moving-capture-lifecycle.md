@@ -1,6 +1,6 @@
 # VW-447｜同帧批量观察：相邻帧观察索引的身份边界和失效策略
 
-状态：READY（由所有者指派后领取）
+状态：REVISE（独立验收后定向返工；仅原编号）
 产品固定基线：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world）。
 
 ## 来源与范围
@@ -16,3 +16,8 @@ Ingo Wald, Solomon Boulos, Peter Shirley (2007), *Ray Tracing Deformable Scenes 
 - 仅新增 `tools/vw_coherent_ray_447/`、`tests/test_vw_coherent_ray_447.*`、`docs/research/VW-447-COHERENT-RAY.md` 必要独立文件；不改生产/旧工具、不推产品、不依赖未回候选、不自行派代理。
 - 精确基线及候选tree、实际输入和输出SHA/字节、独立正反例及适用域/回退/实际CPU成本；未证屏幕/GPU/实战标WAIT_INPUT。
 - 单独纯文本 VW-447.patch 附SHA256/字节和报告，4–10项联合一次人工确认回执、不打ZIP、不含私人文件。
+
+
+## 2026-12-25 18:23 独立复验定向返工
+原5/5通过；真实seed11独立重采reuse，rev1→2同几何invalidate、seed17 rebuild，但rev2→1仅invalidate，真实 index 绕序、triangle_member归属、role/sem/source_geometry、成员world/building/rev、camera/frame改动仍reuse。NaN bounds refit、unknown mode/空members/同假源reuse。必须重新核验两帧真实采集及world/owner/epoch、单调revision，所有实际索引与三角归属/属性hash绑定，未知mode及未观测动态几何fail-closed，旧世代绝不冒充新快照。
+固定原基线9b03fe4，继续仅独立离线补丁，真实GPU/实战WAIT_INPUT。不重复创建新任务。
