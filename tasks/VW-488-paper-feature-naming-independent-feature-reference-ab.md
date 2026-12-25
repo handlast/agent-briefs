@@ -16,3 +16,8 @@ Rafael Bidarra, Paulos J. Nyirenda, Willem F. Bronsvoort (2005), *A Feature-Base
 - 仅新增 `tools/vw_feature_naming_488/`、`tests/test_vw_feature_naming_488.*`、`docs/research/VW-488-FEATURE-NAMING.md` 独立必要文件；不改生产、原工具、不推、不自行派代理，不依赖其他新候选。
 - 提供真实源文件hash及实际调用链、完整原始输入输出SHA/字节、独立正反例、复跑命令及CPU实测；未实际执行浏览器、原生GPU、实战、联机，明确WAIT_INPUT。观察数据只读，不从显示反向修改权威几何。
 - 每项独立纯文本patch、报告、SHA与字节，4–10项合并一次由所有者人工确认发送；不打ZIP、不含私人文件。
+
+
+## 2026-12-25 独立复验：REVISE
+真实源仅获取一次，A2重复同parts；改origin/yaw/poly后完整state不变，negative分支硬编码拒绝。须独立进程真实重抓A1/B/A2、逐成员几何和完整来源，测试真实反例而非预设结果。
+保留原有限内核；本次仅离线，禁止直接合入生产，提供原编号独立文本补丁及真实证据。
