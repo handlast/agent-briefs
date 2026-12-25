@@ -20,3 +20,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 独立复验返工（12月25日 20:53 回执）
 状态：REVISE。真实独立5次Node运行：A1/A2 parts+七缓冲逐字节相等，B宽度+2m七缓冲均变，独立真值拒删除A2成员。但候选对同一base哈希两次，既无真实B/A2接口也无真实源/身份，缺目标、假源、空base、全伪记录和NaN仍PASS。须独立真实A1/B/A2生成与七缓冲校验、显式修改范围及实际覆盖内容，真实B差异、A2恢复和合法语义覆盖保持均通过；伪A2、伪源码/重复/空/非法输入或越权操作拒。GPU/实战/联机仍WAIT。
+
+
+## 21:02 扩展版本独立复验（更新上一版判定）
+最新状态：REVISE。真实独立R3 A1/A2各387件七缓冲逐字节一致，seed17 B578件七缓冲均不同；扩展loader可拒未重签损坏，但重签index=999999仍load+PASS；gate只比较caller hash，B仅改内存role，删A2构件、改拓扑、伪building_id及全假输入仍PASS。必须调用真实R3完整校验并验证实际B生成与独立A2、非空/源/身份/几何/属性，不能把字段替换当真实编辑。 GPU/编辑器实战/联机未验；不改生产。
