@@ -935,13 +935,13 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-419 | [向量编译转换的有限适用域与证据合同](tasks/VW-419-paper-translation-validation-bounded-domain-contract.md) |
-| RECEIVED | VW-420 | [编译器格点形状旋转镜像的有界等价](tasks/VW-420-paper-translation-validation-lattice-transform.md) |
-| RECEIVED | VW-421 | [占用格到物理尺寸和真实表面的边界验证](tasks/VW-421-paper-translation-validation-physical-bounds-refinement.md) |
-| RECEIVED | VW-422 | [后端向量增量转换的有限逐槽等价门禁](tasks/VW-422-paper-translation-validation-delta-kernel-equivalence.md) |
-| RECEIVED | VW-423 | [前端场景JSON与VEC1提交状态机有界验证](tasks/VW-423-paper-translation-validation-scene-transition-refinement.md) |
-| RECEIVED | VW-424 | [眼睛投影记录与分页的有界无损验证](tasks/VW-424-paper-translation-validation-eye-projection-refinement.md) |
-| RECEIVED | VW-425 | [通用有界失败反例最小化与独立回放](tasks/VW-425-paper-translation-validation-counterexample-minimizer.md) |
+| REVISE | VW-419 | [向量编译转换的有限适用域与证据合同](tasks/VW-419-paper-translation-validation-bounded-domain-contract.md) |
+| REVISE | VW-420 | [编译器格点形状旋转镜像的有界等价](tasks/VW-420-paper-translation-validation-lattice-transform.md) |
+| PARTIAL | VW-421 | [占用格到物理尺寸和真实表面的边界验证](tasks/VW-421-paper-translation-validation-physical-bounds-refinement.md) |
+| PARTIAL | VW-422 | [后端向量增量转换的有限逐槽等价门禁](tasks/VW-422-paper-translation-validation-delta-kernel-equivalence.md) |
+| REVISE | VW-423 | [前端场景JSON与VEC1提交状态机有界验证](tasks/VW-423-paper-translation-validation-scene-transition-refinement.md) |
+| REVISE | VW-424 | [眼睛投影记录与分页的有界无损验证](tasks/VW-424-paper-translation-validation-eye-projection-refinement.md) |
+| PARTIAL | VW-425 | [通用有界失败反例最小化与独立回放](tasks/VW-425-paper-translation-validation-counterexample-minimizer.md) |
 
 
 **15:52 两批回执**：VW412–418七份/报告48,094B、388/390/392/395四份定向返工/报告90,932B，全部独立SHA/字节与报告匹配，固定产品基线10a9fb36，只新增独立docs/tests/tools。按四组原生Sol复跑真实原工具（本机Node24）与独立负例，未改生产。最新状态243项71PREP/139PARTIAL/15REVISE/11RECEIVED/7READY。
@@ -970,14 +970,14 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-426 | [都市与实战材质法线现有调用链](tasks/VW-426-paper-surface-gradient-actual-bump-source.md) |
-| READY | VW-427 | [世界空间表面梯度与扰动法线数学](tasks/VW-427-paper-surface-gradient-surface-gradient.md) |
-| READY | VW-428 | [不同UV与法线贴图转换的一致性](tasks/VW-428-paper-surface-gradient-normal-map-basis.md) |
-| READY | VW-429 | [基础材质与细节法线的同空间叠加](tasks/VW-429-paper-surface-gradient-layer-composition.md) |
-| READY | VW-430 | [三轴世界投影法线细节的连续性](tasks/VW-430-paper-surface-gradient-triplanar-continuity.md) |
-| READY | VW-431 | [都市材质的多尺度微细节参数草稿](tasks/VW-431-paper-surface-gradient-material-layer-style.md) |
-| READY | VW-432 | [法线细节远近衰减及真实着色成本](tasks/VW-432-paper-surface-gradient-detail-lod-budget.md) |
-| READY | VW-433 | [真实建筑法线层效果及同机位独立验收](tasks/VW-433-paper-surface-gradient-independent-bump-ab.md) |
+| RECEIVED | VW-426 | [都市与实战材质法线现有调用链](tasks/VW-426-paper-surface-gradient-actual-bump-source.md) |
+| RECEIVED | VW-427 | [世界空间表面梯度与扰动法线数学](tasks/VW-427-paper-surface-gradient-surface-gradient.md) |
+| RECEIVED | VW-428 | [不同UV与法线贴图转换的一致性](tasks/VW-428-paper-surface-gradient-normal-map-basis.md) |
+| RECEIVED | VW-429 | [基础材质与细节法线的同空间叠加](tasks/VW-429-paper-surface-gradient-layer-composition.md) |
+| RECEIVED | VW-430 | [三轴世界投影法线细节的连续性](tasks/VW-430-paper-surface-gradient-triplanar-continuity.md) |
+| RECEIVED | VW-431 | [都市材质的多尺度微细节参数草稿](tasks/VW-431-paper-surface-gradient-material-layer-style.md) |
+| RECEIVED | VW-432 | [法线细节远近衰减及真实着色成本](tasks/VW-432-paper-surface-gradient-detail-lod-budget.md) |
+| RECEIVED | VW-433 | [真实建筑法线层效果及同机位独立验收](tasks/VW-433-paper-surface-gradient-independent-bump-ab.md) |
 
 
 **16:50 第三轮返工回执**：VW409/177/178/180/181/182 六项已取得独立原件与报告；哈希/字节均与声明一致，固定main 10a9fb3，三组原生Sol独立验收中，未改生产。
@@ -1002,3 +1002,8 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 
 **17:02 第31批七项回执**：VW419–425 原件及报告全齐，7项字节/SHA均匹配、固定main10a9fb3、28项新增独立工具/测试/文档。三组原生Sol独立验收，未改生产。GPU/实战 WAIT_INPUT。
+
+
+**17:05 第31批独立验收结案**：7/7精确，7/7原测试（另13+10旧权威测试）；4 REVISE/3 PARTIAL。 VW-419 REVISE：原1/1。只检四条文件名存在和SHA长度，64位非十六进制/空格、未知pass、bool域界、未知上限、VERIFIED附反例均过，四份零字节假源码也标ok。需真实基线hash、精确生产四条调用及证据文件内容、已知pass/有限域契约，对伪来源和矛盾状态拒绝。  VW-420 REVISE：原1/1。独立5200组真实编译器形状整数映射数学0差，但与生产shape_cells锚定4550/5200不同，先正确锚点归一才0错。171真实建筑件×8=1368自比过，删除占用格1232组仍VERIFIED、换材质/锚定/身份1368组恒等。bool/float/NaN/Inf、字符串mirror、32769格超限仍过。需独立候选目标、真实格锚点与完整属性/拓扑/有限合法域对照。  VW-421 PARTIAL：原1/1；独立360组实际compile_shape，格中心转边缘后physical_bounds精确一致，360扩边拒；直接真实中心误拒360。真门frame20格/82面、panel48格/124面同AABB仍VERIFIED，不能证明表面/洞口；非法fraction/bool/duplicates/NaN/无限tol/超预算过，短元组崩。保留严格合法边缘AABB公式；真实表面和完整输入另待。  VW-422 PARTIAL：原1/1；独立真lakeside_cottage360槽6504B，权威env_delta_parts产3槽[0,23,359]90B，对照编码一致，错误alpha槽23 REFUTED；Node24旧header拒短包。候选仅dict，缺实际wire/header/scene/owner/固定槽；None、NaN、signed zero、bool=1、非法/越界槽和错destroyed同字典仍过，混类型崩。仅有限可信字典比较，非VEC1 gate。  VW-423 REVISE：原1/1；实际基线两VEC1 360/471 cells，6504/8502B。截1B/改魔数/多1B原权威gate3/3拒，候选仅SHA长度3/3 VERIFIED，非hex/bool rev/异scene重复payload仍过，list hash抛；真实FSM支持变scene tick20→1、同tick重启、JSON-only，候选错拒。需实际snapshot gate和scene/frame pairing/reconnect/schema输入，明确阶段与重启反例。  VW-424 REVISE：原1/1；真实基线makeShapeEye读取360单元（非浏览器）、360/52页，8cap真截断8/2页，旧capture过期。候选原记录没有id/capture_id直输FAIL；手拼ID后位置改999、尺寸负/材质9000、混帧重标、截8/360当无损、倒序/巨页/空页均PASS。需消费真实API捕获、源帧/页cursor/记录内容/字节与截断、非零整体覆盖，伪造与遗漏拒绝。  VW-425 PARTIAL：原1/1；独立真VEC1失败谓词，5变体经6步缩至单个short-tail，原JS拒而候选过。工具只同一caller predicate，无独立replay、失败签名、严格预算；max_steps≤0未缩仍MINIMIZED、浮数和字符串布尔过、故障类型可切换，非单调全局1却返回2、未尝试空。仅确定性明确失败签名/布尔谓词的贪婪删块候选，不保证全局最小。四项返工已逐原文写明并读回。
+
+**17:04 第32批回执**：VW426–433 八项原件+报告，8/8哈希/字节匹配、固定main10a9fb3、32新增路径。三组Sol复验中，未改生产。
