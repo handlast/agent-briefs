@@ -35,3 +35,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 独立复验返工（12月25日 20:53 回执）
 状态：REVISE。真实旧rev拒绝通过，但同命令ID重放、当期rev旧窗身份、同目标并发冲突、+2m歧义中心、ghost/跨owner、任意字段/NaN/bool/负rev均OK。必须以真实源与当前revision、owner、命令身份、允许操作和值类型校验，拒旧/重复/冲突、未经授权语义重绑；原始生成数据不受候选修改。不要宣称网络联机实现。
+
+
+## 21:02 扩展版本独立复验（更新上一版判定）
+最新状态：PARTIAL。扩展顺序版本、重复ID、声明scope拒绝/忽略有普通域实证；同ID异payload甚至跨scope均duplicate_ignored，伪称scope可写另一楼target、ghost、member_id/空poly/NaN、空字段、bool revision均accepted。保留简单账本内核；须真实身份与字段白名单、同ID异payload冲突、严格类型和事务校验，联机保持WAIT。 GPU/编辑器实战/联机未验；不改生产。
