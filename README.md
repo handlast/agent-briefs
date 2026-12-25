@@ -308,13 +308,13 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-189 | [论文拆解：层次遮挡剔除与现引擎调用链](tasks/VW-189-paper-chc-engine-visibility-audit.md) |
-| RECEIVED | VW-190 | [论文拆解：可见性层次与保守包围盒](tasks/VW-190-paper-chc-hierarchy-bounds-draft.md) |
-| RECEIVED | VW-191 | [论文拆解：异步查询队列与时间连贯性](tasks/VW-191-paper-chc-async-query-state-machine.md) |
-| RECEIVED | VW-192 | [论文拆解：合法遮挡体与反例判定](tasks/VW-192-paper-chc-occluder-conservative-contract.md) |
-| RECEIVED | VW-193 | [论文深化：相机急转与动态场景失效](tasks/VW-193-paper-chc-dynamic-invalidation-contract.md) |
-| RECEIVED | VW-194 | [论文深化：WebGL2查询能力与成本测量合同](tasks/VW-194-paper-chc-webgl-capability-budget.md) |
-| RECEIVED | VW-195 | [论文深化：正式场景可见性 A/B 验收和性能判据](tasks/VW-195-paper-chc-visibility-independent-benchmark.md) |
+| REVISE | VW-189 | [论文拆解：层次遮挡剔除与现引擎调用链](tasks/VW-189-paper-chc-engine-visibility-audit.md) |
+| REVISE | VW-190 | [论文拆解：可见性层次与保守包围盒](tasks/VW-190-paper-chc-hierarchy-bounds-draft.md) |
+| REVISE | VW-191 | [论文拆解：异步查询队列与时间连贯性](tasks/VW-191-paper-chc-async-query-state-machine.md) |
+| REVISE | VW-192 | [论文拆解：合法遮挡体与反例判定](tasks/VW-192-paper-chc-occluder-conservative-contract.md) |
+| REVISE | VW-193 | [论文深化：相机急转与动态场景失效](tasks/VW-193-paper-chc-dynamic-invalidation-contract.md) |
+| REVISE | VW-194 | [论文深化：WebGL2查询能力与成本测量合同](tasks/VW-194-paper-chc-webgl-capability-budget.md) |
+| REVISE | VW-195 | [论文深化：正式场景可见性 A/B 验收和性能判据](tasks/VW-195-paper-chc-visibility-independent-benchmark.md) |
 
 ## 论文研究第03批（Losasso & Hoppe, 2004）
 
@@ -583,3 +583,5 @@ VW-220～258、260～322：102项随附单测通过，尚不满足各自任务�
 **10:11 第二轮建筑挤出复核（VW-183～188）：** 六项新版有真实修复（无效轮廓、面绕序、底盖、整体翻面、量化塌缩、普通撤销身份、采样接缝检测、队列容量）。仍应针对性修订：183/184微尺度自交、184重复步ID及零高度、185交叠实体与独立内翻壳、186预存退役ID及撤销后修订号、187闭环接缝与空/NaN输入、188非整数预算与被拒事件全枚举；勿重新做已验证修复。189～195新版、323～330首版均已收到，复核中。无生产接入声明。
 
 **10:12 第19批植物生成复核（VW-323～330）：** 八项均有实质算法或数据，47项随附单测通过，未满足完整离线合同。修订重点：323注释或移除树体仍误报调用；324反向边与叶簇ID冲突；325保留已独立验证的网格搜索（600组与暴力真值一致，访问84,000→14,442），修正过期索引、非有限输入与重合竞争点；326枝段穿过薄障碍物，节点预算须整数；327极端有限光值溢出；328保留实际向外绕序网格，解决枝环空隙/退化与叶片验证；329保留实际撤销/计时，修缓存键/容量；330必须读真实候选而非替代递归样本，验证环、孤立节点、相机投影与多样性。勿重复已验证算法，无GPU/实机结论。
+
+**10:13 第二轮遮挡剔除复核（VW-189～195）：** 七项修复确有实质，19项原单测通过；保留动态源码锚点、正常层级、非法代际拦截、深度保守规则、撤销代际单调、零容量拒绝和真实合成ID集合A/B/A。剩余阻断：189无查询证明仍跳过、190大坐标浮点消减误剔除（真值+0.5，计算−0.5）、191未发行查询可伪造结果且长期不重查、192零覆盖与反转矩形、193同key过期结果覆盖新结果及无界历史、194小数容量/丢失context仍标可用、195 pending+可见的陈旧标签被误剔除，合成真值与缓存同源。仅针对这些反例继续修订，实机与GPU仍未验。
