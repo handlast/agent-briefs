@@ -1,6 +1,6 @@
 # VW-444｜同帧批量观察：首个活跃射线与共享节点访问候选
 
-状态：READY（由所有者指派后领取）
+状态：REVISE（独立验收后定向返工；仅原编号）
 产品固定基线：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world）。
 
 ## 来源与范围
@@ -16,3 +16,8 @@ Ingo Wald, Solomon Boulos, Peter Shirley (2007), *Ray Tracing Deformable Scenes 
 - 仅新增 `tools/vw_coherent_ray_444/`、`tests/test_vw_coherent_ray_444.*`、`docs/research/VW-444-COHERENT-RAY.md` 必要独立文件；不改生产/旧工具、不推产品、不依赖未回候选、不自行派代理。
 - 精确基线及候选tree、实际输入和输出SHA/字节、独立正反例及适用域/回退/实际CPU成本；未证屏幕/GPU/实战标WAIT_INPUT。
 - 单独纯文本 VW-444.patch 附SHA256/字节和报告，4–10项联合一次人工确认回执、不打ZIP、不含私人文件。
+
+
+## 2026-12-25 18:24 独立复验定向返工
+原2/2通过；实际127/255节点以及256普通真实选择射线产798成员候选无漏无串。但同77个真实近零单位方向命中全漏、普通切点错，NaN/零向量报告命中、NaN子盒与叶遗漏全部构件的validate_containment仍True。需保守slab及切边/切角精确真值、合法有限射线和盒、叶子来源/全部真实成员及索引身份完整覆盖；共享遍历不能删真命中。
+固定原基线9b03fe4，继续仅独立离线补丁，真实GPU/实战WAIT_INPUT。不重复创建新任务。
