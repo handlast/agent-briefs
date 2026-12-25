@@ -521,3 +521,18 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | READY | VW-304 | [论文拆解：深度方差精度、偏移与自遮蔽反例](tasks/VW-304-paper-vsm-precision-bias-contract.md) |
 | READY | VW-305 | [论文拆解：WebGL2双通道矩纹理能力与成本隔离探针](tasks/VW-305-paper-vsm-webgl-moments-capability.md) |
 | READY | VW-306 | [论文拆解：都市实时投影边缘、漏光及成本独立A/B门禁](tasks/VW-306-paper-vsm-shadow-quality-independent-gate.md) |
+
+## 论文研究第17批（Shewchuk, 1997）
+
+[Adaptive Precision Floating-Point Arithmetic and Fast Robust Geometric Predicates, DOI 10.1007/PL00009321](https://www.cs.cmu.edu/~quake/robust.html)。借鉴快速计算和按误差界升级精度的数学判断，用于静态建筑轮廓/显示几何验证，不取代实际物理、碰撞或支撑。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-307 | [论文拆解：建筑几何编译中的浮点符号判断实际链路审查](tasks/VW-307-paper-robust-predicates-numeric-predicate-audit.md) |
+| READY | VW-308 | [论文拆解：输入浮点位值与独立精确有理数真值](tasks/VW-308-paper-robust-predicates-exact-input-number-oracle.md) |
+| READY | VW-309 | [论文拆解：按误差界升级精度的基础算术及分支合同](tasks/VW-309-paper-robust-predicates-certified-filter-arithmetic.md) |
+| READY | VW-310 | [论文拆解：二维点对有向边的稳健左右判定](tasks/VW-310-paper-robust-predicates-orient2d-adaptive.md) |
+| READY | VW-311 | [论文拆解：三维点对平面的稳健侧向与共面判定](tasks/VW-311-paper-robust-predicates-orient3d-adaptive.md) |
+| READY | VW-312 | [论文拆解：平面三角化的圆内/共圆判定与退化分支](tasks/VW-312-paper-robust-predicates-incircle-delaunay-oracle.md) |
+| READY | VW-313 | [论文拆解：稳健符号组合的轮廓交叉与洞口证据门禁](tasks/VW-313-paper-robust-predicates-predicate-composition-oracle.md) |
+| READY | VW-314 | [论文拆解：自适应符号判断的跨语言等价及性能门禁](tasks/VW-314-paper-robust-predicates-precision-independent-benchmark.md) |
