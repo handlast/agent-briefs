@@ -327,7 +327,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PREP_REVIEWED | VW-198 | [论文拆解：移动窗口的增量更新与条带真值](tasks/VW-198-paper-clipmap-incremental-strip-refill.md) |
 | PREP_REVIEWED | VW-199 | [论文拆解：远近层预过滤与采样误差](tasks/VW-199-paper-clipmap-filtered-pyramid-sampling.md) |
 | PARTIAL | VW-200 | [论文拆解：不同精度地面连接无裂缝的独立验收](tasks/VW-200-paper-clipmap-seam-morph-oracle.md) |
-| RECEIVED | VW-201 | [论文拆解：地表绘制缓存版本和过期结果回收](tasks/VW-201-paper-clipmap-versioned-cache-lifecycle.md) |
+| PARTIAL | VW-201 | [论文拆解：地表绘制缓存版本和过期结果回收](tasks/VW-201-paper-clipmap-versioned-cache-lifecycle.md) |
 | PARTIAL | VW-202 | [论文拆解：新增区域逐帧预算与长帧控制](tasks/VW-202-paper-clipmap-bounded-update-scheduler.md) |
 | PARTIAL | VW-203 | [论文拆解：大地图缓存增量的独立 A/B 性能与画质门禁](tasks/VW-203-paper-clipmap-streaming-independent-benchmark.md) |
 
@@ -508,7 +508,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PREP_REVIEWED | VW-295 | [论文拆解：多个候选旧版本保留的资源与收益折中](tasks/VW-295-paper-http-delta-baseline-cache-cost.md) |
 | PREP_REVIEWED | VW-296 | [论文拆解：传输差分的实际总延迟与带宽盈亏模型](tasks/VW-296-paper-http-delta-end-to-end-time-model.md) |
 | PREP_REVIEWED | VW-297 | [论文拆解：按数据类型和成本选择完整或差分的离线规则](tasks/VW-297-paper-http-delta-adaptive-format-selector.md) |
-| RECEIVED | VW-298 | [论文拆解：差分传输完整性及总流量的独立回放验收](tasks/VW-298-paper-http-delta-delta-independent-replay-gate.md) |
+| REVISE | VW-298 | [论文拆解：差分传输完整性及总流量的独立回放验收](tasks/VW-298-paper-http-delta-delta-independent-replay-gate.md) |
 
 ## 论文研究第16批（Donnelly & Lauritzen, 2006）
 
@@ -538,7 +538,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PARTIAL | VW-311 | [论文拆解：三维点对平面的稳健侧向与共面判定](tasks/VW-311-paper-robust-predicates-orient3d-adaptive.md) |
 | PARTIAL | VW-312 | [论文拆解：平面三角化的圆内/共圆判定与退化分支](tasks/VW-312-paper-robust-predicates-incircle-delaunay-oracle.md) |
 | PARTIAL | VW-313 | [论文拆解：稳健符号组合的轮廓交叉与洞口证据门禁](tasks/VW-313-paper-robust-predicates-predicate-composition-oracle.md) |
-| RECEIVED | VW-314 | [论文拆解：自适应符号判断的跨语言等价及性能门禁](tasks/VW-314-paper-robust-predicates-precision-independent-benchmark.md) |
+| PARTIAL | VW-314 | [论文拆解：自适应符号判断的跨语言等价及性能门禁](tasks/VW-314-paper-robust-predicates-precision-independent-benchmark.md) |
 
 ## 论文研究第18批（Qin et al., 2008）
 
@@ -548,7 +548,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | --- | --- | --- |
 | PARTIAL | VW-315 | [论文拆解：向量式立面图案的现有材质链路审查](tasks/VW-315-paper-vector-texture-surface-mask-audit.md) |
 | PARTIAL | VW-316 | [论文拆解：分辨率无关的二维路径及局部坐标合同](tasks/VW-316-paper-vector-texture-parametric-path-contract.md) |
-| RECEIVED | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
+| REVISE | VW-317 | [论文拆解：曲线单调分段与曲率适用域判别](tasks/VW-317-paper-vector-texture-monotonic-segment-oracle.md) |
 | PREP_REVIEWED | VW-318 | [论文拆解：采样点到曲线的最近距离及可验证误差](tasks/VW-318-paper-vector-texture-curve-distance-reference.md) |
 | PARTIAL | VW-319 | [论文拆解：二维路径分区与保守候选访问](tasks/VW-319-paper-vector-texture-path-cell-candidates.md) |
 | PARTIAL | VW-320 | [论文拆解：斜视角与缩放下的解析边缘覆盖率](tasks/VW-320-paper-vector-texture-anisotropic-coverage.md) |
@@ -578,7 +578,7 @@ VW-220～258、260～322：102项随附单测通过，尚不满足各自任务�
 | PARTIAL | VW-327 | [论文拆解：分支生长资源与形态风格的可解释约束](tasks/VW-327-paper-selforg-tree-resource-allocation.md) |
 | PARTIAL | VW-328 | [论文拆解：枝条扫掠和叶簇的可复用显示几何](tasks/VW-328-paper-selforg-tree-branch-leaf-geometry.md) |
 | PARTIAL | VW-329 | [论文拆解：生成树的稳定身份、局部编辑与批量生成预算](tasks/VW-329-paper-selforg-tree-stable-edit-and-budget.md) |
-| RECEIVED | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
+| PARTIAL | VW-330 | [论文拆解：行道树和灌木形态及显示成本的独立验收](tasks/VW-330-paper-selforg-tree-vegetation-independent-gate.md) |
 
 **10:11 第二轮建筑挤出复核（VW-183～188）：** 六项新版有真实修复（无效轮廓、面绕序、底盖、整体翻面、量化塌缩、普通撤销身份、采样接缝检测、队列容量）。仍应针对性修订：183/184微尺度自交、184重复步ID及零高度、185交叠实体与独立内翻壳、186预存退役ID及撤销后修订号、187闭环接缝与空/NaN输入、188非整数预算与被拒事件全枚举；勿重新做已验证修复。189～195新版、323～330首版均已收到，复核中。无生产接入声明。
 
@@ -599,14 +599,14 @@ Brent Burley、Dylan Lacewell（2008），*Ptex: Per-Face Texture Mapping for Pr
 | PREP_REVIEWED | VW-334 | [论文拆解：按表面尺度分配各面纹理分辨率](tasks/VW-334-paper-ptex-resolution-budget.md) |
 | PREP_REVIEWED | VW-335 | [论文拆解：不同分辨率邻面的边缘连续滤波](tasks/VW-335-paper-ptex-cross-edge-filter.md) |
 | PREP_REVIEWED | VW-336 | [论文拆解：远景多面覆盖与各向异性取样](tasks/VW-336-paper-ptex-minification-footprint.md) |
-| RECEIVED | VW-337 | [论文拆解：逐面纹理页、层级缓存与稳定更新](tasks/VW-337-paper-ptex-face-page-residency.md) |
-| RECEIVED | VW-338 | [论文拆解：接缝、保真与资源独立验收](tasks/VW-338-paper-ptex-independent-seam-gate.md) |
+| PARTIAL | VW-337 | [论文拆解：逐面纹理页、层级缓存与稳定更新](tasks/VW-337-paper-ptex-face-page-residency.md) |
+| PARTIAL | VW-338 | [论文拆解：接缝、保真与资源独立验收](tasks/VW-338-paper-ptex-independent-seam-gate.md) |
 
 **10:24 第三轮建筑挤出复核与整合准备：** 6个精确候选树一致，32个随附单测通过。183/184 已通过受限离线原型审查（有限简单直角轮廓、统一退台/平屋顶）：独立12份矩形合同、24份矩形挤出和3份L形体积对照。186 部分身份内核可用（合法初始段、split/move/undo；merge/replace须先修）；187 完整整数贴图周期的矩形条带可用（不把缺面/不完整邻接当通过）。两项标 PARTIAL，保留这些已验部分。185 仍漏判4m对齐盒的12.8/2.56/5.76m³交叠，空身份也需拒绝；188 队列64上限正确，但拒绝日志无限增长（固定声明6144B下实际追踪峰值随400→20000事件约82KB→5.39MB），应改为受限聚合计数/有限例子或独立限额流式日志。185/188 继续独立 REVISE，不当生产门禁。现在仅有受限离线整合准备资格；真实运行接入、碰撞一致性、像素及GPU仍未验，保持主线不动。
 
 **建筑挤出离线整合前置：** 183/184＋186/187 的受限组合已形成单栋矩形离线证明；实战仍未接入。新增 VW-339 专门处理真实最终立面的材质闭环及缩放边界，185/188 独立门禁保持原任务。
 
-| RECEIVED | VW-339 | [真实立面周长与连续材质周期适配](tasks/VW-339-facade-texture-closed-loop-adaptation.md) |
+| REVISE | VW-339 | [真实立面周长与连续材质周期适配](tasks/VW-339-facade-texture-closed-loop-adaptation.md) |
 
 **第20批独立复核补充（335–338）**：原件树与9项原单测匹配，但尚未达到合同。335保留同材质直边不同分辨率线性滤波，需修四边、角点及无效数据/明确材质隔断；336保留主轴采样，补二维足迹积分与严格采样预算；337保留有界载荷LRU，补版本/延迟及零字节条目与元数据整体预算；338须独立读取真实候选输出、计算接缝/污染/资源差异并拒绝伪造报告，不能只校验自报字段。浏览器/GPU未验，均不接主线。
 
@@ -683,9 +683,9 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 | PREP_REVIEWED | VW-350 | [独立可见性采样真值](tasks/VW-350-paper-visibility-buffer-visibility-oracle.md) |
 | PREP_REVIEWED | VW-351 | [按可见三角形恢复位置法线材质](tasks/VW-351-paper-visibility-buffer-attribute-reconstruction.md) |
 | PARTIAL | VW-352 | [有界可见身份摘要与模型输入预算](tasks/VW-352-paper-visibility-buffer-tile-summary.md) |
-| RECEIVED | VW-353 | [同帧可见性快照与失效合同](tasks/VW-353-paper-visibility-buffer-snapshot-validity.md) |
+| REVISE | VW-353 | [同帧可见性快照与失效合同](tasks/VW-353-paper-visibility-buffer-snapshot-validity.md) |
 | PARTIAL | VW-354 | [WebGL2整数身份缓冲能力与读回成本](tasks/VW-354-paper-visibility-buffer-webgl-readback.md) |
-| RECEIVED | VW-355 | [可见身份眼睛对照与独立验收](tasks/VW-355-paper-visibility-buffer-independent-eye-gate.md) |
+| PARTIAL | VW-355 | [可见身份眼睛对照与独立验收](tasks/VW-355-paper-visibility-buffer-independent-eye-gate.md) |
 
 
 **12:14 回执**：348–355八份独立补丁与报告收到，SHA256及字节全部匹配，固定原始main `149ce7a`，合计50,512B补丁；仅独立新增docs/tests/tools。已交独立复验。提交者未有真实浏览器/GPU/实战帧；此部分 WAIT_INPUT，不能把离线结果误认为真实眼睛已接入。
@@ -726,3 +726,12 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 
 
 **12:36 第23批独立复验结束**：356–359 4/4精确tree、8/8原测。356真实CPU烘焙23,268三角形原Float32位型边统计匹配，33,980边/922跨件且>2 incidence，退化二次强制Float32等误判，不是拓扑连通，PARTIAL。357有限4500高精度参考xy误差≤2.08e−15、t≤2.99e−16但次正规/溢出与精确顶点舍入需回退；358原始2D位型20k边符号独立全对，2232共边闭集零双漏，但不能代替原3D位型；359 4000独立精确射线+100真实烘焙三角均零分类错，t浮点仍非精确分数，需验证零方向/极端参数。三项均仅限定离线核心PREP，不接实战。八项15/15原单测，3 PREP/3 PARTIAL/2 REVISE；十项集中返工独立复验中。
+
+
+**12:37 十项集中定向返工独立复验完成（10/10精确tree，42/42原测）**：
+- 201/337 PARTIAL：显式串行token/有界表有改进，5万不同键实测各约95KB峰（规定输入），但旧未消费token在混合同步写/淘汰后复活，线程交错同token一方KeyError；不可视为原子运行时缓存。298 REVISE：旧seq/负数修复，但同seq异内容或无seq回滚仍过，真实51B包伪报0B，迟到接收仍漏计，错误packet+伪重建仍PASS。
+- 314 PARTIAL：原真实下溢反例正确精确回退，5606个独立原始位型案例全对（4526精确/1080快速），只证明此候选受限基准，不能恢复此前错误FAST；317 REVISE：精确重复根修复，但普通二次曲率真峰值0.4782874超过阈值0.47825882仍通过，极端有限坐标溢出也误判IN_DOMAIN。
+- 330 PARTIAL：真实入口已拒非法radius/零边/伪改名，仍可缺radius、空mesh/pixels与极小偏移假多样性通过；338 PARTIAL：旧NaN/负字节等拒，真实旧335跳0.08125正确拒，但不同材质无独立参照、有限极大差溢出和真实低缝高误差仍过。完整质量门禁REVISE。
+- 339 REVISE：前版空间坐标根因已修；900实际构件3600烘焙底边匹配、最大周长误差0.008879mm，限轴向矩形单件底周可保留。239正确已知周期vs实际770，漏531（precast89/stone276/tile166），且未验证整栋连续立面、非法拓扑仍过、N选择错误，禁止未经批准缩放。
+- 353 REVISE：签发消费、跨键等修复，5万键约106.7KB峰、未消费churn峰167.8KB，但旧未消费token因缓存淘汰复活或同摘要水位未更新仍覆盖，1000乱序出现33分类差。355 PARTIAL：默认0/15、负tokens、错序拒绝，双边重复机位、空答案、改阈值0与frame来源不一致仍通过，非实帧门禁。
+全十项6 PARTIAL/4 REVISE，18个新原件均独立复验完；未改生产。真实实战/原生GPU仍需独立实际验收。
