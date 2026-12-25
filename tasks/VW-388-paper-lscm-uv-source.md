@@ -16,3 +16,10 @@ Bruno Lévy、Sylvain Petitjean、Nicolas Ray、Jérôme Maillot (2002), *Least 
 - 仅新增 `tools/vw_lscm_388/`、`tests/test_vw_lscm_388.*`、`docs/research/VW-388-LSCM.md` 中必要文件；不依赖同批未回执候选，不自行派代理、不推送。
 - 精确基线及候选tree、真实来源路径及SHA/字节、独立正反例、适用范围及回退、复跑命令、CPU耗时和空间成本。实际GPU、浏览器像素或实战缺输入标WAIT_INPUT；合成测试不是实测。
 - 独立纯文本 `VW-388.patch` 附SHA256/字节和报告，4–10项合并一次用户人工确认回执，不含ZIP、合并补丁、私人配置或日志。
+
+
+## 2026-12-25 独立复核退回修订（REVISE｜Helium）
+- **未通过原因**：所谓真实UV仅58B id/partCount/default材质统计，未读取实际UV；真实首栋387成员、9288顶点、4644三角、14角色/8语义。
+- **返工验收**：复用真实Three bake的position/normal/aUv/aCol/aSem/index，逐成员/真实面独立核对属性、材质与源身份；至少3种真实楼/构件，拒缺字段、默认盒和伪统计。记录准确源SHA、实际字节及不支持域。
+- 继续原编号，保留原范围与旧测试，交新独立文本patch、实际SHA256/字节、精确基线/候选tree及独立反例复跑。遵守单一事实源：实际几何、材质、UV、成员及修订版本必须可追溯；禁止重签旧快照或拿自报值当独立真值。不改生产、不推送。
+- [原独立复验记录与任务状态](../README.md)；最新状态以README为准。
