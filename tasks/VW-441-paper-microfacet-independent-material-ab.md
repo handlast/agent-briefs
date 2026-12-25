@@ -20,3 +20,7 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 ## 2026-12-25 17:11 独立复验：REVISE
 固定10a9fb36，原1/1与精确SHA/bytes/tree匹配。原1/1；同一A数组前8项重hash冒充A2，无独立实际三次运行/真实source、camera、frame、完整pixel/局部误差；尾部改123 hash不变，单样本/bool过。需真实同源实际入口、同机位独立A1/B/A2全帧与材质身份/几何/回退，非法像素/掉面/错帧/假源严格拒，GPU未有输入保持WAIT。 仅按该编号补实证、不改生产或推送，真实GPU与实战WAIT_INPUT，交原始独立文本patch。
+
+
+## 2026-12-25 17:31 最新返工独立复核：REVISE
+原固定基线10a9fb36；候选原件、字节、SHA与tree匹配。2/2。假自签4像素、负/NaN像素、NaN A2、mask可漏炸白/truthy、假tri_count、同圆整SHA改值、不同camera均过。须实际独立真实A1/B/A2、源/帧/camera与全部几何绑定、原始像素全bytehash、有效严格mask/ROI与回退、错误来源拒；无实际渲染WAIT。 独立Mesa EGL/GLES3.2 llvmpipe真实编译实际隔离片段，128×128完整RGBA32F真实baked metal三角115像素；A1/A2重新draw+readPixels字节同、B不同、mask同，B未tone map线性radiance峰2.73972不代表整场炸白，候选441正确拒绝设定1.5。可留该实际软件验证证据，不等原生GPU/WebGL/真实城市。 仅按上述具体失败条件继续返工，不重写已验证核心，不新增生产实现；GPU/实战WAIT_INPUT。提交独立纯文本patch与真实复现报告。
