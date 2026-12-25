@@ -1163,14 +1163,14 @@ Goodrich、Guibas、Hershberger、Tanenbaum（1997），*Snap Rounding Line Segm
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-489 | [真实建筑轮廓的同平面输入与舍入合同](tasks/VW-489-paper-snap-rounding-source-plane-contract.md) |
-| RECEIVED | VW-490 | [端点与交点触发格的精确真值](tasks/VW-490-paper-snap-rounding-critical-cell-oracle.md) |
-| RECEIVED | VW-491 | [格边界与线段-格相遇的保守分类](tasks/VW-491-paper-snap-rounding-cell-incidence.md) |
-| RECEIVED | VW-492 | [原线段到有序折线的来源保持](tasks/VW-492-paper-snap-rounding-ordered-polyline.md) |
-| RECEIVED | VW-493 | [舍入前后接合、交叉与环结构对照](tasks/VW-493-paper-snap-rounding-arrangement-topology.md) |
-| RECEIVED | VW-494 | [数值舍入不吞门窗和细窄构件的尺度门禁](tasks/VW-494-paper-snap-rounding-opening-clearance-gate.md) |
-| RECEIVED | VW-495 | [二维轮廓交点簇的事件与输出规模预算](tasks/VW-495-paper-snap-rounding-output-sensitive-budget.md) |
-| RECEIVED | VW-496 | [真实轮廓舍入几何一致性独立验收](tasks/VW-496-paper-snap-rounding-independent-ab-gate.md) |
+| PARTIAL | VW-489 | [真实建筑轮廓的同平面输入与舍入合同](tasks/VW-489-paper-snap-rounding-source-plane-contract.md) |
+| PARTIAL | VW-490 | [端点与交点触发格的精确真值](tasks/VW-490-paper-snap-rounding-critical-cell-oracle.md) |
+| PARTIAL | VW-491 | [格边界与线段-格相遇的保守分类](tasks/VW-491-paper-snap-rounding-cell-incidence.md) |
+| REVISE | VW-492 | [原线段到有序折线的来源保持](tasks/VW-492-paper-snap-rounding-ordered-polyline.md) |
+| REVISE | VW-493 | [舍入前后接合、交叉与环结构对照](tasks/VW-493-paper-snap-rounding-arrangement-topology.md) |
+| REVISE | VW-494 | [数值舍入不吞门窗和细窄构件的尺度门禁](tasks/VW-494-paper-snap-rounding-opening-clearance-gate.md) |
+| PARTIAL | VW-495 | [二维轮廓交点簇的事件与输出规模预算](tasks/VW-495-paper-snap-rounding-output-sensitive-budget.md) |
+| REVISE | VW-496 | [真实轮廓舍入几何一致性独立验收](tasks/VW-496-paper-snap-rounding-independent-ab-gate.md) |
 
 
 ### 论文研究第41批：自调整计算与编译器内部增量重算（19:50）
@@ -1209,14 +1209,14 @@ Qingnan Zhou、Eitan Grinspun、Denis Zorin、Alec Jacobson（2016），*Mesh Ar
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-505 | [真实向量构件转三角网格的组合输入合同](tasks/VW-505-paper-mesh-arrangements-source-mesh-contract.md) |
-| RECEIVED | VW-506 | [闭合有向表面与输入适用域审计](tasks/VW-506-paper-mesh-arrangements-oriented-boundary-admission.md) |
-| RECEIVED | VW-507 | [相交构件表面的局部几何关系](tasks/VW-507-paper-mesh-arrangements-intersection-arrangement.md) |
-| RECEIVED | VW-508 | [受限闭合模型的空间单元来源标签](tasks/VW-508-paper-mesh-arrangements-winding-membership.md) |
-| RECEIVED | VW-509 | [多构件组合的并集交集与镂空显示边界](tasks/VW-509-paper-mesh-arrangements-set-operation-extraction.md) |
-| RECEIVED | VW-510 | [组合后内外显示面与原向量材质身份](tasks/VW-510-paper-mesh-arrangements-surface-provenance.md) |
-| RECEIVED | VW-511 | [真实模型组合的闭合性和可观察边界独立真值](tasks/VW-511-paper-mesh-arrangements-composition-invariants.md) |
-| RECEIVED | VW-512 | [组合模型规模、局部更新与独立A/B/A](tasks/VW-512-paper-mesh-arrangements-bounded-work-and-ab.md) |
+| PARTIAL | VW-505 | [真实向量构件转三角网格的组合输入合同](tasks/VW-505-paper-mesh-arrangements-source-mesh-contract.md) |
+| PARTIAL | VW-506 | [闭合有向表面与输入适用域审计](tasks/VW-506-paper-mesh-arrangements-oriented-boundary-admission.md) |
+| PARTIAL | VW-507 | [相交构件表面的局部几何关系](tasks/VW-507-paper-mesh-arrangements-intersection-arrangement.md) |
+| PARTIAL | VW-508 | [受限闭合模型的空间单元来源标签](tasks/VW-508-paper-mesh-arrangements-winding-membership.md) |
+| REVISE | VW-509 | [多构件组合的并集交集与镂空显示边界](tasks/VW-509-paper-mesh-arrangements-set-operation-extraction.md) |
+| PARTIAL | VW-510 | [组合后内外显示面与原向量材质身份](tasks/VW-510-paper-mesh-arrangements-surface-provenance.md) |
+| REVISE | VW-511 | [真实模型组合的闭合性和可观察边界独立真值](tasks/VW-511-paper-mesh-arrangements-composition-invariants.md) |
+| REVISE | VW-512 | [组合模型规模、局部更新与独立A/B/A](tasks/VW-512-paper-mesh-arrangements-bounded-work-and-ab.md) |
 
 
 ### 论文研究第43批：眼睛法线的单位方向编码（20:50）
@@ -1285,3 +1285,8 @@ Marc Shapiro、Nuno Preguiça、Carlos Baquero、Marek Zawirski（2011），*Con
 **21:28 VW473–488 前两组独立结案（16/16原件与树核对、57/57原测）**：9 PARTIAL、7 REVISE（已逐原任务登记），不改生产。
 - 473 PARTIAL：真实两seed 60楼81平顶面精确，乡村斜屋顶footprint少0.84m、假来源/NaN仍过；474 PARTIAL：81矩形屋脊时间正确，删除节点线段仍PASS；475 REVISE：L/T/U骨架不连通仍PASS；476 PARTIAL：有限精确时间排序，伪/空事件与非法epsilon仍过；477 PARTIAL：81轮廓面积/高度误差近零但平移100m、倒绕、重复面仍过；478 REVISE：非法范围、法线、索引、UV、材质仍PASS；479 REVISE：改变坡度而state hash不变；480 REVISE：只真抓元数据，实际几何固定合成10×6m，平移100m仍通过。
 - 481 PARTIAL：真实4644三角owner零差、最大坐标误差9.477e-7m，但空faces/假源仍ok；482 PARTIAL：真win1六面准确，宽度变后同ID移动，假hash/自交接受；483 PARTIAL：实际3.4399787m边有效，跨世界及无来源仍过；484 PARTIAL：假候选可歧义/真实多候选误判，伪ID仍RESOLVED；485 PARTIAL：矩形拆分面积可用，同关系重复、跨world、错误revision删除仍过；486 REVISE：位移100m/换材质/重复半面仍ok；487 REVISE：真实错三角、非法anchor、旧rev与expected ID绕过；488 REVISE：仅取一次源、A2重复、改origin/yaw/poly仍同state。组合tree 1ed718782ce805868ac050ade8ff0dd037120efe 精确。GPU、编辑器、游戏实测仍WAIT_INPUT。
+
+
+**21:29 VW489–496、505–512 两组独立结案**：16/16原件与tree精确，68/68原测试；9 PARTIAL、7 REVISE，七原任务已逐项标原因。
+- 489 PARTIAL：真实387/795件3096/6360边坐标零差，伪源/跨世界/非共面仍合组；490 PARTIAL：406交点119格独立零差但重复ID混平面/退化假交；491 PARTIAL：9520格参数零差但bool/分数截断；492 REVISE：实际访问序列对，空/删subedges/伪role仍valid；493 REVISE：交叉计数40/30，交换配对仍PASS；494 REVISE：207/435窄构件h=.025安全，h=.05有50/57违规，0.035m净空缩为0仍SAFE；495 PARTIAL：独立同面638/534检查对比3160暴力零差，但NaN预算/重复ID；496 REVISE：A1实边80，B20/28 collapse，伪坐标/seed/楼仍PASS，A2未实际重生成。
+- 505 PARTIAL：两seed真实965件11580三角、六缓冲12/12与R3一致，但缺第七triangle_member，伪source/role/材质/反三角仍过；506 PARTIAL：965通过，交叉共面和>128面失效；507 PARTIAL：9真实矩形重叠体积最大差5.56e−17，但1e−7m正负间隙误判共面；508 PARTIAL：1930中心/外点0差但空三角/重复ID过；509 REVISE：27布尔结果仅11闭合、贯穿洞union/diff有20开边，体积近似不保证拓扑；510 PARTIAL：14475真实属性0差，NaN/伪ID/篡源仍过；511 REVISE：重叠壳/缺身份/零向量ray仍PASS；512 REVISE：真60件206→248局部全量hash一致，但A2 deepcopy、B未生成烘焙、ghost/重复及预算未门禁。均未改生产，GPU/实战仍WAIT_INPUT。
