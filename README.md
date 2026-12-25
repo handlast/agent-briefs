@@ -1094,3 +1094,19 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 | READY | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
 | READY | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
 | READY | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
+
+
+### 论文研究第37批：分层街区布局、自由编辑与重生成（17:50）
+
+Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive Modeling of City Layouts using Layers of Procedural Content*, Computer Graphics Forum 30(2):345–354，[DOI10.1111/j.1467-8659.2011.01865.x](https://doi.org/10.1111/j.1467-8659.2011.01865.x)，[TU Wien 原文](https://www.cg.tuwien.ac.at/research/publications/2011/lipp2011a/)。分层生成与手工局部编辑、布局拼接及持久区域锚点；区别VW220–227道路生成与457–464建筑内部语义编辑。现有30栋固定地块是实际输入，不宣称自由编辑已完成。固定main9b03fe4，全部只读独立离线候选。
+
+| 状态 | 编号 | 任务 |
+| --- | --- | --- |
+| READY | VW-465 | [真实城区地块与街道的源数据合同](tasks/VW-465-paper-layered-city-district-plan-source.md) |
+| READY | VW-466 | [自动生成底图与玩家可编辑图层](tasks/VW-466-paper-layered-city-editable-layer-composition.md) |
+| READY | VW-467 | [拖动旋转街区选区时保持边界关系](tasks/VW-467-paper-layered-city-rigid-region-move.md) |
+| READY | VW-468 | [不同布局图层的局部拼接与拓扑变化](tasks/VW-468-paper-layered-city-topology-changing-merge.md) |
+| READY | VW-469 | [道路变化后地块、入口和建筑朝向重新关联](tasks/VW-469-paper-layered-city-parcel-and-frontage.md) |
+| READY | VW-470 | [街区再生成时地标与玩家编辑保留](tasks/VW-470-paper-layered-city-anchored-region-assignment.md) |
+| READY | VW-471 | [城市局部编辑的重新生成范围与预算](tasks/VW-471-paper-layered-city-dirty-region-budget.md) |
+| READY | VW-472 | [真实城市分层编辑的一键独立验收](tasks/VW-472-paper-layered-city-independent-district-edit-gate.md) |
