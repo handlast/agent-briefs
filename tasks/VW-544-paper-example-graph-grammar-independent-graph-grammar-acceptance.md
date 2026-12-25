@@ -1,0 +1,18 @@
+# VW-544｜无固定网格的范例图语法：范例语法多样性与真实来源的独立门禁
+
+状态：READY（由所有者指派后领取）
+固定产品main：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world），tree `0738805e6b949020a3b9575502c6ccff714609ed`。
+
+## 来源与范围
+Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, ACM Transactions on Graphics 42(4), DOI 10.1145/3592119，[作者项目与论文](https://paulmerrell.org/grammar/)。借鉴从范例学习局部图结构及后续连续几何布局；区别VW457–464既有语法交互编辑、VW465–472都市分层、VW481–488持久命名。重点是自制虚拟建筑造型候选的自动规则学习，先限于平面立面/轮廓小域。论文局部相似不等于整体建筑美观、可居住或真实结构合法；3D扩展仍有搜索限制。原始向量源只读，不改权威、碰撞、生产，不复制论文图、源码或资产。
+
+## 独立工作
+在真实不同范例中分别独立采集A1/A2，B实际生成新图及连续坐标候选；独立验证局部接口、完整闭环、来源、几何与语义，统计结构差异而非只改seed或颜色，区分新候选与原始七缓冲。 不依赖其他候选回执。
+
+## 验收与反例
+A1/A2独立读取真实源，B实际新连接/坐标且所有限制明确；拒假A2、重签伪源、交叉/断环、遗漏原语、仅换材质假多样性。实际生产仍WAIT_INPUT。 使用实际仓内生成器、R3记录及独立真值，明确适用域与未测部分。
+
+## 交付
+- 只新增 `tools/vw_example_graph_grammar_544/`、`tests/test_vw_example_graph_grammar_544.*`、`docs/research/VW-544-EXAMPLE-GRAPH-GRAMMAR.md` 等必要独立文件，不修改原工具/生产，不推，不自行派代理。
+- 实际调用链、源hash、输入/输出SHA和字节、独立正反例、复跑、实际CPU；浏览器/GPU/游戏表现未测标WAIT_INPUT。
+- 每项独立纯文本patch、报告、SHA和字节；4–10项合并一次由所有者人工确认发送，不打ZIP，不含私人文件。
