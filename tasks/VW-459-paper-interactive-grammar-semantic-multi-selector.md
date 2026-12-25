@@ -20,3 +20,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 独立复验返工（12月25日 20:53 回执）
 状态：REVISE。真实六栋一层front玻璃独立几何/源标签筛选数量3/4/3/3/3/4，共20；直接用候选按实际R3记录语义筛选全部返回0；未知tag=None反选全部387，重复、别名及bool-int均接受。普通显式role过滤可留，但必须从真实生成层级/源记录构建受控楼层、立面、构件类别与材质字段，禁止未知字段/跨楼、重复，结果逐真实member ID和独立几何/源标签一致，未支持标WAIT。
+
+
+## 21:02 扩展版本独立复验（更新上一版判定）
+最新状态：PARTIAL。扩展可拒未知键、真实role/LOD查询可跑，但实际R3无显式floor/facade，六栋20个真窗口语义查询仍报错，column/material未支持；缺字段可被其他谓词短路隐藏，重复/空ID/None role/bool=int接受。保留已验证显式字段过滤，需从真实源衍生并校验语义字段、拒未知/混源。 GPU/编辑器实战/联机未验；不改生产。
