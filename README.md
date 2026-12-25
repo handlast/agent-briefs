@@ -868,14 +868,14 @@ Chris Lattner et al. (2021), *MLIR: Scaling Compiler Infrastructure for Domain S
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-396 | [通用补丁工具注册表与兼容性清单](tasks/VW-396-paper-mlir-toolchain-registry.md) |
-| RECEIVED | VW-397 | [通用多阶段中间数据合同](tasks/VW-397-paper-mlir-toolchain-typed-ir.md) |
-| RECEIVED | VW-398 | [通用逐阶段源身份与误差追溯](tasks/VW-398-paper-mlir-toolchain-provenance.md) |
-| RECEIVED | VW-399 | [通用处理步骤声明与验证器](tasks/VW-399-paper-mlir-toolchain-pass-contract.md) |
-| RECEIVED | VW-400 | [统一实际数据捕获适配接口](tasks/VW-400-paper-mlir-toolchain-capture-adapter.md) |
-| RECEIVED | VW-401 | [统一已归档工具的只读分析适配器](tasks/VW-401-paper-mlir-toolchain-tool-adapters.md) |
-| RECEIVED | VW-402 | [通用阶段失败、回退与独立证据门禁](tasks/VW-402-paper-mlir-toolchain-failure-gate.md) |
-| RECEIVED | VW-403 | [真实单栋通用工具链独立端到端验收](tasks/VW-403-paper-mlir-toolchain-single-building-chain.md) |
+| PARTIAL | VW-396 | [通用补丁工具注册表与兼容性清单](tasks/VW-396-paper-mlir-toolchain-registry.md) |
+| REVISE | VW-397 | [通用多阶段中间数据合同](tasks/VW-397-paper-mlir-toolchain-typed-ir.md) |
+| REVISE | VW-398 | [通用逐阶段源身份与误差追溯](tasks/VW-398-paper-mlir-toolchain-provenance.md) |
+| PARTIAL | VW-399 | [通用处理步骤声明与验证器](tasks/VW-399-paper-mlir-toolchain-pass-contract.md) |
+| PARTIAL | VW-400 | [统一实际数据捕获适配接口](tasks/VW-400-paper-mlir-toolchain-capture-adapter.md) |
+| PARTIAL | VW-401 | [统一已归档工具的只读分析适配器](tasks/VW-401-paper-mlir-toolchain-tool-adapters.md) |
+| PARTIAL | VW-402 | [通用阶段失败、回退与独立证据门禁](tasks/VW-402-paper-mlir-toolchain-failure-gate.md) |
+| REVISE | VW-403 | [真实单栋通用工具链独立端到端验收](tasks/VW-403-paper-mlir-toolchain-single-building-chain.md) |
 
 
 **14:46 第26批VW380–387独立复验**：8/8精确原件/tree，18/18原测通过；送审基线为当前10a9fb36（比任务初发149ce7a仅增加已批准离线工具与索引），独立检查真实源与Three bake。380 REVISE：120/120真实源缺center/size/material，默认原点单位盒，全部不符真实AABB，max26.869m；两seed387/436件4644/5232真实三角，伪盒边界/硬折统计失真。381 PREP仅同切平面有限旋转对称，4000独立误差≤2.254e−14；跨90°折面平行运输本应1却0。382 PREP限预检同平面图，250独立谐和解误差≤1.18e−9rad；未收敛、极值、重边需严格拒。383 PARTIAL：2500量化点oracle误差≤1.01e−14m，但实物轮廓0.5m网格186/387及211/436件零面积仍ALIGNED，0.1m仍47/387及62/436；不可替换权威几何。384 PARTIAL：500角度0差，真实4644硬边/2322软边分类同数但6966均无对应真实edge key；直接parts为0约束、空/伪ID/NaN/开口缺loop可过。385 PARTIAL：500矩形网格105146三角面积max7.11e−15，限二维轴对齐矩形，非法极值、复杂轮廓、洞、预算无门禁。386 REVISE：平移100m+抬77m、等面积重叠漏面、材质替换获PASS；真实4644原始三角自身被拒。387 REVISE：3真实场景387/795/436件皆使用1x1x1默认盒；真实首栋9288verts/4644tri CPU属性+索引613008B、position+index167184B，声称142416→133128B纯算术，没有真正候选mesh；A/B/A同一hash两次，非重建。真实GPU/像素/实战WAIT_INPUT，无生产修改。2 PREP/3 PARTIAL/3 REVISE。221项70PREP/124PARTIAL/11REVISE/8RECEIVED/8READY。
@@ -890,14 +890,14 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| RECEIVED | VW-404 | [现有工具真实读取依赖与版本足迹](tasks/VW-404-paper-build-tools-dependency-footprint.md) |
-| RECEIVED | VW-405 | [确定性依赖执行与共享计算调度](tasks/VW-405-paper-build-tools-scheduler.md) |
-| RECEIVED | VW-406 | [动态依赖发现与过期结果拒绝](tasks/VW-406-paper-build-tools-dynamic-dependencies.md) |
-| RECEIVED | VW-407 | [内容寻址缓存键与依赖版本失效](tasks/VW-407-paper-build-tools-content-key.md) |
-| RECEIVED | VW-408 | [输出不变时的增量截断与证据保真](tasks/VW-408-paper-build-tools-early-cutoff.md) |
-| RECEIVED | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
-| RECEIVED | VW-410 | [增量工具缓存容量与保留预算](tasks/VW-410-paper-build-tools-bounded-retention.md) |
-| RECEIVED | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
+| REVISE | VW-404 | [现有工具真实读取依赖与版本足迹](tasks/VW-404-paper-build-tools-dependency-footprint.md) |
+| PARTIAL | VW-405 | [确定性依赖执行与共享计算调度](tasks/VW-405-paper-build-tools-scheduler.md) |
+| PARTIAL | VW-406 | [动态依赖发现与过期结果拒绝](tasks/VW-406-paper-build-tools-dynamic-dependencies.md) |
+| REVISE | VW-407 | [内容寻址缓存键与依赖版本失效](tasks/VW-407-paper-build-tools-content-key.md) |
+| PARTIAL | VW-408 | [输出不变时的增量截断与证据保真](tasks/VW-408-paper-build-tools-early-cutoff.md) |
+| REVISE | VW-409 | [离线结果事务发布与失败回退](tasks/VW-409-paper-build-tools-atomic-publication.md) |
+| PARTIAL | VW-410 | [增量工具缓存容量与保留预算](tasks/VW-410-paper-build-tools-bounded-retention.md) |
+| REVISE | VW-411 | [真实工具冷启动与增量重跑独立对照](tasks/VW-411-paper-build-tools-incremental-benchmark.md) |
 
 
 **15:04 VW380/386/387 对单一事实源的定向返工独立复验**：3/3精确SHA/tree，8/8原测试。三项均PARTIAL，仍不可接生产。380：两真实seed 823成员、9876三角、29628角转Float32逐角全匹配真实Three bake，823语义slot匹配，原真实CPU613008/690624B计数一致，默认盒已消除。实际Float32包围盒813/823内缩最大0.953µm；索引边与几何折边不同，aCol/aUv/aSem其他字段/LOD/街景实例漏查，重复ID、伪hash、蝴蝶/反绕/非流形与1e8坐标退化仍valid。386：500独立3D循环绕序比较零差、四组4644/12972/5232/9540实际mesh自比与逆排列过，旧错位100m+77m、删重、反绕和外来材质拒；但同一成员已知材质互换、UV/owner丢失仍PASS，精准4.5m²两面各重叠仅3m²而漏/增1.5m²仍过，等覆盖换对角线false FAIL，NaN normal tolerance放过倒面，限同拓扑诊断。387：四组位置A hash及actual/A/B定向三角+成员多重集零差、A2==A、B!=A，实际pos+index 167184→92880、466992→259440、188352→104640、343440→190800B；真实full原613008/1712304/690624/1259280B，所有新焊接位置均存在多法线+UV属性冲突，未保存aCol/aUv/aSem/normal/LOD，真实index次序不同，身份字符串也未缩。替换真实color/role/emis/seed导致真实属性变却B hash不变。不能声称全属性/显存/真实GPU减量；候选仅位置几何。真GPU/像素/实战WAIT_INPUT，无生产改动。累计229项71PREP/130PARTIAL/12REVISE/16READY。
@@ -921,3 +921,9 @@ Jonathan Ragan-Kelley, Connelly Barnes, Andrew Adams, Sylvain Paris, Frédo Dura
 | READY | VW-416 | [确定性分块统计与并行归并](tasks/VW-416-paper-halide-ordered-reduction.md) |
 | READY | VW-417 | [局部重复计算与中间存储取舍](tasks/VW-417-paper-halide-recompute-storage.md) |
 | READY | VW-418 | [真实工具计算组织方式的独立A/B/A验收](tasks/VW-418-paper-halide-schedule-benchmark.md) |
+
+
+**15:26 第28/29批396–411独立验收结案**：16/16精确SHA/bytes/tree，39/39新增原始测试（14+10+8+7）。Node24.24/Python3.12可实际复跑五套原归档工具，38/38原测试、8/8原CLI，另独立63源码pin、9/9原CLI；先前Node18的两个capture版本阻塞已排除，真实GPU/像素/实战仍WAIT_INPUT。真实原数据分别为CHC387件4644tri768ray/737hit、depth4225样本/436严格法线、facade30栋12641件/3892有效矩形、extrusion30选定、numeric 263/1827定向。五套工具可分别复跑，不等于同一源整栋全链路已成功。
+- 396 PARTIAL：7入口/归档版本真实匹配，实际工作树源码变更而HEAD不变仍PASS，伪CLI/commit/schema/任意RUNTIME等可过；限索引。397 REVISE：真实poly/origin/yaw/z/role/UV缺失，伪hash/非法阶段/空batch可过，伪parent_tag绕权威。398 REVISE：真387件与独立bake位置/index吻合，但将LOD tier当材质导致387/387错误，range错1000/伪ID/混world也PASS。399 PARTIAL：200随机合法DAG拓扑顺序正确，但NaN预算、伪类型、命令字段、analysis写权威及display→analysis→SourceAsset可过，仅纯DAG保留。
+- 400 PARTIAL：4真实capture原始SHA可重跑，但hook两项丢payload/真实字段，伪camera/id/triangles/元hash仍share；变更实际源码候选仍PASS而原CHK拒。401 PARTIAL：3原CLI适配实际重跑，parse overhead .918/1.113/.526ms；伪PLAYER_READY/错hash/FAIL仍VERIFIED，缺字段直接异常，未适配实际可用的facade/depth。402 PARTIAL：正常FAIL/UNKNOWN/WAIT_INPUT回退有效，但空阶段、旧摘要、重复stage、伪rev、闭包篡改旧snapshot仍可commit，非实际强门禁。403 REVISE：真A1/A2捕获hash一致但无B执行、extrusion仅capture，与nw_01身份交集10/387、numeric交集0、facade交集133、depth同UID/pos但不同相机/快照；空输入/seed999仍OFFLINE_PREP。必须真实同源且不兼容时WAIT_INPUT，不能虚称全链。
+- 404 REVISE：Python hook真实10仓内reads，少报9个仍PASS，工具名不同还EQUIVALENT；Node24真实立面源与旧快照hash一致，未OS级trace。405 PARTIAL：实际归档DAG共享capture一次、纯不可变任务调度顺序正确；readonly=False可并发、共享可变串/并结果1/0、失败后兄弟仍运行、取消仅启动前。406 PARTIAL：纯显式同步回调有效，但源变后旧缓存仍PASS、捕捉自环后PASS、source遮住task；缺真实动态依赖/恢复追踪。407 REVISE：伪hash/非法unit/role/rev/duplicate ID通过、int/str键及tuple/list碰撞，真实源改变不自动失效。408 PARTIAL：150合法DAG失效闭包0差；乱序/缺依赖/循环/新边/同ID/空hash负rev仍CUT。409 REVISE：实际崩溃后重试VERSION_ALREADY_EXISTS、两个进程共用.current.tmp导致假PASS及异常；旧rev覆盖新rev、{}manifest被接受、1B预算实际残留1463B。410 PARTIAL：200合法账面贪心0差，但实际60500B文件未回收，live handle 50000B；负计数、NaN和同key同时keep/evict可过。411 REVISE：真实原工具独立clean与合法重复一致，实际grammar/layout源码变更原工具拒绝/WAIT_INPUT，候选warm仍HIT且exec0；只缓存元数据非实际23492B结果，无实际变更B和独立fresh numeric。所有GPU/实战未知，9 PARTIAL、7 REVISE；7项已在原任务逐份补齐失败原因及返工验收。236项71PREP/139PARTIAL/19REVISE/7READY，0 RECEIVED。未改生产。
