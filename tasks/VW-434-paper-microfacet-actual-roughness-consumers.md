@@ -20,3 +20,7 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 ## 2026-12-25 17:11 独立复验：REVISE
 固定10a9fb36，原1/1与精确SHA/bytes/tree匹配。原1/1；实际3目标0正则命中、空目录仍ok/OFFLINE_PREP，漏city/finish shaders与vector_renderer真实消费者。真实三栋1802件21624面，aSem/role匹配，finish两栋及live64槽有55映射9旁路。需确实核对生产rough/spec/metal着色实际源码与调用/真实数据，源hash、无文件或假注释必须拒。 仅按该编号补实证、不改生产或推送，真实GPU与实战WAIT_INPUT，交原始独立文本patch。
+
+
+## 2026-12-25 17:31 最新返工独立复核：REVISE
+原固定基线10a9fb36；候选原件、字节、SHA与tree匹配。5/5。真实源码4套幂函数与bake读取改善，但请求5栋只烘首栋387件8sem代表，7/8具体role被semantic冒充，regex串函数把concrete/cladding metal0读.62、其他多材质读.35；伪source/ID/role/sem/tier/NaN UV/空aCol/缺aSem过。须按真实函数边界、所有被请求楼体与实际属性role/id/LOD绑定，源hash独立验，缺字段拒。 仅按上述具体失败条件继续返工，不重写已验证核心，不新增生产实现；GPU/实战WAIT_INPUT。提交独立纯文本patch与真实复现报告。
