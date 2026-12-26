@@ -39,3 +39,9 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 
 从R3实际自制静态建筑源提取真实轮廓的点边面、所属世界/楼/成员/角色/版本，独立表格对照两seed真实对象。v3排序/Y-up可保留，但包围盒宽相交只作为待查候选，不是实际共边/连接；必须区分源真实边界、明确不相连、未知以及伪跨楼ghost。至少核对真实斜向/凹轮廓/窗洞的有效证据；无真实形状拒绝。保留适用域，不改建模/物理。
 
+
+
+## 2026-12-26 10:53 两套Helium前置回执独立复核：PARTIAL
+- 两套候选均固定9b03fe4，14/14原件字节/SHA/tree精确；实际随附单测A 48/48、B 13/13。A=02:48较早大包，B=02:49较晚小包，不因邮寄先后自动覆盖。
+- A两真实seed 387/578件、1467/2248候选边，原R3 ID全匹配965件，包围盒误差≤1.757e-6m且明确0已证实共边；伪rel=COPLANAR_SHARED_EDGE仍通过，不能作实际邻接真值。B跨world同楼名的造假shared_edge仍verified。A几何源可用为PARTIAL（原REVISE→PARTIAL），P1不变。
+- 保留原优先级；只积累前置材料，GPU/实战/联机WAIT_INPUT，不自动启动高等模型或合并，不改产品。
