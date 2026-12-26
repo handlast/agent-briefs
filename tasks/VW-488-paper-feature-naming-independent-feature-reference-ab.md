@@ -21,3 +21,9 @@ Rafael Bidarra, Paulos J. Nyirenda, Willem F. Bronsvoort (2005), *A Feature-Base
 ## 2026-12-25 独立复验：REVISE
 真实源仅获取一次，A2重复同parts；改origin/yaw/poly后完整state不变，negative分支硬编码拒绝。须独立进程真实重抓A1/B/A2、逐成员几何和完整来源，测试真实反例而非预设结果。
 保留原有限内核；本次仅离线，禁止直接合入生产，提供原编号独立文本补丁及真实证据。
+
+
+## 2026-12-26 PR #3 替换返修独立复核：REVISE（P0）
+- [替换候选PR #3](https://github.com/handlast/vector-world/pull/3)，head `218dec9e3306d1460468eb0c879743143a762e69`；该任务独立SHA/bytes/候选tree/新增文件manifest精确核对。
+- 真实seed11新抓A1，复制到A2后仅改nonce=fake-relabel/pid=123456，verify_a2_independence返回independent=True；必须独立采集过程可信记录，不能接受自报凭据。
+- 保留已修正功能、维持P0/REVISE；离线范围，GPU/实战WAIT_INPUT。不合入，不自动重新派发。
