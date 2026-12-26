@@ -114,3 +114,18 @@ Astra 独立基线 c24d267/tree031f1e56c44b5c59385326641c1f3e8a7841e388，候选
 3. #149 Three.js [Shape API](https://threejs.org/docs/pages/Shape.html)、[r180对应源码](https://github.com/mrdoob/three.js/blob/r180/src/extras/core/Shape.js)：外轮廓和内孔独立路径，绕序相反，可交给挤出或平面显示；仅显示数据不能自动更新权威构件、碰撞或眼睛。映射VW177/183/149/403/460–462：比较真实宿主源和输出轮廓，而不是造一张独立墙的截图；区分封闭内孔与越出边界的门，无法合法编译时明示WAIT_INPUT；实际最小消费场景同机位、真实几何/身份与回退一致。在现用Three r180核对源，拒把外观三角化直接当正式VEC1。
 
 累计149份来源、578个登记任务。VW177/174等修订已在途，VW149仍BLOCKED，定向补充验收条件而不重复发。三个未采用的原件后续收敛到真实宿主引用与替换机制后再返工。本轮不新增编号、不改变优先级，不推产品main。
+
+
+## 2026-12-27 04:20 | TREE-EDIT-1：程序化植物和实际成本
+
+独立基线 c24d267/tree031f1e56c44b5c59385326641c1f3e8a7841e388，候选索引树 10fa2c6f85a7b20f4f8cd22b372f1f3ef389ec9b。4 个原模块 324/326/328/329 合入独立候选；323 仅用于核实原街景读取，327 暂不采用。6/6 原件树确认，原测23/23，最终34/34（17原Python、4联合Python、3真实Three、10city），真独立ABA、正反重放，4个实际交付文件字节及SHA上游复核，累计补丁78703B、SHA256 3637252e3ddacf2e14a5b1c9d83a9e1636f2cc64e1166f8698effc6884cc83bd。尚未独立执行、未合main。
+- `tools/vw_tree_edit/model.py` 的 Tree/validate_tree 与 `tools/vw_tree_edit/index.mjs` 的 buildTrees 已接通生成、稳定枝条身份、编辑/撤销与实际 Three r180 三档材质几何。直立、宽冠、灌木同seed各32节点31枝16簇，实际修改seed/参数有输出变化；读取16个真实街景树位、并支持自定义位置。弯曲修端点长度/方向、剪枝修末端叶簇、失败不推进revision；真实三档索引/射线拾取。原327极端权重NaN或未分配预算且未接入实际生长，不采用。
+- 1/20/30棵独立生成三档的重放后五轮交错中位数 87.786/351.430/508.969ms，含同步Python子进程及数据传输；三档TypedArray合计 48420/968400/1452600B，未含对象、显存。不要把切到远景当释放近景，也不能把旧固定图JSON缓存查询当真实几何优化。合适编辑结束重建、非逐帧操作。原街景树未替换；枝干仅侧面、叶卡双面，DISPLAY_ONLY，完整仓/GPU/实时UI/实战WAIT，未证明避位或生理真实性。
+
+### #150–152 三份一手研究：植物形态和交互成本
+
+- #150 Adam Runions、Brendan Lane、Przemyslaw Prusinkiewicz (2007), *Modeling Trees with a Space Colonization Algorithm*, Eurographics Workshop on Natural Phenomena, 63–70，DOI 10.2312/NPH/NPH07/063-070（[作者全文及出版链接](https://www.algorithmicbotany.org/papers/colonization.egwnp2007.html)，[PDF](https://www.algorithmicbotany.org/papers/colonization.egwnp2007.pdf#page=1)，出版社页面本次无法打开；题名作者页、全文、DOI指向核对）。通过冠部空间包络与吸引点影响枝条形态，明确迭代停止条件，控制轮廓和稀疏度，而非单纯随机改色或递归分枝。映射323/324/325/326/328/329；未来若用户需要更可控的虚拟植被，先比较同种子/节点限额下真实几何的冠部范围、分枝密度与耗时，拒无穷/空输入/身份漂移；当前已可生成艺术树形，不为更复杂算法追加昂贵工程，不将原论文数秒至数分钟的历史成本外推当前项目。
+- #151 Node.js v24.22.3 [Child process](https://nodejs.org/download/release/v24.22.3/docs/api/child_process.html)，Asynchronous/Synchronous process creation：同步启动会阻塞事件循环，异步形式允许继续响应但不保证总时间缩短；进程输出容量有限，需真实消费且处理退出/错误。映射 VW329/170/503/512/409：如果正式编辑器要实时消费，先复用实际相同输出，分列端到端耗时、阻塞时间、传输字节、失败/旧修订丢弃；异步处理不可让A旧结果覆盖B、撤销或切换场景，预算/错误必须明确，勿启动空泛后台框架。
+- #152 Three.js [r180 LOD.js 实际源码](https://github.com/mrdoob/three.js/blob/r180/src/objects/LOD.js)（该版本与实际候选一致）。距离分级及迟滞主要切换已有对象显隐，移出树节点不执行几何释放；拾取按距离选择、显示更新另考虑相机zoom，不能直接将不同档位索引当身份。映射 VW328/329/154/170/565/582/108/155：真实近中远同源稳定ID，距离边界来回、镜头zoom与拾取一致；单档按需构建/保持全部档位的实际字节和CPU对比，仅在用户需要批量生产/性能不足时实施；测试共享对象释放及旧引用拒绝。不采用最新版未经r180核实的新属性，不把可见三角数当显存。
+
+累计152份来源、578个登记任务。当前已有可直接使用的显示植物内核；先保存并供后续调用，不因论文重复优化。既有相关返工按原队列，未新增任务编号或更改分级，未推产品main。
