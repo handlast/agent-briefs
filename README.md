@@ -16,19 +16,19 @@
 
 **2026-12-26 10:20 最新模型调度约束：** Astra、Neon、Sol、Opus 为稀缺高等模型，P0/P1 不等于立即启动。先积累同类补丁/任务及真实输入、明确共同缺口、独立反例和可逆交付，再集中启动；未具备把握时只整理队列和积累材料，不自动开模型。执行端仍可准备合格任务，具体阈值见 [execution-plan.md](execution-plan.md) 与 [priority-index.json](priority-index.json)。不使用 Fast/Ultra；等级不变。
 
-## Helium 影格工程前置首版复核（2026-12-26 13:20）
+## Helium 影格 v2 复核（2026-12-26 13:32）
 
-[影格工程前置批次](batches/helium-shadowgrid-20261226-1233.md)，SHADOWGRID-A–E，完整 [Opus 原案](https://github.com/handlast/vector-world/blob/792de394dce59c8e75dc7e30f439b7b88295b9f9/docs/vw_tokyo_art_direction.md)。首版回执引用早版 b64c8b0（未含12:50补充的定量标准），5原件 SHA/字节/tree 均精确匹配；实际原始 unittest 8/8，5源文件SHA匹配。以下为独立复核，不再重复领取首版，后续按所有者选择修订；不改产品 main、不启动高等模型。
+[批次](batches/helium-shadowgrid-20261226-1233.md)；[原案](https://github.com/handlast/vector-world/blob/792de394dce59c8e75dc7e30f439b7b88295b9f9/docs/vw_tokyo_art_direction.md)；[首版复核](https://github.com/handlast/agent-briefs/blob/aa658736080e692643c68808e2c63a1e02586661/README.md#L19-L31)。v2 5/5原件SHA/字节/tree精确，11/11原测试通过。基线9b03fe4，`planDistrict(11,10)` 后实际render.mjs用 `generateBuilding(lot, seed)`。传11得387/1081成员、11/2 sign、6/8 storefront、0/112 spandrel；漏传seed得490/801成员、13/2 sign、7/8 storefront、0/88 spandrel，恰与候选报告一致；正确源六缓冲每栋均0/6哈希吻合。 
 
-| 状态 | 编号 | 保留内容及具体缺口 |
+| 状态 | 编号 | 独立复核 |
 |---|---|---|
-| REVISE | SHADOWGRID-A (P0) | 源文件锚准确，但7缓冲全null、虚构跨楼身份、伪开口、9999999 offset及未定义证据模式仍OFFLINE_PREP；未读取真实缓冲或开口/招牌空间关系。必须绑定实际原件和成员索引。 |
-| PARTIAL | SHADOWGRID-B (P0) | 数值白名单及OFF回退合同可保；假world/building/member/version仍applied，字符串false仍启用。真实角色sign未映射，spandrel/storefront缺失；未接显示路径。 |
-| REVISE | SHADOWGRID-C (P1) | 三档可逆参数草图可保，但真实两栋13件role=sign均不变（非signFace/signBox）；仅比较比例系数，最高1.12/0.74=1.514，非实际反照率1.6或亮度指标；未实跑渲染。 |
-| PARTIAL | SHADOWGRID-D (P1) | 环境光和入口增量范围可保；字符串not an opening仍valid。未真实绑定开口或分区采光，不支持F2/F4定量验收。 |
-| REVISE | SHADOWGRID-E (P0) | 明确WAIT_INPUT_PARTIAL可保；无任何真实像素/相机、伪hash+声称ROI即passed；无独立A/B/A。必须真实捕获与读回，不把自报当真值。 |
+| REVISE | A P0 | 旧null、越界等拒绝改进；7伪hash和ghost开口仍通过，triangle_member被ranges替代。需AGY R3真实采集、正确种子/成员/LOD。 |
+| PARTIAL | B P0 | 真实13 sign、14 storefront、112 spandrel纯函数映射均生效；同楼ghost仍applied，需真源ID/角色绑定并接隔离显示副本。 |
+| PARTIAL | C P1 | 真13 sign函数能压低；重复ID/零分母仍有效。真实线性albedo限定成员均值比 nw 12.583→25.165，ne 0.093→0.187，后者不足1.6。F1实际亮度/真实像素均待测。 |
+| PARTIAL | D P1 | 真预设、F2/R4/F4公式保留；布尔亮度、分数窗数仍通过，真实入口和ROI未绑定。 |
+| REVISE | E P0 | 读取bytes/重哈希及缺像素WAIT已改善；无效相机、ghost ROI、复制A2改ID及合成bytes仍passed。必须独立实拍。 |
 
-独立重新采集固定基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215` 的 `planDistrict(11,10)` 两栋：nw_01 387成员/4644三角（11招牌/6 storefront）、ne_01 1081成员/12972三角（2招牌/8 storefront/112 spandrel）。13个真实sign在候选B/C均未生效。未改任何生产代码。软件WebGL候选像素、原生GPU/实战、联机 WAIT_INPUT。非新增VW号、553项分级/378项研究状态不变。
+下一步先修真实源，再接静态显示和真实软件WebGL A/B/A；未改变生产main，不发新号或启高等模型，GPU/实战/联机WAIT_INPUT；553分级/378研究状态不变。旧v2已收齐复核，不重复领取。
 
 ## Helium Opus 前置接单与复验（2026-12-26 11:53）
 
