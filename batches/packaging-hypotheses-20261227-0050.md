@@ -166,3 +166,15 @@ Astra 独立基线 c24d267/tree031f1e56c44b5c59385326641c1f3e8a7841e388，候选
 **具体联合合同**：优先把已有424真实capture→read分页→独立内容对照做正确（原始真实id/draw/scene/源rev/camera与全部记录绑定），在现有授权渲染平台能抓真实显示目标时才为355/155扩充独立采样。三机位同源实测，缩小ROI、真实遮挡与无可见像素区别、同帧附件和真实来源；跨帧/全量伪签、空返回、截断、错误类型、越界ROI、已释放目标、读区只覆盖部分、旧数据不改变的情况应明确UNKNOWN/FAIL，不能从颜色推物理通行。读回成本、CPU提交、原生GPU、字节/实际token量和任务准确率分列，固定同输入A1/B/独立A2。无真正浏览器/GPU继续保留原有离线工具，不凭文档宣称屏幕眼睛完成，不为此重复发送未返回的返工。
 
 累计161份一手来源、578个登记任务。05:50核18页无新增邮件，产品main未变，当前等待正常额度刷新。
+
+## 2026-12-27 06:20：向量编译的量化、精度和真实数据身份 #162–164
+
+已只读核实当前c24d267 [engine/vector_structure_shapes.py](https://github.com/handlast/vector-world/blob/c24d267347167d932f0bc8b84139ff7ddfd53852/engine/vector_structure_shapes.py)（blob0a1e7a2b42f87942ac248136c40c9f2c5d7819f3）：整数占用格、六类形状、输入格数上限32768，尺寸与位置整数、旋转为四分之一转，149–152行compile_shape真实入口；134–146行physical_bounds使用调用者单位/格距、零点偏移算外边界，不改变占用，也不填充边界盒。现有[研发工具索引](https://github.com/handlast/vector-world/blob/c24d267347167d932f0bc8b84139ff7ddfd53852/docs/RESEARCH_TOOL_INDEX.md)已归档VW307–314精确真值（OFFLINE_PREP，禁未验证FAST），不另建同类工具。VW149仍BLOCKED，不通过新浮点形状绕过生产编译合同。
+
+- #162 David Goldberg (1991), *What Every Computer Scientist Should Know About Floating-Point Arithmetic*, ACM Computing Surveys 23(1):5–48, DOI10.1145/103162.103163，[经许可的Oracle原文重印](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)，DOI书目交叉核对，ACM/DOI直开本轮失败。相近量相减可能丢失原本精度，误差评价需考虑绝对/相对及ULP。映射VW307–314、149/421/460–464；明确哪些是整数格事实、哪些是浮点显示与米制派生。先转局部坐标并验证数值结果，而非固定容差吞掉实际微洞/微重叠；不声称任意形状可表达。
+- #163 GNU MPFR 项目 [4.2.0 官方手册 §4.4/§5.9](https://www.mpfr.org/mpfr-4.2.0/mpfr.html)（重点是舍入模式、异常/精度说明）：向上/向下舍入与最近偶数不同，足以设计有界、独立的区间边界参考；运算的输入精度、指数范围与最终舍入都需标注。对应VW308/309/310–314/421；优先已归档Fraction/整数精确内核，比较实际binary64/Float32/半格和大坐标，MPFR只是参考方法，不新增依赖或实时高精度负担。微小不确定边界只能UNKNOWN或走既有可信精确参考。
+- #164 Anders Rundgren、B. Jordan、S. Erdtman (2020) [RFC8785 JSON Canonicalization Scheme](https://www.rfc-editor.org/rfc/rfc8785.html)，Informational：统一对象属性排序和数值序列化；数组顺序不得重排，NaN/Infinity必须拒绝，JSON表达不保留所有底层位区别（例如-0归零）。对应VW397–404/423/424/452/456/464/488/533；只为未来必要的跨语言元数据身份稳定提供参考，不修改已发布协议，不把重签后的SHA当源真值。7缓冲保留实际原字节、精度、索引；元数据及真实生成器输入另外独立绑定。
+
+**联合合同（优先复用）**：一个墙/门框/边界夹具从合法`compile_shape`占用集合到物理边界、前端烘焙及眼睛观察，分别独立检查整数格、带单位输出、真实顶点/成员身份及原始字节；把 0.4m 格距下整数/非整数尺寸（如0.3m）、近半格、重复/缺失、负坐标、巨大有限数/计算溢出和非法NaN/Inf作为反例。源对象重签、调整字段顺序与数组索引错位分开；完整ABA必须重新消费源，不能以复用候选数据代替。仅在现有输入合同合法且真实输出一致后讨论性能，缺接口WAIT_INPUT。当前自由高度/真洞口/生产统一依旧不足；本轮没有运行新编译候选、不派重复任务，不预设产品限制以外的能力。
+
+累计164份来源、578个登记任务，18页无新增原件，main不变，等待自然刷新。
