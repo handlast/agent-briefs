@@ -1472,21 +1472,21 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-558 | [静态显示预览的深度顺序与合成对照](tasks/VW-558-paper-layered-depth-images-preview-layer-ordering-composite.md) |
 | READY | VW-559 | [静态多视图缓存的误差和资源盈亏点](tasks/VW-559-paper-layered-depth-images-view-reuse-resource-budget.md) |
 | READY | VW-560 | [新机位静态预览的独立证据门禁](tasks/VW-560-paper-layered-depth-images-independent-new-view-evidence-gate.md) |
-| READY | VW-561 | [预览多件外观编辑的原子操作组](tasks/VW-561-preview-command-atomic-group.md) |
-| READY | VW-562 | [可见编辑历史、撤销与重做](tasks/VW-562-preview-command-history-cursor.md) |
-| READY | VW-563 | [成员身份到实际属性缓冲元素范围](tasks/VW-563-preview-buffer-member-spans.md) |
-| READY | VW-564 | [真实预览选择成员的局部颜色上传](tasks/VW-564-preview-buffer-color-subrange.md) |
-| READY | VW-565 | [几何属性容量变化时安全替换展示资源](tasks/VW-565-preview-buffer-capacity-lifecycle.md) |
-| READY | VW-566 | [可选建筑外观方案目录](tasks/VW-566-preview-variant-role-catalog.md) |
-| READY | VW-567 | [默认外观与局部手工覆盖的显式顺序](tasks/VW-567-preview-variant-override-precedence.md) |
-| READY | VW-568 | [共享模板的独立实例外观选择](tasks/VW-568-preview-variant-instance-isolation.md) |
-| READY | VW-569 | [外观编辑会话保存与可见结果导出](tasks/VW-569-preview-variant-session-roundtrip.md) |
-| READY | VW-570 | [真实仓内 Three.js Node 加载器](tasks/VW-570-vendor-three-real-node-loader.md) |
-| READY | VW-571 | [复用真实城市预览的独立浏览器入口](tasks/VW-571-browser-real-city-preview-bootstrap.md) |
-| READY | VW-572 | [真实家具输入的浏览器适配](tasks/VW-572-room-json-browser-adapter.md) |
-| READY | VW-573 | [真实展示成员统一消费接口](tasks/VW-573-preview-member-consumer-bridge.md) |
-| READY | VW-574 | [20份返稿的可逆联合交接包](tasks/VW-574-preview-patch-reuse-bundle.md) |
-| READY | VW-575 | [真实同机位采集的启动与交接](tasks/VW-575-preview-real-capture-handoff.md) |
+| REVISE | VW-561 | [预览多件外观编辑的原子操作组](tasks/VW-561-preview-command-atomic-group.md) |
+| PARTIAL | VW-562 | [可见编辑历史、撤销与重做](tasks/VW-562-preview-command-history-cursor.md) |
+| PARTIAL | VW-563 | [成员身份到实际属性缓冲元素范围](tasks/VW-563-preview-buffer-member-spans.md) |
+| REVISE | VW-564 | [真实预览选择成员的局部颜色上传](tasks/VW-564-preview-buffer-color-subrange.md) |
+| PARTIAL | VW-565 | [几何属性容量变化时安全替换展示资源](tasks/VW-565-preview-buffer-capacity-lifecycle.md) |
+| PARTIAL | VW-566 | [可选建筑外观方案目录](tasks/VW-566-preview-variant-role-catalog.md) |
+| REVISE | VW-567 | [默认外观与局部手工覆盖的显式顺序](tasks/VW-567-preview-variant-override-precedence.md) |
+| PARTIAL | VW-568 | [共享模板的独立实例外观选择](tasks/VW-568-preview-variant-instance-isolation.md) |
+| REVISE | VW-569 | [外观编辑会话保存与可见结果导出](tasks/VW-569-preview-variant-session-roundtrip.md) |
+| PREP_REVIEWED | VW-570 | [真实仓内 Three.js Node 加载器](tasks/VW-570-vendor-three-real-node-loader.md) |
+| PARTIAL | VW-571 | [复用真实城市预览的独立浏览器入口](tasks/VW-571-browser-real-city-preview-bootstrap.md) |
+| REVISE | VW-572 | [真实家具输入的浏览器适配](tasks/VW-572-room-json-browser-adapter.md) |
+| REVISE | VW-573 | [真实展示成员统一消费接口](tasks/VW-573-preview-member-consumer-bridge.md) |
+| PARTIAL | VW-574 | [20份返稿的可逆联合交接包](tasks/VW-574-preview-patch-reuse-bundle.md) |
+| REVISE | VW-575 | [真实同机位采集的启动与交接](tasks/VW-575-preview-real-capture-handoff.md) |
 | READY | VW-576 | [真实建筑参数的必需约束与可选软偏好](tasks/VW-576-linear-layout-required-priority.md) |
 | READY | VW-577 | [连续编辑的约束会话与锁定边界](tasks/VW-577-linear-layout-edit-constraint-session.md) |
 | READY | VW-578 | [虚拟装饰面的平面拟合与可编辑预览](tasks/VW-578-shape-projection-planar-decoration.md) |
@@ -1679,3 +1679,15 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - P3 364–371真实仓内生成器与r180入口、离线静态索引研究；220–227真实都市道路来源＋离线约束原型，225三层嵌套、小面、自交反例在提交方单测中已补。都未独立复跑/接实战/GPU，原状态与P3不变。报告SHA：P3 Group1 6ffad9863a8055618e5ca546c01b6e6a90dc62d9bb67e3d5a785b9e775d86d14；Group2 4e9f255bf7955d28830e40e878842c8695d5ca81b966ea1ff7a24934b6c85280；前置实际JS 01919ed5b9815bd79946daf8ebeaaf506da28849837ce0fb5b1ded886115cfee，Python核查6d8bb5d6413e65d25ce7f40a192e8582301db677d5381cc1ce66487ca3f24f75。
 
 **23:20 研究#120–122**：Greg J. Badros, Alan Borning, Peter J. Stuckey (2001), The Cassowary Linear Arithmetic Constraint Solving Algorithm, ACM TOCHI 8(4):267–306, DOI 10.1145/504704.504705. 作者稿：https://people.eng.unimelb.edu.au/pstuckey/papers/cassowary-tochi.pdf#page=1 。借鉴增量线性等式/不等式与必需/软偏好层次；仅限虚拟建造布局，非物理结构求解。 Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012), Shape-Up: Shaping Discrete Geometry with Projections, Computer Graphics Forum 31(5):1657–1667, DOI 10.1111/j.1467-8659.2012.03171.x. EPFL 原文：https://infoscience.epfl.ch/record/183433/files/shapeup.pdf#page=1 。§2、3与局限：局部形状投影和最小二乘折中适合装饰几何的可见编辑；不保证全局最优、自相交检测或拓扑变更，不能冒充工程/碰撞合法性。 Three.js 官方手册 How to dispose of Objects：https://threejs.org/manual/pages/how-to-dispose-of-objects.html 。几何、材质、纹理、渲染目标分别管理，场景移除不是释放；共享资源不能随任一实例删除，renderer.info只是计数且部分内部缓存会复用。当前仓有真实r180，先用仓内 loader/API 而非模拟。。本轮12项 [接单](batches/helium-constraints-resources-20261226-2320.md)，与已在执行的P3组及前置任务区分；累计122来源，578编号。高等模型后续仅使用经核实的实质前置，不重复读仓；不推产品main。
+
+
+**2026-12-26 23:34 根独立复验（用户要求不能只静审）**：从固定产品main c24d267/tree031f1e56 的远端元数据逐个校验26份实际基础源文件Git blob，0差异；在隔离源码子集应用28份实际JS原件，28/28正向与逆向 apply --check，102新增文件。Node v24.24.0、仓内真实 Three r180，无mock。**真实库原单测：23:05前置首版8/8；22:44/22:50旧20份19/20（旧565失败，原测试依赖模拟geometry.disposed，真实r180不存在该标记；新565真实dispose事件通过）。合计27/28。全仓精确候选tree、浏览器实际画面、GPU、实战仍 WAIT_INPUT，不合产品main。**
+六项独立反例：
+- VW-573 以seed11与17实际重生成同ID nw_01/core/main，position SHA 不同但相同world/rev复合键仍命中；REVISE。不作为可变更场景最终身份门。
+- VW-575 不存在的pngPath加自报WebGL字符串 => READY_FOR_VISUAL_REVIEW；REVISE，必须核实实际文件及采集，不可作为像素门禁。
+- VW-572 门洞 bounds_xz=[1,0,NaN,4]返回OK，缺bounds抛TypeError；REVISE，必须检查实际源与有限边界。
+- VW-561 顺序颜色组 A/B 后旧A.undo把B的颜色4478310恢复成13946823；REVISE，旧命令不可覆盖后续状态。
+- VW-564 同一真实构件重复同一颜色，仍报288B更新、属性版本1→2；REVISE，未消除无变化上传。
+- VW-181 有效stage(frontageW24)后无效stage(lotDepth负数)再commit，旧待提交值仍执行；REVISE，清空无效后的pending。
+
+量化边界／保留：570真实库加载通过（实际nw_01 387范围），PREP_REVIEWED仅真实库CPU前置，不改生产、不需要另造loader；571实际两楼387/1081成员但只文本状态，无真实renderer，PARTIAL；565-r180真实dispose一次、613008→945648字节、NaN/零/负拒绝，PARTIAL（共享实际渲染资源与完整场景未验、旧模拟版不采用）；563范围数学、562历史、566配色目录、568实例摘要保留有限部分；567非法颜色未挡、569未严格绑定源，REVISE；574仅真实索引未打包且未逐项验证原件，PARTIAL。404实际依赖读取通过仍PARTIAL。其余旧编号原状态不变，全部实战/GPU WAIT。用户已告，前置原件私有保存用于唯一后续高级模型，禁止把27/28原测包装为整体通过。正式验收须具体同源、独立反例、真实渲染和联合入口，不因模型产能而降门槛。
