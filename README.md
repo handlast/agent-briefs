@@ -8,7 +8,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。553 个登记编号已完整映射：P0 14、P1 54、P2 264、P3 221。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。553 个登记编号已完整映射：P0 14、P1 54、P2 264、P3 221。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -1434,3 +1434,17 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - VW-504：run_gate(sequence=[])返回passed=True/0 revisions；只A1也passed=True/1 revision。须拒缺B/C/A2、非法顺序、零覆盖和重复revision，验证真正四步。
 - VW-512：伪record_sha256='not-a-hash'、伪state_sha256='fake'、伪B='changed'、复制A1改run_id仍返回A1=A2/B不同/独立=True；必须真实完整重新捕获并绑定源/实际缓冲。
 其余39份只验原件完整/范围，候选自身测试不等独立验收；状态均不变。全部GPU/真实实战/联机仍WAIT_INPUT，未合并PR或推产品main；553项14/54/264/221。研究378项72PREP/226PARTIAL/58REVISE/22READY，另外3个早期REVISE。
+
+
+**2026-12-26 10:14 VW529/530/537–544 v3独立复核；执行工作包已整理。** 10/10原件字节/SHA/tree，13/13原单测。状态与优先级不变。
+- VW-529 REVISE：空字典拒绝已修，但七个{bytes:1,sha256:'0'*64}+fake/ghost仍BOUND，无真实缓冲读取或源校验。
+- VW-530 REVISE：真实4644三角/2532格/36083关系；旧(9,9,0)反例修好但半对角球近似：三角x/10+y/9.8≤1,z=.5，格(5,5,0)最小1.010204>1不相交仍采样；共享边界另一侧漏，不能作为独立真值。
+- VW-537 REVISE：实际A1/B/A2 387/578/387件、1467/2248/1467边，排序翻转完全一致，Y-up 460/723/460；但伪跨楼ghost边、bogus关系仍valid，AABB相交不证明真实边面/邻接；P1不变。
+- VW-538 REVISE：两seed 1548/2312端口均在真实AABB内，旧坐标错位表面修好，但全部改用盒四轴面，不是实际轮廓；45°旋转4m×0.2m薄墙端口距中心横向1.05m（半厚0.1m），伪nonexistent member仍valid；P1不变。
+- VW-539 PARTIAL：方向/关系及类型区分已加，但空direction/rel仍被接受，未绑定真实源/端口/独立同构；仅保有限签名。
+- VW-540 REVISE：重复节点边已拒，普通闭环可过，但孤立节点+三角环仍标closed_contour；无几何内外环及接口替换真值。
+- VW-541 PARTIAL：inf拒绝和最少三段已修，但三段同向长3m传有限tol=100仍closed；无可靠几何容差、自交、真源。
+- VW-542 PARTIAL：提供valid_hosts可拒ghost，但省略可选参数仍选ghost；无真实端口/适用几何。
+- VW-543 REVISE：迭代器锁与边界检查已修，但100到100零变化仍称changed_indices=[0]，缺实际合法规则/几何搜索及无解处理。
+- VW-544 REVISE：A1=A2及元数据格式检查加严，但复制A1、七伪bytes/hash、自报valid_nodes含ghost，B仍accepted；未真实独立生成/完整源与图形验收。
+完整工作包：[execution-plan.md](execution-plan.md)。553项14/54/264/221，378研究72PREP/226PARTIAL/58REVISE/22READY。真实GPU/实战WAIT_INPUT，无产品修改或自动派发。
