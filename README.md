@@ -1411,3 +1411,17 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - VW-544 REVISE：仅hash A1/A2与B不等；空A、NaN ghost B/fake base及真实seed17非新图与复制A2均PASS。必须真实独立A1/B/A2、连接与连续坐标候选，约束、源身份、全部七缓冲和非零覆盖；不能把换seed当规则创新。
 
 真实GPU/浏览器/实战/联机 WAIT_INPUT；未改产品，未推main。研究378项：72 PREP_REVIEWED / 226 PARTIAL / 58 REVISE / 22 READY。553项优先级仍14/54/264/221。
+
+
+**2026-12-26 09:00：VW-529/530/537–544 v2 独立复核。** 10/10原件字节/SHA/tree，20/20原单测。原状态不变，537/538仍P1，其他P2。
+- VW-529 REVISE：严格整数/空集拒绝已修，但七个空字典+fake/ghost仍标BOUND；没有实际缓冲读取/源hash/区域采样。
+- VW-530 REVISE：真实4644三角输入产生2532格/41460关系；只是三角AABB枚举，三角(0,0,0),(10,0,0),(0,10,0)错误包含(9,9,0)，不可作真值。
+- VW-537 REVISE：真实A1/B/A2 387/578/387成员及1467/2248/1467边；倒序A1 stacked_z 149→103，固定方向/轴错误，ghost无world仍valid，不是真实有向邻接。P1不变。
+- VW-538 REVISE：387真实成员都可读，但1548/1548端口中点落在各成员真实AABB之外，最大47.7127m；误将局部二维轮廓当世界XY并旋转，真实轴系不符，ghost端口仍valid。P1不变。
+- VW-539 PARTIAL：类型区分/排列修复；仅标签排序，无法区别方向及关系、真实源/同构仍缺。
+- VW-540 REVISE：1500链与普通闭环已修；重复节点/边仍rule_safe且cycle_count=0，任意三角环均称closed_contour，没实现几何接口替换。
+- VW-541 PARTIAL：普通方形闭合、极值拒绝已修；单段1m残差传inf容差仍closed，缺合法方向/自交/真实源。
+- VW-542 PARTIAL：有限风格/长度/重复ID检查已修，host=ghost仍被选，缺真实端口/适用几何约束。
+- VW-543 REVISE：简单max_steps/seed修复，但999→999.1无界，传迭代器锁[0]被消耗后仍修改锁定项，locked_respected=True。
+- VW-544 REVISE：非空与固定base检查已修，但A1(a,b)、A2(x,y)、B(ghost,g)不同且七空缓冲仍accepted；缺独立A1=A2/真实新图几何验收。
+真实GPU/浏览器/实战WAIT_INPUT。未改产品、未自动派发；378项72PREP/226PARTIAL/58REVISE/22READY，553项14/54/264/221。
