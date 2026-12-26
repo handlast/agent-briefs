@@ -202,3 +202,15 @@ Astra 独立基线 c24d267/tree031f1e56c44b5c59385326641c1f3e8a7841e388，候选
 **未来可封装的有限假设**：只以已回的332/334/335实际原函数与真实最终建筑面记录为输入，优先可证的同材质、同平面/明确连续边（限制域须实测判断），真实墙面边界/开口不跨混，构件身份保持。独立解析斜坡/常量、非线性边、镜向/四方位、同/异分辨率、角点/无邻边/真实材质边界、预算未满足或空样本反例；正确性与字节/误差/CPU分列。如原335只能右边，其他方位/角点不足明确返工，不能标全套Ptex可用。候选可作为现有材料/眼睛的只读离线诊断入口，而非新渲染器，缺真WebGL像素则不承诺去条纹。用户强调同一模型不同材质真实缝应保留，目的只去假网格/假缝。现有任务不重复派发。
 
 累计170份来源578个登记任务，18页无新回，产品main不变，5h82%、周59%。
+
+## 2026-12-27 07:50：第十批 FACE-SEAM-1，材质叠层与灯光合同 #171–173
+
+实际候选 c48615dc3b882c388c99c838a5c7a2ab6e455f06，332/334/335原件SHA/树匹配，8/8原测+7/7联合+10/10城市、独立ABA回退。真两楼1468件、8808矩形面17616tri、498对严格合法共享边、144材质断点（拒混）。prepare()真实面来源/基础层分配，sample()限真实有向边和调用者明示连续的单通道标量，原335最近行问题在适配层限域修；角点退出、单跳、不称全Ptex。基础层自适应9017856B/密度MAE32.22；统一16² 9019392B/69.11；统一8² 2254848B/33.76；原贪心CPU约4856ms，8²成本优势明显。真实几何上的合成U/V线性场每场9960次，夹紧.021422/.014472→跨边2.462e-7/3.687e-7、CPU更高。原始真实材质图、GPU、屏幕去条纹/生产WAIT。四交付根逐字节SHA匹配（运行由云提交者），累计patch56377B SHA7e27af3e5120786e9dc94e0ce142fdd0082defe16de0e901f4842eb3a49e9c21，未合main，不再优先投入贪心优化，保留限域工具。
+
+- #171 Thomas Porter、Tom Duff (1984), *Compositing Digital Images*, ACM SIGGRAPH Computer Graphics 18(3):253–259 DOI10.1145/964965.808606，[原文院系存档](https://cseweb.ucsd.edu/~viscomp/classes/cse163/sp17/readings/p253-porter.pdf#page=1)。颜色与覆盖率分开，有序的over叠层不能随便交换；底层不透明时普通线性混合可作为有限参考。对应VW321/340–347：只对真实面角色和选中材质提供可调显示遮罩，不等同透明物理、真实几何或任意BRDF叠层。原321对roughness做线性插值属于艺术近似，不把mask覆盖当物理材质混合。
+- #172 W3C [CSS Color Module Level 4, §10.2/10.3](https://www.w3.org/TR/2026/CRD-css-color-4-20261207/)（2026-12-07候选推荐草案）：sRGB的非线性编码与线性光不同，在[0,1]域分段转换，线性数据量化低精度可能产生色带。对应321/289/150/160/113，真实palette_hex→线性 aCol 只转一次，显示色调映射另外标记；用阈值附近、黑白50%混合、极端非法和重复gamma作为独立反例。
+- #173 Khronos [glTF 2.0 Materials](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#materials)：明确base color、normal/roughness/occlusion的不同语义与颜色空间；其AO只代表间接光减弱，不是直接光或发光乘暗。映射289/321/150/160/284–291。实际产品c24d267 [surface-roles.json](https://github.com/handlast/vector-world/blob/c24d267347167d932f0bc8b84139ff7ddfd53852/web/tw-buildings/surface-roles.json) blob8b3339744e5e2c40dff4d9b793b11eb03362b622，真city shader 90–119行将diff组合sun/ambient/light-field后乘s.ao，finish 107–130行亦有组合；原289只在ambient上乘AO的公式是有限目标参考，不等同当前艺术shader，不可直接替换或宣称当前行为错误。发光仍由现有末项处理，需要真实源分量/画面对照才改。
+
+**下一阶段实际假设**：原321（line/rect/circle、允许角色、线性base/遮罩/粗糙度和仅显示relief）与原289（输入已提供的ambient/direct/spec/emis、single albedo、艺术interior=.35）能否作为同源可调用离线材料探针，明确真实aCol/角色/UV与合成光照输入区别；正常色、灰阶、遮罩顺序、0 opacity、未知角色、非有限/零厚、超范围、gamma重复、ambient/direct/emis隔离、overflow边界等独立反例。可测真实面材质身份与候选色样，不能把合成irradiance当真实灯光，也不能说原289已执行真实SH系数或GPU。在可用输入范围内实做组合即可，缺接口或已有工具等价则停止/精准返工，未验证实际艺术表现不推主线，不重复生成工具。
+
+累计173份来源、578个登记任务，18页无新回，产品main未变，5h64%、周56%。
