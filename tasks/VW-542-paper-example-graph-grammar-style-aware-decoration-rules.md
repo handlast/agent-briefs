@@ -20,3 +20,9 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 ## 2026-12-26 08:45 独立复核：PARTIAL
 固定9b03fe4原件SHA/字节/候选tree匹配，随附单测通过。仅按style过滤排序，unknown风格下两条同ID ghost、负长/零长规则仍选；无真实范例端口挂接、比例、材质角色或冲突约束。可留普通标签筛选。
 本次仅独立离线复核，真实GPU、浏览器、实战/联机均WAIT_INPUT。保留有限数学/检查内核，未改产品或推送；需原任务范围独立文本补丁及实证，不自动派返修。
+
+
+### 2026-12-26 返修 v2 独立复核：PARTIAL
+- 基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215`，独立候选 SHA/字节/tree 一致；同批原单测 20/20（实际方法数）。
+- 有限风格/长度/重复ID检查已修，host=ghost仍被选，缺真实端口/适用几何约束。
+- 保留原编号、原优先级和已有可复用原型，不视作生产可用；GPU/浏览器/实战 WAIT_INPUT，不自动派发。无产品改动。
