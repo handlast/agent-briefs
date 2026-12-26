@@ -20,6 +20,12 @@
 
 所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
 
+## Helium 当前定向接单（2026-12-26 17:37）
+所有者已明确派发：[影格真实渲染取证 E1/E2](batches/helium-shadowgrid-capture-20261226-1737.md)。**只领本批两项**，共用真实预览采集、一封合并回执；E2实拍依赖E1。A/B 可信绑定由 Dot 接手，不重复重写 R3，暂不启动 Astra/Neon/Sol/Opus。原 C/D/E 只推进显示、投影、昼夜近远同机位和真实 A/B/A；没有真实浏览器/候选就 WAIT_INPUT。现有源身份和七缓冲不改；不推产品main、不新编号。 
+
+### v5 已收齐并独立复核（17:35）
+5补丁累计tree全匹配（最终 `d938c26eda2e31be58d09a34b4f01927be9acb9f`），6文件100925B/SHA全部吻合，18/18独立复跑。20个离线文件1949行新增。R3 真校验器已接入且重签 index999999 被拒；A/B 仍有联合 P0：`is_r3_verified_bundle` 只检查自报字典的三个字段，伪造完整标签和 ghost frame 可令B applied=true/r3_verified_binding=true。真实生成器绑定参数默认 false，校验后另读缓冲；需由 Dot 使用一次真实校验返回的数据传递，禁止再用可伪造标签或重新独立验收框架。C 真色值采集应保留，D 超ROI与无mask已拒，但任意四字节合成遮罩仍 BOUND_VERIFIED（明确pixel WAIT），E诚实不通过。主线 c24d267 不动；A/B未满足联合门禁，C/D/E PARTIAL，原生GPU和实战仍 WAIT_INPUT；不再重领v5。
+
 ## Helium 影格 v4 复核（2026-12-26 17:11）
 
 基线 c24d267/tree031f1e56；六原件90,256B全部 SHA/bytes、累计 tree 5/5精确；13/13原测独立过。20个离线新增文件，无生产改动。Node24独立重采双楼387/1081成员、14/14缓冲与上轮独立VW-425 A1逐字节一致；无未归属三角。**色差原因已独立确认：`bakeSector` 漏传 `keyColors: building.paletteColors`。** 同一Node/源/seed/lot只切该参数，nw aCol a78e5d…→c99c7b…、ne fccba6…→bd44d9…完全重现两轮哈希；非Node版本猜测。
