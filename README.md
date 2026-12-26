@@ -16,6 +16,10 @@
 
 **2026-12-26 10:20 最新模型调度约束：** Astra、Neon、Sol、Opus 为稀缺高等模型，P0/P1 不等于立即启动。先积累同类补丁/任务及真实输入、明确共同缺口、独立反例和可逆交付，再集中启动；未具备把握时只整理队列和积累材料，不自动开模型。执行端仍可准备合格任务，具体阈值见 [execution-plan.md](execution-plan.md) 与 [priority-index.json](priority-index.json)。不使用 Fast/Ultra；等级不变。
 
+## VW-425 公共静态验收入口（2026-12-26 14:50）
+
+所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
+
 ## Helium 影格 v2 复核（2026-12-26 13:32）
 
 [批次](batches/helium-shadowgrid-20261226-1233.md)；[原案](https://github.com/handlast/vector-world/blob/792de394dce59c8e75dc7e30f439b7b88295b9f9/docs/vw_tokyo_art_direction.md)；[首版复核](https://github.com/handlast/agent-briefs/blob/aa658736080e692643c68808e2c63a1e02586661/README.md#L19-L31)。v2 5/5原件SHA/字节/tree精确，11/11原测试通过。基线9b03fe4，`planDistrict(11,10)` 后实际render.mjs用 `generateBuilding(lot, seed)`。传11得387/1081成员、11/2 sign、6/8 storefront、0/112 spandrel；漏传seed得490/801成员、13/2 sign、7/8 storefront、0/88 spandrel，恰与候选报告一致；正确源六缓冲每栋均0/6哈希吻合。 
