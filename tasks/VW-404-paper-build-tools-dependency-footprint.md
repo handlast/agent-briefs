@@ -30,3 +30,9 @@ Andrey Mokhov, Neil Mitchell, Simon Peyton Jones (2020), *Build systems à la ca
 
 面向已有归档工具和PR #3候选的真实依赖足迹：先静态列入口、imports、源文件、环境版本、配置、固定快照/外部路径，明确哪些是候选声明，哪些是实际读取证据。优先核三类原有R3适配器真实执行；旧工具数字真值10个依赖漏9个的反例必须拒。候选代码未经核实不可执行，缺实际输入WAIT。给出可供集中封装的依赖矩阵与重基建议，不实施生产重基。
 
+
+
+## 2026-12-26 10:53 两套Helium前置回执独立复核：PARTIAL
+- 两套候选均固定9b03fe4，14/14原件字节/SHA/tree精确；实际随附单测A 48/48、B 13/13。A=02:48较早大包，B=02:49较晚小包，不因邮寄先后自动覆盖。
+- A记录numeric_truth 10/10、chc_offline 21/21路径的真实磁盘内容SHA独立匹配；但伪runtime_version仍EQUIVALENT，无采集过程真值。B两个相同自造fake map仍equivalent，不作独立证据。优先保A依赖矩阵。
+- 保留原优先级；只积累前置材料，GPU/实战/联机WAIT_INPUT，不自动启动高等模型或合并，不改产品。
