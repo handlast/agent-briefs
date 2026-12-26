@@ -16,3 +16,7 @@ Marc Shapiro, Nuno Preguiça, Carlos Baquero, Marek Zawirski (2011), *Conflict-F
 - 只新增 `tools/vw_crdt_523/`、`tests/test_vw_crdt_523.*`、`docs/research/VW-523-CRDT.md` 等必要独立文件，不改原工具/生产，不推，不自行派代理。
 - 提供实际源码链、源hash、真实输入输出SHA/字节、独立正反例、复跑与实际CPU；真实网络、浏览器、GPU、游戏体验未测则WAIT_INPUT；模型收敛不能替代权威几何校验。
 - 每项独立纯文本patch、报告、SHA和字节；4–10项合并一次由所有者人工确认发送，不打ZIP，不含私人文件。
+
+## 2026-12-26 08:45 独立复核：PARTIAL
+固定9b03fe4原件SHA/字节/候选tree匹配，随附单测通过。用真实玻璃成员ID的唯一tag并发添加/观察删除可保留新tag；不同真实玻璃/灯具复用同tag时删玻璃导致灯具也消失。需全局唯一或命名空间tag、版本、真实装饰引用及多端回放。
+本次仅独立离线复核，真实GPU、浏览器、实战/联机均WAIT_INPUT。保留有限数学/检查内核，未改产品或推送；需原任务范围独立文本补丁及实证，不自动派返修。
