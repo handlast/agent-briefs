@@ -1730,3 +1730,6 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 
 **2026-12-27 00:50 研究#129–131及封装准备**：LLVM New Pass Manager https://llvm.org/docs/NewPassManager.html；Google Benchmark User Guide https://github.com/google/benchmark/blob/main/docs/user_guide.md；Hunicke/LeBlanc/Zubek (2004) MDA https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/。用户方向以通用工具封装验证实际优化收益和玩法可行性为先，成熟后再由Helium批量生产建筑。已准备[自由建造联合可行性工作包](batches/packaging-hypotheses-20261227-0050.md)：174/177/181/460–462/576–577现有补丁与实际生成器调用、504/512/503/170同结果成本验证；明确采用/返工/停止条件。已有任务在途不重复派、不新增编号、不改分级；这是封装交接而不是新交付或完成验收。累计131来源，578编号。真实可调用模块与真实消费端联合结果优先，不再以单栋建筑样板为高级模型交付目标。不推产品main。
+
+
+**2026-12-27 01:20 研究#132–134与源接口核对**：Rust Compiler Development Guide https://rustc-dev-guide.rust-lang.org/queries/incremental-compilation.html（依赖顺序、结果相等截断）；Godot4.5 UndoRedo https://docs.godotengine.org/en/4.5/classes/class_undoredo.html（单次拖动历史合并及逆序）；OpenSCAD Customizer 2016/2019官方发布 https://openscad.org/news.html（参数元数据）。[同一封装工作包](batches/packaging-hypotheses-20261227-0050.md)追加真实grammar源接口证据：frontageW/lotDepth是真输入；楼层/层高内部按种子规则分配，generateBuilding重调deriveBuildingSpec，当前入口没有直接消费height/floors；窗口凹陷背后实心内核，不是可通行洞口。实际需验证自由参数/开口接口，不能换seed冒充自由编辑。静态源码分析，不声称所有引擎均有此限制；对现有编号174/177/181/460–462/576/577及504/512/503/170继续封装准备。累计134来源，578编号，无新派单或分级变更，现有返工在途。
