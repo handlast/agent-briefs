@@ -8,7 +8,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。562 个登记编号已完整映射：P0 14、P1 60、P2 267、P3 221（22:50研究新增）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。568 个登记编号已完整映射：P0 14、P1 65、P2 268、P3 221（23:05前置新增）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -20,7 +20,10 @@
 
 所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
 
-## Helium 当前定向接单（2026-12-26 22:50）
+## Helium 当前定向接单（2026-12-26 23:05）
+[高级模型启动前的联合接入准备8项](batches/helium-preflight-20261226-2305.md)；新570–575、既有404/565。使用现有真实vendor Three、实际渲染入口、依赖/补丁打包、真实采集准备；前两批20项已收齐，不重派。所有者要求以后每次计划高级模型启动，先由Helium做资料/依赖和基础实现，升级模型专注关键整合与最终决策。额度规则、真实证据、不推产品main等不变。
+
+## Helium 已回批次（2026-12-26 22:50）
 [可逆预览编辑、真实缓冲与外观变体12项](batches/helium-preview-state-20261226-2250.md)，新561–569及既有180/503/543；P1 563–565，其他原分级不变。三份一手资料#117–119（Command作者书稿、Three BufferAttribute、OpenUSD Authoring Variants）；实际预览功能和可见证据优先，缺输入WAIT、不重复22:44仍在途的8项、不启高模、不推产品main。累计119来源，562编号。
 
 ## Helium 仍可领取的上一批（2026-12-26 22:44）
@@ -1475,6 +1478,12 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-567 | [默认外观与局部手工覆盖的显式顺序](tasks/VW-567-preview-variant-override-precedence.md) |
 | READY | VW-568 | [共享模板的独立实例外观选择](tasks/VW-568-preview-variant-instance-isolation.md) |
 | READY | VW-569 | [外观编辑会话保存与可见结果导出](tasks/VW-569-preview-variant-session-roundtrip.md) |
+| READY | VW-570 | [真实仓内 Three.js Node 加载器](tasks/VW-570-vendor-three-real-node-loader.md) |
+| READY | VW-571 | [复用真实城市预览的独立浏览器入口](tasks/VW-571-browser-real-city-preview-bootstrap.md) |
+| READY | VW-572 | [真实家具输入的浏览器适配](tasks/VW-572-room-json-browser-adapter.md) |
+| READY | VW-573 | [真实展示成员统一消费接口](tasks/VW-573-preview-member-consumer-bridge.md) |
+| READY | VW-574 | [20份返稿的可逆联合交接包](tasks/VW-574-preview-patch-reuse-bundle.md) |
+| READY | VW-575 | [真实同机位采集的启动与交接](tasks/VW-575-preview-real-capture-handoff.md) |
 
 
 **2026-12-26 00:48 第43批独立验收结案（VW-513–520）**：8/8补丁SHA/字节/独立tree匹配，16/16原单测；Node24.24三次真实单栋capture，两种种子共23,160法线，A1/A2全7缓冲一致。6 PARTIAL/2 REVISE；无生产或GPU/实战验证。
