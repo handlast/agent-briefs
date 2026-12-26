@@ -16,3 +16,10 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 - 只新增 `tools/vw_translation_validation_425/`、`tests/test_vw_translation_validation_425.*`、`docs/research/VW-425-TRANSLATION-VALIDATION.md` 中必要文件，实际原始入口只读，不推送、不自行派代理。
 - 精确基线/候选tree，真实源码、输入输出SHA/字节、定义枚举域/边界/超时/状态、独立oracle及可复跑正负例、实际CPU成本。真实GPU/像素/实战未验标WAIT_INPUT；不把有界核验当形式化全域证明。
 - 独立纯文本 `VW-425.patch` 附SHA256/字节及报告，4–10项一次人工确认回执，不打ZIP/合并patch，不含私人日志配置。
+
+
+## 2026-12-26 10:25 所有者安排 Helium 前置工作
+[本轮批次及领取规则](../batches/helium-prep-20261226-1025.md)。仅按实际缺口做前置证据/小型离线修订，后续高等模型需积累充分材料后另行启用；先查该原编号是否已在执行/有新回执，不重复领取。原优先级与验收状态保持；不得自动推送或改生产。
+
+联合验收公共反例资料包（仅Astra前置，不实现新主门禁）：把424/464/472/488/504/512各已知失败做统一输入/预期输出表及可独立重跑最小夹具，覆盖整帧重标、复制A2改ID、改nonce/PID、空/仅A1/错误顺序、伪hash/B、零覆盖及错源。至少两类实际原入口负例复跑、正常实际情况保留。明确可信采集过程与自报元数据区别，形成一份供Astra集中封装的接口/契约草案，不能只写测试标签。
+
