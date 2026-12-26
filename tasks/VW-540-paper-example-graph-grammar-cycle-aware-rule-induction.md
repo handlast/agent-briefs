@@ -20,3 +20,9 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 ## 2026-12-26 08:45 独立复核：REVISE
 固定9b03fe4原件SHA/字节/候选tree匹配，随附单测通过。只有DFS检环，合法四边闭合轮廓返回rule_safe=False，空图反而True，1500链抛栈溢出；未实现可保留闭环的接口替换与推导、内外环和预算。
 本次仅独立离线复核，真实GPU、浏览器、实战/联机均WAIT_INPUT。保留有限数学/检查内核，未改产品或推送；需原任务范围独立文本补丁及实证，不自动派返修。
+
+
+### 2026-12-26 返修 v2 独立复核：REVISE
+- 基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215`，独立候选 SHA/字节/tree 一致；同批原单测 20/20（实际方法数）。
+- 1500链与普通闭环已修；重复节点/边仍rule_safe且cycle_count=0，任意三角环均称closed_contour，没实现几何接口替换。
+- 保留原编号、原优先级和已有可复用原型，不视作生产可用；GPU/浏览器/实战 WAIT_INPUT，不自动派发。无产品改动。
