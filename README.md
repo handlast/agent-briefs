@@ -8,7 +8,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。553 个登记编号已完整映射：P0 14、P1 54、P2 264、P3 221。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。553 个登记编号已完整映射：P0 14、P1 57、P2 261、P3 221（22:21用户目标调整）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -20,7 +20,10 @@
 
 所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
 
-## Helium 当前定向接单（2026-12-26 22:09）
+## Helium 当前定向接单（2026-12-26 22:21）
+[通用游戏构件状态7项（449/450/451/452/454/455/456）](batches/helium-game-component-state-20261226-2221.md)，用户最新明确近期先做可变更游戏构件与统一可见状态，再接角色抽象事件；长期自由编辑材质/长宽/门窗等暂缓。现有22:09批仍可完成在途工作，本批优先，不重复接单，不改产品main、不启高模。仅虚构游戏显示、非真实工程/武器功能；453待前置可见联合验证。
+
+## Helium 前一批定向接单（2026-12-26 22:09）
 所有者明确派发：[建筑选择扩展前置8项](batches/helium-building-options-20261226-2209.md)。**仅领 VW-475/478/479/480/492/470/471（P3）及 VW-494（P1）**；以前四路建筑成品为方向，实际生成屋顶/可变轮廓与门窗、换楼型的锚点与局部重算；不接破坏，不重复已做50份，不新编号、不改优先级/验收状态，不启高模。只需本批可直接复用的几何模块及证据，最终由所有者手动确认发邮件。
 
 ## Helium 历史定向接单（2026-12-26 17:37）
