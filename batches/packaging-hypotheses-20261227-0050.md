@@ -154,3 +154,15 @@ Astra 独立基线 c24d267/tree031f1e56c44b5c59385326641c1f3e8a7841e388，候选
 **联合验收假设，而非新增任务或自动重写工具**：同一真实输入基于已有候选，独立同步基线A1、异步候选B、重新执行A2，分别记录端到端p50/p95、主事件循环可交互间隔、进程/线程数、队列峰值与CPU/内存；真实1/20/30树及围栏两段复跑，比较完整几何/LOD/member映射及七缓冲哈希。连续编辑A→B→C故意让旧B迟到、取消、worker崩溃、超预算、共享视图转移、撤销仍引用旧缓冲时，必须保持当前有效版本且不丢历史、不泄漏资源；独立重复至少30轮，记录例外/缺证据。只有实际可重现卡顿减少且结果一致才考虑迁移；若不改善或现有工具尚无法联合消费，不追加无关优化，把能力标为离线/编辑结束用。真实浏览器体验、原生GPU及生产仍WAIT_INPUT。现有任务与返工不重复发，暂无新编号/改分级。
 
 累计158份来源、578个登记任务。05:20核实18页无新增回执，产品main仍c24d267；5h 0%、周62%，等约06:41正常刷新。
+
+## 2026-12-27 05:50：眼睛实际帧、像素与测时 #159–161
+
+实际源码已只读核实：产品c24d267 的 [web/arena/typed_shape_eye.js](https://github.com/handlast/vector-world/blob/c24d267347167d932f0bc8b84139ff7ddfd53852/web/arena/typed_shape_eye.js)（blob7f91a2e89487514b737835b402871db4d24e740c）第73–82行分页；83–124行捕获及过期ID；97–110行明确 `batch-only; not individual visibility`，像素/遮挡等unknown。当前从原绘制回调读取属性不是读屏，也不等同个体可见。VW424目前P0/REVISE，PR#3整体替换真实360条的id/draw/scene仍假验证；VW155 BLOCKED；355 PARTIAL。不新增编号、不改变旧状态。
+
+- #159 Three.js r180 [WebGLRenderer.js](https://raw.githubusercontent.com/mrdoob/three.js/r180/src/renderers/WebGLRenderer.js)：`readRenderTargetPixelsAsync`（源码约2755–2825）利用像素包缓冲、GPU fence、完成后复制和释放；真实渲染目标与读区/格式必须合法。旧目标未初始化可能没有返回数据；成功Promise不能代替有效字节和独立帧绑定。映射VW355/424/425/155/412/418/565；先仅验证实际有授权的显示诊断目标，不修改眼睛现有批提交语义，也不把异步读回完成时间当GPU渲染时间。
+- #160 Khronos WebGL Working Group、Mark Callow等 [EXT_color_buffer_float](https://registry.khronos.org/webgl/extensions/EXT_color_buffer_float/)（2017-04-19 rev8）：指定浮点颜色附件格式可渲染，RGBA/FLOAT读回合法；RGB16F不在该扩展可渲染范围，浮点MSAA为可选，RGBA/UNSIGNED_BYTE不合法。映射VW346/354/355/412/414/424；不能只声明扩展存在，实际目标完整性、类型、字节长度、错误、真实像素独立核验；缺能力WAIT_INPUT而不是伪造深度或法线。
+- #161 W3C Web Performance WG，Yoav Weiss主编 [High Resolution Time](https://www.w3.org/TR/2026/WD-hr-time-3-20261106/)（2026-11-06工作草案）：同一timeOrigin的单调时间适合测CPU/读取等待；跨上下文应区分原点，跨浏览器执行不能直接比较单调值；分辨率可能受限。映射VW170/355/412/418/503/504；不把performance.now包住draw调用叫GPU计时，原生GPU若无#106 timer query证据标WAIT_INPUT。
+
+**具体联合合同**：优先把已有424真实capture→read分页→独立内容对照做正确（原始真实id/draw/scene/源rev/camera与全部记录绑定），在现有授权渲染平台能抓真实显示目标时才为355/155扩充独立采样。三机位同源实测，缩小ROI、真实遮挡与无可见像素区别、同帧附件和真实来源；跨帧/全量伪签、空返回、截断、错误类型、越界ROI、已释放目标、读区只覆盖部分、旧数据不改变的情况应明确UNKNOWN/FAIL，不能从颜色推物理通行。读回成本、CPU提交、原生GPU、字节/实际token量和任务准确率分列，固定同输入A1/B/独立A2。无真正浏览器/GPU继续保留原有离线工具，不凭文档宣称屏幕眼睛完成，不为此重复发送未返回的返工。
+
+累计161份一手来源、578个登记任务。05:50核18页无新增邮件，产品main未变，当前等待正常额度刷新。
