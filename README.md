@@ -16,6 +16,20 @@
 
 **2026-12-26 10:20 最新模型调度约束：** Astra、Neon、Sol、Opus 为稀缺高等模型，P0/P1 不等于立即启动。先积累同类补丁/任务及真实输入、明确共同缺口、独立反例和可逆交付，再集中启动；未具备把握时只整理队列和积累材料，不自动开模型。执行端仍可准备合格任务，具体阈值见 [execution-plan.md](execution-plan.md) 与 [priority-index.json](priority-index.json)。不使用 Fast/Ultra；等级不变。
 
+## Helium 当前优先接单：影格工程前置（2026-12-26 12:32，所有者明确指派）
+
+**READY**：五项 [影格工程前置批次](batches/helium-shadowgrid-20261226-1233.md)，独立代号 SHADOWGRID-A–E，复用原任务，不新增VW编号、不改变553项分级。完整Opus美术文件尚未取得，先做真实可验证前置，绝不把实验参数冒称原案。A–D独立可并行，E先做基线、等待C/D实际候选做联合验收，不重复领取已结案OPUS-PREP-A–E首版。
+
+| 状态 | 编号 | 领取入口 |
+|---|---|---|
+| READY | SHADOWGRID-A (P0) | [招牌、真实窗洞和入口身份与空间关系](batches/helium-shadowgrid-20261226-1233.md#L4) |
+| READY | SHADOWGRID-B (P0) | [真实构件角色→只读显示样式接口](batches/helium-shadowgrid-20261226-1233.md#L7) |
+| READY | SHADOWGRID-C (P1) | [F1/F3招牌与骨架填充静态美术候选](batches/helium-shadowgrid-20261226-1233.md#L10) |
+| READY | SHADOWGRID-D (P1) | [F2/F4夜光分层与真实入口](batches/helium-shadowgrid-20261226-1233.md#L13) |
+| READY（基线；联合验等待C/D） | SHADOWGRID-E (P0) | [同机位真实像素验收与独立汇总](batches/helium-shadowgrid-20261226-1233.md#L16) |
+
+固定产品基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215`，独立离线资料/工具/静态预览，不改生产，不启动高等模型。每项独立补丁及报告，五项可合并一次用户人工确认发送。
+
 ## Helium Opus 前置接单与复验（2026-12-26 11:53）
 
 所有者已指派：[Opus 美术前置五项独立补丁](batches/helium-opus-prep-20261226-1102.md)。两套独立候选已收齐并完成独立复验；不重复领取原首版，不启动高等模型。当前只保留有实际证据的资料，勿把自测等同为实际可用。
