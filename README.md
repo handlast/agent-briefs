@@ -20,6 +20,20 @@
 
 所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
 
+## Helium 影格 v4 复核（2026-12-26 17:11）
+
+基线 c24d267/tree031f1e56；六原件90,256B全部 SHA/bytes、累计 tree 5/5精确；13/13原测独立过。20个离线新增文件，无生产改动。Node24独立重采双楼387/1081成员、14/14缓冲与上轮独立VW-425 A1逐字节一致；无未归属三角。**色差原因已独立确认：`bakeSector` 漏传 `keyColors: building.paletteColors`。** 同一Node/源/seed/lot只切该参数，nw aCol a78e5d…→c99c7b…、ne fccba6…→bd44d9…完全重现两轮哈希；非Node版本猜测。
+
+| 状态 | 编号 | 独立复核 |
+|---|---|---|
+| REVISE | A P0 | 真 capture_building.mjs/7缓冲/全1468成员与合法 offset 已通过，可留采集思路。但是篡改单个 index 为999999再重签 record，load_vw425_record+validate_full_building 仍 OFFLINE_PREP/full387；已有 `ir_validator.validate_record_dir` 直接拒 INDEX_OUT_OF_RANGE。不要重复写弱验证器，直接调用 R3 独立校验并使用它的返回结果。 |
+| PARTIAL | B P0 | 真实31已知ID和 sign冒frame无source旧反例改善；传伪source_record可使ghost frame applied，ghost cladding/无source仍过。必需绑定同轮 R3 已验全成员角色/版本。 |
+| PARTIAL | C P1 | 读取真实 aCol/index/triangle_member 后 nw基准12.8247/high25.6493，ne基准0.0921/high0.1843不达1.6；后者应如实报告。自报source_origin+任意RGB仍 valid/meets，未实际改显示。 |
+| PARTIAL | D P1 | 无mask返回WAIT、1×1旧反例拒；伪 `WEBGL2_PROJECTION` 声明9999 covered_pixels，8×8 viewport 的2×2 ROI仍BOUND_VERIFIED。实际同源投影/遮罩未接，保公式。 |
+| PARTIAL | E P0 | inline假像素、旧复制ID反例拒，伪独立磁盘文件+自报PID/时间等仍无errors，但现在**passed始终false/WAIT_INPUT_PARTIAL**，不会假PASS。没有启动真实采集过程、像素证据仍缺；不宣称验收完成。 |
+
+建议下一轮只做真实桥接：A调用现成R3/VW-425验收，再将同一可信捕获输出传给B/C/D；E先真软件WebGL静态采集而不是继续加自报名字段。实拍、原生GPU、生产仍WAIT_INPUT。原编号不升档、不重复领取v4，主线未改。
+
 ## Helium 影格 v3 复核（2026-12-26 16:29）
 
 基线 c24d267/tree031f1e56，五补丁顺序 A→B→C→D→E；73,308B 六原件全部 SHA/字节吻合，累计 tree 5/5 精确，13/13 原测独立通过。只新增离线 docs/tests/tools 20 文件。真实 VW-425 在 Node24 独立 A1/B/A2 `STATIC_REFERENCE_PASS`；A1 双楼 387/1081成员、31 个已登记 sign/storefront/lamp ID 全吻合；七缓冲共14个，12个 hash 吻合（position/normal/aUv/aSem/index/triangle_member），两栋 aCol 不同（真实 nw c99c7be38e05d056302dc0a3d4f9c899bb58984303c6dd5b32339eef0f132a14；ne bd44d91bf2a6f189bda4038d0a55dedc938a3e8cfc9616806e71c42fcd34a6fe）。原因未定，不能把固定报告作真源；nw 正常 R3 字节及正确 offset=468 被 A 因 aCol 拒绝。
