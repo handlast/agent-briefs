@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-26T23:05:00+08:00",
+  "updated_at": "2026-12-26T23:20:00+08:00",
   "snapshot": {
-    "scope": "568 unique registered VW task files",
-    "briefs_commit": "e419a3ed73f24b214b4b78121472ab8080c08612",
+    "scope": "578 unique registered VW task files",
+    "briefs_commit": "ef5ab9ca85ec626318864af34cd417afea5458dd",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -20,7 +20,7 @@
       "额度成本及回归风险",
       "同分优先可逆小切片和已有编号"
     ],
-    "dispatch_policy": "Priority is not acceptance or readiness. Dot does not automatically dispatch or start implementation. On 2026-12-26 owner separately authorized another agent to automatically pick eligible existing P0/P1 tasks; that designated agent must check latest index, status, dependencies and claims; skip already claimed, completed/released, blocked or unverified legacy tasks. No automatic P2/P3 work or unnumbered drafts. No renumbering, relocation, or product/main push. Owner update 2026-12-26 10:20 Beijing: Astra, Neon, Sol and Opus are scarce high-tier models; do not launch without a well-defined high-confidence batch backed by sufficient related patches/tasks, actual input and independent acceptance criteria. Priority/claim is preparation, not permission to auto-launch a high-tier model. Accumulate and organize; await explicit batch launch approval or applicable owner instruction, no Fast/Ultra. 2026-12-26 22:13 owner authorized three research sources per half-hour and auto-publication of selected high-value task batches; this is not automatic high-tier execution or production merge permission. Current 22:21 selected 449/450/451/452/454/455/456 are explicitly directed Helium work only. 22:50 explicitly directed Helium 561–569 and 180/503/543; no automatic high-tier launch or production merge. Skip any already claimed by another executor. 23:05 owner requires Helium to prepare actual inputs, prerequisites, basic modules and handoff before each planned high-tier model launch. 570–575 and 404/565 directed Helium only; do not duplicate or launch senior models prematurely.",
+    "dispatch_policy": "Priority is not acceptance or readiness. Dot does not automatically dispatch or start implementation. On 2026-12-26 owner separately authorized another agent to automatically pick eligible existing P0/P1 tasks; that designated agent must check latest index, status, dependencies and claims; skip already claimed, completed/released, blocked or unverified legacy tasks. No automatic P2/P3 work or unnumbered drafts. No renumbering, relocation, or product/main push. Owner update 2026-12-26 10:20 Beijing: Astra, Neon, Sol and Opus are scarce high-tier models; do not launch without a well-defined high-confidence batch backed by sufficient related patches/tasks, actual input and independent acceptance criteria. Priority/claim is preparation, not permission to auto-launch a high-tier model. Accumulate and organize; await explicit batch launch approval or applicable owner instruction, no Fast/Ultra. 2026-12-26 22:13 owner authorized three research sources per half-hour and auto-publication of selected high-value task batches; this is not automatic high-tier execution or production merge permission. Current 22:21 selected 449/450/451/452/454/455/456 are explicitly directed Helium work only. 22:50 explicitly directed Helium 561–569 and 180/503/543; no automatic high-tier launch or production merge. Skip any already claimed by another executor. 23:05 owner requires Helium to prepare actual inputs, prerequisites, basic modules and handoff before each planned high-tier model launch. 570–575 and 404/565 directed Helium only; do not duplicate or launch senior models prematurely. 23:20 owner-directed Helium 576–585 plus 174/177 as bounded preparation; do not start work already claimed. P3 proposed triage does not delete or change priority/acceptance.",
     "update_triggers": [
       "独立回执验收",
       "真实main与体验入口证据变化",
@@ -33,14 +33,14 @@
   },
   "counts": {
     "P0": 14,
-    "P1": 65,
-    "P2": 268,
+    "P1": 68,
+    "P2": 275,
     "P3": 221
   },
   "tier_ranges": {
     "P0": "100 108 130 149 151 155-156 424-425 464 472 488 504 512",
-    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 258 348 353 355 403 419 421-423 449-452 454-456 460-463 481 486-487 494 509 511 537-538 563-565 570-571 573-575",
-    "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 339 349-352 354 356-363 388-402 404-411 420 426-441 453 457-459 482-485 505-508 510 513-520 529-530 539-544 561-562 566-569 572",
+    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 258 348 353 355 403 419 421-423 449-452 454-456 460-463 481 486-487 494 509 511 537-538 563-565 570-571 573-575 582-584",
+    "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 339 349-352 354 356-363 388-402 404-411 420 426-441 453 457-459 482-485 505-508 510 513-520 529-530 539-544 561-562 566-569 572 576-581 585",
     "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-227 236-251 276-306 315-338 340-347 364-387 412-418 442-448 465-471 473-480 489-493 495-503 521-528 531-536 545-560"
   },
   "blocked_status_overlay": {
@@ -349,6 +349,17 @@
       },
       "reason": "Real vendored Three.js is present; remove mock-only dependencies and prepare actual browser integration before senior model. User explicitly requests Helium prerequisite-first.",
       "unlock_condition": "Actual vendor, input artifacts and runnable entry or honest WAIT_INPUT; no production integration or acceptance promotion."
+    },
+    {
+      "date": "2026-12-26T23:20:00+08:00",
+      "vw": "576-585",
+      "from": "new",
+      "to": {
+        "P1": "582-584",
+        "P2": "576-581 585"
+      },
+      "reason": "Selected actual-display lifecycle and long-term editable virtual building constraint tasks. P3 triage checked, no priority or acceptance changes; avoid duplicate already claimed groups.",
+      "unlock_condition": "Real vendored Three, source geometry, runnable previews; actual screenshots only, no production or native GPU claim."
     }
   ],
   "research_priority_overrides": [

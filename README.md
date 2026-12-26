@@ -8,7 +8,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。568 个登记编号已完整映射：P0 14、P1 65、P2 268、P3 221（23:05前置新增）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。578 个登记编号已完整映射：P0 14、P1 68、P2 275、P3 221（23:20研究新增）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -20,7 +20,10 @@
 
 所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
 
-## Helium 当前定向接单（2026-12-26 23:05）
+## Helium 当前定向接单（2026-12-26 23:20）
+[自由建造约束与真实预览资源管理12项](batches/helium-constraints-resources-20261226-2320.md)，576–585新增；既有174/177窄范围复用，P1 582–584，其他新P2，没有新增P3。资料#120–122，两论文与官方技术手册；已成组清账P3不重复领，真实前置两版已回，仅保可用核，不启动高级模型。
+
+## Helium 已回前置（2026-12-26 23:05）
 [高级模型启动前的联合接入准备8项](batches/helium-preflight-20261226-2305.md)；新570–575、既有404/565。使用现有真实vendor Three、实际渲染入口、依赖/补丁打包、真实采集准备；前两批20项已收齐，不重派。所有者要求以后每次计划高级模型启动，先由Helium做资料/依赖和基础实现，升级模型专注关键整合与最终决策。额度规则、真实证据、不推产品main等不变。
 
 ## Helium 已回批次（2026-12-26 22:50）
@@ -1484,6 +1487,16 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-573 | [真实展示成员统一消费接口](tasks/VW-573-preview-member-consumer-bridge.md) |
 | READY | VW-574 | [20份返稿的可逆联合交接包](tasks/VW-574-preview-patch-reuse-bundle.md) |
 | READY | VW-575 | [真实同机位采集的启动与交接](tasks/VW-575-preview-real-capture-handoff.md) |
+| READY | VW-576 | [真实建筑参数的必需约束与可选软偏好](tasks/VW-576-linear-layout-required-priority.md) |
+| READY | VW-577 | [连续编辑的约束会话与锁定边界](tasks/VW-577-linear-layout-edit-constraint-session.md) |
+| READY | VW-578 | [虚拟装饰面的平面拟合与可编辑预览](tasks/VW-578-shape-projection-planar-decoration.md) |
+| READY | VW-579 | [虚拟装饰的规则圆形与矩形候选](tasks/VW-579-shape-projection-regular-ornament.md) |
+| READY | VW-580 | [自由装饰编辑中的接缝对齐与固定端点](tasks/VW-580-shape-projection-locked-detail-alignment.md) |
+| READY | VW-581 | [候选装饰形状误差可视化](tasks/VW-581-shape-projection-visible-residual-overlay.md) |
+| READY | VW-582 | [真实共享材质和纹理所有权](tasks/VW-582-three-shared-material-texture-ownership.md) |
+| READY | VW-583 | [实际预览阴影目标与控制器的回收边界](tasks/VW-583-three-render-target-control-lifecycle.md) |
+| READY | VW-584 | [真实街区预览切换的显示资源复用](tasks/VW-584-three-preview-scene-switch-reuse.md) |
+| READY | VW-585 | [真实浏览器预览资源变化观测](tasks/VW-585-three-renderer-info-visual-lifecycle.md) |
 
 
 **2026-12-26 00:48 第43批独立验收结案（VW-513–520）**：8/8补丁SHA/字节/独立tree匹配，16/16原单测；Node24.24三次真实单栋capture，两种种子共23,160法线，A1/A2全7缓冲一致。6 PARTIAL/2 REVISE；无生产或GPU/实战验证。
@@ -1659,3 +1672,10 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - 566/567/568/569/543：真实配色表与局部覆盖概念可留；566缺真实两楼可见目录，567允许非法颜色，568仅共享摘要并人工inst ID，569只校验schema及可选rev、未核成员源，543锁色缺合法范围，均无页面与真实实例接入。
 - 503：有实际generateBuilding+bake调用和CPU计时、计划局部字节数，但全量旧色与局部写0.5不是同画面等价对照；仅模拟BufferAttribute，不能以此断言性能收益。
 下一步由实际浏览器/真实三层样板一次联合接入可见选择、变更状态及局部更新，再定哪些补丁可保；勿再单独追加假验收器。不推产品main、不启动高等模型，按01:40额度计划执行。
+
+
+**2026-12-26 23:10–23:19 回执静审与P3清账**：收到4封相关回执，32份独立补丁（24个唯一编号，其中前置8项各有两个不同版本）及4报告，共210,056 B。32/32补丁与附报SHA及字节吻合；两份前置报告原件SHA与邮件一致，P3两报告邮件未给原件hash，已独立计算。均仅新增独立工具/预览/文档/测试，未独验执行。P3清账报告分组与本索引221项逐ID比对，无重无漏：8首批+8第二批有新补丁收件，60仍建议实施，52建议归档，92待输入，1被提交方标EXCLUDED，**均只是提议/收件，未删除编号或更改分级验收**。既有任务另有执行端，不重复派发。对可能超出纯虚拟展示的历史方向不自动推进。
+- 前置首版（实际JS/r180）：570可复用真实仓内Three加载与已有tools/vw138_three_loader.mjs；573强制world/rev+楼/构件联合键和精确索引集合检查，仍没有实际 UI 颜色消费与源哈希核验；565真实库dispose事件与非有限尺寸拒绝有用，非实际渲染/GPU，仍需共享所有权。571只有实际数据生成/状态文本，缺真实renderer/canvas渲染，报告候选tree一处误抄待重核；574仅20项索引，未形成联合可应用物，不公开附件内私有thread信息；575只有计划与自报截图检查，真实图未测；572真实室内JSON解析有用，待实际浏览器取得允许输入、严格门洞和源hash；404依赖表可用。第二版8项是Python核对/清单/合成状态，不替代实际JS，不再次派同类。
+- P3 364–371真实仓内生成器与r180入口、离线静态索引研究；220–227真实都市道路来源＋离线约束原型，225三层嵌套、小面、自交反例在提交方单测中已补。都未独立复跑/接实战/GPU，原状态与P3不变。报告SHA：P3 Group1 6ffad9863a8055618e5ca546c01b6e6a90dc62d9bb67e3d5a785b9e775d86d14；Group2 4e9f255bf7955d28830e40e878842c8695d5ca81b966ea1ff7a24934b6c85280；前置实际JS 01919ed5b9815bd79946daf8ebeaaf506da28849837ce0fb5b1ded886115cfee，Python核查6d8bb5d6413e65d25ce7f40a192e8582301db677d5381cc1ce66487ca3f24f75。
+
+**23:20 研究#120–122**：Greg J. Badros, Alan Borning, Peter J. Stuckey (2001), The Cassowary Linear Arithmetic Constraint Solving Algorithm, ACM TOCHI 8(4):267–306, DOI 10.1145/504704.504705. 作者稿：https://people.eng.unimelb.edu.au/pstuckey/papers/cassowary-tochi.pdf#page=1 。借鉴增量线性等式/不等式与必需/软偏好层次；仅限虚拟建造布局，非物理结构求解。 Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012), Shape-Up: Shaping Discrete Geometry with Projections, Computer Graphics Forum 31(5):1657–1667, DOI 10.1111/j.1467-8659.2012.03171.x. EPFL 原文：https://infoscience.epfl.ch/record/183433/files/shapeup.pdf#page=1 。§2、3与局限：局部形状投影和最小二乘折中适合装饰几何的可见编辑；不保证全局最优、自相交检测或拓扑变更，不能冒充工程/碰撞合法性。 Three.js 官方手册 How to dispose of Objects：https://threejs.org/manual/pages/how-to-dispose-of-objects.html 。几何、材质、纹理、渲染目标分别管理，场景移除不是释放；共享资源不能随任一实例删除，renderer.info只是计数且部分内部缓存会复用。当前仓有真实r180，先用仓内 loader/API 而非模拟。。本轮12项 [接单](batches/helium-constraints-resources-20261226-2320.md)，与已在执行的P3组及前置任务区分；累计122来源，578编号。高等模型后续仅使用经核实的实质前置，不重复读仓；不推产品main。
