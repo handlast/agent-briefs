@@ -1,0 +1,16 @@
+# VW-563｜成员身份到实际属性缓冲元素范围
+
+状态：READY（仅所有者指派后领取），优先级 P1；独立预览实现，不等其他候选。
+
+## 来源
+Three.js 官方 BufferAttribute 文档（技术文档，未标单篇出版日期）：https://threejs.org/docs/pages/BufferAttribute.html 。属性元素数与itemSize不同，局部上传范围按元素、needsUpdate触发下一次更新、版本增加；先检仓内Three.js实际版本与方法，不能把在线最新API当成本仓已支持。
+
+## 工作
+从当前 bakeSector 实际 macro/detail 生成的 indexed BufferGeometry 读取真实 position/normal/aCol/aUv/aSem/index 和 memberAt，形成可供预览选择与着色局部更新使用的成员→属性元素范围查询。不是新增权威身份或VW348绘制溯源替代，复用已有映射；不得按固定每构件顶点数推算。
+
+## 验收
+对真实两楼的多个不连续成员查实际顶点索引，验证 itemSize 3/2/4，重复/共享顶点、LOD重排和跨批时明确共享/不支持；禁止把三角index偏移等同属性元素偏移。提供实际范围和可运行高亮页或调试入口。
+
+## 共同约束与交付
+固定产品 main `c24d267347167d932f0bc8b84139ff7ddfd53852`（tree `031f1e56c44b5c59385326641c1f3e8a7841e388`）。从实际 `web/tw-buildings/city/district.mjs:planDistrict`、`grammar.mjs:generateBuilding` 与 `bake.mjs:bakeSector` 获取真实成员、缓冲；使用 seed11 和至少另一真实楼作例。已有 VW425/R3 可作为静态来源门禁，不能把复验报告当实际新画面。若需要不同实际源，报告其路径、hash及运行命令；缺输入标 WAIT_INPUT。三层独立候选不在main且不得凭空假设可用。
+独立新增 `web/tw-buildings/research/vw-563/`（用实际编号替换ID）及必要独立测试/文档，不改生产核心、现有工具、真实游戏权威或碰撞；不涉及现实工程/武器、不自行派代理、不推main/建远端分支/PR。只有浏览器真实采集才称像素证据；软件WebGL不是原生GPU。完整独立纯文本patch、精确基线/候选tree、SHA256、字节、实际命令、实际来源、结果与未测项；可视化成果用实际截图或可运行预览，不用合成数据冒充真实产物。若条件不足则真实部分交付+WAIT_INPUT。每项独立交回，所有者手动确认发邮件。

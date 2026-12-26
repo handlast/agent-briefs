@@ -1,0 +1,16 @@
+# VW-564｜真实预览选择成员的局部颜色上传
+
+状态：READY（仅所有者指派后领取），优先级 P1；独立预览实现，不等其他候选。
+
+## 来源
+Three.js 官方 BufferAttribute 文档（技术文档，未标单篇出版日期）：https://threejs.org/docs/pages/BufferAttribute.html 。属性元素数与itemSize不同，局部上传范围按元素、needsUpdate触发下一次更新、版本增加；先检仓内Three.js实际版本与方法，不能把在线最新API当成本仓已支持。
+
+## 工作
+在独立城市预览中对真实选中构件更换显示颜色，复用当前 bakeSector 的 actual aCol 属性，更新相应真实范围（若仓内版本支持）或诚实回退完整aCol上传。保持坐标/法线/UV/语义/index和其他成员不变。只处理固定布局下显示色，不做新材质模型或改变游戏状态。
+
+## 验收
+同机位A1/B/A2实际截图、前后六缓冲哈希与调用日志；两个分散目标、共享顶点影响域、错误范围、无变化不上传，回退后画面同源。日志区分API提交字节和真实GPU，不能宣称硬件收益。
+
+## 共同约束与交付
+固定产品 main `c24d267347167d932f0bc8b84139ff7ddfd53852`（tree `031f1e56c44b5c59385326641c1f3e8a7841e388`）。从实际 `web/tw-buildings/city/district.mjs:planDistrict`、`grammar.mjs:generateBuilding` 与 `bake.mjs:bakeSector` 获取真实成员、缓冲；使用 seed11 和至少另一真实楼作例。已有 VW425/R3 可作为静态来源门禁，不能把复验报告当实际新画面。若需要不同实际源，报告其路径、hash及运行命令；缺输入标 WAIT_INPUT。三层独立候选不在main且不得凭空假设可用。
+独立新增 `web/tw-buildings/research/vw-564/`（用实际编号替换ID）及必要独立测试/文档，不改生产核心、现有工具、真实游戏权威或碰撞；不涉及现实工程/武器、不自行派代理、不推main/建远端分支/PR。只有浏览器真实采集才称像素证据；软件WebGL不是原生GPU。完整独立纯文本patch、精确基线/候选tree、SHA256、字节、实际命令、实际来源、结果与未测项；可视化成果用实际截图或可运行预览，不用合成数据冒充真实产物。若条件不足则真实部分交付+WAIT_INPUT。每项独立交回，所有者手动确认发邮件。

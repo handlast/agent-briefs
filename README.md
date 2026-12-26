@@ -8,7 +8,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。553 个登记编号已完整映射：P0 14、P1 57、P2 261、P3 221（22:21用户目标调整）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。562 个登记编号已完整映射：P0 14、P1 60、P2 267、P3 221（22:50研究新增）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -20,7 +20,10 @@
 
 所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
 
-## Helium 当前定向接单（2026-12-26 22:44）
+## Helium 当前定向接单（2026-12-26 22:50）
+[可逆预览编辑、真实缓冲与外观变体12项](batches/helium-preview-state-20261226-2250.md)，新561–569及既有180/503/543；P1 563–565，其他原分级不变。三份一手资料#117–119（Command作者书稿、Three BufferAttribute、OpenUSD Authoring Variants）；实际预览功能和可见证据优先，缺输入WAIT、不重复22:44仍在途的8项、不启高模、不推产品main。累计119来源，562编号。
+
+## Helium 仍可领取的上一批（2026-12-26 22:44）
 [真实建筑预览交互补充8项](batches/helium-real-preview-20261226-2244.md)：458/459/181/466/272/269/321/542；本批专注真实源可见选中、语义筛选、尺寸编辑、地块编辑层、家具与装饰/材质预览。旧批已收齐，不重复领；无真实输入诚实WAIT，不改产品main、不启高模，不升状态/优先级。用户明确补充任务，手动确认回执发送。
 
 ## Helium 已回批次（2026-12-26 22:21）
@@ -1463,6 +1466,15 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-558 | [静态显示预览的深度顺序与合成对照](tasks/VW-558-paper-layered-depth-images-preview-layer-ordering-composite.md) |
 | READY | VW-559 | [静态多视图缓存的误差和资源盈亏点](tasks/VW-559-paper-layered-depth-images-view-reuse-resource-budget.md) |
 | READY | VW-560 | [新机位静态预览的独立证据门禁](tasks/VW-560-paper-layered-depth-images-independent-new-view-evidence-gate.md) |
+| READY | VW-561 | [预览多件外观编辑的原子操作组](tasks/VW-561-preview-command-atomic-group.md) |
+| READY | VW-562 | [可见编辑历史、撤销与重做](tasks/VW-562-preview-command-history-cursor.md) |
+| READY | VW-563 | [成员身份到实际属性缓冲元素范围](tasks/VW-563-preview-buffer-member-spans.md) |
+| READY | VW-564 | [真实预览选择成员的局部颜色上传](tasks/VW-564-preview-buffer-color-subrange.md) |
+| READY | VW-565 | [几何属性容量变化时安全替换展示资源](tasks/VW-565-preview-buffer-capacity-lifecycle.md) |
+| READY | VW-566 | [可选建筑外观方案目录](tasks/VW-566-preview-variant-role-catalog.md) |
+| READY | VW-567 | [默认外观与局部手工覆盖的显式顺序](tasks/VW-567-preview-variant-override-precedence.md) |
+| READY | VW-568 | [共享模板的独立实例外观选择](tasks/VW-568-preview-variant-instance-isolation.md) |
+| READY | VW-569 | [外观编辑会话保存与可见结果导出](tasks/VW-569-preview-variant-session-roundtrip.md) |
 
 
 **2026-12-26 00:48 第43批独立验收结案（VW-513–520）**：8/8补丁SHA/字节/独立tree匹配，16/16原单测；Node24.24三次真实单栋capture，两种种子共23,160法线，A1/A2全7缓冲一致。6 PARTIAL/2 REVISE；无生产或GPU/实战验证。
@@ -1622,3 +1634,6 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - 455：通用图连通分类可作为离线软件内核；未真实来源/版本绑定，未知锚点悄悄忽略，不能证明统一游戏状态。
 - 456：三个手写成员/体积及自报domain，换nonce复制A1仍可过；没有真实源、七缓冲、屏幕或实际构件更新。REVISE。
 保留数据模型和有限内核；下一步以已交三层虚构样板直接演示通用可恢复图形状态，勿重造自报验收器；VW-453角色事件仍待前置，不涉及现实物理或武器，不改main/不复派高模。真实像素/GPU/实战WAIT_INPUT。
+
+
+**2026-12-26 22:50 研究117–119（原作者书稿/官方技术文档，不冒称学术论文）**：Robert Nystrom (2014), Game Programming Patterns, Command（作者书稿，非论文）：https://github.com/munificent/game-programming-patterns/blob/master/book/command.markdown 。借鉴将用户操作与执行分离、记录必要旧值、历史游标和可撤销操作；不复制示例代码。 Three.js 官方 BufferAttribute 文档（技术文档，未标单篇出版日期）：https://threejs.org/docs/pages/BufferAttribute.html 。属性元素数与itemSize不同，局部上传范围按元素、needsUpdate触发下一次更新、版本增加；先检仓内Three.js实际版本与方法，不能把在线最新API当成本仓已支持。 OpenUSD 官方教程 Authoring Variants，24.08 版本：https://openusd.org/24.08/tut_authoring_variants.html 。借鉴备选方案、局部覆盖强弱顺序、编辑层与合成导出分离；不引入USD依赖或照搬其完整优先级规则。 选出12项，9新编号561–569，3既有180/503/543。本轮任务链接 [batches/helium-preview-state-20261226-2250.md](batches/helium-preview-state-20261226-2250.md)；与22:44八项区分。本轮以实现可见预览、真实渲染资源和自由建筑外观编辑为目标，不是新验证器，不承诺实战/原生GPU或未测结果。

@@ -1,0 +1,16 @@
+# VW-562｜可见编辑历史、撤销与重做
+
+状态：READY（仅所有者指派后领取），优先级 P2；独立预览实现，不等其他候选。
+
+## 来源
+Robert Nystrom (2014), Game Programming Patterns, Command（作者书稿，非论文）：https://github.com/munificent/game-programming-patterns/blob/master/book/command.markdown 。借鉴将用户操作与执行分离、记录必要旧值、历史游标和可撤销操作；不复制示例代码。
+
+## 工作
+独立城市展示页，记录实际外观编辑命令历史游标并提供撤销/重做按钮或键位；用当前可证源ID、源版本和每次变更必要的旧显示值。仅编辑预览，非生产或联机命令；不重写VW181的拖拽几何入口。
+
+## 验收
+实际至少三步异构外观操作；撤销两次、重做一次再编辑，旧redo尾部不能复活；重复点击、空历史、切换建筑/版本、复原后未选择者不变。提供连续截图/真实导出的状态，不以假nonce证明。
+
+## 共同约束与交付
+固定产品 main `c24d267347167d932f0bc8b84139ff7ddfd53852`（tree `031f1e56c44b5c59385326641c1f3e8a7841e388`）。从实际 `web/tw-buildings/city/district.mjs:planDistrict`、`grammar.mjs:generateBuilding` 与 `bake.mjs:bakeSector` 获取真实成员、缓冲；使用 seed11 和至少另一真实楼作例。已有 VW425/R3 可作为静态来源门禁，不能把复验报告当实际新画面。若需要不同实际源，报告其路径、hash及运行命令；缺输入标 WAIT_INPUT。三层独立候选不在main且不得凭空假设可用。
+独立新增 `web/tw-buildings/research/vw-562/`（用实际编号替换ID）及必要独立测试/文档，不改生产核心、现有工具、真实游戏权威或碰撞；不涉及现实工程/武器、不自行派代理、不推main/建远端分支/PR。只有浏览器真实采集才称像素证据；软件WebGL不是原生GPU。完整独立纯文本patch、精确基线/候选tree、SHA256、字节、实际命令、实际来源、结果与未测项；可视化成果用实际截图或可运行预览，不用合成数据冒充真实产物。若条件不足则真实部分交付+WAIT_INPUT。每项独立交回，所有者手动确认发邮件。
