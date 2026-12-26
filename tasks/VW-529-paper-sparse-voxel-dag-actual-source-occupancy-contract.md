@@ -16,3 +16,7 @@ Viktor Kämpe, Erik Sintorn, Ulf Assarsson (2013), *High Resolution Sparse Voxel
 - 只新增 `tools/vw_sparse_voxel_dag_529/`、`tests/test_vw_sparse_voxel_dag_529.*`、`docs/research/VW-529-SPARSE-VOXEL-DAG.md` 等必要独立文件，不改原工具/生产，不推，不自行派代理。
 - 真实源码链、源hash、实际输入输出SHA/字节、独立正反例、复跑及实际CPU；GPU/运行时未测标WAIT_INPUT。无生产或原始向量写回。
 - 每项独立纯文本patch、报告、SHA和字节；4–10项合并一次由所有者人工确认发送，不打ZIP，不含私人文件。
+
+## 2026-12-26 08:45 独立复核：REVISE
+固定9b03fe4原件SHA/字节/候选tree匹配，随附单测通过。只有尺寸/坐标范围计数；4.5尺寸和0.25坐标、bool尺寸空数据均valid，真实R3成员不能直接消费；未绑定两seed七缓冲/区域原点尺度、真实成员和UNKNOWN。需严格采样合同与真源。
+本次仅独立离线复核，真实GPU、浏览器、实战/联机均WAIT_INPUT。保留有限数学/检查内核，未改产品或推送；需原任务范围独立文本补丁及实证，不自动派返修。
