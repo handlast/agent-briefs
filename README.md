@@ -21,7 +21,10 @@
 
 所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
 
-## Helium 当前返工试点（2026-12-26 23:46）
+## Helium 当前分类返工与前置（2026-12-26 23:58）
+[按显式不变量组织的12项](batches/helium-explicit-invariants-20261226-2358.md)：第二轮8项582/585/577/578/580/581/174/177、P3三个281/282/293与夹具前置412；仅旧编号，3新P3反例REVISE，412待真实输入，原分级不变。研究#123–125，自测合同继续。首轮剩余6项仍在途，不重派。要求显式关键边界而非每个变量堆配置。
+
+## Helium 首轮返工试点（2026-12-26 23:46）
 [14项独立失败专项返工](batches/helium-self-check-rework-20261226-2346.md)（174/177/181/561/564/572/573/575/577/578/580/581/582/585），逐任务已补真实反例及正确行为；全部REVISE，174旧准备资料保留、最新候选返工。执行[强制自测合同](HELIUM-SELF-CHECK.md)，自测不代替独验；原编号/优先级不变。其他已回批次不重复派，不改产品main。
 
 ## Helium 已回研究批次（2026-12-26 23:20）
@@ -582,8 +585,8 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PREP_REVIEWED | VW-278 | [论文拆解：角点邻接表与紧凑无损身份映射](tasks/VW-278-paper-edgebreaker-adjacent-corner-table.md) |
 | PREP_REVIEWED | VW-279 | [论文拆解：三角连接关系的遍历事件编码原型](tasks/VW-279-paper-edgebreaker-topology-traversal-symbols.md) |
 | PARTIAL | VW-280 | [论文拆解：拓扑事件流的独立解码与完整往返门禁](tasks/VW-280-paper-edgebreaker-independent-topology-decoder.md) |
-| PARTIAL | VW-281 | [论文拆解：几何属性与构件身份原样恢复的旁路合同](tasks/VW-281-paper-edgebreaker-attribute-id-sidecar.md) |
-| PARTIAL | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
+| REVISE | VW-281 | [论文拆解：几何属性与构件身份原样恢复的旁路合同](tasks/VW-281-paper-edgebreaker-attribute-id-sidecar.md) |
+| REVISE | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
 | PARTIAL | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
 
 ## 论文研究第14批（Ramamoorthi & Hanrahan, 2001）
@@ -608,7 +611,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
 | PARTIAL | VW-292 | [论文拆解：真实状态传输中可复用旧版本的比例审查](tasks/VW-292-paper-http-delta-wire-trace-eligibility.md) |
-| PREP_REVIEWED | VW-293 | [论文拆解：差分数据基线版本与接收方确认的离线合同](tasks/VW-293-paper-http-delta-base-identity-contract.md) |
+| REVISE | VW-293 | [论文拆解：差分数据基线版本与接收方确认的离线合同](tasks/VW-293-paper-http-delta-base-identity-contract.md) |
 | PREP_REVIEWED | VW-294 | [论文拆解：字节级差分与普通压缩的四路独立样机](tasks/VW-294-paper-http-delta-byte-delta-codec-comparison.md) |
 | PREP_REVIEWED | VW-295 | [论文拆解：多个候选旧版本保留的资源与收益折中](tasks/VW-295-paper-http-delta-baseline-cache-cost.md) |
 | PREP_REVIEWED | VW-296 | [论文拆解：传输差分的实际总延迟与带宽盈亏模型](tasks/VW-296-paper-http-delta-end-to-end-time-model.md) |
@@ -1707,3 +1710,10 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - 174 未知priority被接受且硬/软数均0，返回候选REVISE；早期PREP_REVIEWED资料保留，不视此版本通过。177负深度面板仍接受，REVISE（二维并集修复内核可保）。
 其余576有限线性参数、579显示候选、583生命周期默认假控制器且未真实场景、584真实bake资源缓存未实际渲染/容量预算，均PARTIAL，不能宣称玩家可编辑建筑已经实现。
 五报告实际SHA（顺序Group5/4、12项B2/B1、Group3）：d7b995f77bfb614aceabf00b72c2e5493645b750dc4fa2174010c59bd5fdcd8b；7f14208364aefca5a662e30646f895d360d76edfd9501784dfcd5bd5a3df8733；b4dc3b2dcce6a3178bd666ff7360069e9cd92567f87c0127cb1064fc2566dd39；1fd08e46607f5c49b9f7978afff276f2490fccf73fb30143dd382c2b1179b16c；64b40b9deb04ca0dbcc86ba57a4135e2201214056c56d4de7f721f91727aa53c。用户已告。当前真实展示/高模前置仍需按独立反例和共同可见样板验收，不因单测全绿而合入；后续P3组只保其真实可复用内核，不重新派已回任务。
+
+
+**2026-12-26 23:50 P3 回执复核**：三件邮件合计22patch+3报告236,522B，22/22补丁原件SHA与报告一致、25/25附件字节一致。根真实Three r180 Node24隔离子集，22/22正反应用检查；VW276–283与292–298共15项原测试15/15过，CPU离线范围。VW412–418七项依赖/tmp三份真实夹具而附件未含且无完整再生步骤，根尚未独验执行，WAIT_INPUT（已发412补齐）。独立额外反例281重复逆置换被接收；282块头id改了但载荷摘要仍通过；293旧epoch写入覆盖较新状态。新候选REVISE，293旧资料仍保留。P3已收新62项，剩余建议14项（其中涉及其他方向需确认，不自动启动），52归档提议/92输入待定/1标排除，221编号不变。报告SHA: 6535a243ac8ac0c0c49c82499759fc88601063075baf5802e420f0c43c329dc2 / b64ca56046783c53f740a392199d25cc4400f528b75b5d74af81150f7c3f13ea / 20a38a7f670857ad5665286a332df9347698c9625b65d91d18bf7508c1ba591a。全仓tree/GPU/浏览器/实战未独验，不改产品main。
+
+**2026-12-26 23:53 8项首轮返工回执**：8patch+报告合计59,773B，8/8实际补丁SHA与报告一致，9/9字节一致（报告正文合计59,735误抄，实际按附件）。报告SHA 9c174b667ebfc5329081a0d0f3ebada38f3624045c9133f4e7323b22ef2c832f。根隔离真实库原单测8/8、正反应用8/8，原独立8反例全部复验正确拦截。报告确实列旧反例复现/修复结果、新反例及SELF_CHECK_PASS，并非最终独验。**但换8个新反例全部暴露未覆盖类边界**：582跨注册表释放、585合法数字伪renderer、577未知键、578固定索引越界、580固定索引越界、581非法迭代预算、174重复约束ID/矛盾硬域、177缺宿主ID。精确复现与预期写在当前12项分类任务。8项仍REVISE、另外6项第一轮未回不重复派；所有浏览器/GPU/真实产品WAIT。
+
+**2026-12-26 23:50 研究#123–125**：Hypothesis Stateful tests https://hypothesis.readthedocs.io/en/latest/stateful.html；NIST SP800-142 DOI10.6028/NIST.SP.800-142 https://csrc.nist.gov/pubs/sp/800/142/final；Playwright Visual Comparisons https://playwright.dev/docs/test-snapshots。两官方文档加一技术出版物，共累计125来源。此轮按显式不变量分类12项，原578编号/优先级不变，不再造测试工具为目标；只做被指派的虚拟游戏展示、建造、离线数据研究。详本批。
