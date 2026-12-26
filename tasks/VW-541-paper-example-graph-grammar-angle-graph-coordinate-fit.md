@@ -16,3 +16,7 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 只新增 `tools/vw_example_graph_grammar_541/`、`tests/test_vw_example_graph_grammar_541.*`、`docs/research/VW-541-EXAMPLE-GRAPH-GRAMMAR.md` 等必要独立文件，不修改原工具/生产，不推，不自行派代理。
 - 实际调用链、源hash、输入/输出SHA和字节、独立正反例、复跑、实际CPU；浏览器/GPU/游戏表现未测标WAIT_INPUT。
 - 每项独立纯文本patch、报告、SHA和字节；4–10项合并一次由所有者人工确认发送，不打ZIP，不含私人文件。
+
+## 2026-12-26 08:45 独立复核：PARTIAL
+固定9b03fe4原件SHA/字节/候选tree匹配，随附单测通过。360组普通标量角偏差独立sin/cos真值最大1.11e-15，极端有限±1e308溢出成NaN及bool仍接受；未求连续二维坐标、闭合/长度/自交与真实源。仅留有界标量角差。
+本次仅独立离线复核，真实GPU、浏览器、实战/联机均WAIT_INPUT。保留有限数学/检查内核，未改产品或推送；需原任务范围独立文本补丁及实证，不自动派返修。
