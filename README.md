@@ -1637,3 +1637,16 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 
 **2026-12-26 22:50 研究117–119（原作者书稿/官方技术文档，不冒称学术论文）**：Robert Nystrom (2014), Game Programming Patterns, Command（作者书稿，非论文）：https://github.com/munificent/game-programming-patterns/blob/master/book/command.markdown 。借鉴将用户操作与执行分离、记录必要旧值、历史游标和可撤销操作；不复制示例代码。 Three.js 官方 BufferAttribute 文档（技术文档，未标单篇出版日期）：https://threejs.org/docs/pages/BufferAttribute.html 。属性元素数与itemSize不同，局部上传范围按元素、needsUpdate触发下一次更新、版本增加；先检仓内Three.js实际版本与方法，不能把在线最新API当成本仓已支持。 OpenUSD 官方教程 Authoring Variants，24.08 版本：https://openusd.org/24.08/tut_authoring_variants.html 。借鉴备选方案、局部覆盖强弱顺序、编辑层与合成导出分离；不引入USD依赖或照搬其完整优先级规则。 选出12项，9新编号561–569，3既有180/503/543。本轮任务链接 [batches/helium-preview-state-20261226-2250.md](batches/helium-preview-state-20261226-2250.md)；与22:44八项区分。本轮以实现可见预览、真实渲染资源和自由建筑外观编辑为目标，不是新验证器，不承诺实战/原生GPU或未测结果。
+
+
+**2026-12-26 22:51／22:56／22:58，22:44、22:50两批20项全部收齐（静审）**：20个独立补丁及3报告，共157,345 B；23/23原件SHA256及字节与回执吻合，全部路径限独立 `web/tw-buildings/research/vw-ID/`，提交方报告独立应用及测试通过，尚未独立重跑。8项+12项均结束接单，不重复领取；原状态/优先级不变，新增READY仅登记。实际 Node18、无真实 Three.js 库，使用自制最小 BufferGeometry 模拟接口；所有浏览器截图／原生GPU／正式游戏均 WAIT_INPUT。真实生成器确有调用，但不能把模拟renderer当真图。
+- 458/459：真实生成器、memberAt及角色语义查询有用；458世界/版本缺参可跳过校验、registry仅memberId有跨楼风险；459无floor/facade标记诚实拒绝，但只有highlighted标签，没有真正像素高亮。
+- 181：真实frontageW/lotDepth重算与冻结pending有用；返回的是参数/三角数/AABB摘要，没提供真实网格页面，失败stage可保留旧pending；不作生产编辑器。
+- 272/269：真实仓内MAGNET室内设计参考（非测绘）有益；272无房间边界/无解仍回原件，269朝向默认0、NaN角度未拒，均非碰撞/通行判定。
+- 542仅提取真实构件role与包围尺寸并记录装饰标签，未生成装饰几何；466真实lot显示层/撤销但不校验值类型、不消费渲染器；321实际bake配色，但以三角/字节数判断几何不变，非逐缓冲对照，未呈现画面。
+- 563/564：真实bake范围与aCol的itemSize/局部更新思路值得先接；563用min/max包络，不足以证明稀疏/共享范围，仅返回pos/col映射；564无空变化检查、未独验所有其他缓冲，依赖模拟接口，不能声称真实GPU上传。
+- 565：真实不同楼配置创建/替换几何思路有用，仅模拟dispose标记，非法NaN与共享资源/候选失败未充分验证，未连真实场景生命周期。
+- 561/562/180：原子选中颜色组、历史游标与差量大小可留；561未核世界/版本且旧undo可覆盖后续编辑；562全量快照、克隆异常会截断redo；180序列化估算未实际应用颜色，不是完整收益测量。
+- 566/567/568/569/543：真实配色表与局部覆盖概念可留；566缺真实两楼可见目录，567允许非法颜色，568仅共享摘要并人工inst ID，569只校验schema及可选rev、未核成员源，543锁色缺合法范围，均无页面与真实实例接入。
+- 503：有实际generateBuilding+bake调用和CPU计时、计划局部字节数，但全量旧色与局部写0.5不是同画面等价对照；仅模拟BufferAttribute，不能以此断言性能收益。
+下一步由实际浏览器/真实三层样板一次联合接入可见选择、变更状态及局部更新，再定哪些补丁可保；勿再单独追加假验收器。不推产品main、不启动高等模型，按01:40额度计划执行。
