@@ -63,3 +63,19 @@ Astra 第一轮已完成 FREEDRAW-1（**PARTIAL**，不是生产合入或全功�
 - #140 Yann Collet、Murray Kucherawy (2021), [RFC 8878: Zstandard Compression and the 'application/zstd' Media Type](https://www.rfc-editor.org/rfc/rfc8878.html)，§3.1、3.1.1.1.2：分帧可单独解码，预声明窗口内存并可拒超限，内容校验不等于来源认证。映射 VW533/535/282/293/170：在实际解码前验证边界、另核总实际字节与展开限制；坏表、超预算、版本不符必须拒绝。可将普通压缩作为测量基线，不引入 Zstd 或照搬其阈值；当前 OCC-DAG-1 的编码预算不是全进程硬内存上限。
 
 **选择规则**：保留本轮有限模块，后续不优先消耗额度调这个已证小样本不划算的方向。转至其它已准备可直接合用的眼睛、向量编译、资源和自由建造功能，按实际输入/旧原件/收益选择。既有529/530返工未回，不重复派。累计140份来源、578个登记任务；未改变优先级。
+
+
+## 2026-12-27 02:50 | FURNITURE-1: 10 个家具生成器统一实调
+
+本次 Astra High 标准独立阶段从 c24d267 / tree 031f1e56c44b5c59385326641c1f3e8a7841e388 构建；候选索引 tree f5c21c630302c014b95818f9893cfcd9eb4d05c3。10 个 Helium 原模块分别应用、原树匹配 10/10，原模块源字节保持。统一入口 `web/tw-buildings/city/furniture/index.mjs` 导出 `furnitureCatalog`、`createFurnitureHost`；`host.bake(items)` 真实生成楼体的 palette、合批真实 geometry 与 role/member/LOD 读取。调用方可通过目录生成控件，而不是为每类写新入口。
+- 提交方实测原件30、联合7、city回归10，共47/47；两宿主各28件、三角12804/12768，逐件对照与合批 2131 构件、25572 三角、五状态累计76716个活动三角一致；91个变体/参数组合改动输出（不均为形状变化）。独立 A1/B/A2、Three r180 射线拾取、重复ID/跨宿主/非法值/旧释放反例。
+- 采用域：10类、27有效变体，OFFLINE_PREP。拒绝重复 `bunk_low`（与 double 原构件完全同一）；single 宽度截断、矮柜高度截断等收窄接口，未真实消费的参数不开放。已有 VW071/072/074/075/076/077/091 等来源及 Lane 新件均保留，不新增 VW。下一次只反馈确有不足的变体及参数，不重复返工其余模块。逐件复用和联合几何不等于室内可放置/避让/实际生产碰撞。
+- 提交方基线完整933项索引、实际24个源码文件；正反补丁应用及索引树回退，通过。上游对4件实际文件进行独立SHA/字节核对（累计补丁153927 B，SHA256 30ec5d081c61c563f546856c087b0a843b98b15900605f3f0e1753a4196dc4bb）；尚未独立执行，完整仓/浏览器/GPU/实战/物理 WAIT，未推 main，未证性能收益。
+
+### 研究 #141–143：家具、窗框及其它重复资源共用与独立编辑
+
+1. **#141 Three.js [InstancedMesh API](https://threejs.org/docs/pages/InstancedMesh.html)**：可共享几何材质但每件保有变换；移动后应更新实例数据及必要的包围体，GPU资源释放不能误伤仍在使用的伙伴。适用于 VW565/582/170、家具和街景同类重复构件。合同：两个同源家具独立移动，验证位置/拾取映射及更新后边界，释放一批另一批仍正确；对当前仓 Three r180 逐项复核接口。没有实际GPU前不宣称合批加速。
+2. **#142 OpenUSD [UsdGeomPointInstancer](https://openusd.org/dev/api/class_usd_geom_point_instancer.html)**，Varying Instance Identity、Masking Instances：把原型选择、每件变换、稳定身份与显示遮罩分离。数组槽位可能重用，不能作为永久身份；没有真实ID时以槽位遮罩的默认行为不适用于我们的持久编辑。映射 VW108/155/460–462/566/577；插删/重排/隐藏恢复后，按稳定ID定位同一家具，拒重复、过期映射、跨宿主与回退旧数据。不引入 OpenUSD，采用其身份原则。
+3. **#143 Khronos [EXT_mesh_gpu_instancing](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Vendor/EXT_mesh_gpu_instancing/README.md)**，Transformation Order、Motivation：原型与实例变换数据分离，属性行数一致，矩阵有明确组合顺序；大场景巨型合批可能降低裁剪效率，适合比较空间小组与单一大组。映射 VW170/154/565/582、已有家具批次；原逐件基线与合批在真实几何/身份/材质完全等价时比较传输字节、创建成本、同机位有效绘制/上传，未知或跨组错误拒绝。当前批次只证明 CPU 几何等价，尚无真实 GPU、实例化收益；不改格式、不直接采用扩展。
+
+研究总计143份，登记578项，无新编号、分级或重复派单。先保留当前可调用家具模块，再视真实资源瓶颈安排复验；不为理论优化新开一次高模。
