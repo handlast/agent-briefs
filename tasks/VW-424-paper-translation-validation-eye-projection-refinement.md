@@ -20,3 +20,9 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 
 ## 2026-12-25 17:05 独立复验：REVISE
 固定10a9fb36的补丁SHA/bytes/tree匹配。原1/1；真实基线makeShapeEye读取360单元（非浏览器）、360/52页，8cap真截断8/2页，旧capture过期。候选原记录没有id/capture_id直输FAIL；手拼ID后位置改999、尺寸负/材质9000、混帧重标、截8/360当无损、倒序/巨页/空页均PASS。需消费真实API捕获、源帧/页cursor/记录内容/字节与截断、非零整体覆盖，伪造与遗漏拒绝。 未接生产、GPU与实战WAIT_INPUT。只按该编号返工；不得把合成测试替代真实入口验证。交完整独立文本patch及复验报告。
+
+
+## 2026-12-26 PR #3 替换返修独立复核：REVISE（P0）
+- [替换候选PR #3](https://github.com/handlast/vector-world/pull/3)，head `218dec9e3306d1460468eb0c879743143a762e69`；该任务独立SHA/bytes/候选tree/新增文件manifest精确核对。
+- 360真实Node眼睛记录仍可整体改id=99/draw=999/scene=fake_scene，VERIFIED_LOSSLESS 360，无拒绝，只有页内一致性而非真实帧绑定。
+- 保留已修正功能、维持P0/REVISE；离线范围，GPU/实战WAIT_INPUT。不合入，不自动重新派发。
