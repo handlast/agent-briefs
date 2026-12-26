@@ -16,3 +16,7 @@ A1/A2独立读取真实源，B实际新连接/坐标且所有限制明确；拒�
 - 只新增 `tools/vw_example_graph_grammar_544/`、`tests/test_vw_example_graph_grammar_544.*`、`docs/research/VW-544-EXAMPLE-GRAPH-GRAMMAR.md` 等必要独立文件，不修改原工具/生产，不推，不自行派代理。
 - 实际调用链、源hash、输入/输出SHA和字节、独立正反例、复跑、实际CPU；浏览器/GPU/游戏表现未测标WAIT_INPUT。
 - 每项独立纯文本patch、报告、SHA和字节；4–10项合并一次由所有者人工确认发送，不打ZIP，不含私人文件。
+
+## 2026-12-26 08:45 独立复核：REVISE
+固定9b03fe4原件SHA/字节/候选tree匹配，随附单测通过。仅hash A1/A2与B不等；空A、NaN ghost B/fake base及真实seed17非新图与复制A2均PASS。必须真实独立A1/B/A2、连接与连续坐标候选，约束、源身份、全部七缓冲和非零覆盖；不能把换seed当规则创新。
+本次仅独立离线复核，真实GPU、浏览器、实战/联机均WAIT_INPUT。保留有限数学/检查内核，未改产品或推送；需原任务范围独立文本补丁及实证，不自动派返修。
