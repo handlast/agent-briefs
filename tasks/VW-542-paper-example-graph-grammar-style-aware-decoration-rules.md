@@ -26,3 +26,9 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215`，独立候选 SHA/字节/tree 一致；同批原单测 20/20（实际方法数）。
 - 有限风格/长度/重复ID检查已修，host=ghost仍被选，缺真实端口/适用几何约束。
 - 保留原编号、原优先级和已有可复用原型，不视作生产可用；GPU/浏览器/实战 WAIT_INPUT，不自动派发。无产品改动。
+
+
+### 2026-12-26 10:14 v3独立复核：PARTIAL
+- 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
+- 提供valid_hosts可拒ghost，但省略可选参数仍选ghost；无真实端口/适用几何。
+- 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
