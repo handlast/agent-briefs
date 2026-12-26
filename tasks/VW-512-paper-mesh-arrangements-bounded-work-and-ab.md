@@ -21,3 +21,9 @@ Qingnan Zhou, Eitan Grinspun, Denis Zorin, Alec Jacobson (2016), *Mesh Arrangeme
 ## 2026-12-25 独立复验：REVISE
 真实60件206→248局部全量hash一致，但A2仅deepcopy、B未实际生成烘焙，ghost/重复身份与局部预算未门禁。须独立真实采集和编译A1/B/A2，重签/非法输入拒绝且以实际成本核对预算。
 仅虚拟建筑显示几何离线研究，保留已验证内核，不改生产，按原编号补文本补丁和独立证明。
+
+
+## 2026-12-26 PR #3 替换返修独立复核：REVISE（P0）
+- [替换候选PR #3](https://github.com/handlast/vector-world/pull/3)，head `218dec9e3306d1460468eb0c879743143a762e69`；该任务独立SHA/bytes/候选tree/新增文件manifest精确核对。
+- 伪record_sha256='not-a-hash'、伪state_sha256='fake'、伪B='changed'、复制A1改run_id仍返回A1=A2/B不同/独立=True；必须真实完整重新捕获并绑定源/实际缓冲。
+- 保留已修正功能、维持P0/REVISE；离线范围，GPU/实战WAIT_INPUT。不合入，不自动重新派发。
