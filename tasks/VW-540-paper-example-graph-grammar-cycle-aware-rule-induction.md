@@ -26,3 +26,9 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215`，独立候选 SHA/字节/tree 一致；同批原单测 20/20（实际方法数）。
 - 1500链与普通闭环已修；重复节点/边仍rule_safe且cycle_count=0，任意三角环均称closed_contour，没实现几何接口替换。
 - 保留原编号、原优先级和已有可复用原型，不视作生产可用；GPU/浏览器/实战 WAIT_INPUT，不自动派发。无产品改动。
+
+
+### 2026-12-26 10:14 v3独立复核：REVISE
+- 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
+- 重复节点边已拒，普通闭环可过，但孤立节点+三角环仍标closed_contour；无几何内外环及接口替换真值。
+- 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
