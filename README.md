@@ -28,6 +28,9 @@
 
 **17:41 Dot 本地桥接候选（未发布代码，不改变 Helium 接单范围）：** 精确 v5 累计基线 `d938c26e…`；复用 VW425 固定源码与 R3 完整生成器绑定，一次校验后传出不可变已验对象和实际 R3 数组，不再读第二次磁盘、不接受普通 dict/复制标记；B 要求同 world/building/version/scene_revision/member/role，C 只接受同一对象。新增 3 组反例（伪造整包、已验对象/磁盘变更与跨版本/帧，关掉 generator、无真实源）。21/21 本地复跑，完整候选干净应用树 `9b622b8c91e7880880cac6a662631d43c81f5fa3`，尚待独立联合复核，不代表真实渲染、生产或 GPU 通过。Helium 仍仅 E1/E2；待实际取证返回再决定是否启动 Astra High。
 
+### 17:49 Helium E1/E2 回执已复核
+E1/E2 两份独立补丁及报告13,645B；原件两SHA与字节精确，各自从干净 c24d267 独立应用 tree `9b50b090565f161ee7d5ed1b2766f8ae868f635f` / `97fccd2d56ba661431113993f8dbeb88ab44e261` 与邮件吻合，联合累计 tree `66dd377d7d89f7d4b71a429b561ef3b75d6657d7`；独立单测实际4/4（报告写2/2是两套）。E1 **REVISE**：仅Node环境探针/清单检查，无真正采集脚本、PNG；自报 png_present=true、无图/无run_id仍BASELINE_CAPTURED。E2 **PARTIAL**：阈值合同可参考， 8字节自报mask、无源/实际像素依然valid但WAIT_INPUT，负亮度-1可通过F1，不能作为真实ROI或联合通过。Helium环境Node18无hooks明确WAIT，Dot环境Node24有hooks，实拍、遮罩并未提供。不要再派同类假清单验证器；保留实际环境结果和阈值说明即可，下一步必须在可用Node/WebGL环境取得真图或如实WAIT。Dot A/B/C 21/21候选仍保留，主线未改；E1/E2本轮结束，无新增高模、编号或主线合入。
+ 
 ## Helium 影格 v4 复核（2026-12-26 17:11）
 
 基线 c24d267/tree031f1e56；六原件90,256B全部 SHA/bytes、累计 tree 5/5精确；13/13原测独立过。20个离线新增文件，无生产改动。Node24独立重采双楼387/1081成员、14/14缓冲与上轮独立VW-425 A1逐字节一致；无未归属三角。**色差原因已独立确认：`bakeSector` 漏传 `keyColors: building.paletteColors`。** 同一Node/源/seed/lot只切该参数，nw aCol a78e5d…→c99c7b…、ne fccba6…→bd44d9…完全重现两轮哈希；非Node版本猜测。
