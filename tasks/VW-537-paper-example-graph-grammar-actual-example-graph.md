@@ -26,3 +26,9 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215`，独立候选 SHA/字节/tree 一致；同批原单测 20/20（实际方法数）。
 - 真实A1/B/A2 387/578/387成员及1467/2248/1467边；倒序A1 stacked_z 149→103，固定方向/轴错误，ghost无world仍valid，不是真实有向邻接。P1不变。
 - 保留原编号、原优先级和已有可复用原型，不视作生产可用；GPU/浏览器/实战 WAIT_INPUT，不自动派发。无产品改动。
+
+
+### 2026-12-26 10:14 v3独立复核：REVISE
+- 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
+- 实际A1/B/A2 387/578/387件、1467/2248/1467边，排序翻转完全一致，Y-up 460/723/460；但伪跨楼ghost边、bogus关系仍valid，AABB相交不证明真实边面/邻接；P1不变。
+- 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
