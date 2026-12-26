@@ -16,3 +16,7 @@ Marc Shapiro, Nuno Preguiça, Carlos Baquero, Marek Zawirski (2011), *Conflict-F
 - 只新增 `tools/vw_crdt_528/`、`tests/test_vw_crdt_528.*`、`docs/research/VW-528-CRDT.md` 等必要独立文件，不改原工具/生产，不推，不自行派代理。
 - 提供实际源码链、源hash、真实输入输出SHA/字节、独立正反例、复跑与实际CPU；真实网络、浏览器、GPU、游戏体验未测则WAIT_INPUT；模型收敛不能替代权威几何校验。
 - 每项独立纯文本patch、报告、SHA和字节；4–10项合并一次由所有者人工确认发送，不打ZIP，不含私人文件。
+
+## 2026-12-26 08:45 独立复核：REVISE
+固定9b03fe4原件SHA/字节/候选tree匹配，随附单测通过。单空副本+两份假authority字符串、重复ghost与缺失副本均PASS；未执行真实三端事件、真源A/B/A或七缓冲；必须独立实际生成、有效集合/规范状态及版本证明，拒伪A2与漏覆盖。
+本次仅独立离线复核，真实GPU、浏览器、实战/联机均WAIT_INPUT。保留有限数学/检查内核，未改产品或推送；需原任务范围独立文本补丁及实证，不自动派返修。
