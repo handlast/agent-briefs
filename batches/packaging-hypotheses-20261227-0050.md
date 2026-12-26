@@ -190,3 +190,15 @@ Astra 独立基线 c24d267/tree031f1e56c44b5c59385326641c1f3e8a7841e388，候选
 - #167 Godot 4.5 [CSGPolygon3D](https://docs.godotengine.org/en/4.5/classes/class_csgpolygon3d.html) 官方文档：同一个多边形输入可拉伸、围轴旋转或沿路径；非法自交轮廓不会正确生成，路径间隔/贴图单位须明确。文档提醒CSG主要用于原型，持续重建可能昂贵。对应已有174/177/183/313/460–462/473–480/504/512/170，不引入Godot依赖，不将原型当游戏实时能力。
 
 **候选下一步**：统一轮廓表达（闭环、洞口、配材角色、真实位置与尺寸），对已有散装构件按真实API做有限消费。参考验收使用同一轮廓派生两种用途、真开口不被顶板盖住、旋转接缝/分段/退化、倒角过大和自交拒绝、跨实例身份与恢复；三角、字节、真实视觉对照分列。只有Helium必要原件或既有调用者具备真实输入时才按当前任务返工，生产精确几何尚无法表达旋转、自由形状则WAIT，不新造一套孤立工具、不生成建筑样板。累计167份来源、578个登记任务，18页无新回，5h91%周61%。
+
+## 2026-12-27 07:20：第九批 BUILDING-DETAILS-1，材质接缝研究 #168–170
+
+实际返回第九批候选3ac6494bfa33f544936fc508b9e53e19b6e7e3c2，六原件SHA/树皆匹配。原12/12、联合4/4、城市10/10、33组非法拒绝，独立ABA与反向恢复。buildDetails(rows,seed)：真nw_01/nw_03 588原成员+22装饰箱体真实合批7320三角；箱体LOD264/168/96/0/264及射线，山墙/檐口/脊饰另外2/16/6开放三角无城市LOD拾取；檐绕序显示层修、脊只严格等高、柱廊限制奇数开间与步宽；平屋面箱锚，未证斜屋面、真实入口、地形或生产。9配置60.62ms/37440B含同步Python，不声称性能加速。四件SHA上游逐字节核匹配（来源测试非二次执行），累计patch50753B SHA6f38984282aaa0c6dc0faa37686ecb4d4282bd09237e693e6944ddfa06ca72fb，未合main。Lane1至此十件全分析；其余真实待封装优先未消费的Lane5材质及现有新回执。
+
+- #168 Lance Williams (1983), *Pyramidal Parametrics*, ACM SIGGRAPH Computer Graphics 17(3):1–11，DOI10.1145/964967.801126（会议记录10.1145/800059.801126为同文），[原论文机构存档](https://users.cs.northwestern.edu/~ago820/cs395/Papers/Williams_1983.pdf#page=1)。预滤波的分辨率层级及层间插值减少纹理缩小时的混叠；不是提高纹理分辨率就一定好看。对应VW218/219/334/335/336/432；候选需算实际层级字节、同等误差对照与预算，不能直接引用论文速度当项目成绩。
+- #169 Pharr、Jakob、Humphreys，*Physically Based Rendering* 4e [§10.1 Texture Sampling and Antialiasing](https://www.pbr-book.org/4ed/Textures_and_Materials/Texture_Sampling_and_Antialiasing)。屏幕一像素对应纹理空间面积和方向随视角变化，需足迹与预滤波共同控制；斜视时只按距离取级别可能糊或闪。对应VW321/334/335/336/432/59/113。实际产品c24d267 [city/shaders.mjs](https://github.com/handlast/vector-world/blob/c24d267347167d932f0bc8b84139ff7ddfd53852/web/tw-buildings/city/shaders.mjs) blob b68317701aedfbd6e87749d090e3ba51a9d30751:338 与 [finish/shaders.mjs](https://github.com/handlast/vector-world/blob/c24d267347167d932f0bc8b84139ff7ddfd53852/web/tw-buildings/finish/shaders.mjs) blob8384e106df49d7ff317ad1e490f31db7a7aad383:347 都已用uv导数长度最大值作为标量fp；不能把已有导数方案当新发明，真GPU/图像不足仍WAIT。
+- #170 Walt Disney Animation Studios Ptex官方实现 [PtexSeparableFilter.cpp](https://raw.githubusercontent.com/wdas/ptex/main/src/ptex/PtexSeparableFilter.cpp)（2014版权，main源码，作为#21原论文的实现补充而非重复论文）：跨面核按实际邻边关系旋转、分解，角点有单独路径，不跨边时采用显式边界策略。对应原332/334/335：真实面邻接、方向、分辨率、本来存在的材质语义边界必须同时成立，不能直接用简单左右边采样冒充完整跨角Ptex，不引入其代码依赖。
+
+**未来可封装的有限假设**：只以已回的332/334/335实际原函数与真实最终建筑面记录为输入，优先可证的同材质、同平面/明确连续边（限制域须实测判断），真实墙面边界/开口不跨混，构件身份保持。独立解析斜坡/常量、非线性边、镜向/四方位、同/异分辨率、角点/无邻边/真实材质边界、预算未满足或空样本反例；正确性与字节/误差/CPU分列。如原335只能右边，其他方位/角点不足明确返工，不能标全套Ptex可用。候选可作为现有材料/眼睛的只读离线诊断入口，而非新渲染器，缺真WebGL像素则不承诺去条纹。用户强调同一模型不同材质真实缝应保留，目的只去假网格/假缝。现有任务不重复派发。
+
+累计170份来源578个登记任务，18页无新回，产品main不变，5h82%、周59%。
