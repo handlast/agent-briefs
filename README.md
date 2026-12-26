@@ -21,7 +21,10 @@
 
 所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
 
-## Helium 当前定向接单（2026-12-26 23:20）
+## Helium 当前返工试点（2026-12-26 23:46）
+[14项独立失败专项返工](batches/helium-self-check-rework-20261226-2346.md)（174/177/181/561/564/572/573/575/577/578/580/581/582/585），逐任务已补真实反例及正确行为；全部REVISE，174旧准备资料保留、最新候选返工。执行[强制自测合同](HELIUM-SELF-CHECK.md)，自测不代替独验；原编号/优先级不变。其他已回批次不重复派，不改产品main。
+
+## Helium 已回研究批次（2026-12-26 23:20）
 [自由建造约束与真实预览资源管理12项](batches/helium-constraints-resources-20261226-2320.md)，576–585新增；既有174/177窄范围复用，P1 582–584，其他新P2，没有新增P3。资料#120–122，两论文与官方技术手册；已成组清账P3不重复领，真实前置两版已回，仅保可用核，不启动高级模型。
 
 ## Helium 已回前置（2026-12-26 23:05）
@@ -375,7 +378,7 @@ E1/E2 两份独立补丁及报告13,645B；原件两SHA与字节精确，各自�
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
 | PREP_REVIEWED | VW-173 | [建筑生成约束系统全链路审查](tasks/VW-173-building-constraint-system-call-chain-audit.md) |
-| PREP_REVIEWED | VW-174 | [通用建筑约束语法与优先级](tasks/VW-174-building-constraint-grammar-schema-priority.md) |
+| REVISE | VW-174 | [通用建筑约束语法与优先级](tasks/VW-174-building-constraint-grammar-schema-priority.md) |
 | PREP_REVIEWED | VW-175 | [任意轮廓与高低错落楼体约束](tasks/VW-175-building-footprint-massing-constraints.md) |
 | PREP_REVIEWED | VW-176 | [墙体、屋顶和转角自动收口规则](tasks/VW-176-building-wall-roof-junction-constraints.md) |
 | REVISE | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |

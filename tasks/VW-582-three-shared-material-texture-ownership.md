@@ -9,3 +9,8 @@ Three.js 官方手册 How to dispose of Objects：https://threejs.org/manual/pag
 实际实例和dispose事件，先释放一个实例不释放仍共享资源，末尾才释放；重复操作和未知引用拒绝；CPU事件不是原生显存/渲染通过。
 ## 交付边界
 固定产品 main `c24d267347167d932f0bc8b84139ff7ddfd53852`（tree `031f1e56c44b5c59385326641c1f3e8a7841e388`）。优先仓内真实 city/district、grammar、bake、render、app 与真实 Three r180 加载器 `tools/vw138_three_loader.mjs`，非测试模拟。当前任务只作虚拟装饰与展示、后续自由建造前置，原始权威只读，不改实战、碰撞、结构、角色能力，不做现实工程/武器或物理损伤。使用实际可获得的源；三层独立候选不在main不能冒充。独立纯文本patch、新增预览/模块/文档、基线/候选tree、SHA256与字节、实际输入输出及复跑命令，真截图才叫像素证据，软件CPU/GPU/实机分列，无环境标WAIT_INPUT。禁止推产品main、远端分支/PR、自行派代理或外联，由所有者确认发送回执。
+
+## 2026-12-26 23:46 独立复验失败专项返工（REVISE，已指派Helium）
+实际失败：实际Three MeshBasicMaterial 同一对象 register('a',mat,'material') 和 register('b',mat,'material')，ownerA/B各acquire，release(ownerA,'a') 结果b.refCount=1但b.disposed=true。
+验收边界：同一个实际引用不能被独立所有权重复登记，或必须统一计数；释放a禁止销毁b仍使用的资源；末尾一次真实dispose，重复释放、对象别名与跨registry/错误owner不可错计。仅展示资源。
+本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。

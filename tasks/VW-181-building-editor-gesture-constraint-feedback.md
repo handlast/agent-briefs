@@ -27,3 +27,8 @@
 
 ## 2026-12-25 17:31 最新返工独立复核：REVISE
 原固定基线10a9fb36；候选原件、字节、SHA与tree匹配。30/30。旧浮空、宿主缩矮、假bridge、重复、NaN、offgrid、仅payload篡改均拒。新offset100/-4、y_offset100、NaN、非法wall_face、5.2门在4.8边仍提交；EXTRUDE3.33非.4网格、DELETE1.9截断、payload和hash同时改仍提交。必须验证实际局部face与法向、真实门窗位置边界、完整finite整数/网格及不可由外部重签的pending版本；不以单一字段自报。 仅按上述具体失败条件继续返工，不重写已验证核心，不新增生产实现；GPU/实战WAIT_INPUT。提交独立纯文本patch与真实复现报告。
+
+## 2026-12-26 23:46 独立复验失败专项返工（REVISE，已指派Helium）
+实际失败：真实createDimensionEditor()；stage({frontageW:24})成功；stage({lotDepth:-1})无效；commit() 竟返回ok:true并提交24。
+验收边界：无效stage必须清除/失效旧待提交值，commit拒绝、原几何/版本不变；再测取消、连续成功/失败、撤销后旧pending不存在。
+本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。

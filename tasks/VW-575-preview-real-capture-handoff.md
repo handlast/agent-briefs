@@ -13,3 +13,8 @@
 
 ## 交付
 新增独立目录与必要文档/代码（可逆、无生产改动）；真实输入/运行命令、实际输出SHA/字节、独立patch与候选tree。明确能真实运行的部分与WAIT_INPUT。禁止代传凭据、自动邮件、push、远端分支/PR、自派代理、模拟器冒充真实结果；只由所有者人工确认回执。
+
+## 2026-12-26 23:46 独立复验失败专项返工（REVISE，已指派Helium）
+实际失败：validateCaptureReceipt({pngPath:'nonexistent.png',rendererString:'WebGL fake'}) 返回READY_FOR_VISUAL_REVIEW。
+验收边界：不存在的文件、伪renderer、纯标签、复制A1均WAIT_INPUT或拒绝。只接受实际可核文件、真实采集身份与A1/B/A2文件来源；无浏览器保持WAIT，不伪造截图，不再扩自报字段工具。
+本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
