@@ -26,6 +26,8 @@
 ### v5 已收齐并独立复核（17:35）
 5补丁累计tree全匹配（最终 `d938c26eda2e31be58d09a34b4f01927be9acb9f`），6文件100925B/SHA全部吻合，18/18独立复跑。20个离线文件1949行新增。R3 真校验器已接入且重签 index999999 被拒；A/B 仍有联合 P0：`is_r3_verified_bundle` 只检查自报字典的三个字段，伪造完整标签和 ghost frame 可令B applied=true/r3_verified_binding=true。真实生成器绑定参数默认 false，校验后另读缓冲；需由 Dot 使用一次真实校验返回的数据传递，禁止再用可伪造标签或重新独立验收框架。C 真色值采集应保留，D 超ROI与无mask已拒，但任意四字节合成遮罩仍 BOUND_VERIFIED（明确pixel WAIT），E诚实不通过。主线 c24d267 不动；A/B未满足联合门禁，C/D/E PARTIAL，原生GPU和实战仍 WAIT_INPUT；不再重领v5。
 
+**17:41 Dot 本地桥接候选（未发布代码，不改变 Helium 接单范围）：** 精确 v5 累计基线 `d938c26e…`；复用 VW425 固定源码与 R3 完整生成器绑定，一次校验后传出不可变已验对象和实际 R3 数组，不再读第二次磁盘、不接受普通 dict/复制标记；B 要求同 world/building/version/scene_revision/member/role，C 只接受同一对象。新增 3 组反例（伪造整包、已验对象/磁盘变更与跨版本/帧，关掉 generator、无真实源）。21/21 本地复跑，完整候选干净应用树 `9b622b8c91e7880880cac6a662631d43c81f5fa3`，尚待独立联合复核，不代表真实渲染、生产或 GPU 通过。Helium 仍仅 E1/E2；待实际取证返回再决定是否启动 Astra High。
+
 ## Helium 影格 v4 复核（2026-12-26 17:11）
 
 基线 c24d267/tree031f1e56；六原件90,256B全部 SHA/bytes、累计 tree 5/5精确；13/13原测独立过。20个离线新增文件，无生产改动。Node24独立重采双楼387/1081成员、14/14缓冲与上轮独立VW-425 A1逐字节一致；无未归属三角。**色差原因已独立确认：`bakeSector` 漏传 `keyColors: building.paletteColors`。** 同一Node/源/seed/lot只切该参数，nw aCol a78e5d…→c99c7b…、ne fccba6…→bd44d9…完全重现两轮哈希；非Node版本猜测。
