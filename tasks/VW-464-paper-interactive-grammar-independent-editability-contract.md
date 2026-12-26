@@ -24,3 +24,9 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 21:02 扩展版本独立复验（更新上一版判定）
 最新状态：REVISE。真实独立R3 A1/A2各387件七缓冲逐字节一致，seed17 B578件七缓冲均不同；扩展loader可拒未重签损坏，但重签index=999999仍load+PASS；gate只比较caller hash，B仅改内存role，删A2构件、改拓扑、伪building_id及全假输入仍PASS。必须调用真实R3完整校验并验证实际B生成与独立A2、非空/源/身份/几何/属性，不能把字段替换当真实编辑。 GPU/编辑器实战/联机未验；不改生产。
+
+
+## 2026-12-26 PR #3 替换返修独立复核：REVISE（P0）
+- [替换候选PR #3](https://github.com/handlast/vector-world/pull/3)，head `218dec9e3306d1460468eb0c879743143a762e69`；该任务独立SHA/bytes/候选tree/新增文件manifest精确核对。
+- 真实387/578成员、七缓冲完整B；复制A1目录为A2并写伪distinct capture_id，仍OFFLINE_PREP_PASS。必须实际独立采集，而非凭目录/inode/自报ID证明。
+- 保留已修正功能、维持P0/REVISE；离线范围，GPU/实战WAIT_INPUT。不合入，不自动重新派发。
