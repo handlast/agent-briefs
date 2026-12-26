@@ -377,7 +377,7 @@ E1/E2 两份独立补丁及报告13,645B；原件两SHA与字节精确，各自�
 | PREP_REVIEWED | VW-174 | [通用建筑约束语法与优先级](tasks/VW-174-building-constraint-grammar-schema-priority.md) |
 | PREP_REVIEWED | VW-175 | [任意轮廓与高低错落楼体约束](tasks/VW-175-building-footprint-massing-constraints.md) |
 | PREP_REVIEWED | VW-176 | [墙体、屋顶和转角自动收口规则](tasks/VW-176-building-wall-roof-junction-constraints.md) |
-| PARTIAL | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
+| REVISE | VW-177 | [门窗、幕墙与立面自适应约束](tasks/VW-177-building-opening-facade-edit-constraints.md) |
 | REVISE | VW-178 | [多层室内布局、楼梯与通行契约](tasks/VW-178-building-interior-level-circulation-contract.md) |
 | PARTIAL | VW-179 | [跨建筑类型风格一致性的软约束](tasks/VW-179-building-role-style-consistency-constraints.md) |
 | PARTIAL | VW-180 | [增量编辑、构件身份与性能预算草稿](tasks/VW-180-building-incremental-edit-identity-budget.md) |
@@ -1487,16 +1487,16 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | REVISE | VW-573 | [真实展示成员统一消费接口](tasks/VW-573-preview-member-consumer-bridge.md) |
 | PARTIAL | VW-574 | [20份返稿的可逆联合交接包](tasks/VW-574-preview-patch-reuse-bundle.md) |
 | REVISE | VW-575 | [真实同机位采集的启动与交接](tasks/VW-575-preview-real-capture-handoff.md) |
-| READY | VW-576 | [真实建筑参数的必需约束与可选软偏好](tasks/VW-576-linear-layout-required-priority.md) |
-| READY | VW-577 | [连续编辑的约束会话与锁定边界](tasks/VW-577-linear-layout-edit-constraint-session.md) |
-| READY | VW-578 | [虚拟装饰面的平面拟合与可编辑预览](tasks/VW-578-shape-projection-planar-decoration.md) |
-| READY | VW-579 | [虚拟装饰的规则圆形与矩形候选](tasks/VW-579-shape-projection-regular-ornament.md) |
-| READY | VW-580 | [自由装饰编辑中的接缝对齐与固定端点](tasks/VW-580-shape-projection-locked-detail-alignment.md) |
-| READY | VW-581 | [候选装饰形状误差可视化](tasks/VW-581-shape-projection-visible-residual-overlay.md) |
-| READY | VW-582 | [真实共享材质和纹理所有权](tasks/VW-582-three-shared-material-texture-ownership.md) |
-| READY | VW-583 | [实际预览阴影目标与控制器的回收边界](tasks/VW-583-three-render-target-control-lifecycle.md) |
-| READY | VW-584 | [真实街区预览切换的显示资源复用](tasks/VW-584-three-preview-scene-switch-reuse.md) |
-| READY | VW-585 | [真实浏览器预览资源变化观测](tasks/VW-585-three-renderer-info-visual-lifecycle.md) |
+| PARTIAL | VW-576 | [真实建筑参数的必需约束与可选软偏好](tasks/VW-576-linear-layout-required-priority.md) |
+| REVISE | VW-577 | [连续编辑的约束会话与锁定边界](tasks/VW-577-linear-layout-edit-constraint-session.md) |
+| REVISE | VW-578 | [虚拟装饰面的平面拟合与可编辑预览](tasks/VW-578-shape-projection-planar-decoration.md) |
+| PARTIAL | VW-579 | [虚拟装饰的规则圆形与矩形候选](tasks/VW-579-shape-projection-regular-ornament.md) |
+| REVISE | VW-580 | [自由装饰编辑中的接缝对齐与固定端点](tasks/VW-580-shape-projection-locked-detail-alignment.md) |
+| REVISE | VW-581 | [候选装饰形状误差可视化](tasks/VW-581-shape-projection-visible-residual-overlay.md) |
+| REVISE | VW-582 | [真实共享材质和纹理所有权](tasks/VW-582-three-shared-material-texture-ownership.md) |
+| PARTIAL | VW-583 | [实际预览阴影目标与控制器的回收边界](tasks/VW-583-three-render-target-control-lifecycle.md) |
+| PARTIAL | VW-584 | [真实街区预览切换的显示资源复用](tasks/VW-584-three-preview-scene-switch-reuse.md) |
+| REVISE | VW-585 | [真实浏览器预览资源变化观测](tasks/VW-585-three-renderer-info-visual-lifecycle.md) |
 
 
 **2026-12-26 00:48 第43批独立验收结案（VW-513–520）**：8/8补丁SHA/字节/独立tree匹配，16/16原单测；Node24.24三次真实单栋capture，两种种子共23,160法线，A1/A2全7缓冲一致。6 PARTIAL/2 REVISE；无生产或GPU/实战验证。
@@ -1691,3 +1691,15 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - VW-181 有效stage(frontageW24)后无效stage(lotDepth负数)再commit，旧待提交值仍执行；REVISE，清空无效后的pending。
 
 量化边界／保留：570真实库加载通过（实际nw_01 387范围），PREP_REVIEWED仅真实库CPU前置，不改生产、不需要另造loader；571实际两楼387/1081成员但只文本状态，无真实renderer，PARTIAL；565-r180真实dispose一次、613008→945648字节、NaN/零/负拒绝，PARTIAL（共享实际渲染资源与完整场景未验、旧模拟版不采用）；563范围数学、562历史、566配色目录、568实例摘要保留有限部分；567非法颜色未挡、569未严格绑定源，REVISE；574仅真实索引未打包且未逐项验证原件，PARTIAL。404实际依赖读取通过仍PARTIAL。其余旧编号原状态不变，全部实战/GPU WAIT。用户已告，前置原件私有保存用于唯一后续高级模型，禁止把27/28原测包装为整体通过。正式验收须具体同源、独立反例、真实渲染和联合入口，不因模型产能而降门槛。
+
+
+**2026-12-26 23:35–23:39 新回执36项独立复验**：5封共41份附件（36独立patch、5报告）400,000B，36/36补丁SHA256与报告一致，41/41字节吻合（报告邮件未给原件SHA，根计算留档）。以26份固定c24d267实际基础源文件Git blob已核全部一致的隔离子集，使用Node24.24.0、真实Three r180，不用mock；36/36正向和逆向 apply --check、36/36独立执行交付的测试文件通过。全仓精确tree、原生GPU、真实浏览器像素与实战未测。P3 Group3 VW244–251、Group4 VW372–379、Group5 VW380–387共24个新增回稿均在CPU离线测试范围通过，累积已有40项P3回稿，36项其余建议下一组、52归档提议、92WAIT、1排除标记；原分级和P3验收状态不更改，不称221整体过关。原件路径均独立新增，不合产品main。此前已领组勿重复。
+23:20派单12项在真实库复跑12/12，但新增8个独立反例：
+- 582 同一个真实Three Material以两个资源ID登记，释放a时b的refCount仍1却已dispose。REVISE，严禁当前所有权内核用于联合资源释放。
+- 585 传普通假renderer.info并带负geometry与NaN texture仍为CAPTURED。REVISE，不可当实际运行统计。
+- 577 修改leftMargin后锁住再undo，仍把锁定值2恢复为1，REVISE；需明确锁状态与历史顺序规则。
+- 578 四个不共面固定点输出原样，maxResidual=0，REVISE；固定约束冲突绝不能报满足。
+- 580 NaN目标坐标仍返回非法候选；581 NaN残差被判WITHIN_TOLERANCE，REVISE。
+- 174 未知priority被接受且硬/软数均0，返回候选REVISE；早期PREP_REVIEWED资料保留，不视此版本通过。177负深度面板仍接受，REVISE（二维并集修复内核可保）。
+其余576有限线性参数、579显示候选、583生命周期默认假控制器且未真实场景、584真实bake资源缓存未实际渲染/容量预算，均PARTIAL，不能宣称玩家可编辑建筑已经实现。
+五报告实际SHA（顺序Group5/4、12项B2/B1、Group3）：d7b995f77bfb614aceabf00b72c2e5493645b750dc4fa2174010c59bd5fdcd8b；7f14208364aefca5a662e30646f895d360d76edfd9501784dfcd5bd5a3df8733；b4dc3b2dcce6a3178bd666ff7360069e9cd92567f87c0127cb1064fc2566dd39；1fd08e46607f5c49b9f7978afff276f2490fccf73fb30143dd382c2b1179b16c；64b40b9deb04ca0dbcc86ba57a4135e2201214056c56d4de7f721f91727aa53c。用户已告。当前真实展示/高模前置仍需按独立反例和共同可见样板验收，不因单测全绿而合入；后续P3组只保其真实可复用内核，不重新派已回任务。
