@@ -21,3 +21,9 @@ A1/A2不同进程或独立状态；B与C有实际非零差；故意丢失动态�
 ## 2026-12-25 独立复验：REVISE
 真实独立过程387/423/440/387，A摘要相等，但复制A1改token、双方伪source、ghost lot、错误seed、memberCount0、position.bytes=-1均PASS。须独立真实生成、核验全缓冲和来源、不可由自报token/摘要替代。
 仅离线原型，不改生产，按原编号补独立文本补丁和实际复跑证明。
+
+
+## 2026-12-26 PR #3 替换返修独立复核：REVISE（P0）
+- [替换候选PR #3](https://github.com/handlast/vector-world/pull/3)，head `218dec9e3306d1460468eb0c879743143a762e69`；该任务独立SHA/bytes/候选tree/新增文件manifest精确核对。
+- run_gate(sequence=[])返回passed=True/0 revisions；只A1也passed=True/1 revision。须拒缺B/C/A2、非法顺序、零覆盖和重复revision，验证真正四步。
+- 保留已修正功能、维持P0/REVISE；离线范围，GPU/实战WAIT_INPUT。不合入，不自动重新派发。
