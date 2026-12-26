@@ -1425,3 +1425,12 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - VW-543 REVISE：简单max_steps/seed修复，但999→999.1无界，传迭代器锁[0]被消耗后仍修改锁定项，locked_respected=True。
 - VW-544 REVISE：非空与固定base检查已修，但A1(a,b)、A2(x,y)、B(ghost,g)不同且七空缓冲仍accepted；缺独立A1=A2/真实新图几何验收。
 真实GPU/浏览器/实战WAIT_INPUT。未改产品、未自动派发；378项72PREP/226PARTIAL/58REVISE/22READY，553项14/54/264/221。
+
+
+**2026-12-26 10:10 PR #3 44份返修原件核验**：[PR #3](https://github.com/handlast/vector-world/pull/3) head 218dec9e3306d1460468eb0c879743143a762e69，115新增归档文件，44/44原件字节/SHA/候选tree及全部新文件manifest精确核对；原来件不在交付环境，替换候选非原patch增量修改。44份均属现有REVISE，5 P0/9 P1/12 P2/18 P3，现有17项REVISE未包含（465/466/467/468/469/472/516/520/521/528/529/530/537/538/540/543/544）。P0独立反例如下，均维持REVISE：
+- VW-424：360真实Node眼睛记录仍可整体改id=99/draw=999/scene=fake_scene，VERIFIED_LOSSLESS 360，无拒绝，只有页内一致性而非真实帧绑定。
+- VW-464：真实387/578成员、七缓冲完整B；复制A1目录为A2并写伪distinct capture_id，仍OFFLINE_PREP_PASS。必须实际独立采集，而非凭目录/inode/自报ID证明。
+- VW-488：真实seed11新抓A1，复制到A2后仅改nonce=fake-relabel/pid=123456，verify_a2_independence返回independent=True；必须独立采集过程可信记录，不能接受自报凭据。
+- VW-504：run_gate(sequence=[])返回passed=True/0 revisions；只A1也passed=True/1 revision。须拒缺B/C/A2、非法顺序、零覆盖和重复revision，验证真正四步。
+- VW-512：伪record_sha256='not-a-hash'、伪state_sha256='fake'、伪B='changed'、复制A1改run_id仍返回A1=A2/B不同/独立=True；必须真实完整重新捕获并绑定源/实际缓冲。
+其余39份只验原件完整/范围，候选自身测试不等独立验收；状态均不变。全部GPU/真实实战/联机仍WAIT_INPUT，未合并PR或推产品main；553项14/54/264/221。研究378项72PREP/226PARTIAL/58REVISE/22READY，另外3个早期REVISE。
