@@ -18,7 +18,7 @@
 
 ## Helium 当前优先接单：影格工程前置（2026-12-26 12:32，所有者明确指派）
 
-**READY**：五项 [影格工程前置批次](batches/helium-shadowgrid-20261226-1233.md)，独立代号 SHADOWGRID-A–E，复用原任务，不新增VW编号、不改变553项分级。完整Opus美术文件尚未取得，先做真实可验证前置，绝不把实验参数冒称原案。A–D独立可并行，E先做基线、等待C/D实际候选做联合验收，不重复领取已结案OPUS-PREP-A–E首版。
+**READY**：五项 [影格工程前置批次](batches/helium-shadowgrid-20261226-1233.md)，独立代号 SHADOWGRID-A–E，复用原任务，不新增VW编号、不改变553项分级。12:50完整[Opus美术原文](https://github.com/handlast/vector-world/blob/792de394dce59c8e75dc7e30f439b7b88295b9f9/docs/vw_tokyo_art_direction.md) 已核实，批次末尾已补F1-F4量化目标；仍只做真实可验证前置，不扩大范围。A–D独立可并行，E先做基线、等待C/D实际候选做联合验收，不重复领取已结案OPUS-PREP-A–E首版。
 
 | 状态 | 编号 | 领取入口 |
 |---|---|---|
