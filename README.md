@@ -1333,8 +1333,8 @@ Paul Merrell（2023），*Example-Based Procedural Modeling Using Graph Grammars
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| REVISE | VW-537 | [从真实向量建筑提取范例关系图](tasks/VW-537-paper-example-graph-grammar-actual-example-graph.md) |
-| REVISE | VW-538 | [可复用构件原语和连接端口提取](tasks/VW-538-paper-example-graph-grammar-primitive-interface-extraction.md) |
+| PARTIAL | VW-537 | [从真实向量建筑提取范例关系图](tasks/VW-537-paper-example-graph-grammar-actual-example-graph.md) |
+| PARTIAL | VW-538 | [可复用构件原语和连接端口提取](tasks/VW-538-paper-example-graph-grammar-primitive-interface-extraction.md) |
 | PARTIAL | VW-539 | [局部相似的规范化匹配](tasks/VW-539-paper-example-graph-grammar-local-similarity-canonical.md) |
 | REVISE | VW-540 | [含闭环的图语法规则推导](tasks/VW-540-paper-example-graph-grammar-cycle-aware-rule-induction.md) |
 | PARTIAL | VW-541 | [角度图的非网格几何落位](tasks/VW-541-paper-example-graph-grammar-angle-graph-coordinate-fit.md) |
@@ -1453,3 +1453,14 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - VW-543 REVISE：迭代器锁与边界检查已修，但100到100零变化仍称changed_indices=[0]，缺实际合法规则/几何搜索及无解处理。
 - VW-544 REVISE：A1=A2及元数据格式检查加严，但复制A1、七伪bytes/hash、自报valid_nodes含ghost，B仍accepted；未真实独立生成/完整源与图形验收。
 完整工作包：[execution-plan.md](execution-plan.md)。553项14/54/264/221，378研究72PREP/226PARTIAL/58REVISE/22READY。真实GPU/实战WAIT_INPUT，无产品修改或自动派发。
+
+
+**2026-12-26 10:53 两封Helium前置批次独立复核：7编号、两套14/14独立原件SHA/字节/tree精确，A 48/48、B 13/13原单测。** 02:48/02:49分别为不同候选，不按邮寄时间覆盖；优先积累较有实证的A。实质结果：
+- VW-396 PARTIAL：早批A静态44/44真实归档manifest基线/SHA匹配，5工具登记保留；空候选/工具+count=0仍通过。晚批B仅汇总自报数据，空entries返回0；两者都非真实兼容门禁，优先保A静态清单，PARTIAL。
+- VW-403 PARTIAL：A保留五工具兼容边界，但fake source SHA+1成员/999交集仍PASS；B虽实探Node24，seed17仍固定387交集，未重新跑适配。保留A真实历史交集和B能力探针，不称同源完整链。
+- VW-404 PARTIAL：A记录numeric_truth 10/10、chc_offline 21/21路径的真实磁盘内容SHA独立匹配；但伪runtime_version仍EQUIVALENT，无采集过程真值。B两个相同自造fake map仍equivalent，不作独立证据。优先保A依赖矩阵。
+- VW-425 PARTIAL：A七类公共CX资料可保，伪hash/nonce/PID/raw_token及覆盖1仍PASS；B空C置A2之后且篡改A2 position hash仍ACCEPTED。先作为前置反例包，不将自报元数据当独立采集。P0 PARTIAL，未启动高等模型。
+- VW-472 REVISE：A真实30栋历史摘要可保，但未消费完整七缓冲，假A2/缺全部buffers、bool楼/成员、伪B仍PASS；B伪七哈希、coverage=999、复制A2换ID仍passed。缺真正街区独立编辑与A2重采，REVISE。
+- VW-537 PARTIAL：A两真实seed 387/578件、1467/2248候选边，原R3 ID全匹配965件，包围盒误差≤1.757e-6m且明确0已证实共边；伪rel=COPLANAR_SHARED_EDGE仍通过，不能作实际邻接真值。B跨world同楼名的造假shared_edge仍verified。A几何源可用为PARTIAL（原REVISE→PARTIAL），P1不变。
+- VW-538 PARTIAL：A两seed实际R3 965成员source_geometry逐项一致，2322/3468=5790端口全部匹配真实bake面平面及方向，最大误差1.7564e-6m，0错位/法线反向；但将端口中心改[999,999,999]仍validate_ports空错误，缺真实面约束及长度/宿主。B只接受手造local_size/center，ghost不传valid_members时仍EXACT_ORIENTED_FACE_PORTS。保A提取核为PARTIAL（原REVISE→PARTIAL），P1不变。
+研究378项72PREP/228PARTIAL/56REVISE/22READY（537/538两项从REVISE转PARTIAL，其他不变），另3早期REVISE。553项分级14/54/264/221不变。前置批次已收齐并复核；高等模型仍未启动，原始源/权威/产品 main 未动。GPU/实战/联机WAIT_INPUT。
