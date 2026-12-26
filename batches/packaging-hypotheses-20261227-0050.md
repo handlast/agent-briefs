@@ -32,3 +32,15 @@
 **当前 main 源码实查（静态证据，不是运行验收）：** [grammar.mjs](https://github.com/handlast/vector-world/blob/c24d267347167d932f0bc8b84139ff7ddfd53852/web/tw-buildings/city/grammar.mjs#L65-L265) blob `a8f231227b1c4b67efc72ab22436382ed85f3807`。第65–70行 `deriveBuildingSpec(lot,seed)` 读取 `frontageW` 和 `lotDepth`；楼层数、首层高度、普通层高由现有 archetype/zone/seed 规则产生，总高是派生值（180行）。第225–226行 `generateBuilding` 内部重新调用它；目前这个入口未直接读取玩家指定 height/floors。第249–260行明确生成实心后退内核，现有窗的真实凹陷不等于可穿透墙洞或室内。不能把改一个未被消费的 height 字段、换 seed、整体纵向缩放或把预制楼体重新渲染当成自由建造。
 
 **给下一批封装的具体决策**：先用原件验证宽/深真实可编辑的最小范围及原输入输出；同一模块输出可操作参数能力和不支持原因。若 `deriveBuildingSpec`/实际其它合法源还没有玩家高度、开口/屋顶编译接口，明确哪一接口缺失并按既有174/177/181/460–462返工，而非扩大建造样板。重复拖拽同一操作历史合并、分别编辑保持隔离，结合现有504/512量化真实重算；尚未回执的原任务不重复发。此处不宣称整个Vector World只能做固定高度、不推正式主线。日后成熟工具交Helium批量消费。
+
+## 01:50 首批封装反馈：待补高度、真实虚拟开口与稳定引用
+
+Astra 第一轮已完成 FREEDRAW-1（**PARTIAL**，不是生产合入或全功能验收）。候选索引树 `4209da9da50404c100861f935742416ba09652c1`，原基线 c24d267。已对用户交付累计/反向补丁、使用及实测报告，四份文件的原件长度与 SHA256 均由上游核对。仅采用 VW-181/459 有限内核，真实生成器 + bakeSector + Three r180；`createDimensionEditor()` 支持连续宽深、单处墙带材质/中心窗着色、预览/提交/取消/撤销。两测试楼体 387→501→387、201→285→201，回撤哈希复原，提交方 16/16 测试。真实子集测试、完整仓执行/原生 GPU/实战仍 WAIT_INPUT。+2m 中心歧义明确拒绝、+6m 唯一中心迁移；原七任务 174/177/460–462/576–577 原件缺失，不能视为通过。高度、真洞口、锁和跨地块未接通；无性能收益主张。继续用现有任务号，不造独立样板。
+
+### 三份新增一手参考（供已有任务缺口及以后封装，不算新接单）
+
+- #135 FreeCAD 项目原官方归档文档 [PartDesign Pad](https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/PartDesign_Pad.md) 和同组 [Pocket](https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/PartDesign_Pocket.md)（该原仓于 2026-04-01 转只读）。独立保留闭合二维轮廓和沿指定方向的长度；改变长度重新产生结果，参考缺失即报错。迁移到虚构建造的显式高度/厚度字段（VW174/181/183–185/576），真实消费并测 2 个不同输入；必须与生成的地面、壁顶、屋顶更新一致，拒绝 NaN、负高、不支持形状及以整体比例变换假装生产几何。两份手册为一组来源，不引入 FreeCAD，也不把它的 Through All 常量照搬。
+- #136 Efi Fogel、Ophir Setter、Ron Wein、Guy Zucker、Baruch Zukerman、Dan Halperin，CGAL 6.2.1 官方 [2D Regularized Boolean Set-Operations](https://doc.cgal.org/latest/Boolean_set_operations_2/index.html)。集合差正则化为 closure(interior(P\\Q))，区分仅边界接触和内部相交，输出允许多片/带孔、无零面积孤立部分。映射 VW177/183/225/313/149：虚构墙体局部平面上验证门窗真实开口，重叠、边界接触、重复、无宿主、超域、空结果明确区分；再证明实际生成数据与几何一致，不靠纹理遮罩，也不将该平面算法外推为三维物理或现实结构。按现有内核适用范围实施，不引入 CGAL 依赖。
+- #137 Open CASCADE Technology 官方 [OCAF Shape Attributes / Registering shapes and their evolution](https://github.com/Open-Cascade-SAS/OCCT/wiki/ocaf#registering-shapes-and-their-evolution)。记录修改前后实体及新增/修改/删除关系，以重新计算依赖；对照 VW460–462/108/155/504/512，从稳定语义来源维护有效引用，不以三角索引或数组位置当永久身份。无唯一匹配或被删除需明确冲突、取消原覆盖；两相等候选、重建顺序变化、跨地块、撤销的独立反例。本文是 CAD 框架机制而非本项目身份正确性的证明，不引入 OCCT。
+
+**决策**：前置继续等待既有原任务回件；目前不重复派发、不为已有可用部分造新工具。下一批可优先选择真实已返回且能联合使用的其它眼睛/编译器/数据模块，或补齐已明确的新缺口后再扩展自由建造；不在关键接口缺失时让 Helium 批量生产。当前产品 main 未变，累计137来源、578登记任务、分级不变。
