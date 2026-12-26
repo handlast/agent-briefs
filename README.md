@@ -16,19 +16,19 @@
 
 **2026-12-26 10:20 最新模型调度约束：** Astra、Neon、Sol、Opus 为稀缺高等模型，P0/P1 不等于立即启动。先积累同类补丁/任务及真实输入、明确共同缺口、独立反例和可逆交付，再集中启动；未具备把握时只整理队列和积累材料，不自动开模型。执行端仍可准备合格任务，具体阈值见 [execution-plan.md](execution-plan.md) 与 [priority-index.json](priority-index.json)。不使用 Fast/Ultra；等级不变。
 
-## Helium 当前优先接单：影格工程前置（2026-12-26 12:32，所有者明确指派）
+## Helium 影格工程前置首版复核（2026-12-26 13:20）
 
-**READY**：五项 [影格工程前置批次](batches/helium-shadowgrid-20261226-1233.md)，独立代号 SHADOWGRID-A–E，复用原任务，不新增VW编号、不改变553项分级。12:50完整[Opus美术原文](https://github.com/handlast/vector-world/blob/792de394dce59c8e75dc7e30f439b7b88295b9f9/docs/vw_tokyo_art_direction.md) 已核实，批次末尾已补F1-F4量化目标；仍只做真实可验证前置，不扩大范围。A–D独立可并行，E先做基线、等待C/D实际候选做联合验收，不重复领取已结案OPUS-PREP-A–E首版。
+[影格工程前置批次](batches/helium-shadowgrid-20261226-1233.md)，SHADOWGRID-A–E，完整 [Opus 原案](https://github.com/handlast/vector-world/blob/792de394dce59c8e75dc7e30f439b7b88295b9f9/docs/vw_tokyo_art_direction.md)。首版回执引用早版 b64c8b0（未含12:50补充的定量标准），5原件 SHA/字节/tree 均精确匹配；实际原始 unittest 8/8，5源文件SHA匹配。以下为独立复核，不再重复领取首版，后续按所有者选择修订；不改产品 main、不启动高等模型。
 
-| 状态 | 编号 | 领取入口 |
+| 状态 | 编号 | 保留内容及具体缺口 |
 |---|---|---|
-| READY | SHADOWGRID-A (P0) | [招牌、真实窗洞和入口身份与空间关系](batches/helium-shadowgrid-20261226-1233.md#L4) |
-| READY | SHADOWGRID-B (P0) | [真实构件角色→只读显示样式接口](batches/helium-shadowgrid-20261226-1233.md#L7) |
-| READY | SHADOWGRID-C (P1) | [F1/F3招牌与骨架填充静态美术候选](batches/helium-shadowgrid-20261226-1233.md#L10) |
-| READY | SHADOWGRID-D (P1) | [F2/F4夜光分层与真实入口](batches/helium-shadowgrid-20261226-1233.md#L13) |
-| READY（基线；联合验等待C/D） | SHADOWGRID-E (P0) | [同机位真实像素验收与独立汇总](batches/helium-shadowgrid-20261226-1233.md#L16) |
+| REVISE | SHADOWGRID-A (P0) | 源文件锚准确，但7缓冲全null、虚构跨楼身份、伪开口、9999999 offset及未定义证据模式仍OFFLINE_PREP；未读取真实缓冲或开口/招牌空间关系。必须绑定实际原件和成员索引。 |
+| PARTIAL | SHADOWGRID-B (P0) | 数值白名单及OFF回退合同可保；假world/building/member/version仍applied，字符串false仍启用。真实角色sign未映射，spandrel/storefront缺失；未接显示路径。 |
+| REVISE | SHADOWGRID-C (P1) | 三档可逆参数草图可保，但真实两栋13件role=sign均不变（非signFace/signBox）；仅比较比例系数，最高1.12/0.74=1.514，非实际反照率1.6或亮度指标；未实跑渲染。 |
+| PARTIAL | SHADOWGRID-D (P1) | 环境光和入口增量范围可保；字符串not an opening仍valid。未真实绑定开口或分区采光，不支持F2/F4定量验收。 |
+| REVISE | SHADOWGRID-E (P0) | 明确WAIT_INPUT_PARTIAL可保；无任何真实像素/相机、伪hash+声称ROI即passed；无独立A/B/A。必须真实捕获与读回，不把自报当真值。 |
 
-固定产品基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215`，独立离线资料/工具/静态预览，不改生产，不启动高等模型。每项独立补丁及报告，五项可合并一次用户人工确认发送。
+独立重新采集固定基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215` 的 `planDistrict(11,10)` 两栋：nw_01 387成员/4644三角（11招牌/6 storefront）、ne_01 1081成员/12972三角（2招牌/8 storefront/112 spandrel）。13个真实sign在候选B/C均未生效。未改任何生产代码。软件WebGL候选像素、原生GPU/实战、联机 WAIT_INPUT。非新增VW号、553项分级/378项研究状态不变。
 
 ## Helium Opus 前置接单与复验（2026-12-26 11:53）
 
