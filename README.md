@@ -20,6 +20,20 @@
 
 所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
 
+## Helium 影格 v3 复核（2026-12-26 16:29）
+
+基线 c24d267/tree031f1e56，五补丁顺序 A→B→C→D→E；73,308B 六原件全部 SHA/字节吻合，累计 tree 5/5 精确，13/13 原测独立通过。只新增离线 docs/tests/tools 20 文件。真实 VW-425 在 Node24 独立 A1/B/A2 `STATIC_REFERENCE_PASS`；A1 双楼 387/1081成员、31 个已登记 sign/storefront/lamp ID 全吻合；七缓冲共14个，12个 hash 吻合（position/normal/aUv/aSem/index/triangle_member），两栋 aCol 不同（真实 nw c99c7be38e05d056302dc0a3d4f9c899bb58984303c6dd5b32339eef0f132a14；ne bd44d91bf2a6f189bda4038d0a55dedc938a3e8cfc9616806e71c42fcd34a6fe）。原因未定，不能把固定报告作真源；nw 正常 R3 字节及正确 offset=468 被 A 因 aCol 拒绝。
+
+| 状态 | 编号 | 独立反例与下一步 |
+|---|---|---|
+| REVISE | A P0 | 硬编码快照 metadata 不读缓冲。未知楼+假 hash、nw metadata 配 ne 真实 ID、ghost frame/假 offset、仅单条自报均过。改为本轮直接读取 VW-425 record+7缓冲及逐三角/构件/角色/源，先核真色差，拒伪造、不再钉报告 SHA。 |
+| PARTIAL | B P0 | CITY_ROLE_SEM、真实 13 sign/14 storefront/4 lamp ID 集合可保；ghost frame 与真实 sign 冒 frame 可 applied。全 1468 成员 role/ID/LOD/版本由同一次 A1 捕获绑定。 |
+| PARTIAL | C P1 | 重复ID和零分母已拒；纯候选函数非实际显示。真帧/填充源均值 ne≈0.092，high仍≈0.184<1.6；任意 ghost sign 和自造 RGB 可 pass。基于同源角色读 aCol，不给未证像素过关。 |
+| PARTIAL | D P1 | bool/分数窗计数已挡；真实 storefront ID +任意1×1 ROI、调用者自称入口可过，未做真实遮罩；保公式/预设，真实角色与同机位 ROI 另采。 |
+| REVISE | E P0 | 合成 bytes 与复制 A2 只改 capture_id、自报 LIVE_WEBGL2_CAPTURE 就 passed=true（虽 joint_status WAIT_INPUT_PARTIAL）；改为独立新进程真实静态预览采集，完整同源/帧/相机/ROI，拒复制和伪报。 |
+
+禁止把此轮 A/B/C/D/E 记作显示或生产通过；下一步先 A/B 共用真实 VW-425 采集，再 C/D/E 显示验收；原生 GPU、实战、实际屏幕像素 WAIT_INPUT。未推产品 main，分级不变，不重复领取已验 v3。
+
 ## Helium 影格 v2 复核（2026-12-26 13:32）
 
 [批次](batches/helium-shadowgrid-20261226-1233.md)；[原案](https://github.com/handlast/vector-world/blob/792de394dce59c8e75dc7e30f439b7b88295b9f9/docs/vw_tokyo_art_direction.md)；[首版复核](https://github.com/handlast/agent-briefs/blob/aa658736080e692643c68808e2c63a1e02586661/README.md#L19-L31)。v2 5/5原件SHA/字节/tree精确，11/11原测试通过。基线9b03fe4，`planDistrict(11,10)` 后实际render.mjs用 `generateBuilding(lot, seed)`。传11得387/1081成员、11/2 sign、6/8 storefront、0/112 spandrel；漏传seed得490/801成员、13/2 sign、7/8 storefront、0/88 spandrel，恰与候选报告一致；正确源六缓冲每栋均0/6哈希吻合。 
