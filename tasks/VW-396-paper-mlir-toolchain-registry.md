@@ -23,3 +23,9 @@ Chris Lattner 等 (2021), *MLIR: Scaling Compiler Infrastructure for Domain Spec
 
 PR #3 44项 replacement patch 跨版本封装登记：读取实际115个归档文件及44 manifest，与当前研究工具索引/AGY R3逐项比对。输出每项真实路径、base/tree/hash、输入/输出schema、已入库与仅归档、同名路径/符号/API冲突、缺原件或新主线不兼容。44/44全覆盖与真实现有五工具分列；不可把候选自报PASS或文档当安装。
 
+
+
+## 2026-12-26 10:53 两套Helium前置回执独立复核：PARTIAL
+- 两套候选均固定9b03fe4，14/14原件字节/SHA/tree精确；实际随附单测A 48/48、B 13/13。A=02:48较早大包，B=02:49较晚小包，不因邮寄先后自动覆盖。
+- 早批A静态44/44真实归档manifest基线/SHA匹配，5工具登记保留；空候选/工具+count=0仍通过。晚批B仅汇总自报数据，空entries返回0；两者都非真实兼容门禁，优先保A静态清单，PARTIAL。
+- 保留原优先级；只积累前置材料，GPU/实战/联机WAIT_INPUT，不自动启动高等模型或合并，不改产品。
