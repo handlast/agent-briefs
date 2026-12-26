@@ -1276,14 +1276,14 @@ Marc Shapiro、Nuno Preguiça、Carlos Baquero、Marek Zawirski（2011），*Con
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-521 | [联机建造草稿的真实数据源与权威边界](tasks/VW-521-paper-crdt-replica-boundary-audit.md) |
-| READY | VW-522 | [单调增长的协作编辑提议集合](tasks/VW-522-paper-crdt-monotone-proposal-state.md) |
-| READY | VW-523 | [装饰编辑提议的观察删除语义](tasks/VW-523-paper-crdt-observed-remove-decoration-set.md) |
-| READY | VW-524 | [同一字段同时修改的冲突保留](tasks/VW-524-paper-crdt-concurrent-field-multivalue.md) |
-| READY | VW-525 | [断线与乱序的离线因果传递模拟器](tasks/VW-525-paper-crdt-causal-delivery-simulator.md) |
-| READY | VW-526 | [协作建筑关系的端点一致与冲突门禁](tasks/VW-526-paper-crdt-graph-reference-conflict-gate.md) |
-| READY | VW-527 | [协作历史、重连与元数据预算](tasks/VW-527-paper-crdt-replica-history-rejoin-budget.md) |
-| READY | VW-528 | [联机编辑草稿的独立收敛与单一事实门禁](tasks/VW-528-paper-crdt-independent-convergence-and-authority-gate.md) |
+| REVISE | VW-521 | [联机建造草稿的真实数据源与权威边界](tasks/VW-521-paper-crdt-replica-boundary-audit.md) |
+| PARTIAL | VW-522 | [单调增长的协作编辑提议集合](tasks/VW-522-paper-crdt-monotone-proposal-state.md) |
+| PARTIAL | VW-523 | [装饰编辑提议的观察删除语义](tasks/VW-523-paper-crdt-observed-remove-decoration-set.md) |
+| PARTIAL | VW-524 | [同一字段同时修改的冲突保留](tasks/VW-524-paper-crdt-concurrent-field-multivalue.md) |
+| PARTIAL | VW-525 | [断线与乱序的离线因果传递模拟器](tasks/VW-525-paper-crdt-causal-delivery-simulator.md) |
+| PARTIAL | VW-526 | [协作建筑关系的端点一致与冲突门禁](tasks/VW-526-paper-crdt-graph-reference-conflict-gate.md) |
+| PARTIAL | VW-527 | [协作历史、重连与元数据预算](tasks/VW-527-paper-crdt-replica-history-rejoin-budget.md) |
+| REVISE | VW-528 | [联机编辑草稿的独立收敛与单一事实门禁](tasks/VW-528-paper-crdt-independent-convergence-and-authority-gate.md) |
 
 
 **21:24 回执登记**：VW-473～512 五批共40份独立文本patch及5份报告，已核对全部附件原件字节、SHA256及新增文件范围，均匹配；固定产品main9b03fe4。五组独立复验按屋顶、持续特征命名、吸附舍入、自调整计算、网格排列并行进行；当前只是 RECEIVED，不表示验收或实战接入。旧VW465～472及513～528仍按原状态管理。
@@ -1312,8 +1312,8 @@ Viktor Kämpe、Erik Sintorn、Ulf Assarsson（2013），*High Resolution Sparse
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-529 | [眼睛的真实静态建筑占用数据合同](tasks/VW-529-paper-sparse-voxel-dag-actual-source-occupancy-contract.md) |
-| READY | VW-530 | [向量表面到二值占用采样的独立真值](tasks/VW-530-paper-sparse-voxel-dag-surface-sampling-oracle.md) |
+| REVISE | VW-529 | [眼睛的真实静态建筑占用数据合同](tasks/VW-529-paper-sparse-voxel-dag-actual-source-occupancy-contract.md) |
+| REVISE | VW-530 | [向量表面到二值占用采样的独立真值](tasks/VW-530-paper-sparse-voxel-dag-surface-sampling-oracle.md) |
 | READY | VW-531 | [稀疏八叉树占用基线](tasks/VW-531-paper-sparse-voxel-dag-octree-occupancy-reference.md) |
 | READY | VW-532 | [自底向上相同子树合并](tasks/VW-532-paper-sparse-voxel-dag-bottom-up-subtree-sharing.md) |
 | READY | VW-533 | [紧凑节点表与独立完整解码](tasks/VW-533-paper-sparse-voxel-dag-packed-node-table-and-decoder.md) |
@@ -1328,14 +1328,14 @@ Paul Merrell（2023），*Example-Based Procedural Modeling Using Graph Grammars
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-537 | [从真实向量建筑提取范例关系图](tasks/VW-537-paper-example-graph-grammar-actual-example-graph.md) |
-| READY | VW-538 | [可复用构件原语和连接端口提取](tasks/VW-538-paper-example-graph-grammar-primitive-interface-extraction.md) |
-| READY | VW-539 | [局部相似的规范化匹配](tasks/VW-539-paper-example-graph-grammar-local-similarity-canonical.md) |
-| READY | VW-540 | [含闭环的图语法规则推导](tasks/VW-540-paper-example-graph-grammar-cycle-aware-rule-induction.md) |
-| READY | VW-541 | [角度图的非网格几何落位](tasks/VW-541-paper-example-graph-grammar-angle-graph-coordinate-fit.md) |
-| READY | VW-542 | [局部语法与装饰构件的语义挂接](tasks/VW-542-paper-example-graph-grammar-style-aware-decoration-rules.md) |
-| READY | VW-543 | [有界随机变体与玩家锁定约束](tasks/VW-543-paper-example-graph-grammar-bounded-rule-variation-and-user-locks.md) |
-| READY | VW-544 | [范例语法多样性与真实来源的独立门禁](tasks/VW-544-paper-example-graph-grammar-independent-graph-grammar-acceptance.md) |
+| REVISE | VW-537 | [从真实向量建筑提取范例关系图](tasks/VW-537-paper-example-graph-grammar-actual-example-graph.md) |
+| REVISE | VW-538 | [可复用构件原语和连接端口提取](tasks/VW-538-paper-example-graph-grammar-primitive-interface-extraction.md) |
+| PARTIAL | VW-539 | [局部相似的规范化匹配](tasks/VW-539-paper-example-graph-grammar-local-similarity-canonical.md) |
+| REVISE | VW-540 | [含闭环的图语法规则推导](tasks/VW-540-paper-example-graph-grammar-cycle-aware-rule-induction.md) |
+| PARTIAL | VW-541 | [角度图的非网格几何落位](tasks/VW-541-paper-example-graph-grammar-angle-graph-coordinate-fit.md) |
+| PARTIAL | VW-542 | [局部语法与装饰构件的语义挂接](tasks/VW-542-paper-example-graph-grammar-style-aware-decoration-rules.md) |
+| REVISE | VW-543 | [有界随机变体与玩家锁定约束](tasks/VW-543-paper-example-graph-grammar-bounded-rule-variation-and-user-locks.md) |
+| REVISE | VW-544 | [范例语法多样性与真实来源的独立门禁](tasks/VW-544-paper-example-graph-grammar-independent-graph-grammar-acceptance.md) |
 
 
 **22:50 VW465–472 分层都市独立结案**：8/8原件、候选tree匹配，15/15原样测试（提交报告8/8为文件数），470/471 PARTIAL，其余6 REVISE。原任务均已记录明确差距。真实城市生成与独立A/B/A，不改生产，GPU/实战WAIT_INPUT。
@@ -1389,3 +1389,25 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - VW-518 PARTIAL：Lambert单项可量化漫反射变化，但roughness=0/1完全同结果，残缺/非单位输入ndotl>1、NaN被吞成0；尚无真实材质角色、镜面/粗糙度与像素，非完整都市材质敏感性。
 - VW-519 PARTIAL：真实23160条全有效normal.f32 277920B→49231B与8bit实际pack一致；80%有效掩码实际39967B却仍算49231；负header及小数count给出负总字节。仅可信全有效CPU字节估算，不是实际上传或GPU收益。
 - VW-520 REVISE：独立Node24三次真实capture A1(seed11)/B(seed17)/A2(seed11)及实际量化B可测，但候选接受fake/garbage/fake+wrong base、以不相关seed17 B卡位、A2直接复制均PASS。必须真实独立A2、同源真实B解码、源/版本/空间及全部必需缓冲/身份绑定，拒绝无证据通过。
+
+**2026-12-26 08:45–08:50 独立复核 VW-521～530（不含531～536）、537～544：** 18/18独立原件SHA/字节/精确候选tree匹配；25/25原始unittest通过（按实际测试方法计数，非回执报告的文件数）。Node24.24固定main `9b03fe4` 实际独立 A1(seed11)/B(seed17)/A2(seed11) 387/578/387件，4,644/6,936/4,644三角；七缓冲A1=A2逐字节匹配，B皆不同。18项候选并未实现真实源采集/联机；仅独立证据使用R3，不能视为候选实际处理。9 PARTIAL、9 REVISE。P1的537/538仍优先修真实范例图及端口；优先级不等同就绪，不自动派返工。全部详细反例记于原任务：
+- VW-521 REVISE：仅检查自报target与replica_id；真实R3未被消费，ghost/缺命令ID/伪world/负revision仍ok。需真实墙窗装饰成员、源版本和字段级权限校验，不能用自报target证明写入边界。
+- VW-522 PARTIAL：以4个真实成员ID构造16个集合，独立4096组三集合并集交换/结合/幂等皆通过；空状态、同ID异payload仍合并，缺作者/计数/版本及规范序列化。仅留G-Set数学内核。
+- VW-523 PARTIAL：用真实玻璃成员ID的唯一tag并发添加/观察删除可保留新tag；不同真实玻璃/灯具复用同tag时删玻璃导致灯具也消失。需全局唯一或命名空间tag、版本、真实装饰引用及多端回放。
+- VW-524 PARTIAL：普通向量钟严格支配/并发保留内核可留，但交换两个输入产生不同序列表达，负计数和同一时钟冲突值通过；缺真实成员/字段域/规范排序、来源与冲突表达。
+- VW-525 PARTIAL：三事件依赖DAG六种投递次序全得a,b,c；重复a被投递两次仍ok，负epoch亦ok，无真实三复制端/因果向量状态。须去重、拒非法epoch/计数/循环并记录未送达。
+- VW-526 PARTIAL：普通悬空边与自环检测有用；真实玻璃和窗框ID的重复节点/重复边同ID、空图仍ok，未核world/版本/真实关系及冲突。仅留有限引用检查。
+- VW-527 PARTIAL：普通ID差集与数量提示可留；同ID不同payload重复返回，分数预算接受，fallback只布尔提示并仍返回全delta；无删除标记、实际字节/峰值/重连状态或真实历史确认。
+- VW-528 REVISE：单空副本+两份假authority字符串、重复ghost与缺失副本均PASS；未执行真实三端事件、真源A/B/A或七缓冲；必须独立实际生成、有效集合/规范状态及版本证明，拒伪A2与漏覆盖。
+- VW-529 REVISE：只有尺寸/坐标范围计数；4.5尺寸和0.25坐标、bool尺寸空数据均valid，真实R3成员不能直接消费；未绑定两seed七缓冲/区域原点尺度、真实成员和UNKNOWN。需严格采样合同与真源。
+- VW-530 REVISE：六邻域已有二值集合的表面提取，2³全部256集合结果符合该有限域，但非三角到单元采样，0.5坐标/无源空集接受；须真实两seed不同分辨率、斜面/薄玻璃、边界接触独立真值，单元可追溯。
+- VW-537 REVISE：实际任务P1。真实seed11 R3 387成员/4644tri直接输入缺id/kind拒，seed17 578/6936；只有人工nodes/edges检查，无实际提取。跨world ghost边/缺rel与bool ID均valid。须真实源点边面/有向邻接/角色及独立两风格、真实轮廓与窗洞验收。
+- VW-538 REVISE：实际任务P1。真实R3窗框成员因无预填ports被拒，ghost端口NaN法线/默认attach及bool法线被接收；未从原始轮廓提取有向端口/位置/长度与角色。须真实端口、源身份和正反向独立几何；拒无效、跨层与不完整。
+- VW-539 PARTIAL：普通标签排序保持排列等价，但int 1与字符串1签名相同、None静默转字符串；无源ID/方向/几何及小图独立同构。只留有限字符串邻域签名。
+- VW-540 REVISE：只有DFS检环，合法四边闭合轮廓返回rule_safe=False，空图反而True，1500链抛栈溢出；未实现可保留闭环的接口替换与推导、内外环和预算。
+- VW-541 PARTIAL：360组普通标量角偏差独立sin/cos真值最大1.11e-15，极端有限±1e308溢出成NaN及bool仍接受；未求连续二维坐标、闭合/长度/自交与真实源。仅留有界标量角差。
+- VW-542 PARTIAL：仅按style过滤排序，unknown风格下两条同ID ghost、负长/零长规则仍选；无真实范例端口挂接、比例、材质角色或冲突约束。可留普通标签筛选。
+- VW-543 REVISE：max_steps=1仍改20项，锁定当前越界999/未知锁/NaN均标locked_respected；无seed/搜索/真实规则与几何，须实际有界候选生成、锁定合法性及无解拒。
+- VW-544 REVISE：仅hash A1/A2与B不等；空A、NaN ghost B/fake base及真实seed17非新图与复制A2均PASS。必须真实独立A1/B/A2、连接与连续坐标候选，约束、源身份、全部七缓冲和非零覆盖；不能把换seed当规则创新。
+
+真实GPU/浏览器/实战/联机 WAIT_INPUT；未改产品，未推main。研究378项：72 PREP_REVIEWED / 226 PARTIAL / 58 REVISE / 22 READY。553项优先级仍14/54/264/221。
