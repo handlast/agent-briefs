@@ -1582,7 +1582,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 
 **2026-12-26 21:52 P3 分层深度图 VW-553–560 来件静审**：8/8 附报 SHA256/字节一致，含报告共247,330 B。提交方17项（3+7×2）测试与独立树尚未根复跑；只新增 docs/tests/tools。8份各自重复捕获/核心，未形成生产链路。READY/P3不变。
-- 553：实际调用 planDistrict→generateBuilding→bakeSector 与 CPU 有理射线参考值得保留；只采样部份像素，成员ID上界/实际像素证据未绑定；不等同屏幕深度。
+- 553：实际调用 planDistrict→generateBuilding→bakeSector 与 CPU 标量射线参考值得保留；只采样部份像素，成员ID上界/实际像素证据未绑定；不等同屏幕深度。
 - 554/555：坐标投影、同成员近深度合并是候选离线内核，源/frame、颜色和身份全量一致性未由独立权威门禁保证。
 - 556：SHA256/长度检查有价值，解码允许跳过中间样本、无深度/标志严格检查，sample struct 实际15字节而预算假定16。
 - 557/558：点采样及深度合成可保留；近样本仍能覆盖跨深度跳跃，不保证真实边界；合成未约束完整色域与独立身份。
