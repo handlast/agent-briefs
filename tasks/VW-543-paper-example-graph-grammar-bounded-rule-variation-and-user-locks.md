@@ -26,3 +26,9 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215`，独立候选 SHA/字节/tree 一致；同批原单测 20/20（实际方法数）。
 - 简单max_steps/seed修复，但999→999.1无界，传迭代器锁[0]被消耗后仍修改锁定项，locked_respected=True。
 - 保留原编号、原优先级和已有可复用原型，不视作生产可用；GPU/浏览器/实战 WAIT_INPUT，不自动派发。无产品改动。
+
+
+### 2026-12-26 10:14 v3独立复核：REVISE
+- 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
+- 迭代器锁与边界检查已修，但100到100零变化仍称changed_indices=[0]，缺实际合法规则/几何搜索及无解处理。
+- 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
