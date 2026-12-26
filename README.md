@@ -220,7 +220,7 @@ E1/E2 两份独立补丁及报告13,645B；原件两SHA与字节精确，各自�
 | RELEASED | VW-167 | [街景设施与植被的自然分布公式草稿](tasks/VW-167-streetscape-organic-layout-formula-drafts.md) |
 | RELEASED | VW-168 | [远近细节、资源预算与质量取舍公式草稿](tasks/VW-168-visual-detail-budget-formula-drafts.md) |
 | PREP_REVIEWED | VW-169 | [12/15/20万档位后端性能拐点归因](tasks/VW-169-ward-capacity-backend-root-cause.md) |
-| READY | VW-170 | [前端缓冲扩容与真实画面耗时拐点](tasks/VW-170-ward-capacity-renderer-root-cause.md) |
+| PARTIAL | VW-170 | [前端缓冲扩容与真实画面耗时拐点](tasks/VW-170-ward-capacity-renderer-root-cause.md) |
 | PREP_REVIEWED | VW-171 | [网络与前后端同步成本拐点](tasks/VW-171-ward-capacity-wire-root-cause.md) |
 | PARTIAL | VW-172 | [容量档位×模块热力图与稳定性判断](tasks/VW-172-ward-capacity-hotspot-heatmap.md) |
 
@@ -1535,3 +1535,6 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - VW-537 PARTIAL：A两真实seed 387/578件、1467/2248候选边，原R3 ID全匹配965件，包围盒误差≤1.757e-6m且明确0已证实共边；伪rel=COPLANAR_SHARED_EDGE仍通过，不能作实际邻接真值。B跨world同楼名的造假shared_edge仍verified。A几何源可用为PARTIAL（原REVISE→PARTIAL），P1不变。
 - VW-538 PARTIAL：A两seed实际R3 965成员source_geometry逐项一致，2322/3468=5790端口全部匹配真实bake面平面及方向，最大误差1.7564e-6m，0错位/法线反向；但将端口中心改[999,999,999]仍validate_ports空错误，缺真实面约束及长度/宿主。B只接受手造local_size/center，ghost不传valid_members时仍EXACT_ORIENTED_FACE_PORTS。保A提取核为PARTIAL（原REVISE→PARTIAL），P1不变。
 研究378项72PREP/228PARTIAL/56REVISE/22READY（537/538两项从REVISE转PARTIAL，其他不变），另3早期REVISE。553项分级14/54/264/221不变。前置批次已收齐并复核；高等模型仍未启动，原始源/权威/产品 main 未动。GPU/实战/联机WAIT_INPUT。
+
+
+**2026-12-26 20:40 VW-170 只读返稿 PARTIAL（P1 不变）。** 基线 `a47c6e5` 与当前 `c24d267` 的 renderer 与 visible-instances 两文件 blob 逐一相同；核实 100,000 起始容量、超限 ×1.25、可见流在下次 prepareView 重建、版本变触发全槽扫描且回退不缩容。三份报告/JSON 原件 25,717 B 校验一致，未运行外部改名脚本。提交方 9 档仅 CPU JS 汇总：93,220 / 100,000 转镜头 p95 2.1642 / 2.3901 ms，180,000 4.6018 ms，250,000 5.4858 ms；250,000 单槽 delta p50 5.2898 ms；100,001 的 13.6716 ms 是静止阶段 max，不能断言由 GC/重分配造成。真实样本仅 174–471 槽，九高档未给真实 VEC1 原件且 125,002/125,003 各从 100,000 初始容量起跑，未验证同一实例第二次扩容；无原始逐帧时序、硬件 GPU、浏览器或 VW-170 新增 frameKeys 反例修订，不能称 244 Hz 实机最稳或完整通过。保留早期 CPU 审计线索，不合入/不重复派发；正式高档独立验证与真实资产仍 WAIT_INPUT。
