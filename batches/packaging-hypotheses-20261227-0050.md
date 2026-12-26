@@ -79,3 +79,22 @@ Astra 第一轮已完成 FREEDRAW-1（**PARTIAL**，不是生产合入或全功�
 3. **#143 Khronos [EXT_mesh_gpu_instancing](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Vendor/EXT_mesh_gpu_instancing/README.md)**，Transformation Order、Motivation：原型与实例变换数据分离，属性行数一致，矩阵有明确组合顺序；大场景巨型合批可能降低裁剪效率，适合比较空间小组与单一大组。映射 VW170/154/565/582、已有家具批次；原逐件基线与合批在真实几何/身份/材质完全等价时比较传输字节、创建成本、同机位有效绘制/上传，未知或跨组错误拒绝。当前批次只证明 CPU 几何等价，尚无真实 GPU、实例化收益；不改格式、不直接采用扩展。
 
 研究总计143份，登记578项，无新编号、分级或重复派单。先保留当前可调用家具模块，再视真实资源瓶颈安排复验；不为理论优化新开一次高模。
+
+
+## 2026-12-27 03:20 | ROOF-EDIT-1：已可调屋顶与真正斜面入口缺口
+
+Astra 独立基线 c24d267/tree031f1e56c44b5c59385326641c1f3e8a7841e388，候选索引树 04667cfadaa68c4d94c3cf5316e5ed7712f6bd6b。通用调用 `tools/vw_roof_edit/index.mjs` 的 `buildRoof(config, edit)`；真实 planDistrict→generateBuilding 读取实际顶层边界及标高，deck 真实 aCol/aSem，Three r180 消费。可调整楼体宽、深、位置、方向、坡度、出挑；矩形四坡、方形单顶，近方形宽深差 (0, 0.02m) 暂拒。真实 nw_01/nw_03 零出挑四角、配色和语义与原缓冲匹配，16×10→10×16→16×10 屋脊 X→Z→X，独立 A/B/A 哈希恢复；30/30 真地块默认构造。两阶段原测 10/10，最终交付 11 Python +13 Node =24/24（不重复累计），四原件原树4/4，正向重放/反向回退。上游逐字节核对四件 SHA；累计 patch 43979 B / aa8a349b21353d92cda83cc43ef62d0784ef91b87b7a8925144525f0ca24cbd7，未独立执行。
+
+### 精确采用与拒绝（原476不作为运行依赖）
+- VW473 部分采用。原件重叠边/非相邻触边仍返回正面积；封装四角核对及拒非矩形，不伪称任意轮廓。
+- VW474 仅矩形骨架。原凸内缩会接收凹五边形，禁止在当前入口使用。VW476 给定事件的同刻分组不构成屋脊拓扑，两个远离位置同刻归组不能作为几何连接依据。
+- VW477 矩形原坡面保留，方形原路径退化修成单顶四面；开口檐缘四边，不是封闭体。与源半边及几何重新比对。原模块函数兼容，限定采用。
+- 真斜面目前不能直接由 city/bake.mjs、form/mesh.mjs 固定截面沿 Z 挤出接口消费。需要正式几何入口而非仅加 Three 显示片；现有屋顶设备未替换、实际游戏UI、完整仓、GPU、逐帧性能均 WAIT_INPUT。同步 Python 子进程不是拖动实时快路径。
+- 真实准备方向：现有 VW475/478/479/480 状态 REVISE；不是新增编号。475 凹轮廓分裂真实输入后再处理，不能把事件聚合当骨架；478 合法编译入口/真实三角来源与材料身份优先，禁止将可见坡面宣传成正式向量编译完成；479 已有真实矩形可回调，先确定支持输入与更新/取消/独立回退的边界，待旧原件；480 区分闭网与开口坡面、独立真值与受支持域，别复制 A2。不重复派之前已发的 22:09 批次；将本真实缺口作为后续验收/有原件再派的条件。
+
+### #144–146 三份来源（仅用于虚构游戏造型与编辑）
+- #144 Fernando Cacciola、Sébastien Loriot、Mael Rouxel-Labbé，CGAL 6.2.1 [2D Straight Skeleton and Polygon Offsetting](https://doc.cgal.org/latest/Straight_skeleton_2/index.html)，Straight Skeleton / Weighted / Advanced。原轮廓边内缩时的事件与几何分区相关，并非只按时刻排序；支持域有限，接近重合时构造精度会影响拓扑。对应 473/474/475/476/477/480：方形与狭长轮廓等真实装饰几何的输入、输出覆盖与明确拒绝断言；已具备矩形阶段，不因研究而冒称任意屋顶可用。该文档是既有#38论文的实现补充，不当作第二篇原论文，不强加依赖。
+- #145 Jonathan Richard Shewchuk (1996), *Triangle: Engineering a 2D Quality Mesh Generator and Delaunay Triangulator*, LNCS 1148:203–222，DOI 10.1007/BFb0014497（[作者全文](https://www.cs.cmu.edu/~quake/tripaper/triangle0.html)，[Springer 目录](https://link.springer.com/book/10.1007/BFb0014474?page=2) 的对应章链接已核，章节页面未独立打开）。借鉴受约束边界与内部孔洞的显示网格表达，区分外形输入、三角剖分结果与真实开口；现有 VW177/183/313/475/477/480。对比原多边形面积、真实边界覆盖和内部空洞，不接受缺面、重复索引、非有限值或假闭合；只使用论文思想，Triangle 许可不等于可嵌商业游戏，不复制或引入第三方库。
+- #146 OpenUSD 24.08 [UsdGeomMesh](https://openusd.org/24.08/api/class_usd_geom_mesh.html)，Detailed Description / ValidateTopology / HoleIndices。共享顶点与每面属性不同层级，基础索引长度/范围检查仅必要条件；孔标记可以只是不可见，不等于真实几何空域。映射 VW149/108/155/403/478/480：真实坡面位置、索引、face/member 来源、每面法线/材质以及共享边；拒错误索引、重复退化面和假显示洞口，输入可表达性不够先 WAIT_INPUT。不得将简单索引校验当作完整拓扑正确证明，暂不引入 USD 或新格式。
+
+累计 146 份来源、578 个登记任务；无新号、无重复派单、无分级变化。先利用成熟可调用矩形屋顶，补足正式入口时再讨论更复杂屋顶与联动规划。
