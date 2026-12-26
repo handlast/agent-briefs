@@ -26,3 +26,9 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 基线 `9b03fe4767bcee809bf2a7d79878bca23d84a215`，独立候选 SHA/字节/tree 一致；同批原单测 20/20（实际方法数）。
 - 387真实成员都可读，但1548/1548端口中点落在各成员真实AABB之外，最大47.7127m；误将局部二维轮廓当世界XY并旋转，真实轴系不符，ghost端口仍valid。P1不变。
 - 保留原编号、原优先级和已有可复用原型，不视作生产可用；GPU/浏览器/实战 WAIT_INPUT，不自动派发。无产品改动。
+
+
+### 2026-12-26 10:14 v3独立复核：REVISE
+- 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
+- 两seed 1548/2312端口均在真实AABB内，旧坐标错位表面修好，但全部改用盒四轴面，不是实际轮廓；45°旋转4m×0.2m薄墙端口距中心横向1.05m（半厚0.1m），伪nonexistent member仍valid；P1不变。
+- 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
