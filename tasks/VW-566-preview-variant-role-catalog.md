@@ -22,3 +22,7 @@ OpenUSD 官方教程 Authoring Variants，24.08 版本：https://openusd.org/24.
 PARTIAL：part.poly/origin/z已不共享，但输出paletteColors、spec、instances仍与原对象同一可变引用，需快照/所有权边界（不能改原楼）。保留角色换色。
 九份R2原件和报告10/10字节/SHA、9/9独立基线树及反向应用、原自测9/9（真实Node24/Three r180）；7个不涉及grammar的联合树 c38cec3a791957cc14b0cd4a3072291c58ace912，另加588八件 ea193a5ee2251f43c30411468aed345c936c6a7b；590不能直接共同应用，grammar.mjs:222冲突。保留旧反例真实修复及合法核心，独立定向4 REVISE、5 PARTIAL；GPU/浏览器/生产WAIT。
 详见[本批精准返工](../batches/helium-rework-r2-20261227-1050.md)。保留已证部分，不重写、不认定生产通过。
+
+
+## 2026-12-28 03:20 共同封装准备（未新派发）
+PARTIAL不变：真实角色目录及实际候选方案可保留；旧paletteColors/spec/instances别名不代表独立快照。仅支持明确数据复制，与ENGINE角色色/局部覆盖同源，真实两楼改方案/改返回值/清除恢复，检查原楼与非目标不变。 [三源与候选复验矩阵](../batches/research-20261228-0320-appearance-history-reversible-state.md)。

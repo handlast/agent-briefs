@@ -19,3 +19,7 @@ Robert Nystrom (2014), Game Programming Patterns, Command（作者书稿，非�
 实际失败：真实createAtomicAppearanceGroup()；同一member先组A设0x112233，后组B设0x445566，调用A.undo()实际变13946823（旧色），覆盖了B。
 验收边界：旧命令拒绝或明确版本化冲突，不覆盖最新状态；正常按序撤销与其他成员未选状态保持；重复/跨楼错源组必须拒。
 本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
+
+
+## 2026-12-28 03:20 共同封装准备（未新派发）
+REVISE不变：历史A→B后旧A直接undo覆盖B是真旧反例。统一ENGINE当前写色会话、原子回退及失败不移历史，真实两楼、多目标/跨源/失效版本、按序撤B再撤A，实际缓冲恢复；不承诺选择性撤销。 [三源与候选复验矩阵](../batches/research-20261228-0320-appearance-history-reversible-state.md)。

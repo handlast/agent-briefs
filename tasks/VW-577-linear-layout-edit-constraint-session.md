@@ -17,3 +17,7 @@ Greg J. Badros, Alan Borning, Peter J. Stuckey (2001), The Cassowary Linear Arit
 
 ## 2026-12-28 01:20 E组新增实际复验（REVISE）
 缺右边距仍创建会话，propose后cancelPending仍修改。复用已有事务接口，锁定旧例保留。 保留6/6原测；见[三源与五项新反例](../batches/research-20261228-0120-required-layout-and-projection.md)。积累共同封装，不重复派、不增加编号、不推main。
+
+
+## 2026-12-28 03:20 共同封装准备（未新派发）
+REVISE不变：保持旧锁定冲突与最新缺边距/cancel真实反例。复用可验证编辑会话，合法提交与锁状态独立，取消恢复上次合法proposal，失败不移历史。不增加非真实约束支持。 [三源与候选复验矩阵](../batches/research-20261228-0320-appearance-history-reversible-state.md)。

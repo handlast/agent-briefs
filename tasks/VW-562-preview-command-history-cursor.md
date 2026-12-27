@@ -14,3 +14,7 @@ Robert Nystrom (2014), Game Programming Patterns, Command（作者书稿，非�
 ## 共同约束与交付
 固定产品 main `c24d267347167d932f0bc8b84139ff7ddfd53852`（tree `031f1e56c44b5c59385326641c1f3e8a7841e388`）。从实际 `web/tw-buildings/city/district.mjs:planDistrict`、`grammar.mjs:generateBuilding` 与 `bake.mjs:bakeSector` 获取真实成员、缓冲；使用 seed11 和至少另一真实楼作例。已有 VW425/R3 可作为静态来源门禁，不能把复验报告当实际新画面。若需要不同实际源，报告其路径、hash及运行命令；缺输入标 WAIT_INPUT。三层独立候选不在main且不得凭空假设可用。
 独立新增 `web/tw-buildings/research/vw-562/`（用实际编号替换ID）及必要独立测试/文档，不改生产核心、现有工具、真实游戏权威或碰撞；不涉及现实工程/武器、不自行派代理、不推main/建远端分支/PR。只有浏览器真实采集才称像素证据；软件WebGL不是原生GPU。完整独立纯文本patch、精确基线/候选tree、SHA256、字节、实际命令、实际来源、结果与未测项；可视化成果用实际截图或可运行预览，不用合成数据冒充真实产物。若条件不足则真实部分交付+WAIT_INPUT。每项独立交回，所有者手动确认发邮件。
+
+
+## 2026-12-28 03:20 共同封装准备（未新派发）
+PARTIAL不变：历史游标必须与同一真实颜色事务的成功结果一起提交。三笔→撤两→重做一→新编辑，丢弃旧redo尾且失败不移游标；新加载版本不能用旧键。UI/GPU/生产WAIT。 [三源与候选复验矩阵](../batches/research-20261228-0320-appearance-history-reversible-state.md)。
