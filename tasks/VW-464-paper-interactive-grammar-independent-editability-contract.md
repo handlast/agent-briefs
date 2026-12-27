@@ -42,3 +42,7 @@ REVISE不变。不能用复制A2/新token/自报摘要证明重跑；由当前�
 
 ## 2026-12-28 06:20 A3 共同封装已领取
 唯一Astra High Standard 已开始真实独立A/B/A静态复跑，复用归档A1/A2，现状态REVISE/P0不改、勿重复领，等待实际独立证据。不修改旧固定源pin或生产main。 [夜间共同接口计划](../batches/cloud-astra-shared-interface-roadmap-20261228-0029.md)。
+
+
+## 2026-12-28 06:32 EDITABILITY-ABA-1独验归档（静态PARTIAL，完整P0仍REVISE）
+真实独立三次同进程源及A1/A2共同消费、七缓冲A2差异0，46项、前置60+58项、22脚本根验；额外seed37双LOD通过。本工具不接受外部伪A2、仅实际当前静态改色范围。跨进程、宽深/高度、真实UI、旧固定源、GPU、生产WAIT；不升完整状态，没有重复领旧片。 [实际归档与边界](../batches/editability-aba-1-packaging-20261228-0632.md)。
