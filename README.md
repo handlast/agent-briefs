@@ -9,7 +9,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。616 个登记编号已完整映射：P0 17、P1 93、P2 285、P3 221（12-27 11:20新增真实轮廓与墙体工具）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。625 个登记编号已完整映射：P0 17、P1 98、P2 289、P3 221（12-27 12:20新增分层种子与风格工具）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -22,6 +22,9 @@
 
 
 
+
+## 2026-12-27 12:20 双模式种子/风格最新批次
+[9项新任务](batches/seed-style-dual-mode-20261227-1220.md)：625唯一号 P0=17/P1=98/P2=289/P3=221。真实city仍把街根seed传给所有楼体，lot.seed改变不生效；先种子端口、风格解析、实际字段能力，旧格式和真实七缓冲保留。不重做589/174/179/619/612；6项可领取（其中3 P2仅人工）、3 WAIT。三份新来源：198聚落分层、199 CGA style、200地方建筑规则。先共用工具，后批量建筑样板。
 
 ## 2026-12-27 12:10 最新 R2 状态（覆盖下方旧批次状态）
 [六项R2独立复验](batches/profile-opening-r2-20261227-1210.md)：615/616/617/621有限通过，619/620精准返工；六补丁联合6/6、加588/590联合8/8。真实588改高到groundH8→620顶标高8.16，25壳体件；仍缺真实版本绑定/全有限规格校验。上批460/462/569/588/594/597/599/604已PREP，勿重复认领。387未封装候选=70 PREP/234 PARTIAL/83 REVISE，非可直接采纳数。P3零READY，616编号分级不变，产品main未变。
@@ -1872,3 +1875,16 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 - 北京11:54 [14项独验](batches/profile-opening-rework-20261227-1154.md)：8旧返修有限通过，6新P1定向返工；15补丁联合29/29不等于真实UI/实战。先封装旧项，不重复造工具。
 
 - 北京11:50研究 [三份一手文档→六个既有P1返工](batches/research-20261227-1150-profile-boundary-identity.md)，不新增重复编号；未封装候选387。
+
+
+| 状态 | 编号 | 任务 |
+|---|---|---|
+| READY | VW-624 | [街区根种子与楼体种子明确分域](tasks/VW-624-city-seed-scope-routing.md) |
+| WAIT_INPUT | VW-625 | [街区内独立重生成一栋楼而不扰邻楼](tasks/VW-625-city-single-building-seed-override.md) |
+| READY | VW-626 | [可版本化的建筑风格预设和继承解析](tasks/VW-626-city-style-pack-resolver.md) |
+| READY | VW-627 | [风格字段真实消费矩阵与退回边界](tasks/VW-627-city-style-actual-capability-consumer.md) |
+| WAIT_INPUT | VW-628 | [同一建筑风格预设驱动真实构件参数](tasks/VW-628-city-style-to-geometry-parameter-bridge.md) |
+| READY | VW-629 | [傣族、佤族、拉祜族建筑语法的资料合同](tasks/VW-629-style-evidence-dai-wa-lahu.md) |
+| READY | VW-630 | [俄罗斯族、日本街头和美国街头的类型与地域参考](tasks/VW-630-style-evidence-russian-japan-us.md) |
+| WAIT_INPUT | VW-631 | [街区种子与地形语境的分层接入](tasks/VW-631-district-layout-style-context-bridge.md) |
+| READY | VW-632 | [气候与光影独立于文化造型的实际能力表](tasks/VW-632-city-style-climate-axis-boundary.md) |
