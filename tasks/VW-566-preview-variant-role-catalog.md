@@ -26,3 +26,7 @@ PARTIAL：part.poly/origin/z已不共享，但输出paletteColors、spec、insta
 
 ## 2026-12-28 03:20 共同封装准备（未新派发）
 PARTIAL不变：真实角色目录及实际候选方案可保留；旧paletteColors/spec/instances别名不代表独立快照。仅支持明确数据复制，与ENGINE角色色/局部覆盖同源，真实两楼改方案/改返回值/清除恢复，检查原楼与非目标不变。 [三源与候选复验矩阵](../batches/research-20261228-0320-appearance-history-reversible-state.md)。
+
+
+## 2026-12-28 06:20 已验A2接口下的历史准备（非新派发）
+目录仅展开当前真实可选角色/静态RGB，未具真实原子组前不直接批量写；返回palette/spec/instances独立或只读普通数据。两真实楼可作为B-HISTORY消费场景，不复制另一套写口。 [三源与实际待执行序列](../batches/research-20261228-0620-appearance-history-transition-tests.md)。本轮仅接口与历史证据核对，无新实测、旧状态/优先级保持。
