@@ -296,3 +296,7 @@ Astra 独立基线 c24d267/tree031f1e56c44b5c59385326641c1f3e8a7841e388，候选
 已实际发布 [VW593–604十二项独立P1/P2](preview-edit-input-20261227-1024.md)，其中593–599七P1、600–604五P2。总597项16/78/282/221。旧任务失败按 [精准返工](helium-rework-20261227-1024.md) 单列；不为新编号丢弃可信内核。处理两波10份实际回执：12/12附件、独立10树及正反应用匹配、联合tree526314085fc1c25d2f03ae2a75bb1fc1bf769b72、10组原测过；新增反例及原编号结论见README。合格原件进入私有封装池，不向用户逐批发送，不公开附件。第十一批材料工具之前发现真实颜色域差异，本轮591未传metal色槽，1451/1468与真实aCol差>1e-6，最大0.0009799216；基线实四槽复算max2.15e-8。588高度候选首层/occluder/instanced props不随改高、590标签仍由字符串猜测、460实际候选硬编、462自报宿主、569负旧revision；按原编号回修。
 
 VW586 TOOLCHAIN-JOINT-1已实做十一批候选joint tree d5fdbc1880f872af3ae1a4c2f68cf9896b3a0fc4；157原路径字节一致、11索引、178测（88Py+90Node）及11列二阶组合实跑，根四实际Library摘要吻合、未独立执行。提交方观察到台座原尺寸失配、立面host缺变更版本、实例批重复释放事件三个现实缺口，需要587独立判断影响及是否值得局部优化；未证实生产、GPU、UI。用户10:25明确不再逐批发补丁给他，内部保存再封装，未合格旧号打回；仅有真实必要性才优化。累计188份研究，主线未改。
+
+## 2026-12-27 10:50 新增实际编辑状态/显示稳定性与保存
+[605–614批次](batches/editor-lifecycle-source-20261227-1050.md)，10个新增：P0 605待真实两修订，P1 606–612七项READY、613待联合输入，P2 614人工指派，总607（17/86/283/221）；原9项R2独立复验4 REVISE、5 PARTIAL，实际588/590冲突同一grammar端口，按[精准返工](batches/helium-rework-r2-20261227-1050.md)复用原号。真实city createCity试验：setFlags({geo:true})使uFa全非有限；double dispose产生2事件、释放后setFlags仍接受。不重复造旧工具。先实际显示配置/生命周期及建造配方，后完整交互；不自动领待依赖项。
+本轮来源#189 [SCXML 1.0](https://www.w3.org/TR/2015/REC-scxml-20150901/)；#190 [RFC6902](https://www.rfc-editor.org/rfc/rfc6902)；#191 [r180 WebGLGeometries](https://raw.githubusercontent.com/mrdoob/three.js/r180/src/renderers/webgl/WebGLGeometries.js)，完整事件/前置匹配与释放边界，非新增性能优化平台。
