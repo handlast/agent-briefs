@@ -1,5 +1,7 @@
 # 自由建造联合消费：20:42 给 Helium 的前置分工
 
+**21:26 最新：636/657均已收到实际候选；真实联合18/18但独立交错编辑和失败原子性反例未过，两项REVISE，待单一Astra联合修复，不重复领取初版；659继续WAIT。** [详细独验](research-20261227-2120-edit-transaction-undo.md)。以下第一波为历史分工。
+
 所有者明确：自动种子遵守美术规则，玩家自由编辑只受真实合法性约束；封装是完成可调用工具，而不是造样板。现有工具公开归档前置：[固定归档提交](https://github.com/handlast/vector-world/tree/ea8f50b2325144eb2887f5431adf95d335512618/archives/verified-tools)，产品代码仍固定main c24d267347167d932f0bc8b84139ff7ddfd53852 / 031f1e56c44b5c59385326641c1f3e8a7841e388。MANUAL-PART-1 正向 SHA9dc2f2c38411e13811462cb7c4bb99788e4a94e08744ec138edd2863ec4bbe8c、tree ed96c4384e08ee049f480ff61d5dd29c7892e837；WALL-OPENING-1 正向 SHA98daf59dd2a262615b32bb7ef8ef98070f99b15c511d32b0a14b3f96544538fd、tree24667f1fb40b00c39b8a4f07d1c7302dca90c225；EDIT-INPUT-1 正向 SHA0ae8585667de6f990abe442f8a633cf3dc363dfa99e8bb7f281481d26f3417c1、tree400ad98081aafa410427925793c37716356cdade。三个真实包分别已有验收，根以同一干净基线顺序应用三个补丁（仅排除公用文档索引 docs/RESEARCH_TOOL_INDEX.md，保留其他原文件），实际合并 tree 9ac07578c5f6150eb7d1f28fccc874e9a8321e17；Node24、Three r180 三个目录测试共20/20通过。只是同树可调用、非完整联合用户事务，不宣称玩家UI/GPU/生产。
 
 ## 第一波，可并行的两个已有任务
