@@ -54,6 +54,8 @@
 
 **23:00** [STYLE-SOURCE-1 中断恢复独验](batches/style-source-1-recovered-20261227-2300.md)：34/34＋6楼12分叉，645/648限定静态PARTIAL，九套归档；[Helium冷启动综合测试草稿](batches/helium-cold-start-tool-acceptance-20261227-2300.md)等646/647真修后发（WAIT_INPUT）。产品main不动。
 
+**23:16** [R4独验第十套及647最后精准返工](batches/district-datum-r4-review-20261227-2316.md)：646 90/90 stock、0压扁、894真实附属记录同步，实际CPU下游及例子通过；646限PARTIAL归档。647跨块和招牌组通过但混合绑定3/3误报，原号精修R5，完成后发Helium冷启动。652/263，main不动。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
@@ -2028,7 +2030,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | 状态 | 编号 | 任务 |
 |---|---|---|
 | PARTIAL | VW-645 | [影格 V2 街段调性键与真实材质选择端口](tasks/VW-645-art-v2-district-tone-key-consumer.md) |
-| REVISE | VW-646 | [影格 V2 完整街段基准线与高低节奏候选](tasks/VW-646-art-v2-street-datum-height-rhythm-consumer.md) |
+| PARTIAL | VW-646 | [影格 V2 完整街段基准线与高低节奏候选](tasks/VW-646-art-v2-street-datum-height-rhythm-consumer.md) |
 | REVISE | VW-647 | [影格 V2 一街一主角及真实招牌取舍](tasks/VW-647-art-v2-street-focus-signal-budget-consumer.md) |
 | PARTIAL | VW-648 | [影格 V2 夜间三段亮度和成组亮窗显示消费](tasks/VW-648-art-v2-night-height-band-consumer.md) |
 | PREP_REVIEWED | VW-649 | [真实种子住宅屋顶坡度与朝向消费者](tasks/VW-649-house-roof-parameter-consumer.md) |

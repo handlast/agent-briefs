@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T23:00:00+08:00",
+  "updated_at": "2026-12-27T23:16:00+08:00",
   "snapshot": {
     "scope": "652 unique registered VW task files",
-    "briefs_commit": "81d576ce480e043503765c0281326aa2d3347a5b",
+    "briefs_commit": "8eb9925e9cbd97b56d46affc5aa21cd0e8c67cdf",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -46,7 +46,7 @@
   "blocked_status_overlay": {
     "current_readme": "39 88 148-149 151-156 592 605 618 622-623",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
-    "reserved_astra": "659/613/645/648 limited independently verified PARTIAL, nine tools archived; do not repeat. 646/647 targeted Helium REVISE, 637/638/656 WAIT actual dependencies. No high model running. Cold-start integrated acceptance WAIT_INPUT until 646/647 real verified.",
+    "reserved_astra": "659/613/645/648/646 limited independently verified PARTIAL, ten tools archived; no repeat. 647 alone narrow R5 REVISE on mixed emitter association, 637/638/656 WAIT actual dependencies. No high model running. Cold-start integrated acceptance waits 647 actual verified.",
     "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
   },
   "reference_overlay": {
@@ -1057,6 +1057,15 @@
       ],
       "change": "STYLE-SOURCE-1 recovered, independently verified limited PARTIAL, no rank change",
       "evidence": "batches/style-source-1-recovered-20261227-2300.md"
+    },
+    {
+      "date": "2026-12-27T23:16:00+08:00",
+      "ids": [
+        646,
+        647
+      ],
+      "change": "646 static PARTIAL archived, 647 R4 mixed-sign-emitter binding narrow R5 REVISE",
+      "evidence": "batches/district-datum-r4-review-20261227-2316.md"
     }
   ],
   "research_priority_overrides": [

@@ -1,6 +1,6 @@
 # VW-646｜影格 V2 完整街段基准线与高低节奏候选
 
-P1 / REVISE（21:44实际回件已复核，勿重复领取首版）
+P1 / PARTIAL（23:16 DISTRICT-DATUM-1 真实静态范围已独验归档；生产/实际屏幕WAIT）
 
 使用实际 ART-GRAMMAR-1 完整 planDistrict 与各 lot source spec/真实墙身高度；在切 count 前计算街段基座/冠部对齐或明确拉开，保留住宅低点与楼型比例，候选真正进入生成器而不是画标记。Opus 的0.8m及档位是美术目标，0.4m仅可选当前实战模数，不全局禁止尺寸。重点考察合法建筑身份、顶标高、开间和原地块；现有588/589/590相关内核先复用，禁止把凹壳/实心内核当真实门洞。相同 seed 不同 count 共享楼体与街段决策一致；对错街段、非法负/分数档超域、纯显示count导致邻楼改变三类反例；独立A/B/A。不要为达到样式重排真实道路或修改玩家未选楼。
 
@@ -23,3 +23,6 @@ R3三seed90栋474压扁归零，保留。真实变高后464实例、197光源、
 
 ## 22:50 三源及实际消费者补充
 实际三seed各10楼，27遮挡盒324三角/组，诊断统一Y后AO实际4298/4454/4458字节变、局部灯16/16变高、AC实例底层缓冲改；2D光场只依赖XZ所以必须不变。保留原瞬时强度/半径和附件比例，明确分段宿主与保守遮挡；真消费者实证、stock不漂、1/10/30、A/B/A，未证实屏幕标WAIT。 [报告](../batches/research-20261227-2250-attached-display-transforms.md)。保持P1 REVISE，不新编号或重复首版。
+
+## 23:16 R4 独立验收
+真实90/90 stock原字段不变、0压扁、464实例197光源233遮挡同步，实际CPU三组下游验证与10楼示例过关，独立正反树精确。[第十套归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/DISTRICT-DATUM-1)，[根报告](../batches/district-datum-r4-review-20261227-2316.md)。限定PARTIAL勿再领取静态范围，真实生产/屏幕仍WAIT。

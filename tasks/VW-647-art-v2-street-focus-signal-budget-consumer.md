@@ -23,3 +23,6 @@ R3预算1三seed实际箱面完整，保留。真实生成楼有block无lot，�
 
 ## 22:50 三源及实际消费者补充
 真实NW+NE输入 expectedBlock NW/allowCrossBlock false 三seed仍接受；真实b.block与lot源需显式绑定，不拿同block等同同街段、不得仅用名称判面。完整招牌分组保留，关联发光件一并处理（无可靠源关系WAIT，不猜），保持其他几何和灯。 [报告](../batches/research-20261227-2250-attached-display-transforms.md)。保持P1 REVISE，不新编号或重复首版。
+
+## 23:16 R4 独验：最后一个精修R5
+真实跨block3/3拒、箱面三seed完整、原测试2/2联合，全部保留。真实生成无绑定时WAIT已正确。三组混合输入压力测试，为一个真实sign-kind灯附明确被撤招牌ownerPartId，另一真实sign-kind灯无绑定；预算0后1个明确绑定灯移除，1个未知灯保留，却标BOUND及总状态BOUND_OR_NONE。**仅修该漏判**：在不完整/未知/错误归属情况下保守WAIT_INPUT，已知合法绑定单独移除；错楼/不存在组/owner冲突拒或WAIT，不能凭名称和距离猜，保留其它灯、零组孤儿/跨block/确定性和原测试。至少三独立反例全有绑定/部分绑定/错绑定或无绑定，实际三seed真楼，精确基线与逆向。不要重写646/645/648，不重复领原R4。完整街面真实性及真实屏幕仍WAIT。 [根报告](../batches/district-datum-r4-review-20261227-2316.md)。R5过关后发14项Helium冷启动综合验收。
