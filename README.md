@@ -28,6 +28,8 @@
 
 **20:27 主人明确归档规则**：所有者要求验收封装成果以后直接放仓库留档，不用在聊天中发压缩包。统一入口：[vector-world 独立工具归档分支](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools)，commit `b5eed32f2ff30563bc1a7c6d8a382437a32b7b83`，已回读14/14。WALL-OPENING-1 与 EYE-SOURCE-2 的可用正反补丁、指南、报告、例子及SHA均在此。这里是归档不是实际应用，不直接推产品main；以后已独立验收的纯文本小包在该独立分支追加，任何敏感/内部日志不公开。原报告的‘私有交付’描述是历史时间状态。Talos已取消，不派迁移任务。
 
+**20:42** [自由建造闭环分工](batches/free-build-closure-dispatch-20261227-2042.md)：MANUAL-PART-1/EDIT-INPUT-1归档放行，三包静态同树20/20；636/657 P1 READY可并行（同ID move/事务与墙洞局部薄适配），659等待636的真实共享事务。653/654/655既有并行备用；不新增编号、不重复领取。已授权执行者按最新表领取。产品main不动。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
@@ -1985,7 +1987,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PREP_REVIEWED | VW-633 | [真实向量部件的独立放置端口](tasks/VW-633-manual-vector-part-placement-port.md) |
 | PREP_REVIEWED | VW-634 | [相同模板多次放置的唯一实例与原型身份](tasks/VW-634-manual-copy-instance-identity.md) |
 | PREP_REVIEWED | VW-635 | [玩家按指定局部轴拉伸真实单件的尺寸端口](tasks/VW-635-manual-member-axis-resize-consumer.md) |
-| WAIT_INPUT | VW-636 | [空白画布放置、编辑、删除的真实向量集合](tasks/VW-636-manual-vector-collection-command-consumer.md) |
+| READY | VW-636 | [空白画布放置、编辑、删除的真实向量集合](tasks/VW-636-manual-vector-collection-command-consumer.md) |
 | WAIT_INPUT | VW-637 | [临时吸附与玩家确认的持久连接分离](tasks/VW-637-manual-snap-opt-in-persistent-link.md) |
 | WAIT_INPUT | VW-638 | [已确认连接关系下的共用尺寸联动](tasks/VW-638-manual-locked-relation-resize-consumer.md) |
 | WAIT_INPUT | VW-639 | [玩家将多个合法构件组合保存为可重用模板](tasks/VW-639-manual-group-template-relative-transform.md) |
@@ -2013,6 +2015,6 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-654 | [真实后立面槽位角色及受约束布局消费](tasks/VW-654-back-facade-bay-pattern-consumer.md) |
 | READY | VW-655 | [非主立面真实窗边与阴影层次消费者](tasks/VW-655-secondary-facade-window-trim-consumer.md) |
 | WAIT_INPUT | VW-656 | [自由建造临时对齐辅助线与可见建议消费者](tasks/VW-656-preview-snap-guide-real-consumer.md) |
-| WAIT_INPUT | VW-657 | [手动墙片与开口的真实坐标及锚定联合消费](tasks/VW-657-manual-wall-opening-anchor-consumer.md) |
+| READY | VW-657 | [手动墙片与开口的真实坐标及锚定联合消费](tasks/VW-657-manual-wall-opening-anchor-consumer.md) |
 | PARTIAL | VW-658 | [真实墙体矩形洞口与内外材质层联合消费者](tasks/VW-658-wall-opening-finish-joint-consumer.md) |
 | WAIT_INPUT | VW-659 | [玩家选材与真实厚度独立编辑消费](tasks/VW-659-manual-material-independent-thickness-consumer.md) |
