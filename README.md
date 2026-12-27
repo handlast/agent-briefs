@@ -9,7 +9,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。641 个登记编号已完整映射：P0 17、P1 112、P2 291、P3 221（12-27 15:24新增四项V2美术前置）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。643 个登记编号已完整映射：P0 17、P1 114、P2 291、P3 221（12-27 16:50新增两项住宅消费者）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -22,6 +22,9 @@
 
 
 
+
+## 2026-12-27 16:50 真实住宅HTML与屋顶三源研究
+[8栋真实预览独验及三研究](batches/research-20261227-1650-house-viewer-roof-variants.md)：HTML 13/13模块、8栋六缓冲及10612三角来源一致；屏幕/GPU未验。固定坡度与商业首层缺点明确。649/650 P1 READY，已有屋面与色板任务补实测；643登记/227来源，398候选不变。产品main不动。
 
 ## 2026-12-27 16:40 六项返修联合真复验
 [实际复验](batches/manual-style-eye-six-rework-20261227-1640.md)：6/6原补丁精确，独立正反及联合tree一致，4/4 JS脚本+9/9 Python；626/632有限离线PREP，另外4 REVISE，实际3→5→3m A/B/A恢复。398候选=73/243/82；另待住宅HTML。产品main不动。
@@ -1973,3 +1976,5 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-646 | [影格 V2 完整街段基准线与高低节奏候选](tasks/VW-646-art-v2-street-datum-height-rhythm-consumer.md) |
 | READY | VW-647 | [影格 V2 一街一主角及真实招牌取舍](tasks/VW-647-art-v2-street-focus-signal-budget-consumer.md) |
 | READY | VW-648 | [影格 V2 夜间三段亮度和成组亮窗显示消费](tasks/VW-648-art-v2-night-height-band-consumer.md) |
+| READY | VW-649 | [真实种子住宅屋顶坡度与朝向消费者](tasks/VW-649-house-roof-parameter-consumer.md) |
+| READY | VW-650 | [住宅入口与店面语义选择](tasks/VW-650-residential-frontage-entrance-consumer.md) |
