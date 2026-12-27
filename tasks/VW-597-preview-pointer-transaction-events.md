@@ -1,8 +1,13 @@
 # VW-597｜真实拖动指针捕获、取消和唯一提交
 
-状态：READY，优先级 P1。已获所有者授权的执行端按无重复认领状态领取。
+状态：REVISE，优先级 P1。已获所有者授权的执行端按无重复认领状态领取。
 
 #188 W3C [Pointer Events 3](https://www.w3.org/TR/2026/REC-pointerevents3-20260630/)（2026-06-30）。旧181/561事务逻辑不绑定浏览器事件，本任务仅做实际preview组件中的pointerId捕获/释放生命周期：pointerdown固定来源/版本，move只预览，up最多一次提交，pointercancel/lostpointercapture/Escape/detach取消且不遗留pending。绑定已有commit/cancel入口或真实依赖未到则只交事件组件。真浏览器事件有则复跑；无则清楚区分事件序列模型，异ID、重复up、移出画布、取消后迟到move不能改已提交状态。
 
 ## 共同交付
 独立基线 `c24d267347167d932f0bc8b84139ff7ddfd53852` / tree `031f1e56c44b5c59385326641c1f3e8a7841e388`，仅虚构游戏的城市预览/editor独立模块，不能改生产入口、权威几何、实战或现实结构/武器，不推main、不建远端分支、不自行派代理。仓内真实Three r180与实际city/app.mjs、render.mjs、bake.mjs/grammar.mjs复用，不新建假框架。缺其他回执不冒用，独立输入优先；可见像素/真实浏览器/GPU没测就WAIT_INPUT。至少真实正例与3独立反例、历史适用失败回归按[自测合同](../HELIUM-SELF-CHECK.md)，交最小独立纯文本patch、精确tree/SHA/字节、实际输入输出、命令、回退与未证边界，所有者人工确认回执。当前新任务不代替旧编号返工。
+
+## 2026-12-27 10:36 独立验收
+REVISE：pointerDown(clientX/Y=NaN,rev=1)接受，随后无坐标/无rev的pointerUp提交NaN；拒非法起点/缺固定版本，不得提交，保留生命周期核心。
+2026-12-27 10:36 北京，593–604两批全部收到：12独立patch+2报告，14/14附件字节与SHA一致，12/12单独树/逆向恢复一致，联合树4b1fe89a7d0ca15c45b0176fe98d4abc9d91febd；Node24真实Three r180合并后自带27/27通过，独立反例11 REVISE+1 PARTIAL。全数保留原件，合格核心可复用但不得宣称全工具可用。无真实浏览器/GPU/生产接入；不推产品main。
+详见[精准返工批次](../batches/helium-rework-20261227-1036.md)。不另建任务号，不认定原件已可接入。
