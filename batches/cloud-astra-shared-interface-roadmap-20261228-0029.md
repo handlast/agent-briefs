@@ -85,3 +85,7 @@ Work/Codex 5h 正常刷新为100%，周59%、credits0。GENERATOR-HEIGHT-TAGS-1�
 ## 06:58 VARIANT-ROLE-1结案
 第22套 VARIANT-ROLE-1 已根独验：566限定静态PARTIAL，47项及额外seed47 all/53 detail，413/322个适用件如实报告超限，显式组72/48顶点，仅颜色变化、撤销重做七数组精确。原8正12反通过，旧深拷贝修复保留，旧扩展字段和当前性缺口通过真实当前源规避。2–32件，64组既有容量；全楼/GPU/生产/旧425 WAIT。不重领，优先级不变。
 [报告](../batches/variant-role-1-packaging-20261228-0658.md)
+
+
+## 07:00 INSTANCE-APPEARANCE-1 已领取
+真实5h30%周33%，唯一云Astra High Standard。568实际原8正12反过，但真实bakeSector normal/aUv/aCol/aSem四属性各独改均仍显示intact；只限静态真实显示实例/资源隔离与诚实共享、成本，底层统一已验接口，安全共享未证即WAIT。基于VARIANT-ROLE树5eeaca23，不另领，待独验。原优先级与生产main保持。

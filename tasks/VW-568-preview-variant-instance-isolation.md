@@ -21,3 +21,7 @@ OpenUSD 官方教程 Authoring Variants，24.08 版本：https://openusd.org/24.
 
 ## 2026-12-28 02:50 封装准备补证（非新派发）
 REVISE不变。先复用已验DISPLAY所有权/ENGINE范围，区别共享只读底模与合法独立外观；旧normal反例及position/normal/uv/color/aSem/index逐项完整性和实际资源释放需真实复跑。无共享实例则不假称通过。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).
+
+
+## 07:00 INSTANCE-APPEARANCE-1 已领取
+真实5h30%周33%，唯一云Astra High Standard。568实际原8正12反过，但真实bakeSector normal/aUv/aCol/aSem四属性各独改均仍显示intact；只限静态真实显示实例/资源隔离与诚实共享、成本，底层统一已验接口，安全共享未证即WAIT。基于VARIANT-ROLE树5eeaca23，不另领，待独验。原优先级与生产main保持。
