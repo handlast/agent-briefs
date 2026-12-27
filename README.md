@@ -56,6 +56,8 @@
 
 **23:16** [R4独验第十套及647最后精准返工](batches/district-datum-r4-review-20261227-2316.md)：646 90/90 stock、0压扁、894真实附属记录同步，实际CPU下游及例子通过；646限PARTIAL归档。647跨块和招牌组通过但混合绑定3/3误报，原号精修R5，完成后发Helium冷启动。652/263，main不动。
 
+**23:20** [三源与冷启动执行规则](batches/research-20261227-2320-cold-start-consumer-contracts.md)：#264–266，实际调用合同、独立工作区和首次用户文档验证附加到14项草案。647窄R5等回，不抢跑；652/266，main不动。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
