@@ -12,3 +12,7 @@ Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012
 
 ## 2026-12-28 01:20 E组新增实际复验（REVISE）
 三实际轮廓编辑为三点共线，rect 3/3接受height=0。拒零面积候选。 保留6/6原测；见[三源与五项新反例](../batches/research-20261228-0120-required-layout-and-projection.md)。积累共同封装，不重复派、不增加编号、不推main。
+
+
+## 2026-12-28 03:50 共同封装前置补证（未新派发）
+使用同一实际局部轮廓和平面中的有序拓扑，校验去重、正面积及正宽高/半径；不能只比较点数。保留三seed零高矩形反例。现有几何编译或预览无法消费时只保留数学候选/WAIT，不替换权威。 详[三源与具体联合验证计划](../batches/research-20261228-0350-layout-feasibility-rank-and-topology.md)。仅历史反例与归档接口核对，无新实测、不更改原优先级与既有返工状态。

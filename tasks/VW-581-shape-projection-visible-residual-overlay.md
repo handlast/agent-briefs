@@ -17,3 +17,7 @@ Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012
 
 ## 2026-12-28 01:20 E组新增实际复验（REVISE）
 真实四点平移4e-7m、tol=1e-7，报告4违反但maxResidual=0。原始数值和显示精度分离，位移与约束残差分开。 保留6/6原测；见[三源与五项新反例](../batches/research-20261228-0120-required-layout-and-projection.md)。积累共同封装，不重复派、不增加编号、不推main。
+
+
+## 2026-12-28 03:50 共同封装前置补证（未新派发）
+独立保存真实位移 d_i 与形状条件残差 e_i；在未舍入数值上判定各自容差、计数和最大值，比对实际候选而不是自报。三seed 4e-7/tol1e-7旧反例保留，纯平移几何残差可为0，不能混报位移误差。仅格式化展示数值。 详[三源与具体联合验证计划](../batches/research-20261228-0350-layout-feasibility-rank-and-topology.md)。仅历史反例与归档接口核对，无新实测、不更改原优先级与既有返工状态。

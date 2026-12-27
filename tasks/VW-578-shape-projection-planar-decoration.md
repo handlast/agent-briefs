@@ -17,3 +17,7 @@ Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012
 
 ## 2026-12-28 01:20 E组新增实际复验（REVISE）
 真实立面锁前三非共线点，第四自由点z+.2m，明明存在平面却拒绝。优先判断固定点可行性，再投影自由点。 保留6/6原测；见[三源与五项新反例](../batches/research-20261228-0120-required-layout-and-projection.md)。积累共同封装，不重复派、不增加编号、不推main。
+
+
+## 2026-12-28 03:50 共同封装前置补证（未新派发）
+由 HOST 当前真成员及局部frame取得轮廓；先确定锁点自身的秩和共面可行性。三个非共线固定点定义平面，其余固定点独立验距离；自由点才投影。秩不足且无可确定的已声明模式返回不确定，不能猜平面、修改锁点或依赖最小二乘误差自报。保留三seed第四自由点反例。 详[三源与具体联合验证计划](../batches/research-20261228-0350-layout-feasibility-rank-and-topology.md)。仅历史反例与归档接口核对，无新实测、不更改原优先级与既有返工状态。

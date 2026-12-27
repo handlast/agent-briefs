@@ -15,3 +15,7 @@ Greg J. Badros, Alan Borning, Peter J. Stuckey (2001), The Cassowary Linear Arit
 
 ## 2026-12-28 01:20 E组新增实际复验（REVISE）
 实际三seed要求两边距各0.6W却ok、剩余宽负。校验联合硬条件及正整数开间、正开间宽。 保留6/6原测；见[三源与五项新反例](../batches/research-20261228-0120-required-layout-and-projection.md)。积累共同封装，不重复派、不增加编号、不推main。
+
+
+## 2026-12-28 03:50 共同封装前置补证（未新派发）
+在有限线性合法域先枚举真实支持的正整数开间 n，并对 L+R+n*b=W、正宽和原上下界逐项联合验证。求解成功和软偏好得分均不能代替可行性；明确区分边界合法/无解，锁定与取消不改当前记录。Phase I 只作思想参考，不引入新求解依赖。 详[三源与具体联合验证计划](../batches/research-20261228-0350-layout-feasibility-rank-and-topology.md)。仅历史反例与归档接口核对，无新实测、不更改原优先级与既有返工状态。

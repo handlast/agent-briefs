@@ -14,3 +14,7 @@ Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012
 实际失败：alignDecorationSeam([[0,0],[1,1]],[0,[NaN,0]]) 返回aligned=[[NaN,0],[NaN,1]]（JSON null）。
 验收边界：非有限输入、非整数/重复或无效索引拒绝且原候选不变；检查固定端点不变、合法独立虚拟装饰编辑、跨对象不串联。
 本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
+
+
+## 2026-12-28 03:50 共同封装前置补证（未新派发）
+显式连接关系绑定真实当前成员引用、实际局部点索引与锁状态；仅调整选中的自由端点，拒跨源同名键、固定端点冲突、NaN、缺索引及无定义连接，原样保留。当前旧修复仍待同源联合验收，不改状态。 详[三源与具体联合验证计划](../batches/research-20261228-0350-layout-feasibility-rank-and-topology.md)。仅历史反例与归档接口核对，无新实测、不更改原优先级与既有返工状态。
