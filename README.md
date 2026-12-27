@@ -14,8 +14,10 @@
 
 **18:50** [三源与实际吸附/自由构件取证](batches/research-20261227-1850-snap-dragging-real-consumer.md)，真点10/15/19px选中/滞回/脱离；界外指针和显式遮挡需调用端处理；MANUAL-PART-1空0、双件24tri/取消有效，但同ID移动尚缺。636/637/600/613原号增补；656真实建议辅助层待真实入口（WAIT_INPUT），649登记/239来源/395未封装（72/243/80）。产品main不动。
 
+**19:20** [Tiny Glade 三份官方开发日志及真实墙/洞/材质联合复验](batches/research-20261227-1920-tiny-glade-building-chemistry.md)：单墙窗中心0交点，叠整面材质层变12交点；局部Z差0.2m，中心拖宽4→6未锚定窗口左移1m。657 P1 WAIT_INPUT（手动墙与开口统一坐标/锚点），658 P1 READY（墙洞与材质层，复用617/621），相关原号补证。651登记/242研究来源/395未封装，产品main不动。
+
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。649 个登记编号已完整映射：P0 17、P1 120、P2 291、P3 221（12-27 18:50新增一项吸附辅助显示消费者，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。651 个登记编号已完整映射：P0 17、P1 122、P2 291、P3 221（12-27 19:20新增两项真实墙/开口联合消费者）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -1999,3 +2001,5 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-654 | [真实后立面槽位角色及受约束布局消费](tasks/VW-654-back-facade-bay-pattern-consumer.md) |
 | READY | VW-655 | [非主立面真实窗边与阴影层次消费者](tasks/VW-655-secondary-facade-window-trim-consumer.md) |
 | WAIT_INPUT | VW-656 | [自由建造临时对齐辅助线与可见建议消费者](tasks/VW-656-preview-snap-guide-real-consumer.md) |
+| WAIT_INPUT | VW-657 | [手动墙片与开口的真实坐标及锚定联合消费](tasks/VW-657-manual-wall-opening-anchor-consumer.md) |
+| READY | VW-658 | [真实墙体矩形洞口与内外材质层联合消费者](tasks/VW-658-wall-opening-finish-joint-consumer.md) |

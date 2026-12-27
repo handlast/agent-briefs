@@ -18,3 +18,7 @@
 
 ## 2026-12-27 18:50 研究与实际取证补充
 MANUAL-PART-1已独立验收私有候选，空集合0tri/0verts、双件24tri、源/代际/取消真实，未提供同ID move。待用户授权私有原件再完成已有编号的move与真实联合，不要重复创建/复制/拉伸/撤销。 [三源实证](../batches/research-20261227-1850-snap-dragging-real-consumer.md)。原P级/状态不变。
+
+
+## 2026-12-27 19:20 真联合取证
+MANUAL-PART-1候选仍私有，真实创建/取消/撤销已有；657墙生成作为后续应用，不重造集合，仍等待有权依赖。 [详细报告](../batches/research-20261227-1920-tiny-glade-building-chemistry.md)。原状态不变。

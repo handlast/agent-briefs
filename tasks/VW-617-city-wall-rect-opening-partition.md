@@ -17,3 +17,7 @@ REVISE：4×3×0.4墙origin=[NaN,0]实际bake输出非有限position；补origin
 
 ## 2026-12-27 12:10 R2 独立复验
 PREP_REVIEWED：历史NaN origin拒绝，真实矩形洞口墙片有限，旧core不自动通行。 [六项复验](../batches/profile-opening-r2-20261227-1210.md)。原生GPU/UI/实战 WAIT_INPUT。
+
+
+## 2026-12-27 19:20 真联合取证
+617真实4×3厚.4、窗面积1/实11、4块、洞0交点；与材质621直接相加洞12交点。单项状态不变，由658消费并作联合反例。 [详细报告](../batches/research-20261227-1920-tiny-glade-building-chemistry.md)。原状态不变。

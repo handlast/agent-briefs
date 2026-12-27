@@ -25,3 +25,7 @@ VW-619 REVISE：实际同 lot seed17 冒充11旧缺陷已拒 VERSION_MISMATCH；
 
 ## 2026-12-27 13:50 三份来源与真实反例补充
 按[屋顶覆盖与参数特征身份合同](../batches/research-20261227-1350-roof-coverage-feature-identity.md)中本编号的条目，保留已证功能，真实核当前生成或编辑版本和局部面属性；未满足依赖标WAIT。不重复编号，状态维持REVISE。
+
+
+## 2026-12-27 19:20 真联合取证
+619宿主/版本仍原号修；真实手动z中心与617单侧偏.2，657仅其后用明确锚点与源边界，不掩盖本原任务假源。 [详细报告](../batches/research-20261227-1920-tiny-glade-building-chemistry.md)。原状态不变。

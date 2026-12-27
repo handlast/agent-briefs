@@ -17,3 +17,7 @@ REVISE：origin=[NaN,0]仍生成非有限层；各闭合棱柱内部共享面不
 
 ## 2026-12-27 12:10 R2 独立复验
 PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；sharedInterfaces仅审计，非证明去面或实际显示无闪烁。 [六项复验](../batches/profile-opening-r2-20261227-1210.md)。原生GPU/UI/实战 WAIT_INPUT。
+
+
+## 2026-12-27 19:20 真联合取证
+621独立分层有界可用；整面层直接加入有洞墙会变12交点，658针对共享实际剩余域而非重写原材质。 [详细报告](../batches/research-20261227-1920-tiny-glade-building-chemistry.md)。原状态不变。
