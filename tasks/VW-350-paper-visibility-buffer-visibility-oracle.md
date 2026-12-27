@@ -1,6 +1,6 @@
 # VW-350｜论文拆解：独立可见性采样真值
 
-状态：REVISE（16:40）
+状态：REVISE（17:50）
 产品固定基线：`149ce7a9807f399219a0905b68eff081053c9367`（handlast/vector-world）。
 
 ## 方法来源及边界
@@ -29,3 +29,6 @@ VW-350 REVISE：真实首三角5x5双离线参考25像素0差、最大depth浮�
 
 ## 2026-12-27 16:40 联合返修根独验
 REVISE：负word/depth、fake哨兵及跨源重复bare tri_id已拒；真实两楼同word1跨lot也拒。仍接受invented-world/lot/rev/bundle与64字符格式化假hash，同源自比exact_match=true。应直接消费既有R3/EYE-STATIC-1验证记录，而不是扩充伪词黑名单。 详[六项真复验](../batches/manual-style-eye-six-rework-20261227-1640.md)。不推产品main，不新编号。
+
+## 2026-12-27 17:50 根独验
+REVISE：registry读取world/lot/revision/source_bundle及buffer.file；真实R3 record.json为world_id/building_id/scene_revision/source_bundle_sha256及buffer.path，两真实nw_01/ne_01均EMPTY_SOURCE_FIELD:world。另以自签7文件内容'not real geometry'及形式合法hash，伪record仍注册。复用可信R3/EYE-STATIC-1采集与源校验，不能只读自报manifest。 详[八项实际联合复验](../batches/house-art-and-manual-eye-rework-20261227-1750.md)。不推产品main、不新编号。

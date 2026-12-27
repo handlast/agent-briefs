@@ -23,6 +23,9 @@
 
 
 
+## 2026-12-27 17:50 八项独立/联合复验与住宅增量封装
+[真实结果](batches/house-art-and-manual-eye-rework-20261227-1750.md)：八补丁原SHA/独立及联合树/逆尽验、6 JS+9 Python；634有限PREP，另七保留真核心、定向REVISE。649–652交HOUSE-ART-2独立增量封装，不重领；402候选74/243/85，645登记230来源，产品main不动。
+
 ## 2026-12-27 17:20 受约束立面变体与1200栋实测
 [三来源与扩大样本](batches/research-20261227-1720-constrained-facade-variation.md)：40种子1200栋含110住宅，110/110固定坡度/格栅，配色完全绑定层数；649/650已发，新增651/652 P1 READY负责不等宽开间/合法装饰挂接，现645/650/542/543/576补证。645登记/230来源/398候选不变，产品main不动。
 
@@ -1957,7 +1960,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | 状态 | 编号 | 任务 |
 |---|---|---|
 | PREP_REVIEWED | VW-633 | [真实向量部件的独立放置端口](tasks/VW-633-manual-vector-part-placement-port.md) |
-| REVISE | VW-634 | [相同模板多次放置的唯一实例与原型身份](tasks/VW-634-manual-copy-instance-identity.md) |
+| PREP_REVIEWED | VW-634 | [相同模板多次放置的唯一实例与原型身份](tasks/VW-634-manual-copy-instance-identity.md) |
 | REVISE | VW-635 | [玩家按指定局部轴拉伸真实单件的尺寸端口](tasks/VW-635-manual-member-axis-resize-consumer.md) |
 | WAIT_INPUT | VW-636 | [空白画布放置、编辑、删除的真实向量集合](tasks/VW-636-manual-vector-collection-command-consumer.md) |
 | WAIT_INPUT | VW-637 | [临时吸附与玩家确认的持久连接分离](tasks/VW-637-manual-snap-opt-in-persistent-link.md) |
@@ -1979,7 +1982,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-646 | [影格 V2 完整街段基准线与高低节奏候选](tasks/VW-646-art-v2-street-datum-height-rhythm-consumer.md) |
 | READY | VW-647 | [影格 V2 一街一主角及真实招牌取舍](tasks/VW-647-art-v2-street-focus-signal-budget-consumer.md) |
 | READY | VW-648 | [影格 V2 夜间三段亮度和成组亮窗显示消费](tasks/VW-648-art-v2-night-height-band-consumer.md) |
-| READY | VW-649 | [真实种子住宅屋顶坡度与朝向消费者](tasks/VW-649-house-roof-parameter-consumer.md) |
-| READY | VW-650 | [住宅入口与店面语义选择](tasks/VW-650-residential-frontage-entrance-consumer.md) |
-| READY | VW-651 | [真实立面开间的受约束变体](tasks/VW-651-facade-constrained-bay-variation-consumer.md) |
-| READY | VW-652 | [真实立面格栅与遮阳语义挂接](tasks/VW-652-facade-anchored-detail-variation-consumer.md) |
+| REVISE | VW-649 | [真实种子住宅屋顶坡度与朝向消费者](tasks/VW-649-house-roof-parameter-consumer.md) |
+| REVISE | VW-650 | [住宅入口与店面语义选择](tasks/VW-650-residential-frontage-entrance-consumer.md) |
+| REVISE | VW-651 | [真实立面开间的受约束变体](tasks/VW-651-facade-constrained-bay-variation-consumer.md) |
+| REVISE | VW-652 | [真实立面格栅与遮阳语义挂接](tasks/VW-652-facade-anchored-detail-variation-consumer.md) |

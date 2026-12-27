@@ -1,6 +1,6 @@
 # VW-634｜相同模板多次放置的唯一实例与原型身份
 
-状态：REVISE（16:40）
+状态：PREP_REVIEWED（有限离线，17:50）
 
 真实重现stock bake两不同位置同ID、memberAt无法区分；在独立用户放置调用层给稳定新实例ID与可追溯原型ID，保持源语义，不由32bit hash代替权威身份、不覆盖已有成员。对真实窗楣至少两复制件真实bake、全三角memberAt分别匹配，删/撤销候选后未选件ID不变；拒重复已存在ID、跨宿主误用、空ID、未知LOD、伪来源、缺真实成员绑定。区别458的生成实例查找，不重写所有权工具，输出给633/636。
 
@@ -28,3 +28,6 @@ VW-634：深冻结及scope前缀有改进，但同prototype ID再注册不同ori
 
 ## 2026-12-27 16:40 联合返修根独验
 REVISE：复用633真实尺寸合法域，旧原型/实例墓碑冲突已拒、冻结及删除撤销通过；但delete实例→copyPrototype同一旧实例ID、offset[5,0]实际重新成功。需要明确代际身份或禁止旧ID重用（保留合法撤销恢复同一身份），不能把跨代别名交给其他模块。当前LIFO有限应用可保留。 详[六项真复验](../batches/manual-style-eye-six-rework-20261227-1640.md)。不推产品main，不新编号。
+
+## 2026-12-27 17:50 根独验
+PREP_REVIEWED（有限离线）；delete→copy同ID真实拒RETIRED_INSTANCE_ID_REUSE，合法undo恢复generation1和原位置；两个棱柱实际24三角联合3→5→3m哈希7a728ffe4171→dc733314a3ed→7a728ffe4171。限单ledger内存语义，不等于跨会话持久/生产。 详[八项实际联合复验](../batches/house-art-and-manual-eye-rework-20261227-1750.md)。不推产品main、不新编号。
