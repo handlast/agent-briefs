@@ -23,3 +23,6 @@ VW-351 REVISE：真实首个三角 snapshot.tri_id=999 存在map[0]，reconstruc
 
 ## 2026-12-27 15:50 EYE-STATIC-1 及属性域证据
 保持 REVISE：原 tri_id 与 map键错配需拒；真实两栋三阶段共53244三角首/第二/第三法线一致、0退化/反向，因此仅当前平面样本可代表，后续非同法线面角必须区分域，不插值离散标签。 详[独验与三源](../batches/eye-static-1-review-20261227-1550.md)。
+
+## 2026-12-27 16:10 R2 根独验
+真实两楼居中坐标重建最大误差3.55e-15m/1.78e-15m，错key拒、法线分域有用；bool False被当0、bary=(-1,1,1)外推、NaN position令输出法线/位置NaN仍接受。保持REVISE，严格输入域和输出有限，并绑定现有真实EYE-STATIC-1源。详[两项真复验](../batches/eye-350-351-r2-review-20261227-1610.md)。
