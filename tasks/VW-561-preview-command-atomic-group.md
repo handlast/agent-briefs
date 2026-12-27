@@ -31,3 +31,7 @@ REVISE不变：历史A→B后旧A直接undo覆盖B是真旧反例。统一ENGINE
 
 ## 2026-12-28 06:20 已验A2接口下的历史准备（非新派发）
 最新A2单件会话锁定真实唯一颜色写口、256成功ID（UNCHANGED亦计）且显式恢复需新ID。多件提交不能仅顺序发N条单件API冒充原子，实际容量预检及故障中途回退缺失就WAIT；同一真实写口内可行才用。 [三源与实际待执行序列](../batches/research-20261228-0620-appearance-history-transition-tests.md)。本轮仅接口与历史证据核对，无新实测、旧状态/优先级保持。
+
+
+## 2026-12-28 06:33 B-HISTORY共同封装已领取
+唯一云 Astra High Standard 开始561/562真实多件静态外观组和线性撤销/重做，共用已验实际写者及身份范围。保持原状态/优先级，不重复领取，等待独验。 [共同接口计划](../batches/cloud-astra-shared-interface-roadmap-20261228-0029.md)。
