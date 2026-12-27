@@ -16,3 +16,8 @@ Rafael Bidarra, Paulos J. Nyirenda, Willem F. Bronsvoort (2005), *A Feature-Base
 - 仅新增 `tools/vw_feature_naming_485/`、`tests/test_vw_feature_naming_485.*`、`docs/research/VW-485-FEATURE-NAMING.md` 独立必要文件；不改生产、原工具、不推、不自行派代理，不依赖其他新候选。
 - 提供真实源文件hash及实际调用链、完整原始输入输出SHA/字节、独立正反例、复跑命令及CPU实测；未实际执行浏览器、原生GPU、实战、联机，明确WAIT_INPUT。观察数据只读，不从显示反向修改权威几何。
 - 每项独立纯文本patch、报告、SHA与字节，4–10项合并一次由所有者人工确认发送；不打ZIP、不含私人文件。
+
+
+## 07:50 研究补证（不改变原状态/优先级）
+已有PARTIAL，仍需实际参数边界谱系而非为美术另造id。当真实平面分割/合并，记录生成操作及旧新真实边界对应一对多、多对一/删除/新增，身份/来源和投影覆盖分别验证；同key或相同字节不代表可跨代编辑。按当前A1实际活动源、R3固定源边界分开，若固定源与生成器更改冲突继续WAIT，不修改旧哈希。以真实可重复前置、未修改楼、真实边界几何/面积及明确旧引用失效为门禁，不承诺完整B-rep引擎。
+[三源、真实接口差距及后续验收](../batches/research-20261228-0750-parameter-regeneration-and-lineage.md)。仅现有任务备料。

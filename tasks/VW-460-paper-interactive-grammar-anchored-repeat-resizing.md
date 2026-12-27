@@ -47,3 +47,8 @@ REVISE：旧硬编码柱/NaN直接提交已修（真实+2四柱及中间±1.8804
 
 ## 2026-12-27 11:54 独立复验
 PREP_REVIEWED：旧NaN后遗留可提交preview已修；非法输入清空事务、旧反例复跑通过。仅宽度候选。。证据与原件见[14项复验](../batches/profile-opening-rework-20261227-1154.md)。原生GPU/UI/实战 WAIT_INPUT。
+
+
+## 07:50 研究补证（不改变原状态/优先级）
+已有11:54 PREP_REVIEWED，暂不重领。后续实际规划写回前从真实生成器的参数输入开始：主线grammar.mjs实际 frontageW/lotDepth输入，楼高派生，generateBuilding重新deriveBuildingSpec；当前LAYOUT-EDIT-1规划不能写回。用原460宽度+0/+1/+2/+6可辨反例及现有603/605真实当前源（按实际有权前置选择），若要支持计划开间数必须显式可用生成器参数并由调用者验证写回；禁止反向改显示数组，禁止替换seed/覆盖旧几何冒充参数变化。保留无效预览清除，重生前后真实间距/窗中心、LOD与身份差异、回退。若参数不支持直接标WAIT。
+[三源、真实接口差距及后续验收](../batches/research-20261228-0750-parameter-regeneration-and-lineage.md)。仅现有任务备料。
