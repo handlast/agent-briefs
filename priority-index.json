@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T10:24:00+08:00",
+  "updated_at": "2026-12-27T10:50:00+08:00",
   "snapshot": {
-    "scope": "597 unique registered VW task files",
-    "briefs_commit": "73a2bf8e9f4287b6ccb82dd164a36dddacdef775",
+    "scope": "607 unique registered VW task files",
+    "briefs_commit": "a727e5664a0c1620febef6f68aec5a1c1862a80a",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -32,22 +32,22 @@
     "change_log_required": "record old priority, new priority, evidence, date, and unlock condition; no change merely for newer paper or larger number"
   },
   "counts": {
-    "P0": 16,
-    "P1": 78,
-    "P2": 282,
+    "P0": 17,
+    "P1": 86,
+    "P2": 283,
     "P3": 221
   },
   "tier_ranges": {
-    "P0": "100 108 130 149 151 155-156 424-425 464 472 488 504 512 586-587",
-    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 258 348 353 355 403 419 421-423 449-452 454-456 460-463 481 486-487 494 509 511 537-538 563-565 570-571 573-575 582-584 588-590 593-599",
-    "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 339 349-352 354 356-363 388-402 404-411 420 426-441 453 457-459 482-485 505-508 510 513-520 529-530 539-544 561-562 566-569 572 576-581 585 591-592 600-604",
+    "P0": "100 108 130 149 151 155-156 424-425 464 472 488 504 512 586-587 605",
+    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 258 348 353 355 403 419 421-423 449-452 454-456 460-463 481 486-487 494 509 511 537-538 563-565 570-571 573-575 582-584 588-590 593-599 606-613",
+    "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 339 349-352 354 356-363 388-402 404-411 420 426-441 453 457-459 482-485 505-508 510 513-520 529-530 539-544 561-562 566-569 572 576-581 585 591-592 600-604 614",
     "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-227 236-251 276-306 315-338 340-347 364-387 412-418 442-448 465-471 473-480 489-493 495-503 521-528 531-536 545-560"
   },
   "blocked_status_overlay": {
-    "current_readme": "39 88 148-149 151-156 592",
+    "current_readme": "39 88 148-149 151-156 592 605 613",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
     "reserved_astra": "",
-    "reserved_review": "587（586候选已交私有封装池，由Dot安排独立复验，外部未取得原件者不领）"
+    "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
   },
   "reference_overlay": {
     "released_or_live_main": "60 90 95 114-119 144-145 150 157-168",
@@ -403,6 +403,70 @@
       "next_gate": "真实camera/projection与成员源，显示与真实可见明确区分，P2人工发",
       "cost": "small",
       "dependencies": []
+    },
+    {
+      "rank": 20,
+      "tier": "P0",
+      "primary_vw": [
+        605
+      ],
+      "reuses": [
+        588,
+        590,
+        589,
+        587
+      ],
+      "why": "真实grammar第三参数冲突；高程和标签联合不得覆盖",
+      "next_gate": "588与590实际修订原件齐后联合；默认7缓冲不变",
+      "cost": "small",
+      "dependencies": [
+        "588",
+        "590"
+      ]
+    },
+    {
+      "rank": 21,
+      "tier": "P1",
+      "primary_vw": [
+        606,
+        607,
+        608,
+        609,
+        610,
+        611,
+        612,
+        613
+      ],
+      "reuses": [
+        565,
+        582,
+        583,
+        584,
+        569,
+        593,
+        597,
+        599
+      ],
+      "why": "真实city配置/释放/开关/异步恢复与建筑配方，613只做实际交互链",
+      "next_gate": "606–612独立READY，613依赖真实回执",
+      "cost": "small",
+      "dependencies": [
+        "613 waiting repaired 593–599 and FREEDRAW-1"
+      ]
+    },
+    {
+      "rank": 22,
+      "tier": "P2",
+      "primary_vw": [
+        614
+      ],
+      "reuses": [
+        585
+      ],
+      "why": "跨WebGL上下文真实资源计数归属",
+      "next_gate": "手动指派，两真实上下文，否则WAIT",
+      "cost": "small",
+      "dependencies": []
     }
   ],
   "last_changes": [
@@ -506,6 +570,18 @@
       },
       "reason": "Owner asks more ready P1/P2 than ten; real existing city interaction only double-click/camera, new independent input and editing controls address actual player workflow.",
       "unlock_condition": "P1 authorized nonduplicative claims, P2 owner dispatch; actual source and valid candidate dependencies, no UI/GPU claims."
+    },
+    {
+      "date": "2026-12-27T10:50:00+08:00",
+      "vw": "605-614",
+      "from": "new",
+      "to": {
+        "P0": "605",
+        "P1": "606-613",
+        "P2": "614"
+      },
+      "reason": "Real grammar conflict and actual city lifecycle failures; use corrected existing tools rather than rebuild",
+      "unlock_condition": "605/613 WAIT; 606–612 READY; 614 owner manual."
     }
   ],
   "research_priority_overrides": [
