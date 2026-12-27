@@ -1,0 +1,3 @@
+# INSTANCE-APPEARANCE-1 第23套独立工具
+第23套 INSTANCE-APPEARANCE-1 根独验。568限定静态PARTIAL，51项及额外seed59/61实际两视图48顶点改色；另一方七数组不动、实际normal篡改拒读/编辑，释放重借恢复，真实dispose事件各一次。旧四属性误报实证。独立快照14独立缓冲、跨实例共享0B，seed11 all双份1263168B仅发布副本；安全共享及收益仍WAIT，屏幕/GPU/生产/旧425 WAIT。不重复领、不变优先级或产品main。
+候选树1c5cb7d9acb1dc7d21d66915d8c6ef119fec450f，基线5eeaca2346a91b9d3747977cb64c4f1995ef6d3c，根精确可逆至干净main。子任务另报18实际组合与前置47/55/46/60/58及22旧脚本通过，根本轮独跑51及额外两种子。archive 5f1c0bbf344d2153ff9d30953cab000728281b50/tree d43899e2a42d59ff5a8f1924469bb7c83a8a3ea7，11/11回读；[GUIDE](https://github.com/handlast/vector-world/blob/archive/verified-tools/archives/verified-tools/INSTANCE-APPEARANCE-1/GUIDE.md)。实际18%周31%，剩余额度仅下一小片或停。
