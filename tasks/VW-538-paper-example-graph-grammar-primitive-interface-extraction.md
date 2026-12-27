@@ -44,3 +44,6 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 两套候选均固定9b03fe4，14/14原件字节/SHA/tree精确；实际随附单测A 48/48、B 13/13。A=02:48较早大包，B=02:49较晚小包，不因邮寄先后自动覆盖。
 - A两seed实际R3 965成员source_geometry逐项一致，2322/3468=5790端口全部匹配真实bake面平面及方向，最大误差1.7564e-6m，0错位/法线反向；但将端口中心改[999,999,999]仍validate_ports空错误，缺真实面约束及长度/宿主。B只接受手造local_size/center，ghost不传valid_members时仍EXACT_ORIENTED_FACE_PORTS。保A提取核为PARTIAL（原REVISE→PARTIAL），P1不变。
 - 保留原优先级；只积累前置材料，GPU/实战/联机WAIT_INPUT，不自动启动高等模型或合并，不改产品。
+
+## 2026-12-27 10:24 Dot 独立复验：PARTIAL
+固定 c24d267 实际基线，原件SHA/字节、独立候选tree及单件正反应用均吻合；10组原测试脚本在真实Node24/Three r180全部通过，但独立探针结果如下。真实端点提取有用；known ID的几何可平移500m仍接受、重复ID显示2条；需真源绑定去重。 保留已证核心，针对本反例最小范围返工，以真正独立来源和实际消费复跑，不重开新编号、不以自报通过为验收。 浏览器/GPU/生产入口均WAIT_INPUT，不改main。
