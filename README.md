@@ -9,7 +9,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。597 个登记编号已完整映射：P0 16、P1 78、P2 282、P3 221（12-27 10:24新增真实编辑交互）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。607 个登记编号已完整映射：P0 17、P1 86、P2 283、P3 221（12-27 10:50新增编辑状态与真实工具消费）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -17,6 +17,10 @@
 
 **2026-12-26 10:20 最新模型调度约束：** Astra、Neon、Sol、Opus 为稀缺高等模型，P0/P1 不等于立即启动。先积累同类补丁/任务及真实输入、明确共同缺口、独立反例和可逆交付，再集中启动；未具备把握时只整理队列和积累材料，不自动开模型。执行端仍可准备合格任务，具体阈值见 [execution-plan.md](execution-plan.md) 与 [priority-index.json](priority-index.json)。不使用 Fast/Ultra；等级不变。
 
+
+
+## 2026-12-27 10:50 新增实际编辑状态/显示稳定性与保存
+[605–614批次](batches/editor-lifecycle-source-20261227-1050.md)，10个新增：P0 605待真实两修订，P1 606–612七项READY、613待联合输入，P2 614人工指派，总607（17/86/283/221）；原9项R2独立复验4 REVISE、5 PARTIAL，实际588/590冲突同一grammar端口，按[精准返工](batches/helium-rework-r2-20261227-1050.md)复用原号。真实city createCity试验：setFlags({geo:true})使uFa全非有限；double dispose产生2事件、释放后setFlags仍接受。不重复造旧工具。先实际显示配置/生命周期及建造配方，后完整交互；不自动领待依赖项。
 
 ## 2026-12-27 10:36 最新回执：593–604
 [精准返工](batches/helium-rework-20261227-1036.md)：12项均实际收件、12/12独立树与反向回退；联合执行原自测27/27，但独立反例11 REVISE、598 PARTIAL，仅保留有限控制算法。按原编号修复版本绑定、输入边界及实际交互，不能再当READY重新认领。旧模型/额度与分级不变，597个编号、不另建重复任务，原件保留供后续封装。
@@ -1551,24 +1555,24 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-584 | [真实街区预览切换的显示资源复用](tasks/VW-584-three-preview-scene-switch-reuse.md) |
 | REVISE | VW-585 | [真实浏览器预览资源变化观测](tasks/VW-585-three-renderer-info-visual-lifecycle.md) |
 | PARTIAL | VW-586 | [十一批真实通用工具联合候选（首阶段）](tasks/VW-586-eleven-toolchain-joint-candidate.md) |
-| RESERVED_REVIEW | VW-587 | [十一批候选的独立消费者交错与冲突复验](tasks/VW-587-joint-consumer-semantic-conflict-replay.md) |
+| PARTIAL | VW-587 | [十一批候选的独立消费者交错与冲突复验](tasks/VW-587-joint-consumer-semantic-conflict-replay.md) |
 | REVISE | VW-588 | [真实城市生成器的自由高度与楼层参数端口](tasks/VW-588-city-generator-height-parameter-port.md) |
 | PREP_REVIEWED | VW-589 | [同一构件的随机参数局部稳定与无歧义分域](tasks/VW-589-stable-local-random-keys.md) |
-| REVISE | VW-590 | [生成器原生楼层和立面标签的真实来源输出](tasks/VW-590-generator-authoritative-floor-facade-tags.md) |
-| REVISE | VW-591 | [真实城市烘焙色与源色材质工具的双域接口](tasks/VW-591-material-source-baked-color-domain.md) |
+| PARTIAL | VW-590 | [生成器原生楼层和立面标签的真实来源输出](tasks/VW-590-generator-authoritative-floor-facade-tags.md) |
+| PARTIAL | VW-591 | [真实城市烘焙色与源色材质工具的双域接口](tasks/VW-591-material-source-baked-color-domain.md) |
 | WAIT_INPUT | VW-592 | [屋顶可编辑参数与檐口屋脊装饰的真实锚点适配](tasks/VW-592-roof-detail-anchor-handoff.md) |
-| READY | VW-593 | [真实画布坐标与相机射线统一入口](tasks/VW-593-preview-pointer-viewport-ray.md) |
-| READY | VW-594 | [真实点选返回当前LOD成员与编辑上下文](tasks/VW-594-preview-pick-member-context.md) |
-| READY | VW-595 | [玩家沿构件轴拉伸的真实米制增量](tasks/VW-595-preview-axis-drag-metric.md) |
-| READY | VW-596 | [玩家在约束平面上移动构件的坐标计算](tasks/VW-596-preview-plane-drag-metric.md) |
-| READY | VW-597 | [真实拖动指针捕获、取消和唯一提交](tasks/VW-597-preview-pointer-transaction-events.md) |
-| READY | VW-598 | [OrbitControls与建筑编辑拖动互斥](tasks/VW-598-preview-orbit-edit-arbitration.md) |
-| READY | VW-599 | [高频拖动合并与最终实际输入一致](tasks/VW-599-preview-pointer-coalescing-commit.md) |
-| READY | VW-600 | [屏幕像素吸附阈值与滞回选择](tasks/VW-600-preview-snap-screen-distance.md) |
-| READY | VW-601 | [编辑手柄和建筑表面竞争时的点选优先级](tasks/VW-601-preview-gizmo-hit-priority.md) |
-| READY | VW-602 | [精确长度输入与合法参数单位适配](tasks/VW-602-preview-dimension-numeric-input.md) |
-| READY | VW-603 | [在真实所选构件上自动聚焦且保留相机姿态](tasks/VW-603-preview-camera-member-focus.md) |
-| READY | VW-604 | [真实主视角框选与清晰的可见性边界](tasks/VW-604-preview-screen-region-selection.md) |
+| REVISE | VW-593 | [真实画布坐标与相机射线统一入口](tasks/VW-593-preview-pointer-viewport-ray.md) |
+| REVISE | VW-594 | [真实点选返回当前LOD成员与编辑上下文](tasks/VW-594-preview-pick-member-context.md) |
+| REVISE | VW-595 | [玩家沿构件轴拉伸的真实米制增量](tasks/VW-595-preview-axis-drag-metric.md) |
+| REVISE | VW-596 | [玩家在约束平面上移动构件的坐标计算](tasks/VW-596-preview-plane-drag-metric.md) |
+| REVISE | VW-597 | [真实拖动指针捕获、取消和唯一提交](tasks/VW-597-preview-pointer-transaction-events.md) |
+| PARTIAL | VW-598 | [OrbitControls与建筑编辑拖动互斥](tasks/VW-598-preview-orbit-edit-arbitration.md) |
+| REVISE | VW-599 | [高频拖动合并与最终实际输入一致](tasks/VW-599-preview-pointer-coalescing-commit.md) |
+| REVISE | VW-600 | [屏幕像素吸附阈值与滞回选择](tasks/VW-600-preview-snap-screen-distance.md) |
+| REVISE | VW-601 | [编辑手柄和建筑表面竞争时的点选优先级](tasks/VW-601-preview-gizmo-hit-priority.md) |
+| REVISE | VW-602 | [精确长度输入与合法参数单位适配](tasks/VW-602-preview-dimension-numeric-input.md) |
+| REVISE | VW-603 | [在真实所选构件上自动聚焦且保留相机姿态](tasks/VW-603-preview-camera-member-focus.md) |
+| REVISE | VW-604 | [真实主视角框选与清晰的可见性边界](tasks/VW-604-preview-screen-region-selection.md) |
 
 
 **2026-12-26 00:48 第43批独立验收结案（VW-513–520）**：8/8补丁SHA/字节/独立tree匹配，16/16原单测；Node24.24三次真实单栋capture，两种种子共23,160法线，A1/A2全7缓冲一致。6 PARTIAL/2 REVISE；无生产或GPU/实战验证。
@@ -1826,3 +1830,14 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 **2026-12-27 09:20 研究#180–182：自由高度及语义选择**：SketchUp [Pushing and Pulling Shapes into 3D](https://help.sketchup.com/en/sketchup/pushing-and-pulling-shapes-3d) 2026-09-29；Krecklau/Kobbelt2012 [Interactive modeling by procedural high-level primitives](https://doi.org/10.1016/j.cag.2012.03.028)；Jesus等2018 [Generalized selections for direct control in procedural buildings](https://doi.org/10.1016/j.cag.2018.02.003)（出版摘要已核、全文未取）。真实grammar.mjs 180行总高派生，297–300层数改变可能使后续随机装饰变化，FREEDRAW-1明示拒height/floors/lock，459只支持role/material/LOD。明确固定层数调高与增减整数层两类编辑，真实楼体/屋顶/门窗锚点、未选构件ID和随机流、独立ABA与负例；缺合法高度端口或来源标签则WAIT_INPUT，不猜ID、不缩放冒充。映射174/177/180–182/459–462/473–480/538/561/576–577及108/155，[封装交接](batches/packaging-hypotheses-20261227-0050.md)。182来源578号，无新增/重复派发，main不变。
 
 **2026-12-27 09:50 研究#183–185：随机流局部隔离** Salmon等2011 [Parallel Random Numbers: As Easy as 1, 2, 3](https://doi.org/10.1145/2063384.2063405)，Steele/Lea/Flood2014 [Fast Splittable Pseudorandom Number Generators](https://doi.org/10.1145/2660193.2660195)，[NumPy2.0 Parallel random number generation](https://numpy.org/doc/2.0/reference/random/parallel.html)。真源rng.mjs小探针：现有unit拼接存在分隔符及类型歧义，顺序流仿8→9层后下一随机值.028800986→.083797849；不是实楼测试。真grammar按楼共用顺序流供部分空调/屋面附属等，已有另一些窗格以局部key取值。补已有174/181/459–462/504/512/561/577及108/155身份合同，真实稳定ID+用途分域、乱序/增层/取消/回放，旧seed兼容，不用随机值作权威ID、不引入库。[交接](batches/packaging-hypotheses-20261227-0050.md)。185来源578号，main不变，额度重置，第十一批已开尚在运行。
+
+| WAIT_INPUT | VW-605 | [真实高度与生成时语义标签端口联合](tasks/VW-605-joint-generator-height-tag-options.md) |
+| READY | VW-606 | [街区切换时界面配置与实际场景一致](tasks/VW-606-city-preview-config-publication.md) |
+| READY | VW-607 | [城市预览构建中途失败的资源收尾](tasks/VW-607-city-preview-construction-unwind.md) |
+| READY | VW-608 | [真实城市对象释放后的终态保护](tasks/VW-608-city-preview-instance-terminal-state.md) |
+| READY | VW-609 | [昼夜预设与新阴影纹理原子切换](tasks/VW-609-city-preset-shadow-transaction.md) |
+| READY | VW-610 | [玩家预览显示开关的完整合法状态](tasks/VW-610-city-feature-option-validation.md) |
+| READY | VW-611 | [基准或场景循环失败后恢复玩家状态](tasks/VW-611-city-preview-benchmark-cancel-recovery.md) |
+| READY | VW-612 | [虚构建筑宽深参数配方保存与重开](tasks/VW-612-editable-building-recipe-source-roundtrip.md) |
+| WAIT_INPUT | VW-613 | [屏幕拖动到一次真实建造提交的联合消费](tasks/VW-613-joint-editor-gesture-command-consumer.md) |
+| READY | VW-614 | [预览WebGL资源计数按实际上下文隔离](tasks/VW-614-preview-webgl-resource-context-boundary.md) |
