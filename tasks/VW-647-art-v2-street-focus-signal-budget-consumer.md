@@ -26,3 +26,6 @@ R3预算1三seed实际箱面完整，保留。真实生成楼有block无lot，�
 
 ## 23:16 R4 独验：最后一个精修R5
 真实跨block3/3拒、箱面三seed完整、原测试2/2联合，全部保留。真实生成无绑定时WAIT已正确。三组混合输入压力测试，为一个真实sign-kind灯附明确被撤招牌ownerPartId，另一真实sign-kind灯无绑定；预算0后1个明确绑定灯移除，1个未知灯保留，却标BOUND及总状态BOUND_OR_NONE。**仅修该漏判**：在不完整/未知/错误归属情况下保守WAIT_INPUT，已知合法绑定单独移除；错楼/不存在组/owner冲突拒或WAIT，不能凭名称和距离猜，保留其它灯、零组孤儿/跨block/确定性和原测试。至少三独立反例全有绑定/部分绑定/错绑定或无绑定，实际三seed真楼，精确基线与逆向。不要重写646/645/648，不重复领原R4。完整街面真实性及真实屏幕仍WAIT。 [根报告](../batches/district-datum-r4-review-20261227-2316.md)。R5过关后发14项Helium冷启动综合验收。
+
+## 23:54 R5 根独验：限定 PARTIAL
+原件SHA与树匹配，真实独立 reverse，原测试1/1脚本及三真实种子额外9组（混合/错宿主/矛盾组）均通过。合法绑定移除、未知灯保留且building/budget都WAIT；跨块和箱面保留。第11套 [STREET-FOCUS-1](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/STREET-FOCUS-1)已归档。完整街段/真实面/真实屏幕/生产未验，勿重新领R5或已过静态范围。 [冷启动综合工具验收](../batches/helium-cold-start-tool-acceptance-20261227-2300.md)正式放行。

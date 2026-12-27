@@ -1,10 +1,10 @@
-# Helium 冷启动工具验收草案（WAIT_INPUT｜等647窄R5真实修复并独验）
-所有者 22:58 确认希望修完后让 Helium 从真实工具使用者角度做一次综合测试。**本文件是准备材料，不是已经派发/已经通过**。646 R4 已独立过关；等 VW-647 窄R5 最新真实补丁独立过关、来源和基线明晰，Dot 再把本草稿转为正式领取入口，不另造重复编号。此次 Helium 不负责重写现有工具或做新的美术大框架，而是像第一次使用者一样凭仓库说明发现工具、运行、组合、记录问题。
+# Helium 冷启动联合工具验收（READY_PREP｜2026-12-27 23:54 正式放行）
+所有者已要求修好后做一次综合验收，647 R5 根独立窄修通过并归档为第11套。现在可认领14项真实消费测试，非一次性全量生产通过，不改工具源码；缺实际入口标WAIT。只做独立可验证的工具使用报告，留存重要缺口，勿为通过而改代码。
 
 ## 输入与安全
-[独立已验工具归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools)，当前十套；索引/每包GUIDE/SHA256SUMS。各包都是实际正反补丁，**归档分支不是已应用源码**，不能把所有补丁盲叠加。
+[独立已验工具归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools)，当前十一套；索引/每包GUIDE/SHA256SUMS。各包都是实际正反补丁，**归档分支不是已应用源码**，不能把所有补丁盲叠加。
 - 手建线：产品 c24d267 / 031f1e56c44b5c59385326641c1f3e8a7841e388，EDITOR-GESTURE-1是累计前置，包含 closure/659/EDIT-INPUT 等；不要再次叠加这些依赖。EYE-SOURCE-2在其指定基线单独测试，如确需联合先检查文件冲突和实际语义。
-- 种子美术线：ART-GRAMMAR-1 60b086bf / 9c7ac29492ce8518ccd5242b0c2521561c07c578，FACADE-TRIM-JOINT-1与STYLE-SOURCE-1与DISTRICT-DATUM-1的指南都是独立相对艺术基线的增量；先检查实际joint是否可应用、文档冲突只允许手工显式处理，真实646/647修订版本由Dot发布后再验证。没有同一真实接口时不强接、不重复套用补丁，明确 WAIT。
+- 种子美术线：ART-GRAMMAR-1 60b086bf / 9c7ac29492ce8518ccd5242b0c2521561c07c578，FACADE-TRIM-JOINT-1与STYLE-SOURCE-1与DISTRICT-DATUM-1的指南都是独立相对艺术基线的增量；先检查实际joint是否可应用、文档冲突只允许手工显式处理，646/647均已独立静态归档，实际四包代码组合预检见下文。没有同一真实接口时不强接、不重复套用补丁，明确 WAIT。
 - 不修改原归档/产品main，不启动新架构，不推远端。只虚构游戏静态建造与视觉显示，不做真实毁伤、武器、实战/物理。需要实机/真人/原生GPU才能验证的写 WAIT_INPUT，软件截屏不能冒充原生。
 
 ## 14项真实冷启动检查
@@ -30,3 +30,6 @@
 
 ## 23:20 冷启动验收方式补充
 [三源与真实组合边界](../batches/research-20261227-2320-cold-start-consumer-contracts.md)：按GUIDE首次成功时长、漏依赖和历史聊天依赖记录；真实调用者合同与真实模块回放；严格区分累计包/独立增量/共同树和实际联合调用。已有同源种子工厂不消费任意datum结果，不强行伪适配。按原号标实际阻塞，挑2–3真正的难点，保持647 R5验收前WAIT_INPUT。
+
+## 23:54 最新放行（覆盖前文WAIT历史）
+STREET-FOCUS-1 新归档 [GUIDE](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/STREET-FOCUS-1)；归档 commit 98b441205a4e847d21f5bdf9a36556134f090846。独立候选 d8a3e544671963509e07fcd2218f75c0c0b12202 正反精确，R5原测试1/1、5正14反内部，根真实11/23/31混合及错误绑定9组，通过已知绑定移除、未知保留并WAIT。646与647实际联合三seed，90楼、跨块3/3、招牌箱面3/3、混合3/3均保留证据。四包真实代码 apply 联合树 2808a2f4fc203e9849ba085be985478cff1a2118（仅排除FACADE-TRIM共享 docs/RESEARCH_TOOL_INDEX.md 文档冲突，指南须各自读取），反向9c7ac29492ce8518ccd5242b0c2521561c07c578。此为真实补丁兼容预检而非实际消费者全部通过。先完成真实可跑的11套开箱测试，若619/620/538/605未封装不硬塞进本轮。真正源绑定缺口、完整真实街面及生产/原生GPU仍WAIT。此次与八项增量独立、可并行（勿改源码或重复领取），交独立报告即可。
