@@ -18,3 +18,6 @@
 
 ## 2026-12-27 13:10 独立复验
 REVISE：真实天气PROPOSAL_ONLY可保；audit复制同一geomSig仍报正，styleId='nonexistent'仍通过。根真实city.setPreset四次几何SHA同而uExposure不同，候选应真实切换读回并绑定有效style，不重造预设。。详[六项复验](../batches/seed-style-review-20261227-1310.md)，实际GPU/UI/实战WAIT，产品main不改。
+
+## 2026-12-27 13:20 资料补充（非新任务）
+依[三份一手规范与定向返工合同](../batches/research-20261227-1320-style-version-contract.md)，按本任务对应条目修改，保留13:10实测反例及真实依赖；如无候选或真源标WAIT，不新建独立工具。状态维持原判。
