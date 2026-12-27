@@ -1,6 +1,6 @@
 # VW-632｜气候与光影独立于文化造型的实际能力表
 
-状态：REVISE（北京13:10根独验，原正例有限）
+状态：REVISE（北京13:50最新根独验；保留已证有限核心）
 
 当前city/day/dusk/night和twFinish真实入口有证，雨/风/雾/雪未证则仅PROPOSAL_ONLY。以同真实建筑seed、style不变，检查现有实际昼夜切换的材质和光源字段，几何/构件ID保持；未知气候不能静默替换都市风格或假称有真实天气。用原有VW150/160/609和现有render接口，不增加shader、天气模拟或新演示场景。报告哪些已经能独立调、哪些需要后续输入，P2人工。
 
@@ -21,3 +21,7 @@ REVISE：真实天气PROPOSAL_ONLY可保；audit复制同一geomSig仍报正，s
 
 ## 2026-12-27 13:20 资料补充（非新任务）
 依[三份一手规范与定向返工合同](../batches/research-20261227-1320-style-version-contract.md)，按本任务对应条目修改，保留13:10实测反例及真实依赖；如无候选或真源标WAIT，不新建独立工具。状态维持原判。
+
+
+## 2026-12-27 13:50 根独验
+VW-632 R2 REVISE：各步骤独立重新生成/烘焙已有进步，不再复制签名；但fake@1.0.0只需注入knownStyleRefs Set含自己仍allGeomIdentical/allStyleIdentical=true。仅读CITY_PRESETS字段、不调用实际city.setPreset、不绑定真实626；几何验证只position/normal/index，缺其他真实缓冲。沿用13:10实际createCity次序读回曝光与纹理及完整7缓冲，用真实可验风格源，未实现天气诚实PROPOSAL_ONLY。不能把风格标签/公式代实际消费。。实际633/634/635联合有界正例24三角、3→5m、A/B/A相同；详[五项复验](../batches/manual-style-five-review-20261227-1350.md)。不冒充生产/实际UI，待真实依赖后联合，不新编号。

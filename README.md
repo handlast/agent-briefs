@@ -23,6 +23,9 @@
 
 
 
+## 2026-12-27 13:50 自由搭建与风格5项新回执
+[5项实际复验](batches/manual-style-five-review-20261227-1350.md)：5/5原测、树/逆向精确，633/634/635真实联合从3拉高至5m，24三角/两个独立实例、A/B/A位置hash复原，有界正例可供HTML展示。5项均精准REVISE：633极端精度、634伪源/实例可变、635坏轮廓、626父版本内存可改、632假风格和实际光照未消费。396未封装候选72/239/85，633任务209来源；阻塞项不提级，产品main未改。
+
 ## 2026-12-27 13:50 屋顶覆盖与编辑身份三源续研
 [三份来源与六项返工补充](batches/research-20261227-1350-roof-coverage-feature-identity.md)：#207 JTS Coverage、#208 CGAL Arrangement、#209 Bidarra/Bronsvoort 2002。针对475/478/479/480的漏面/重面/属性及619/620合法宿主版本；保留真588改高和壳体能力，使用原编号，209来源、633任务、393候选不变。展示HTML仅调用真实合格工具，不混为生产接入。
 
@@ -1910,9 +1913,9 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 | 状态 | 编号 | 任务 |
 |---|---|---|
-| READY | VW-633 | [真实向量部件的独立放置端口](tasks/VW-633-manual-vector-part-placement-port.md) |
-| READY | VW-634 | [相同模板多次放置的唯一实例与原型身份](tasks/VW-634-manual-copy-instance-identity.md) |
-| READY | VW-635 | [玩家按指定局部轴拉伸真实单件的尺寸端口](tasks/VW-635-manual-member-axis-resize-consumer.md) |
+| REVISE | VW-633 | [真实向量部件的独立放置端口](tasks/VW-633-manual-vector-part-placement-port.md) |
+| REVISE | VW-634 | [相同模板多次放置的唯一实例与原型身份](tasks/VW-634-manual-copy-instance-identity.md) |
+| REVISE | VW-635 | [玩家按指定局部轴拉伸真实单件的尺寸端口](tasks/VW-635-manual-member-axis-resize-consumer.md) |
 | WAIT_INPUT | VW-636 | [空白画布放置、编辑、删除的真实向量集合](tasks/VW-636-manual-vector-collection-command-consumer.md) |
 | WAIT_INPUT | VW-637 | [临时吸附与玩家确认的持久连接分离](tasks/VW-637-manual-snap-opt-in-persistent-link.md) |
 | WAIT_INPUT | VW-638 | [已确认连接关系下的共用尺寸联动](tasks/VW-638-manual-locked-relation-resize-consumer.md) |

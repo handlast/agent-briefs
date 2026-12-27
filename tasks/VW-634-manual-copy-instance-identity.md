@@ -1,6 +1,6 @@
 # VW-634｜相同模板多次放置的唯一实例与原型身份
 
-状态：READY，优先级 P1。仅已获授权的执行端按实际状态领取。
+状态：REVISE（北京13:50最新根独验；保留已证有限核心）
 
 真实重现stock bake两不同位置同ID、memberAt无法区分；在独立用户放置调用层给稳定新实例ID与可追溯原型ID，保持源语义，不由32bit hash代替权威身份、不覆盖已有成员。对真实窗楣至少两复制件真实bake、全三角memberAt分别匹配，删/撤销候选后未选件ID不变；拒重复已存在ID、跨宿主误用、空ID、未知LOD、伪来源、缺真实成员绑定。区别458的生成实例查找，不重写所有权工具，输出给633/636。
 
@@ -14,3 +14,7 @@
 
 ## 共同约束与交付
 固定产品main `c24d267347167d932f0bc8b84139ff7ddfd53852` / tree `031f1e56c44b5c59385326641c1f3e8a7841e388`。仅虚构游戏的独立建造/显示工具；复用现有真实Three r180、city/bake.mjs、R3/VW425及已证原件。不可修改生产入口、实战/权威物理、真实世界工程或武器；不推产品main、不建远端分支/PR、不自派代理、不外联。至少真实正例、3个独立适用反例、历史负例复跑、尽可能实际联合；[自测合同](../HELIUM-SELF-CHECK.md)。可逆独立patch、精确tree/SHA/bytes，实际输入输出/命令；原生GPU/UI/实战缺证据标WAIT。不要造新样板或验证平台。P1仅已授权执行者无重复领取；P2人工，缺原件/依赖仍WAIT。
+
+
+## 2026-12-27 13:50 根独验
+VW-634 REVISE：真实两个instance ID、正常偏移及undo核心通过；caller默认sourceBound=true使伪prototype id 'nonexistent_prototype' 仍登记，显式instanceId='canvas_b/fake'也进入canvas_a，返回浅冻结内部origin可被调用者直接修改（+5m改变ledger.parts）。绑定实际模板/手动创建源，instance scope、唯一性和嵌套不可变；合法新创建模板不是“必须来自旧楼”。保留实际复制/历史，不重写。。实际633/634/635联合有界正例24三角、3→5m、A/B/A相同；详[五项复验](../batches/manual-style-five-review-20261227-1350.md)。不冒充生产/实际UI，待真实依赖后联合，不新编号。
