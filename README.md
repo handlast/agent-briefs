@@ -20,6 +20,16 @@
 ## 2026-12-27 10:03 最新任务增量（VW586–592）
 [新增7项P0/P1/P2任务与领取规则](batches/priority-refill-20261227-1003.md)：P0两项，586由Dot现有云Astra自动化保留（禁止另抢），587待586真实候选后独立复验；P1三个可由已授权执行端领取，588真实高度端口、589局部随机流与无歧义键、590楼层/立面真实源标签；P2两个，591源色/实际烘焙双域，592屋顶/檐脊候选锚点适配（待输入）。不发P3，不重复原174/181/459/460/574等工作，不把候选当生产，主线c24d267未改。实际可立即领取的是588–590及所有者手动指派591；其余按真实依赖解锁。累计585登记，P0/P1/P2/P3=16/71/277/221。
 
+## 2026-12-27 10:12 四份返工独立复验
+
+产品精确基线c24d267/tree031f1e56；四份新patch+报告5/5原件字节/SHA吻合，四个独立候选树及单件正反应用、联合tree fab265a5bf0d5944d661fba7471632bbf33fd1e5 精确。根真Node24/Three r180/Python3.12执行1个封包自检、3/3 Node及13/13 Python方法均通过，加独立反例：
+- **282 PREP_REVIEWED**：22次非法/不足容量拒绝，3合法边界往返；原NaN修复。只保单块封解包核心，网络/跨块序列未验。
+- **293 PARTIAL**：返回与输入Buffer的防御副本隔离通过，旧别名修复；仍接受MAX_SAFE_INTEGER+1版本且与+2相等，安全整数/版本边界需精准修订，普通输入可保。
+- **452 REVISE**：真R3内容校验改善，旧合成伪记录拒；真实原成员只改removed、lod=4及无关output_id，36索引仍在却valid且r3_independently_verified；须把真实内容与实际输出状态/身份的限定合同分开，渲染/实战WAIT。
+- **456 REVISE**：真R3静态内容比对改善；仅采A1/B，深复制A1作为A2并修改nonce、capture_id、timestamp（非时间字符串），仍valid与r3_independently_verified，错误空。内容真不等于真实独立采集；复用425实际执行三阶段而非再添加自报标签。
+
+四项原任务正文均更新，保留可信内核，不全部返工；生产及GPU仍WAIT，不改分级、不重复新编号。10:10 VW586已在现有云Astra High标准速度启动，禁止其他执行者重复领，587等待真实联合候选。
+
 ## VW-425 公共静态验收入口（2026-12-26 14:50）
 
 所有者批准后已将四文件离线工具合入产品 main：[c24d267](https://github.com/handlast/vector-world/commit/c24d267347167d932f0bc8b84139ff7ddfd53852)，tree `031f1e56c44b5c59385326641c1f3e8a7841e388`；[工具合同](https://github.com/handlast/vector-world/blob/main/docs/research/VW-425-STATIC-REFERENCE.md)。新入口 `python -B -m tools.vw_toolchain.acceptance --out-dir <新目录>`，`--district` 可覆盖30栋。云 Astra 70/70 原测试及22项负例拒绝；Dot 干净基线独立复跑5/5、双楼A/B/A 42/42缓冲逐字节同源；104份存档728缓冲逐字节/哈希核对，30栋12641→13311→12641成员。VW-425 公共静态参考已合入，原编号 **P0 PARTIAL**（通用反例最小化仍未验），工作包A整体PARTIAL；424/464/472/488/504/512实际观察、编辑、动态和局部全量合同尚待接入。原生产代码、其他候选、真实GPU/像素/实战不在本批准范围。原生Sol另核明家具VW-144仍默认关闭，两处现有房间开关后3→9与4→10件，不等于全城室内接入；入口HTTP成功、Ward新首帧仍WAIT_INPUT。两路已结束，勿重复领取，分级总数不变。
@@ -599,7 +609,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PREP_REVIEWED | VW-279 | [论文拆解：三角连接关系的遍历事件编码原型](tasks/VW-279-paper-edgebreaker-topology-traversal-symbols.md) |
 | PARTIAL | VW-280 | [论文拆解：拓扑事件流的独立解码与完整往返门禁](tasks/VW-280-paper-edgebreaker-independent-topology-decoder.md) |
 | REVISE | VW-281 | [论文拆解：几何属性与构件身份原样恢复的旁路合同](tasks/VW-281-paper-edgebreaker-attribute-id-sidecar.md) |
-| REVISE | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
+| PREP_REVIEWED | VW-282 | [论文拆解：分块数据的边界检验、成本上限与安全回退](tasks/VW-282-paper-edgebreaker-bounded-chunk-decode.md) |
 | PARTIAL | VW-283 | [论文拆解：静态建筑网格无损压缩的真实收益独立基准](tasks/VW-283-paper-edgebreaker-lossless-topology-independent-benchmark.md) |
 
 ## 论文研究第14批（Ramamoorthi & Hanrahan, 2001）
@@ -624,7 +634,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
 | PARTIAL | VW-292 | [论文拆解：真实状态传输中可复用旧版本的比例审查](tasks/VW-292-paper-http-delta-wire-trace-eligibility.md) |
-| REVISE | VW-293 | [论文拆解：差分数据基线版本与接收方确认的离线合同](tasks/VW-293-paper-http-delta-base-identity-contract.md) |
+| PARTIAL | VW-293 | [论文拆解：差分数据基线版本与接收方确认的离线合同](tasks/VW-293-paper-http-delta-base-identity-contract.md) |
 | PREP_REVIEWED | VW-294 | [论文拆解：字节级差分与普通压缩的四路独立样机](tasks/VW-294-paper-http-delta-byte-delta-codec-comparison.md) |
 | PREP_REVIEWED | VW-295 | [论文拆解：多个候选旧版本保留的资源与收益折中](tasks/VW-295-paper-http-delta-baseline-cache-cost.md) |
 | PREP_REVIEWED | VW-296 | [论文拆解：传输差分的实际总延迟与带宽盈亏模型](tasks/VW-296-paper-http-delta-end-to-end-time-model.md) |
@@ -1517,7 +1527,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-583 | [实际预览阴影目标与控制器的回收边界](tasks/VW-583-three-render-target-control-lifecycle.md) |
 | PARTIAL | VW-584 | [真实街区预览切换的显示资源复用](tasks/VW-584-three-preview-scene-switch-reuse.md) |
 | REVISE | VW-585 | [真实浏览器预览资源变化观测](tasks/VW-585-three-renderer-info-visual-lifecycle.md) |
-| RESERVED_ASTRA | VW-586 | [十一批真实通用工具联合候选（首阶段）](tasks/VW-586-eleven-toolchain-joint-candidate.md) |
+| IN_PROGRESS_ASTRA | VW-586 | [十一批真实通用工具联合候选（首阶段）](tasks/VW-586-eleven-toolchain-joint-candidate.md) |
 | WAIT_INPUT | VW-587 | [十一批候选的独立消费者交错与冲突复验](tasks/VW-587-joint-consumer-semantic-conflict-replay.md) |
 | READY | VW-588 | [真实城市生成器的自由高度与楼层参数端口](tasks/VW-588-city-generator-height-parameter-port.md) |
 | READY | VW-589 | [同一构件的随机参数局部稳定与无歧义分域](tasks/VW-589-stable-local-random-keys.md) |
