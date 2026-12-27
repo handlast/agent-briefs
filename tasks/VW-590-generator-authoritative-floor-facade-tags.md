@@ -19,3 +19,6 @@ PARTIAL：真实循环直接打标签，387/1081且旧篡改floor/face等通过�
 
 ## 2026-12-27 18:21 更新
 保持源生成循环明确绑定真实面/tier/floor/bay分组，不能用ID拆字串当权威。既有状态不变。 [三源与真实后立面取证](../batches/research-20261227-1820-rear-facade-role-rules.md)。
+
+## 2026-12-28 01:05 联合封装结案（PARTIAL）
+真实 GENERATOR-HEIGHT-TAGS-1 已独立验收，精确正反树、52/52＋原2/2＋城市16/16，实际3seed18项额外反例；[归档与复跑](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/GENERATOR-HEIGHT-TAGS-1)。同进程真实生成记录和高度、标签静态可用；旧工具固定源门禁仍WAIT，不重领已过部分。详 [结案](../batches/generator-height-tags-1-packaging-20261228-0105.md)，main未改。

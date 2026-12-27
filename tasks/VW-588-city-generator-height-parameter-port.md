@@ -20,3 +20,6 @@ REVISE：真实合法groundH=8通过，旧lintel/occluder/instances确已改走�
 
 ## 2026-12-27 11:54 独立复验
 PREP_REVIEWED：raw spec非法调用被拒；真实高度重生成和590同调用387件/387tags/groundH8通过。605尚需联合合同，不宣称已完成。。证据与原件见[14项复验](../batches/profile-opening-rework-20261227-1154.md)。原生GPU/UI/实战 WAIT_INPUT。
+
+## 2026-12-28 01:05 联合封装结案（PARTIAL）
+真实 GENERATOR-HEIGHT-TAGS-1 已独立验收，精确正反树、52/52＋原2/2＋城市16/16，实际3seed18项额外反例；[归档与复跑](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/GENERATOR-HEIGHT-TAGS-1)。同进程真实生成记录和高度、标签静态可用；旧工具固定源门禁仍WAIT，不重领已过部分。详 [结案](../batches/generator-height-tags-1-packaging-20261228-0105.md)，main未改。
