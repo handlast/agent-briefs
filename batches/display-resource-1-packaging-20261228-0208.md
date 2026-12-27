@@ -1,0 +1,5 @@
+# DISPLAY-RESOURCE-1 第15套独立结案
+[第15套工具归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/DISPLAY-RESOURCE-1)，commit d7ed69a7b212b3f5786d8d914a6a48eb8bd93158/tree58f869d198c4ff405d0cbeed8f771100565f4e5f，11/11精确回读。累计与PREVIEW相对增量正逆实际 tree5bb9fa940834264d341befb75a952fcafba3a29e 恢复精确干净。根独立9正13反+7正8反（37项）、四候选原套件各8正12反、PREVIEW60、60552、HOST43；实际真实三seed共用读者和三个真实Three资源提前释放0、最终1，配置shadow128→256真替换，伪renderer仅UNVERIFIED/WAIT。582/565静态PARTIAL，606静态PARTIAL但**根实际关闭时removed监听器抛异常，scene已移除旧group而getCity仍旧对象**（1/1），异常关闭REVISE，正常及发布故障恢复保留；585未验真实上下文，WAIT/离线计数仅。旧固定源、GPU/正式生产WAIT。保留归档有限范围，用户不需要重复已证功能。
+ 
+## 工程共同接口首小切片
+四大待包已完成受限静态域。当前唯一云 Astra High Standard ENGINE-CONTRACT-1 已实际启动，先审查最多三个真实架构问题及调用链，选最小高收益薄接口。根真实三个B原件563/564/567与第15套合树97db2fb077ae718a22be0d35aa91ca91eb49c259、3/3原测试；旧真实三seed detail frameT0 错范围、写错24真目标0、567解除覆盖不恢复，详[原报告](research-20261228-0050-shared-module-contracts-and-appearance.md)。复用已验573/activeBuffers，让两个实际已有消费者共同使用成员属性范围，区分色域、正确还原和生命周期，不重写引擎。不够则独立审查及有限可用切片，未完成保留。**563/564/567预留本包勿再领**；其他后续依照额度和真正缺口。产品main不改。

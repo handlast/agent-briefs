@@ -14,3 +14,6 @@ Three.js 官方手册 How to dispose of Objects：https://threejs.org/manual/pag
 实际失败：实际Three MeshBasicMaterial 同一对象 register('a',mat,'material') 和 register('b',mat,'material')，ownerA/B各acquire，release(ownerA,'a') 结果b.refCount=1但b.disposed=true。
 验收边界：同一个实际引用不能被独立所有权重复登记，或必须统一计数；释放a禁止销毁b仍使用的资源；末尾一次真实dispose，重复释放、对象别名与跨registry/错误owner不可错计。仅展示资源。
 本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
+
+## 2026-12-28 02:08 第15套归档（PARTIAL）
+材质/纹理/几何真实跨registry保有与释放根实测最终各一次，已过范围PARTIAL；不称显存回收。 [工具与独立复跑](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/DISPLAY-RESOURCE-1)，详[结案](../batches/display-resource-1-packaging-20261228-0208.md)。已过部分不重领，main不动。

@@ -22,3 +22,6 @@ REVISE：真实createCityFn使用未知preset仍ok=true，publisher.state.preset
 
 ## 2026-12-27 13:40 根独验
 VW-606 REVISE：未知preset已拒，真city.publish({on:{geo:true}})仍ok=true且真实uFa四个NaN；复用已通过610/608的完整字段或明确默认合并，验证真实消费者，不另造配置工具。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+## 2026-12-28 02:08 第15套归档（PARTIAL，异常关闭REVISE）
+正常真实配置替换及发布时scene.add/remove注入恢复通过，新增根实际dispose异常：removed监听器在移除后抛错，group已脱离但getCity仍旧。此异常关闭REVISE，其他已验静态域PARTIAL，不能宣称完整异常关闭。 [工具与独立复跑](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/DISPLAY-RESOURCE-1)，详[结案](../batches/display-resource-1-packaging-20261228-0208.md)。已过部分不重领，main不动。

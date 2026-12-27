@@ -14,3 +14,6 @@ Three.js 官方手册 How to dispose of Objects：https://threejs.org/manual/pag
 实际失败：captureRendererInfo({info:{memory:{geometries:-1,textures:NaN}}}) 返回CAPTURED，geometries=-1,textures=NaN。
 验收边界：假renderer/非法计数不能判真实捕获；缺真实浏览器上下文、非有限/负计数、不同采集上下文diff均WAIT_INPUT/拒。真实 renderer.info 仅是实际计数非显存/GPU耗时。
 本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
+
+## 2026-12-28 02:08 第15套归档（WAIT_INPUT / 离线UNVERIFIED）
+旧模拟CAPTURED已明确不合契约；未核验离线数值、拒非法代次或等待上下文，真正浏览器/GPU WAIT_INPUT，无CAPTURED路径。 [工具与独立复跑](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/DISPLAY-RESOURCE-1)，详[结案](../batches/display-resource-1-packaging-20261228-0208.md)。已过部分不重领，main不动。

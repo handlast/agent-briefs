@@ -17,3 +17,6 @@ Three.js 官方 BufferAttribute 文档（技术文档，未标单篇出版日期
 
 ## 2026-12-28 00:50 B组增量独立复验（REVISE）
 真实三seed借阅geometry→替换→最后releaseReader后dispose事件0。保留20次原切换测试；必须真实释放一次，两个独立读者、失败切换、跨注册表引用，不误释。与582/568合看。 8/8 原测保留；本失败实证详[本轮架构论文与B组联合反例](../batches/research-20261228-0050-shared-module-contracts-and-appearance.md)。先积累共同封装，等待所有者指派，不重复派、新编号或推main；真实运行/GPU仍按未测声明。
+
+## 2026-12-28 02:08 第15套归档（PARTIAL）
+真实三seed借阅释放漏事件已通过共同工具消除；只支持真实同步单模块受限资源，生产/GPU WAIT。 [工具与独立复跑](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/DISPLAY-RESOURCE-1)，详[结案](../batches/display-resource-1-packaging-20261228-0208.md)。已过部分不重领，main不动。
