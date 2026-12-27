@@ -35,3 +35,6 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 
 ## 2026-12-27 17:20 实际扩大样本与研究补充
 原真实宿主缺口继续精确返工；110住宅每个格栅槽固定5根，新652仅做实际消费者，原542不要重写生成器；省略valid_hosts不能默认为可信源。 详[1200栋实际生成与三源](../batches/research-20261227-1720-constrained-facade-variation.md)。原验收/优先级不变。
+
+## 2026-12-28 02:20 D组真实独立复验（PARTIAL / 真实来源WAIT）
+真成员名加ghost并自行套validHosts集合仍过；局部校验只认受信任调用端，真实来源WAIT。 保留原7/7自测，见[三源及真缺口](../batches/research-20261228-0220-graph-signature-source-topology.md)，不重新发同号、不改main。

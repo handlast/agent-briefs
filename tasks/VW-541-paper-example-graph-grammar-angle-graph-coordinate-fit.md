@@ -32,3 +32,6 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
 - inf拒绝和最少三段已修，但三段同向长3m传有限tol=100仍closed；无可靠几何容差、自交、真源。
 - 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
+
+## 2026-12-28 02:20 D组真实独立复验（REVISE）
+实际边长共线往返残差0、调用者超大阈值100仍接开放轮廓；阈值固定、源轮廓另验。 保留原7/7自测，见[三源及真缺口](../batches/research-20261228-0220-graph-signature-source-topology.md)，不重新发同号、不改main。

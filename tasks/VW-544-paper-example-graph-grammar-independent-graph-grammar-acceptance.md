@@ -32,3 +32,6 @@ A1/A2独立读取真实源，B实际新连接/坐标且所有限制明确；拒�
 - 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
 - A1=A2及元数据格式检查加严，但复制A1、七伪bytes/hash、自报valid_nodes含ghost，B仍accepted；未真实独立生成/完整源与图形验收。
 - 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
+
+## 2026-12-28 02:20 D组真实独立复验（REVISE）
+真实A1 clone并改aCol、换自报token的假A2仍过3/3；真实独立执行与七缓冲及源绑定。 保留原7/7自测，见[三源及真缺口](../batches/research-20261228-0220-graph-signature-source-topology.md)，不重新发同号、不改main。

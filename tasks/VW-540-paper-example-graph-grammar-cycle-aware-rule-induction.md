@@ -32,3 +32,6 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
 - 重复节点边已拒，普通闭环可过，但孤立节点+三角环仍标closed_contour；无几何内外环及接口替换真值。
 - 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
+
+## 2026-12-28 02:20 D组真实独立复验（REVISE）
+真实节点闭环maxNodes=NaN仍过；正安全整数预算，图拓扑不是几何有效。 保留原7/7自测，见[三源及真缺口](../batches/research-20261228-0220-graph-signature-source-topology.md)，不重新发同号、不改main。

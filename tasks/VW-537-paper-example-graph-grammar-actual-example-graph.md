@@ -45,3 +45,6 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 两套候选均固定9b03fe4，14/14原件字节/SHA/tree精确；实际随附单测A 48/48、B 13/13。A=02:48较早大包，B=02:49较晚小包，不因邮寄先后自动覆盖。
 - A两真实seed 387/578件、1467/2248候选边，原R3 ID全匹配965件，包围盒误差≤1.757e-6m且明确0已证实共边；伪rel=COPLANAR_SHARED_EDGE仍通过，不能作实际邻接真值。B跨world同楼名的造假shared_edge仍verified。A几何源可用为PARTIAL（原REVISE→PARTIAL），P1不变。
 - 保留原优先级；只积累前置材料，GPU/实战/联机WAIT_INPUT，不自动启动高等模型或合并，不改产品。
+
+## 2026-12-28 02:20 D组真实独立复验（REVISE）
+真实首构件平移500m候选边数不变，124/175/211原边仍被列；实际世界变换必须用于AABB。 保留原7/7自测，见[三源及真缺口](../batches/research-20261228-0220-graph-signature-source-topology.md)，不重新发同号、不改main。

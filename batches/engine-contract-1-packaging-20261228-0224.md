@@ -1,0 +1,4 @@
+# ENGINE-CONTRACT-1 第16套独立结案及最小关闭修复
+[第16套归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/ENGINE-CONTRACT-1) commit8c15c0b4fb7d837d29ddb0123079e45e81438ea9/treebfbc9bcf42cc287b4e79288ba1a27acdf180fbcb，12/12回读，candidate943f3d09e1e45a46eebb113e2cfe85c4b5927335，累计及DISPLAY相对增量根正逆精确。三问题结构审查已完成：605/host/preview来源有限、DISPLAY共享资源有限、真实静态成员范围统一本轮已实现。563/564/567共同消费实际activeBuffers和共用颜色写恢复；三seed真实frameT0错24→0，目标0→24、逐字节撤回，根独立重跑三seed8正12反+联合6正8反、前置PREVIEW60及DISPLAY37、原3套；额外真重烘焙匹配/隐藏拒/旧span失效/同存储写者拒/真恢复/0计划重复更新。新边界：根打开会话后外部改真实position值仍BAKE_MATCH（创建时内容校验，不是持续身份），明确仅可信独占副本、运行态完整性WAIT。606异常关闭另待修，旧R3/VW425/GPU/生产WAIT。已通过部分勿重领。
+ 
+实际余量8%，为了利用正常额度而不扩大任务，已启动唯一小范围 RESOURCE-CLOSE-1（原606 已有缺口，removed监听异常后旧记录/真实scene分裂）。要求当前第16套相对增量、真实事件前后失败/正常/重试，先保存实际小切片，不开新大包。额度不足不绕过，正常刷新后继续其他候选。研究D组三来源和真缺口见[02:20报告](research-20261228-0220-graph-signature-source-topology.md)。产品main未动。

@@ -32,3 +32,6 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
 - 方向/关系及类型区分已加，但空direction/rel仍被接受，未绑定真实源/端口/独立同构；仅保有限签名。
 - 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
+
+## 2026-12-28 02:20 D组真实独立复验（REVISE）
+真实role/id不同字段分隔组合产生同签名3/3；改结构化类型与字段边界。 保留原7/7自测，见[三源及真缺口](../batches/research-20261228-0220-graph-signature-source-topology.md)，不重新发同号、不改main。

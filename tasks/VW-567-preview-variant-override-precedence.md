@@ -25,3 +25,6 @@ PARTIAL：已按实际index定位，未知role旧例拒；但dispose()后setLoca
 
 ## 2026-12-28 00:50 B组增量独立复验（REVISE）
 真实三seed setLocalOverride→clearLocalOverride 后aCol与原生成逐元素不同；复用实际urbanAlbedoFor/buildingKey及563正确范围，不以getter替代缓冲。保留dispose终态修复。 8/8 原测保留；本失败实证详[本轮架构论文与B组联合反例](../batches/research-20261228-0050-shared-module-contracts-and-appearance.md)。先积累共同封装，等待所有者指派，不重复派、新编号或推main；真实运行/GPU仍按未测声明。
+
+## 2026-12-28 02:24 共同接口结案（PARTIAL）
+已验归档 [ENGINE-CONTRACT-1](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/ENGINE-CONTRACT-1)，三真实seed错写24→0、真实目标24、逐字节恢复，同一activeBuffers和共用颜色写。只可信独占静态副本，外部post-open几何改动不作连续来源证明，GPU/生产WAIT。见[结案](../batches/engine-contract-1-packaging-20261228-0224.md)，勿重领通过部分。
