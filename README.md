@@ -9,7 +9,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。607 个登记编号已完整映射：P0 17、P1 86、P2 283、P3 221（12-27 10:50新增编辑状态与真实工具消费）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。616 个登记编号已完整映射：P0 17、P1 93、P2 285、P3 221（12-27 11:20新增真实轮廓与墙体工具）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -19,6 +19,10 @@
 
 
 
+
+
+## 2026-12-27 11:20 新增真实轮廓与墙体开口九项
+[615–623真实任务](batches/city-wall-profile-opening-20261227-1120.md)，P1 615/616/617/619/620/621六个READY、618 WAIT；P2 622/623均待真实候选、人工。共616个编号（17/93/285/221）；没有新增P3。根实测当前扇形bake人工U形解析面积10而前盖19、空隙射线误中2次；实际仓内ShapeUtils面积10。真实城市core仍填室内；新任务限真实可调用显示墙片及宿主，不做建筑样板或通行/生产。EDIT-INPUT-1已交有限宽深消费：候选tree 400ad98081aafa410427925793c37716356cdade；四私有文件字节SHA经根实物一致，根完整干净C24d267应用及逆向恢复、实际Node24/Three r180 30/30，真实seed11 nw_01宽16.125m与seed17 ne_01深14.5m屏幕/数字结果分别393/923构件、4716/11076三角一致。提交方另测无头Chromium真实canvas程序投影坐标，不等于原生鼠标、触屏或GPU。用户已知；原件私有保存，非main。613仍WAIT。
 
 ## 2026-12-27 10:58 最新：21项R2均已收齐与独立复验
 [593–604独立复验](batches/editor-input-r2-20261227-1058.md)，后12项原反例均消除、实际39/39旧测试，两seed独立事件链各提交一次；后12项5 PREP_REVIEWED/3 PARTIAL/4 REVISE，前9项5 PARTIAL/4 REVISE。总5有限通过、8部分、8返工，保留有效核心，不改生产main。605/613仍等待具体依赖；最新607编号不变，17/86/283/221。
@@ -1845,3 +1849,13 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-612 | [虚构建筑宽深参数配方保存与重开](tasks/VW-612-editable-building-recipe-source-roundtrip.md) |
 | WAIT_INPUT | VW-613 | [屏幕拖动到一次真实建造提交的联合消费](tasks/VW-613-joint-editor-gesture-command-consumer.md) |
 | READY | VW-614 | [预览WebGL资源计数按实际上下文隔离](tasks/VW-614-preview-webgl-resource-context-boundary.md) |
+
+| READY | VW-615 | [真实城市烘焙器的轮廓适用域](tasks/VW-615-city-bake-profile-convexity-gate.md) |
+| READY | VW-616 | [凹形轮廓转换为现有凸棱柱接口](tasks/VW-616-city-concave-profile-prism-consumer.md) |
+| READY | VW-617 | [玩家任意尺寸矩形窗门的可调用墙面分区](tasks/VW-617-city-wall-rect-opening-partition.md) |
+| WAIT_INPUT | VW-618 | [门窗洞边的可编辑窗台/侧壁/上沿映射](tasks/VW-618-city-opening-reveal-component-adapter.md) |
+| READY | VW-619 | [实际门窗宿主与墙面局部坐标提取](tasks/VW-619-city-aperture-real-host-local-frame.md) |
+| READY | VW-620 | [都市实心core与显示用空心楼层壳体的转换接口](tasks/VW-620-city-core-shell-preview-adapter.md) |
+| READY | VW-621 | [墙体内外不同材质的实际显示分层](tasks/VW-621-city-wall-inner-outer-finish-layers.md) |
+| WAIT_INPUT | VW-622 | [凹形分片后原表面身份与跨片纹理复用](tasks/VW-622-city-convex-pieces-surface-identity.md) |
+| WAIT_INPUT | VW-623 | [实际墙面分区的几何资源成本对照](tasks/VW-623-city-opening-partition-cost-baseline.md) |

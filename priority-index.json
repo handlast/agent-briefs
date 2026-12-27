@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T10:50:00+08:00",
+  "updated_at": "2026-12-27T11:20:00+08:00",
   "snapshot": {
-    "scope": "607 unique registered VW task files",
-    "briefs_commit": "a727e5664a0c1620febef6f68aec5a1c1862a80a",
+    "scope": "616 unique registered VW task files",
+    "briefs_commit": "9676aab52a5f6657a8c8d99e11869f83a231ef29",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -33,18 +33,18 @@
   },
   "counts": {
     "P0": 17,
-    "P1": 86,
-    "P2": 283,
+    "P1": 93,
+    "P2": 285,
     "P3": 221
   },
   "tier_ranges": {
     "P0": "100 108 130 149 151 155-156 424-425 464 472 488 504 512 586-587 605",
-    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 258 348 353 355 403 419 421-423 449-452 454-456 460-463 481 486-487 494 509 511 537-538 563-565 570-571 573-575 582-584 588-590 593-599 606-613",
-    "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 339 349-352 354 356-363 388-402 404-411 420 426-441 453 457-459 482-485 505-508 510 513-520 529-530 539-544 561-562 566-569 572 576-581 585 591-592 600-604 614",
+    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 258 348 353 355 403 419 421-423 449-452 454-456 460-463 481 486-487 494 509 511 537-538 563-565 570-571 573-575 582-584 588-590 593-599 606-613 615-621",
+    "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 339 349-352 354 356-363 388-402 404-411 420 426-441 453 457-459 482-485 505-508 510 513-520 529-530 539-544 561-562 566-569 572 576-581 585 591-592 600-604 614 622-623",
     "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-227 236-251 276-306 315-338 340-347 364-387 412-418 442-448 465-471 473-480 489-493 495-503 521-528 531-536 545-560"
   },
   "blocked_status_overlay": {
-    "current_readme": "39 88 148-149 151-156 592 605 613",
+    "current_readme": "39 88 148-149 151-156 592 605 613 618 622-623",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
     "reserved_astra": "",
     "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
@@ -467,6 +467,57 @@
       "next_gate": "手动指派，两真实上下文，否则WAIT",
       "cost": "small",
       "dependencies": []
+    },
+    {
+      "rank": 23,
+      "tier": "P1",
+      "primary_vw": [
+        615,
+        616,
+        617,
+        618,
+        619,
+        620,
+        621
+      ],
+      "reuses": [
+        177,
+        183,
+        313,
+        537,
+        538,
+        590,
+        592
+      ],
+      "why": "真实扇形盖凹轮廓错误、实心core堵窗、墙面面材与实际孔需要工具",
+      "next_gate": "615/616/617/619/620/621 READY;618待真实617或对应候选；限定独立静态展示",
+      "cost": "small",
+      "dependencies": [
+        "618: actual 617 and facade candidates"
+      ]
+    },
+    {
+      "rank": 24,
+      "tier": "P2",
+      "primary_vw": [
+        622,
+        623
+      ],
+      "reuses": [
+        563,
+        591,
+        332,
+        334,
+        335
+      ],
+      "why": "分区后实际可复用表面身份与真实正确性下成本",
+      "next_gate": "616/617/620真实候选后，手动授权，未证GPU/像素WAIT",
+      "cost": "small",
+      "dependencies": [
+        "616",
+        "617",
+        "620"
+      ]
     }
   ],
   "last_changes": [
@@ -582,6 +633,17 @@
       },
       "reason": "Real grammar conflict and actual city lifecycle failures; use corrected existing tools rather than rebuild",
       "unlock_condition": "605/613 WAIT; 606–612 READY; 614 owner manual."
+    },
+    {
+      "date": "2026-12-27T11:20:00+08:00",
+      "vw": "615-623",
+      "from": "new",
+      "to": {
+        "P1": "615-621",
+        "P2": "622-623"
+      },
+      "reason": "Actual city baker concave cap coverage counterexample; free wall opening and finish are user goals",
+      "unlock_condition": "615/616/617/619/620/621 READY; 618/622/623 WAIT; P2 manual"
     }
   ],
   "research_priority_overrides": [
