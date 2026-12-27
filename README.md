@@ -9,7 +9,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。633 个登记编号已完整映射：P0 17、P1 104、P2 291、P3 221（12-27 12:50新增自由搭建向量单件）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。637 个登记编号已完整映射：P0 17、P1 108、P2 291、P3 221（12-27 14:07新增美术规则前置）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -22,6 +22,9 @@
 
 
 
+
+## 2026-12-27 14:07 主人授权美术升级安排
+[四项P1前置与Astra工作包](batches/art-direction-prerequisites-20261227-1407.md)：641–644 Helium READY，核真美术候选、建筑比例、街景构图和两风格参考。此前展示HTML 19/19等同main；高级模型先设计可复用规则，非单栋硬编码样板。637唯一登记17/108/291/221，待额度/实际前置再开ART-GRAMMAR-1。产品main不改。
 
 ## 2026-12-27 13:50 自由搭建与风格5项新回执
 [5项实际复验](batches/manual-style-five-review-20261227-1350.md)：5/5原测、树/逆向精确，633/634/635真实联合从3拉高至5m，24三角/两个独立实例、A/B/A位置hash复原，有界正例可供HTML展示。5项均精准REVISE：633极端精度、634伪源/实例可变、635坏轮廓、626父版本内存可改、632假风格和实际光照未消费。396未封装候选72/239/85，633任务209来源；阻塞项不提级，产品main未改。
@@ -1921,3 +1924,11 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | WAIT_INPUT | VW-638 | [已确认连接关系下的共用尺寸联动](tasks/VW-638-manual-locked-relation-resize-consumer.md) |
 | WAIT_INPUT | VW-639 | [玩家将多个合法构件组合保存为可重用模板](tasks/VW-639-manual-group-template-relative-transform.md) |
 | WAIT_INPUT | VW-640 | [玩家明确重复摆放构件的有界间距与数量端口](tasks/VW-640-manual-repeated-component-array-port.md) |
+
+
+| 状态 | 编号 | 任务 |
+|---|---|---|
+| READY | VW-641 | [旧高质量美术候选与当前展示的实际迁移预检](tasks/VW-641-art-actual-candidate-baseline-replay.md) |
+| READY | VW-642 | [五类真实都市建筑的比例与层次输入取证](tasks/VW-642-art-urban-building-composition-evidence.md) |
+| READY | VW-643 | [街道与环境构图的真实可表达范围](tasks/VW-643-art-street-landscape-composition-evidence.md) |
+| READY | VW-644 | [都市与林间风格的独立审美参考材料](tasks/VW-644-art-two-style-reference-evidence-board.md) |
