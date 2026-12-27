@@ -15,3 +15,6 @@ REVISE：expectedRev=12但候选及当前rev皆缺、enterPx/exitPx=Infinity仍s
 PREP_REVIEWED（有限）：旧缺rev、非法无限阈值拒，有限屏幕距离与滞回候选可封装；真实端点、版本由调用端提供，遮挡未知。
 593–604 R2独立证据：14/14附件字节/SHA吻合，12/12独立精确树和反向应用，联合tree 41f9f8f9bd407c60f38b3e93b34073283ee3f6e7，Node24真实Three r180联合39/39。根上轮12反例逐项复跑均消除；seed11/17独立真实bake→中心ray→真实构件→事件模型→coalescer最终(228,250)各一次。进一步发现4个具体阻塞：错误mesh/bake、release重入、start重入、视口外框误选。5 PREP_REVIEWED、3 PARTIAL、4 REVISE。不以事件模型冒充真实浏览器或实际几何提交。
 [本批验收](../batches/editor-input-r2-20261227-1058.md)。
+
+## 2026-12-27 18:50 研究与实际取证补充
+实际真实顶点投影10/15/19px依次选中/保持/脱离；指针x=-3而候选x4仍被选、显式occluded仍选中但返回occluded。仅选取核心，真实可见与输入区由消费端检查，不重写。 [三源实证](../batches/research-20261227-1850-snap-dragging-real-consumer.md)。原P级/状态不变。
