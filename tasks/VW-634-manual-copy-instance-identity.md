@@ -1,6 +1,6 @@
 # VW-634｜相同模板多次放置的唯一实例与原型身份
 
-状态：REVISE（北京14:20根独验，保留真实可证部分）
+状态：REVISE（16:00）
 
 真实重现stock bake两不同位置同ID、memberAt无法区分；在独立用户放置调用层给稳定新实例ID与可追溯原型ID，保持源语义，不由32bit hash代替权威身份、不覆盖已有成员。对真实窗楣至少两复制件真实bake、全三角memberAt分别匹配，删/撤销候选后未选件ID不变；拒重复已存在ID、跨宿主误用、空ID、未知LOD、伪来源、缺真实成员绑定。区别458的生成实例查找，不重写所有权工具，输出给633/636。
 
@@ -22,3 +22,6 @@ VW-634 REVISE：真实两个instance ID、正常偏移及undo核心通过；call
 
 ## 2026-12-27 14:20 根独验
 VW-634：深冻结及scope前缀有改进，但同prototype ID再注册不同origin=[99,0]可直接覆盖，copy旧对象仍使用新原型；copy.id==prototype.id(canvas_a/a)仍接受，undoLast和deleteInstance接口从旧版删除。恢复已通过的原接口和既有语义，禁止同一已有版本覆盖及原型/实例身份冲突，勿从头写。。详[九项复验](../batches/art-prep-nine-review-20261227-1420.md)。 不重复新编号，不推main，不声称GPU/生产/真玩家交互通过。
+
+## 2026-12-27 16:00 R3/R4 根独验
+历史原型同名覆盖、实例等于原型的直接路径已拒并恢复删除/撤销；但 delete实例→register同ID原型→undoLast实际产生同名原型与实例；非法 widthM=-2,height=1e100仍返回sourceBound:true。复用633真实域验证；墓碑/历史命令防身份冲突，原件深冻结核心保留。 见[五项返修独验](../batches/manual-style-r3-r4-review-20261227-1600.md)。原始补丁与真实回执已私存，不推产品main。

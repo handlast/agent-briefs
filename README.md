@@ -23,6 +23,12 @@
 
 
 
+## 2026-12-27 16:05 候选分支真实可拉取
+[独立美术候选交接](batches/art-grammar-1-public-handoff-20261227-1605.md)：用户批准仅公开候选，commit 60b086b，tree 9c7ac294；9/9原样回读，main未改、不合并。645–648 READY，641–643原PARTIAL的后续输入解锁，不重复领。
+
+## 2026-12-27 16:00 五项R3/R4返修独验
+[真实复验](batches/manual-style-r3-r4-review-20261227-1600.md)：6/6原件、5/5独立树及逆向、联合真实5/5。633限定PREP，其余四REVISE；真实正例3→5→3m A/B/A仍过。398未封装=71/243/84，641登记221来源不变。
+
 ## 2026-12-27 15:50 EYE-STATIC-1 可调用离线观察与三源
 [真实独验及属性域研究](batches/eye-static-1-review-20261227-1550.md)：349+357封装，10/10独立测试、正反tree一致；根另外真ne_01 A/B/A、两栋三阶段53244三角法线一致；同word=1两楼不代表同身份。#219–221，221来源。350/351保持精准REVISE，散装候选400→398=70/243/85，641注册号不变。离线、未进生产及main。5h35%停止升级模型。
 
@@ -1935,7 +1941,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 | 状态 | 编号 | 任务 |
 |---|---|---|
-| REVISE | VW-633 | [真实向量部件的独立放置端口](tasks/VW-633-manual-vector-part-placement-port.md) |
+| PREP_REVIEWED | VW-633 | [真实向量部件的独立放置端口](tasks/VW-633-manual-vector-part-placement-port.md) |
 | REVISE | VW-634 | [相同模板多次放置的唯一实例与原型身份](tasks/VW-634-manual-copy-instance-identity.md) |
 | REVISE | VW-635 | [玩家按指定局部轴拉伸真实单件的尺寸端口](tasks/VW-635-manual-member-axis-resize-consumer.md) |
 | WAIT_INPUT | VW-636 | [空白画布放置、编辑、删除的真实向量集合](tasks/VW-636-manual-vector-collection-command-consumer.md) |
@@ -1954,7 +1960,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 | 状态 | 编号 | 任务 |
 |---|---|---|
-| WAIT_INPUT | VW-645 | [影格 V2 街段调性键与真实材质选择端口](tasks/VW-645-art-v2-district-tone-key-consumer.md) |
-| WAIT_INPUT | VW-646 | [影格 V2 完整街段基准线与高低节奏候选](tasks/VW-646-art-v2-street-datum-height-rhythm-consumer.md) |
-| WAIT_INPUT | VW-647 | [影格 V2 一街一主角及真实招牌取舍](tasks/VW-647-art-v2-street-focus-signal-budget-consumer.md) |
-| WAIT_INPUT | VW-648 | [影格 V2 夜间三段亮度和成组亮窗显示消费](tasks/VW-648-art-v2-night-height-band-consumer.md) |
+| READY | VW-645 | [影格 V2 街段调性键与真实材质选择端口](tasks/VW-645-art-v2-district-tone-key-consumer.md) |
+| READY | VW-646 | [影格 V2 完整街段基准线与高低节奏候选](tasks/VW-646-art-v2-street-datum-height-rhythm-consumer.md) |
+| READY | VW-647 | [影格 V2 一街一主角及真实招牌取舍](tasks/VW-647-art-v2-street-focus-signal-budget-consumer.md) |
+| READY | VW-648 | [影格 V2 夜间三段亮度和成组亮窗显示消费](tasks/VW-648-art-v2-night-height-band-consumer.md) |

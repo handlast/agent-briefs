@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T15:24:00+08:00",
+  "updated_at": "2026-12-27T16:05:00+08:00",
   "snapshot": {
     "scope": "641 unique registered VW task files",
-    "briefs_commit": "5346b38656b9706171f669bc80826c72dfe4f1e0",
+    "briefs_commit": "3e3e1784d9fc7bf7f4aa8aaf57b4f1351c447594",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -44,7 +44,7 @@
     "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-227 236-251 276-306 315-338 340-347 364-387 412-418 442-448 465-471 473-480 489-493 495-503 521-528 531-536 545-560"
   },
   "blocked_status_overlay": {
-    "current_readme": "39 88 148-149 151-156 592 605 613 618 622-623 645-648",
+    "current_readme": "39 88 148-149 151-156 592 605 613 618 622-623",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
     "reserved_astra": "",
     "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
@@ -679,7 +679,7 @@
         632
       ],
       "why": "Opus V2完整原稿已核实；真实 ART-GRAMMAR-1 已交付、仍需街段协调及实际显示消费；先Helium前置再Astra联合",
-      "next_gate": "四项 WAIT_INPUT 至所有者提供 ART-GRAMMAR-1 原件，不将纯美术DRAFT当已实施",
+      "next_gate": "645-648 READY, exact publicly available candidate review/art-grammar-1 commit 60b086bf24ee2de539083231789032951184d3bb; owner approved branch only, no duplicate claims or production/main push",
       "cost": "small",
       "dependencies": [
         "ART-GRAMMAR-1",
@@ -853,6 +853,14 @@
       },
       "reason": "User returned Opus V2 art-only grammar; actual candidate does not yet implement street tone/datum focus and night luminance distribution. Preflight Helium to save senior tokens.",
       "unlock_condition": "Owner supplies exact ART-GRAMMAR-1 patch; verified actual candidate tree; no product main push; no forced player style."
+    },
+    {
+      "date": "2026-12-27T16:05:00+08:00",
+      "vw": "645-648",
+      "from": "WAIT_INPUT",
+      "to": "READY",
+      "reason": "Owner approved isolated public ART-GRAMMAR-1 candidate, exact branch/readback; 641-643 PARTIAL follow-up now source available.",
+      "unlock_condition": "real candidate branch review/art-grammar-1 commit 60b086bf24ee2de539083231789032951184d3bb tree 9c7ac29492ce8518ccd5242b0c2521561c07c578; no duplicate claim, no production/main push"
     }
   ],
   "research_priority_overrides": [

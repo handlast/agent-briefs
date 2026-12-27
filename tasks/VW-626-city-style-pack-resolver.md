@@ -1,6 +1,6 @@
 # VW-626｜可版本化的建筑风格预设和继承解析
 
-状态：REVISE（北京14:20根独验，保留真实可证部分）
+状态：REVISE（16:00）
 
 复用VW159/160中性字段及179软偏好；独立可调用型式注册/解析器接受styleId/version/baseStyle、明确支持字段和真实规则来源、有效尺寸范围、材料role及用户明确覆盖值，未知/未实现字段标PROPOSAL_ONLY；两测试风格仅中性示例，不先造文化造型。不同seed不改变选择的styleId，默认无样式覆盖实际现有生成不变。拒继承环/未知父/冲突硬域/非法材质，不把默认美观变成强制设计。与174全局约束不同，仅style namespace和可验证覆盖优先次序。
 
@@ -29,3 +29,6 @@ VW-626 R2 REVISE：原版本注册和父引用锁定、非法NaN字段等原测�
 
 ## 2026-12-27 14:20 根独验
 VW-626：getChain修改父字段实际拒、整数楼层修；R3缩减R2的11支持字段为5且删除materialRoles/hardDomains/PROPOSAL_ONLY/default passthrough。实际resolve(null)抛错，neutral_compact userOverrides floorRange=[30,40]通过越过原父/子限制2..8；保留R2功能只修根因，真实未消费字段忠实标提案。。详[九项复验](../batches/art-prep-nine-review-20261227-1420.md)。 不重复新编号，不推main，不声称GPU/生产/真玩家交互通过。
+
+## 2026-12-27 16:00 R3/R4 根独验
+已恢复11字段、null默认、旧用户override[30,40]拒越[2,8]，但父fields.floorRange=[4,10]、子仅hardDomains.floorRange=[2,3]无覆盖仍返回field[4,10]/domain[2,3]。处理子域收紧后对最终有效字段做验证；拒或明确有规则的覆盖，不静默重签。 见[五项返修独验](../batches/manual-style-r3-r4-review-20261227-1600.md)。原始补丁与真实回执已私存，不推产品main。

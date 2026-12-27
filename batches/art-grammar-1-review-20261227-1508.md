@@ -14,3 +14,8 @@
 - VW-642：按实际候选补齐种子覆盖、不同楼型的近远视觉层次。不把研究数字硬当美术阈值；真实百货首层、楼体冠部、立面重复等；标注 V2 已实现/未实现/不适用，给 Astra 一份最有价值的 3–5 条下一阶段改进。不要另造样板或替 Opus做审美。
 - VW-643：精准修正上述 count10→30 树位漂移，保证同 seed 完整计划/活动区切片语义一致；检查树池/树干/树冠同一锚点，重复 ID、非法地块和遮挡异常明确拒绝；沿用真实 11 种子正反和独立 A/B/A。不能变更真实道路/物理。街段调性、基准线与高低节奏分别给可表达方案（已有工具优先），不自报运行成功。
 - 当前候选只属 DISPLAY_ONLY / 有限离线通过。权威几何真实碰撞、进入、原生 GPU 与生产全部 WAIT_INPUT；不推 main。高模后续先让 Helium 做实际前置。无需再开 Opus 做工程。
+
+## 16:05 公开候选交接
+
+## 2026-12-27 16:05 所有者批准独立候选分支，输入已解锁
+真实 [ART-GRAMMAR-1 公开独立候选](https://github.com/handlast/vector-world/tree/review/art-grammar-1)，commit `60b086bf24ee2de539083231789032951184d3bb`，tree `9c7ac29492ce8518ccd5242b0c2521561c07c578`，九路径已逐一回读，main 仍 c24d267。执行者可 `git fetch origin review/art-grammar-1` 后 `git worktree add --detach ../vw-art-review 60b086bf24ee2de539083231789032951184d3bb` 验 `git write-tree`；不必手动等待原件。仍只在独立工作区、不能推 main/远端分支，不假证实际GPU或实战。详[分支交接](../batches/art-grammar-1-public-handoff-20261227-1605.md)。

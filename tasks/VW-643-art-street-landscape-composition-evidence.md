@@ -19,3 +19,7 @@ VW-643 PARTIAL：实际街道布局、固定道路宽及树数等提取有用；
 
 ## 2026-12-27 15:20 三篇来源及精确根因复验
 11 seed真实同seed count10→30第16棵树位移1.954–2.400m；仅以 count30 完整真实 lot 作为街景输入对照，11/11整份街景JSON完全重合，根因已定位到活动lo ts查询。正式修复保持完整计划/活动切片语义（禁止混用手写数据），保留真实候选美术位置及默认stock。更远期非周期混合设施布局只在现有合法区域确立后考虑。见[三篇及真实证据](../batches/research-20261227-1520-street-placement-stability.md)；同编号精准补充，不重复认领、不推main。
+
+## 2026-12-27 16:05 所有者批准独立候选分支，输入已解锁
+真实 [ART-GRAMMAR-1 公开独立候选](https://github.com/handlast/vector-world/tree/review/art-grammar-1)，commit `60b086bf24ee2de539083231789032951184d3bb`，tree `9c7ac29492ce8518ccd5242b0c2521561c07c578`，九路径已逐一回读，main 仍 c24d267。执行者可 `git fetch origin review/art-grammar-1` 后 `git worktree add --detach ../vw-art-review 60b086bf24ee2de539083231789032951184d3bb` 验 `git write-tree`；不必手动等待原件。仍只在独立工作区、不能推 main/远端分支，不假证实际GPU或实战。详[分支交接](../batches/art-grammar-1-public-handoff-20261227-1605.md)。
+既有 PARTIAL 验收状态保留，后续实际候选工作现在可领取；不重复认领、不重做初版材料。
