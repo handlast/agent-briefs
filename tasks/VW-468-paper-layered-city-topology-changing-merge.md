@@ -24,3 +24,7 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 2026-12-28 01:50 C组实际独验（REVISE）
 真实地块边中点的T形端接3/3未检测；显式分类端点-内点并真实连接验证。 保留原7/7测试，见[三源与真反例](../batches/research-20261228-0150-city-identity-transform-topology.md)。既有编号等待共同封装，不重复领取，不改main。
+
+
+## 2026-12-28 04:50 联合接缝/轮廓准备（非新派发）
+同一实际地块平面中完整枚举端端/T/X、共线重叠、近邻和分离；交点实际按段参数分割，并核对源ID、覆盖和邻接，而非仅事件报告。用小域独立全对枚举验证遗漏，保持非选边；不同高度/世界投影不自动联结。 详[三源及复验方案](../batches/research-20261228-0450-noding-boundary-and-coverage.md)。旧状态、优先级不变，仅历史实测与资料核对，无新实测。

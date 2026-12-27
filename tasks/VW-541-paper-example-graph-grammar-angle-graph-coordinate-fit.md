@@ -35,3 +35,7 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 
 ## 2026-12-28 02:20 D组真实独立复验（REVISE）
 实际边长共线往返残差0、调用者超大阈值100仍接开放轮廓；阈值固定、源轮廓另验。 保留原7/7自测，见[三源及真缺口](../batches/research-20261228-0220-graph-signature-source-topology.md)，不重新发同号、不改main。
+
+
+## 2026-12-28 04:50 联合接缝/轮廓准备（非新派发）
+残差闭合、轮廓面积非零、有序边非自交/重合分别验；外环内环及实际支持尺度明确。历史共线往返残差0与100m超阈值保留；未知孔洞/编译不支持只报候选。 详[三源及复验方案](../batches/research-20261228-0450-noding-boundary-and-coverage.md)。旧状态、优先级不变，仅历史实测与资料核对，无新实测。

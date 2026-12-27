@@ -48,3 +48,7 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 
 ## 2026-12-28 02:20 D组真实独立复验（REVISE）
 真实首构件平移500m候选边数不变，124/175/211原边仍被列；实际世界变换必须用于AABB。 保留原7/7自测，见[三源及真缺口](../batches/research-20261228-0220-graph-signature-source-topology.md)，不重新发同号、不改main。
+
+
+## 2026-12-28 04:50 联合接缝/轮廓准备（非新派发）
+世界变换后的AABB仍仅候选；真实同源平面段非零长度共享交集才可报共边，端点接触和实际共边分列，跨世界/来源拒绝；保留500m平移真反例。 详[三源及复验方案](../batches/research-20261228-0450-noding-boundary-and-coverage.md)。旧状态、优先级不变，仅历史实测与资料核对，无新实测。
