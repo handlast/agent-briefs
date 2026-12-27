@@ -20,3 +20,6 @@ Matthias Müller, Nuttapong Chentanez, Tae-Yong Kim (2013), *Real Time Dynamic F
 
 ## 独立复验返工（12月25日 20:04 回执）
 状态：REVISE。扩展版实际读取R3三种glass/concrete/metal构件标签，映射cut_glass_edge/cut_concrete/cut_metal正确，错误标签能拒。仍未读取或验证实际position/normal/aCol/aUv/aSem/index/triangle_member的各构件属性；伪成员ID、非法色值/NaN albedo、假LOD/role、不同world/revision、无真实几何或伪UV/法线/index均接受，重复同一来源未区分输出身份。小版也只比较材料字符串，真R3输入即拒。保留映射表，但返工须提供实际可溯源显示面/属性与有效唯一身份的独立图形合同、完整真实源校验和错源/重复/非法缓冲反例。不得反向修改权威几何；GPU和生产仍WAIT_INPUT。
+
+## 2026-12-27 10:12 独立返工复验：REVISE（保留真实静态七属性来源核）
+固定c24d267，原件SHA/字节、独立tree f2a067dcd1b4a2586d2525f811b3b84c080cd093与正反应用吻合，7/7原测；旧合成数据重签及真实member篡改顶点均被拒。独立真R3源成员正例仍valid。将该真实成员只修改state='removed'、lod=4、output_id='unrelated-output'，36个index仍全部存在；默认门禁返回valid=true、r3_independently_verified=true、无error。故真实源验证有效，但静态原件的证明不能覆盖变更后的显示状态/LOD/输出身份。下轮要保留静态源绑定，单独核合法输出状态、真实成员及实际输出的关联合同；没有真实变更数据时诚实WAIT_INPUT，不再添加可自报标签冒充验证。不改生产。
