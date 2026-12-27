@@ -1,6 +1,6 @@
 # VW-645｜影格 V2 街段调性键与真实材质选择端口
 
-P1 / REVISE（21:44实际回件已复核，勿重复领取首版）
+P1 / PARTIAL（23:00 STYLE-SOURCE-1 静态有限成果已独验归档，屏幕/生产WAIT）
 
 在 ART-GRAMMAR-1 实际 terraceSpec 之上，先从现有真实楼型 palette/role 与街段数据生成街段共享的调性选择，然后让现有 spec 的 wall/metal/spandrel 等真实消费；冷灰/暖砂/中性仅是可换默认建议、幕墙适度保留对位差异。现有 626/627/628 风格注册/消费者如有合格原件可复用，不另造 registry，不把 14 套旧色板硬套成统一颜色。以同一实际楼型跨街段不同调性、同街段不同楼型身份和材质层次均可区分为正例；未知调性、错 seed/版本、NaN 色域或规则覆盖未编辑楼等至少三个独立反例。用现有实际 bake 记录 aCol/role，颜色派生不得改权威几何。实际渲染有条件给相同机位，未有标 WAIT。
 
@@ -30,3 +30,6 @@ R2正常六楼配色幂等/stock恢复已过，保留。实际伪造携带 toneB
 
 ## 22:40 R3 根独验
 R3伪toneBase已拒；真多seed恢复仅4/6，同ID合法改色6/6错恢复，原因真实生成器没有lot/seed/version返回。共享真实源身份、每次合法显示源变更正确恢复；Dot联合保留勿重领。 [复核](../batches/art-track2-r3-review-20261227-2240.md)。P1 REVISE不变。
+
+## 23:00 联合工具独验归档
+真实共同源 34/34及额外六楼12分叉，显式新色/版本独立恢复、跨源拒。第九套[可用工具](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/STYLE-SOURCE-1)，[报告](../batches/style-source-1-recovered-20261227-2300.md)。限静态属性可用P1 PARTIAL，不复领此范围。真实屏幕/生产仍待验。

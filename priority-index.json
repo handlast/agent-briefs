@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T22:40:00+08:00",
+  "updated_at": "2026-12-27T23:00:00+08:00",
   "snapshot": {
     "scope": "652 unique registered VW task files",
-    "briefs_commit": "9d5d57da96abc54d90a668a0bae7515a7e827518",
+    "briefs_commit": "81d576ce480e043503765c0281326aa2d3347a5b",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -46,7 +46,7 @@
   "blocked_status_overlay": {
     "current_readme": "39 88 148-149 151-156 592 605 618 622-623",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
-    "reserved_astra": "659/613 limited PARTIAL independently archived, 613 software-browser mouse completed; 645/648 R3 actual returned, reserve for Dot joint source-bound display consumer after quota/inputs confirmed (REVISE until accepted); 646/647 targeted Helium rework; 637/638/656 WAIT actual dependencies. No duplicates.",
+    "reserved_astra": "659/613/645/648 limited independently verified PARTIAL, nine tools archived; do not repeat. 646/647 targeted Helium REVISE, 637/638/656 WAIT actual dependencies. No high model running. Cold-start integrated acceptance WAIT_INPUT until 646/647 real verified.",
     "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
   },
   "reference_overlay": {
@@ -1048,6 +1048,15 @@
       ],
       "change": "R3 old defects mostly fixed; new source/aux state drift independent tests; REVISE, 645/648 reserved for joint source consumer",
       "evidence": "batches/art-track2-r3-review-20261227-2240.md"
+    },
+    {
+      "date": "2026-12-27T23:00:00+08:00",
+      "ids": [
+        645,
+        648
+      ],
+      "change": "STYLE-SOURCE-1 recovered, independently verified limited PARTIAL, no rank change",
+      "evidence": "batches/style-source-1-recovered-20261227-2300.md"
     }
   ],
   "research_priority_overrides": [

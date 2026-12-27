@@ -52,6 +52,8 @@
 
 **22:50** [三源与真实显示附件诊断](batches/research-20261227-2250-attached-display-transforms.md)：#261–263，30栋实测旧附件Y修复对照 AO分别4298/4454/4458字节改变、每组16局部灯改变、2D光场完全相同；真跨块3/3错误接受。646/647原号12切片，652/263，main不动。
 
+**23:00** [STYLE-SOURCE-1 中断恢复独验](batches/style-source-1-recovered-20261227-2300.md)：34/34＋6楼12分叉，645/648限定静态PARTIAL，九套归档；[Helium冷启动综合测试草稿](batches/helium-cold-start-tool-acceptance-20261227-2300.md)等646/647真修后发（WAIT_INPUT）。产品main不动。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
@@ -2025,10 +2027,10 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 | 状态 | 编号 | 任务 |
 |---|---|---|
-| REVISE | VW-645 | [影格 V2 街段调性键与真实材质选择端口](tasks/VW-645-art-v2-district-tone-key-consumer.md) |
+| PARTIAL | VW-645 | [影格 V2 街段调性键与真实材质选择端口](tasks/VW-645-art-v2-district-tone-key-consumer.md) |
 | REVISE | VW-646 | [影格 V2 完整街段基准线与高低节奏候选](tasks/VW-646-art-v2-street-datum-height-rhythm-consumer.md) |
 | REVISE | VW-647 | [影格 V2 一街一主角及真实招牌取舍](tasks/VW-647-art-v2-street-focus-signal-budget-consumer.md) |
-| REVISE | VW-648 | [影格 V2 夜间三段亮度和成组亮窗显示消费](tasks/VW-648-art-v2-night-height-band-consumer.md) |
+| PARTIAL | VW-648 | [影格 V2 夜间三段亮度和成组亮窗显示消费](tasks/VW-648-art-v2-night-height-band-consumer.md) |
 | PREP_REVIEWED | VW-649 | [真实种子住宅屋顶坡度与朝向消费者](tasks/VW-649-house-roof-parameter-consumer.md) |
 | PARTIAL | VW-650 | [住宅入口与店面语义选择](tasks/VW-650-residential-frontage-entrance-consumer.md) |
 | PREP_REVIEWED | VW-651 | [真实立面开间的受约束变体](tasks/VW-651-facade-constrained-bay-variation-consumer.md) |

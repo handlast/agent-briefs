@@ -1,6 +1,6 @@
 # VW-648｜影格 V2 夜间三段亮度和成组亮窗显示消费
 
-P1 / REVISE（21:44实际回件已复核，勿重复领取首版）
+P1 / PARTIAL（23:00 STYLE-SOURCE-1 静态有限成果已独验归档，屏幕/生产WAIT）
 
 沿用实际 terrace 按户/层亮窗及现有 day/dusk/night 预设；在不改运行时实战材质接口、身份或权威几何前提下，研究首层/主体/冠部三段亮度分布的最小实际预览消费，Opus 的1:0.35:0.6是设计目标不是硬性物理或实测。优先复用旧 d55e2bb 显示候选、VW-162 与已有光照工具，禁止另造测试台。真实同机位昼夜截图和可追溯语义分区有条件才给数值；用户可见结果不能仅从色板或自报pixel字段推出。正例真实夜间变化+昼间不损，负例错preset、无合法mask仍宣称量化、几何或昼夜不当变化、复制A2，至少三组；真实GPU/实战 WAIT，逆向回退。
 
@@ -27,3 +27,6 @@ R2六楼night/dusk/day切回幂等已过，保留。1280×720但pixels=[0]、sou
 
 ## 22:40 R3 根独验
 R3原假短mask拒、切换部分正常；多seed恢复4/6，合法真源无lot/seed/version，完整伪2×2只有任意文字仍6/6 PROVIDED。必须保持WAIT无真捕获，和645统一源身份，Dot联合勿重领。 [复核](../batches/art-track2-r3-review-20261227-2240.md)。P1 REVISE不变。
+
+## 23:00 联合工具独验归档
+真实共同源 34/34及额外六楼12分叉，昼夜与色调独立切换恢复，无真实像素一律WAIT。第九套[可用工具](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/STYLE-SOURCE-1)，[报告](../batches/style-source-1-recovered-20261227-2300.md)。限静态属性可用P1 PARTIAL，不复领此范围。真实屏幕/生产仍待验。
