@@ -19,6 +19,10 @@
 
 
 
+
+## 2026-12-27 10:58 最新：21项R2均已收齐与独立复验
+[593–604独立复验](batches/editor-input-r2-20261227-1058.md)，后12项原反例均消除、实际39/39旧测试，两seed独立事件链各提交一次；后12项5 PREP_REVIEWED/3 PARTIAL/4 REVISE，前9项5 PARTIAL/4 REVISE。总5有限通过、8部分、8返工，保留有效核心，不改生产main。605/613仍等待具体依赖；最新607编号不变，17/86/283/221。
+
 ## 2026-12-27 10:50 新增实际编辑状态/显示稳定性与保存
 [605–614批次](batches/editor-lifecycle-source-20261227-1050.md)，10个新增：P0 605待真实两修订，P1 606–612七项READY、613待联合输入，P2 614人工指派，总607（17/86/283/221）；原9项R2独立复验4 REVISE、5 PARTIAL，实际588/590冲突同一grammar端口，按[精准返工](batches/helium-rework-r2-20261227-1050.md)复用原号。真实city createCity试验：setFlags({geo:true})使uFa全非有限；double dispose产生2事件、释放后setFlags仍接受。不重复造旧工具。先实际显示配置/生命周期及建造配方，后完整交互；不自动领待依赖项。
 
@@ -1561,17 +1565,17 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-590 | [生成器原生楼层和立面标签的真实来源输出](tasks/VW-590-generator-authoritative-floor-facade-tags.md) |
 | PARTIAL | VW-591 | [真实城市烘焙色与源色材质工具的双域接口](tasks/VW-591-material-source-baked-color-domain.md) |
 | WAIT_INPUT | VW-592 | [屋顶可编辑参数与檐口屋脊装饰的真实锚点适配](tasks/VW-592-roof-detail-anchor-handoff.md) |
-| REVISE | VW-593 | [真实画布坐标与相机射线统一入口](tasks/VW-593-preview-pointer-viewport-ray.md) |
+| PREP_REVIEWED | VW-593 | [真实画布坐标与相机射线统一入口](tasks/VW-593-preview-pointer-viewport-ray.md) |
 | REVISE | VW-594 | [真实点选返回当前LOD成员与编辑上下文](tasks/VW-594-preview-pick-member-context.md) |
-| REVISE | VW-595 | [玩家沿构件轴拉伸的真实米制增量](tasks/VW-595-preview-axis-drag-metric.md) |
-| REVISE | VW-596 | [玩家在约束平面上移动构件的坐标计算](tasks/VW-596-preview-plane-drag-metric.md) |
+| PREP_REVIEWED | VW-595 | [玩家沿构件轴拉伸的真实米制增量](tasks/VW-595-preview-axis-drag-metric.md) |
+| PREP_REVIEWED | VW-596 | [玩家在约束平面上移动构件的坐标计算](tasks/VW-596-preview-plane-drag-metric.md) |
 | REVISE | VW-597 | [真实拖动指针捕获、取消和唯一提交](tasks/VW-597-preview-pointer-transaction-events.md) |
 | PARTIAL | VW-598 | [OrbitControls与建筑编辑拖动互斥](tasks/VW-598-preview-orbit-edit-arbitration.md) |
 | REVISE | VW-599 | [高频拖动合并与最终实际输入一致](tasks/VW-599-preview-pointer-coalescing-commit.md) |
-| REVISE | VW-600 | [屏幕像素吸附阈值与滞回选择](tasks/VW-600-preview-snap-screen-distance.md) |
-| REVISE | VW-601 | [编辑手柄和建筑表面竞争时的点选优先级](tasks/VW-601-preview-gizmo-hit-priority.md) |
-| REVISE | VW-602 | [精确长度输入与合法参数单位适配](tasks/VW-602-preview-dimension-numeric-input.md) |
-| REVISE | VW-603 | [在真实所选构件上自动聚焦且保留相机姿态](tasks/VW-603-preview-camera-member-focus.md) |
+| PREP_REVIEWED | VW-600 | [屏幕像素吸附阈值与滞回选择](tasks/VW-600-preview-snap-screen-distance.md) |
+| PARTIAL | VW-601 | [编辑手柄和建筑表面竞争时的点选优先级](tasks/VW-601-preview-gizmo-hit-priority.md) |
+| PREP_REVIEWED | VW-602 | [精确长度输入与合法参数单位适配](tasks/VW-602-preview-dimension-numeric-input.md) |
+| PARTIAL | VW-603 | [在真实所选构件上自动聚焦且保留相机姿态](tasks/VW-603-preview-camera-member-focus.md) |
 | REVISE | VW-604 | [真实主视角框选与清晰的可见性边界](tasks/VW-604-preview-screen-region-selection.md) |
 
 
