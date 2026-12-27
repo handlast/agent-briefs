@@ -21,3 +21,8 @@ Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012
 
 ## 2026-12-28 03:50 共同封装前置补证（未新派发）
 独立保存真实位移 d_i 与形状条件残差 e_i；在未舍入数值上判定各自容差、计数和最大值，比对实际候选而不是自报。三seed 4e-7/tol1e-7旧反例保留，纯平移几何残差可为0，不能混报位移误差。仅格式化展示数值。 详[三源与具体联合验证计划](../batches/research-20261228-0350-layout-feasibility-rank-and-topology.md)。仅历史反例与归档接口核对，无新实测、不更改原优先级与既有返工状态。
+
+
+## 07:20 研究补证，保留原状态/优先级
+实际旧输入四点位移1e-8、tol1e-9，返回4个超限却maxResidual=0与全零residuals（四舍五入掩盖）。原始双精度比较、报告有效数字足够；分别记录约束几何残差和移动量，同步source/plan版本/真实成员，未取屏幕像素只作数据层；非法/超限/预算拒绝不能当可显示通过。
+[三源及真实旧反例](../batches/research-20261228-0720-projection-fit-and-residuals.md)。仅为下一次封装备料，不重复派发。

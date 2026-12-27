@@ -1,0 +1,3 @@
+# LAYOUT-EDIT-1 第24套独立工具
+第24套 LAYOUT-EDIT-1 根独验。576/577仅PLAN_ONLY；78项、真实seed67 macro nw_01宽15.4245五间2.7349、71 detail ne_01宽14.6616七间1.8088；左右硬边界、实际世界导引点、取消/旧版本/锁后undo拒、解锁撤销重做，同楼和另一楼七缓冲不动。生成器写回/完整玩家实际建造/屏幕/GPU/旧425/生产WAIT。原件各8正12反过但硬可行/缺字段/cancel反例真实。原优先级及整体状态保持；不重复领。实际5h8%周30%，停止新高模等待正常刷新。
+候选树e0772e7d32e22e784743c3cb3f2dce0249c51dbf，INSTANCE基线1c5cb7d9acb1dc7d21d66915d8c6ef119fec450f；正逆至clean main；子任务另报6前置/22旧脚本，本轮根独验78+两新seed。archive 5e1133fa29cacc60b5e7145c60241fa2518e207b/tree 21dccc86b71ee5dca1fa9b9bfe45f5365e37aaad 9/9回读；[GUIDE](https://github.com/handlast/vector-world/blob/archive/verified-tools/archives/verified-tools/LAYOUT-EDIT-1/GUIDE.md)。本夜累计新13套、总24套独立工具，非生产合入。
