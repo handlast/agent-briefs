@@ -10,8 +10,10 @@
 
 **2026-12-27 18:06**：[HOUSE-ART-2 四项住宅增量封装独验](batches/house-art-2-packaging-20261227-1806.md)，23/23原仓回归，额外15种子38住宅145464三角逐源核对，正反tree精确；649/651/652有限PREP、650有限PARTIAL，四项私有封装已完成，产品main和已公开艺术候选均不动。646登记、233来源，已回未封装398（74/243/81）；屏幕/原生GPU/实战仍WAIT_INPUT。
 
+**18:21** [MANUAL-PART-1三项增量封装](batches/manual-part-1-packaging-20261227-1821.md)，18/18真实独验、30组5角度×3轴×2锚点，2160三角验证；633–635包已私有交付。 [三源及90栋1338背面槽](batches/research-20261227-1820-rear-facade-role-rules.md)：6种楼型全部固定棋盘格，后面真实窗框0，新增654/655 P1 READY。648登记/236来源/395未封装（72/243/80），产品main不变。
+
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。646 个登记编号已完整映射：P0 17、P1 117、P2 291、P3 221（12-27 17:50新增一项弧形显示消费者）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。648 个登记编号已完整映射：P0 17、P1 119、P2 291、P3 221（12-27 18:20新增两项非主面立面消费者）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -1966,7 +1968,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 |---|---|---|
 | PREP_REVIEWED | VW-633 | [真实向量部件的独立放置端口](tasks/VW-633-manual-vector-part-placement-port.md) |
 | PREP_REVIEWED | VW-634 | [相同模板多次放置的唯一实例与原型身份](tasks/VW-634-manual-copy-instance-identity.md) |
-| REVISE | VW-635 | [玩家按指定局部轴拉伸真实单件的尺寸端口](tasks/VW-635-manual-member-axis-resize-consumer.md) |
+| PREP_REVIEWED | VW-635 | [玩家按指定局部轴拉伸真实单件的尺寸端口](tasks/VW-635-manual-member-axis-resize-consumer.md) |
 | WAIT_INPUT | VW-636 | [空白画布放置、编辑、删除的真实向量集合](tasks/VW-636-manual-vector-collection-command-consumer.md) |
 | WAIT_INPUT | VW-637 | [临时吸附与玩家确认的持久连接分离](tasks/VW-637-manual-snap-opt-in-persistent-link.md) |
 | WAIT_INPUT | VW-638 | [已确认连接关系下的共用尺寸联动](tasks/VW-638-manual-locked-relation-resize-consumer.md) |
@@ -1992,3 +1994,6 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PREP_REVIEWED | VW-651 | [真实立面开间的受约束变体](tasks/VW-651-facade-constrained-bay-variation-consumer.md) |
 | PREP_REVIEWED | VW-652 | [真实立面格栅与遮阳语义挂接](tasks/VW-652-facade-anchored-detail-variation-consumer.md) |
 | READY | VW-653 | [弧形饰边剖面真实凸片消费](tasks/VW-653-curved-trim-convex-piece-consumer.md) |
+
+| READY | VW-654 | [真实后立面槽位角色及受约束布局消费](tasks/VW-654-back-facade-bay-pattern-consumer.md) |
+| READY | VW-655 | [非主立面真实窗边与阴影层次消费者](tasks/VW-655-secondary-facade-window-trim-consumer.md) |

@@ -1,0 +1,6 @@
+# VW-655 非主立面真实窗边与阴影层次消费者（P1 READY）
+
+原90栋所有后面窗没有真实窗框/竖梃，原代码只有 isPrimary 才生成 sill/head/vmul，用户需要非机械立面。基于真实现有非主面 window 构件、面局部轴和实际宿主净宽，给选定合法非主面窗加有限独立边框（仅现有显示材料角色和真实棱柱），如窗台/上楣、可选竖梃及细深度，以可复用参数控制，默认不变，不给每个楼型写特例。选中原真实窗、边界不越入相邻柱/实墙、颜色与角色合法、按正面坐标的真实变换而非全局轴复制。不可依赖未公开 HOUSE-ART-2 或 654 完成；先用真实 stock/terrace 后窗，后续可联合 654 的合法窗结果。至少两楼两个实际非主方向，以真实顶点、六缓冲、memberAt、源ID、近远LOD验证，非选定窗/屋面/其它楼不改；错误 face/错层桩/实墙宿主/厚度非有限或超槽/非法角色/重复ID/回退负例，不画假 AO。无真洞口或真实像素未测不可冒称。
+
+## 同一真实基线与交付边界
+公开 art/terrace 基线 [review/art-grammar-1](https://github.com/handlast/vector-world/tree/review/art-grammar-1) commit 60b086bf24ee2de539083231789032951184d3bb tree9c7ac29492ce8518ccd5242b0c2521561c07c578。实际 planDistrict(seed,30,'terrace')→generateBuilding→bakeSector({keyColors: paletteColors,owner: id})，原默认连续seed与完整6缓冲和逐三角来源保持，真实同源独立AB/A回退；精确tree/SHA/bytes/命令；至少3个适用独立反例、实际联合、失败不写回。仅虚构游戏静态显示；无原生GPU/屏幕/玩家输入/生产接入均WAIT_INPUT；不得假证真实房间、开洞或通行；没有现实工程或攻击优化。不推远端，不自派代理，不外联。不改现有工具，不做单栋特例，按[自测合同](../HELIUM-SELF-CHECK.md)，所有者确认回件。[三源及真测](../batches/research-20261227-1820-rear-facade-role-rules.md)。

@@ -31,3 +31,6 @@ REVISE：复用633真实尺寸合法域，旧原型/实例墓碑冲突已拒、�
 
 ## 2026-12-27 17:50 根独验
 PREP_REVIEWED（有限离线）；delete→copy同ID真实拒RETIRED_INSTANCE_ID_REUSE，合法undo恢复generation1和原位置；两个棱柱实际24三角联合3→5→3m哈希7a728ffe4171→dc733314a3ed→7a728ffe4171。限单ledger内存语义，不等于跨会话持久/生产。 详[八项实际联合复验](../batches/house-art-and-manual-eye-rework-20261227-1750.md)。不推产品main、不新编号。
+
+## 2026-12-27 18:21 更新
+共享创建复制、代际ID、取消/撤销；单会话历史，无跨会话持久。 已私有封装为有限 PREP_REVIEWED，勿重复领取独立旧范围。[实际验收](../batches/manual-part-1-packaging-20261227-1821.md)。
