@@ -1,6 +1,6 @@
 # VW-621｜墙体内外不同材质的实际显示分层
 
-状态：REVISE（北京11:54根独验；仅定向返修）
+状态：PREP_REVIEWED（北京12:10 R2根验；限定离线工具待封装）
 
 实际city/bake一个part整件只能一个role/color，用户要同一墙内外、顶部不同材质。只用现有语义palette和合法有限墙片/材料输入设计非重合显示层或清晰真实面绑定：两侧材质差异不靠伪色、不开重复面、不能写回权威；真实同一墙片两侧的实际aCol/aSem，原几何轮廓、厚度、边界和member关联保持可检查；错误role/厚度、换侧、层顺序和重复提交拒。区别105室内用途配色与591色转换，本项是真实墙片的内外面/层级消费。
 
@@ -13,3 +13,7 @@
 
 ## 2026-12-27 11:54 独立复验
 REVISE：origin=[NaN,0]仍生成非有限层；各闭合棱柱内部共享面不可宣称零重合面，补共享边界和实际缓冲反例，保留颜色规则。。证据与原件见[14项复验](../batches/profile-opening-rework-20261227-1154.md)。原生GPU/UI/实战 WAIT_INPUT。
+
+
+## 2026-12-27 12:10 R2 独立复验
+PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；sharedInterfaces仅审计，非证明去面或实际显示无闪烁。 [六项复验](../batches/profile-opening-r2-20261227-1210.md)。原生GPU/UI/实战 WAIT_INPUT。

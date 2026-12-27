@@ -23,6 +23,9 @@
 
 
 
+## 2026-12-27 12:10 最新 R2 状态（覆盖下方旧批次状态）
+[六项R2独立复验](batches/profile-opening-r2-20261227-1210.md)：615/616/617/621有限通过，619/620精准返工；六补丁联合6/6、加588/590联合8/8。真实588改高到groundH8→620顶标高8.16，25壳体件；仍缺真实版本绑定/全有限规格校验。上批460/462/569/588/594/597/599/604已PREP，勿重复认领。387未封装候选=70 PREP/234 PARTIAL/83 REVISE，非可直接采纳数。P3零READY，616编号分级不变，产品main未变。
+
 ## 2026-12-27 11:40 新回执：22个P3 READY及7个P1已复核
 [29项独立复验](batches/p3-cleanup-and-p1-lifecycle-20261227-1140.md)：29项（P3最后22 READY，P1 606–612七项）实际回稿，33/33附件字节、29/29patch SHA及独立树、反向应用全部精确，P1联合tree5d0434f400a0343e785261496931fd23b7cf887f、29联合tree0f48a25b8005ddbdfac55abaa369ef82a8083753。根实际Node24真实Three r180七P1 32/32断言；P3原测试固定其他环境fixture目录，根以仓内R3真实重新采集seed11 nw/ne及seed17 nw、同rev独立A2，测试代码不改仅运行时绑定本次实际目录，60/60通过；另rev3 A2七缓冲相等但3门禁拒及550旧快照拒。GPU/浏览器/实际眼睛/生产均未验；2 PREP、18 PARTIAL、9 REVISE。三族common分别6/8/7份字节一致，归组时去重。 22项P3 READY全收，当前P3无READY、39有限、131部分、30返工、21早期未确认。9项精准返工，保留有效核心；原357未封装编号级粗筛新增24、减去重复已封531–535，现381（58/234/89），不是文件数。616总编号/优先级不变，产品main未修改。
 ## 2026-12-27 11:37 未封装候选归组清单
@@ -1261,9 +1264,9 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 | PARTIAL | VW-457 | [真实建筑生成层次与实例身份审计](tasks/VW-457-paper-interactive-grammar-hierarchy-real-source.md) |
 | PARTIAL | VW-458 | [跨编辑的精确构件定位地址](tasks/VW-458-paper-interactive-grammar-exact-instance-locator.md) |
 | PARTIAL | VW-459 | [楼层、立面、列与材质的语义选择器](tasks/VW-459-paper-interactive-grammar-semantic-multi-selector.md) |
-| REVISE | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
+| PREP_REVIEWED | VW-460 | [拖动建筑尺寸后语义锚点与重复构件重排](tasks/VW-460-paper-interactive-grammar-anchored-repeat-resizing.md) |
 | PARTIAL | VW-461 | [局部修改与全体规则分离、重新生成不丢修改](tasks/VW-461-paper-interactive-grammar-local-overrides-persistent-derivation.md) |
-| REVISE | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
+| PREP_REVIEWED | VW-462 | [结构变化下失效修改的安全重绑定](tasks/VW-462-paper-interactive-grammar-local-override-reconciliation.md) |
 | PARTIAL | VW-463 | [未来联机编辑的单一事实命令草稿](tasks/VW-463-paper-interactive-grammar-shared-edit-message-contract.md) |
 | REVISE | VW-464 | [实际建筑编辑A/B/A和用户局部定制保留验收](tasks/VW-464-paper-interactive-grammar-independent-editability-contract.md) |
 
@@ -1551,7 +1554,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-566 | [可选建筑外观方案目录](tasks/VW-566-preview-variant-role-catalog.md) |
 | PARTIAL | VW-567 | [默认外观与局部手工覆盖的显式顺序](tasks/VW-567-preview-variant-override-precedence.md) |
 | PARTIAL | VW-568 | [共享模板的独立实例外观选择](tasks/VW-568-preview-variant-instance-isolation.md) |
-| REVISE | VW-569 | [外观编辑会话保存与可见结果导出](tasks/VW-569-preview-variant-session-roundtrip.md) |
+| PREP_REVIEWED | VW-569 | [外观编辑会话保存与可见结果导出](tasks/VW-569-preview-variant-session-roundtrip.md) |
 | PREP_REVIEWED | VW-570 | [真实仓内 Three.js Node 加载器](tasks/VW-570-vendor-three-real-node-loader.md) |
 | PARTIAL | VW-571 | [复用真实城市预览的独立浏览器入口](tasks/VW-571-browser-real-city-preview-bootstrap.md) |
 | REVISE | VW-572 | [真实家具输入的浏览器适配](tasks/VW-572-room-json-browser-adapter.md) |
@@ -1570,23 +1573,23 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | REVISE | VW-585 | [真实浏览器预览资源变化观测](tasks/VW-585-three-renderer-info-visual-lifecycle.md) |
 | PARTIAL | VW-586 | [十一批真实通用工具联合候选（首阶段）](tasks/VW-586-eleven-toolchain-joint-candidate.md) |
 | PARTIAL | VW-587 | [十一批候选的独立消费者交错与冲突复验](tasks/VW-587-joint-consumer-semantic-conflict-replay.md) |
-| REVISE | VW-588 | [真实城市生成器的自由高度与楼层参数端口](tasks/VW-588-city-generator-height-parameter-port.md) |
+| PREP_REVIEWED | VW-588 | [真实城市生成器的自由高度与楼层参数端口](tasks/VW-588-city-generator-height-parameter-port.md) |
 | PREP_REVIEWED | VW-589 | [同一构件的随机参数局部稳定与无歧义分域](tasks/VW-589-stable-local-random-keys.md) |
 | PARTIAL | VW-590 | [生成器原生楼层和立面标签的真实来源输出](tasks/VW-590-generator-authoritative-floor-facade-tags.md) |
 | PARTIAL | VW-591 | [真实城市烘焙色与源色材质工具的双域接口](tasks/VW-591-material-source-baked-color-domain.md) |
 | WAIT_INPUT | VW-592 | [屋顶可编辑参数与檐口屋脊装饰的真实锚点适配](tasks/VW-592-roof-detail-anchor-handoff.md) |
 | PREP_REVIEWED | VW-593 | [真实画布坐标与相机射线统一入口](tasks/VW-593-preview-pointer-viewport-ray.md) |
-| REVISE | VW-594 | [真实点选返回当前LOD成员与编辑上下文](tasks/VW-594-preview-pick-member-context.md) |
+| PREP_REVIEWED | VW-594 | [真实点选返回当前LOD成员与编辑上下文](tasks/VW-594-preview-pick-member-context.md) |
 | PREP_REVIEWED | VW-595 | [玩家沿构件轴拉伸的真实米制增量](tasks/VW-595-preview-axis-drag-metric.md) |
 | PREP_REVIEWED | VW-596 | [玩家在约束平面上移动构件的坐标计算](tasks/VW-596-preview-plane-drag-metric.md) |
-| REVISE | VW-597 | [真实拖动指针捕获、取消和唯一提交](tasks/VW-597-preview-pointer-transaction-events.md) |
+| PREP_REVIEWED | VW-597 | [真实拖动指针捕获、取消和唯一提交](tasks/VW-597-preview-pointer-transaction-events.md) |
 | PARTIAL | VW-598 | [OrbitControls与建筑编辑拖动互斥](tasks/VW-598-preview-orbit-edit-arbitration.md) |
-| REVISE | VW-599 | [高频拖动合并与最终实际输入一致](tasks/VW-599-preview-pointer-coalescing-commit.md) |
+| PREP_REVIEWED | VW-599 | [高频拖动合并与最终实际输入一致](tasks/VW-599-preview-pointer-coalescing-commit.md) |
 | PREP_REVIEWED | VW-600 | [屏幕像素吸附阈值与滞回选择](tasks/VW-600-preview-snap-screen-distance.md) |
 | PARTIAL | VW-601 | [编辑手柄和建筑表面竞争时的点选优先级](tasks/VW-601-preview-gizmo-hit-priority.md) |
 | PREP_REVIEWED | VW-602 | [精确长度输入与合法参数单位适配](tasks/VW-602-preview-dimension-numeric-input.md) |
 | PARTIAL | VW-603 | [在真实所选构件上自动聚焦且保留相机姿态](tasks/VW-603-preview-camera-member-focus.md) |
-| REVISE | VW-604 | [真实主视角框选与清晰的可见性边界](tasks/VW-604-preview-screen-region-selection.md) |
+| PREP_REVIEWED | VW-604 | [真实主视角框选与清晰的可见性边界](tasks/VW-604-preview-screen-region-selection.md) |
 
 
 **2026-12-26 00:48 第43批独立验收结案（VW-513–520）**：8/8补丁SHA/字节/独立tree匹配，16/16原单测；Node24.24三次真实单栋capture，两种种子共23,160法线，A1/A2全7缓冲一致。6 PARTIAL/2 REVISE；无生产或GPU/实战验证。
@@ -1856,13 +1859,13 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | WAIT_INPUT | VW-613 | [屏幕拖动到一次真实建造提交的联合消费](tasks/VW-613-joint-editor-gesture-command-consumer.md) |
 | READY | VW-614 | [预览WebGL资源计数按实际上下文隔离](tasks/VW-614-preview-webgl-resource-context-boundary.md) |
 
-| READY | VW-615 | [真实城市烘焙器的轮廓适用域](tasks/VW-615-city-bake-profile-convexity-gate.md) |
-| READY | VW-616 | [凹形轮廓转换为现有凸棱柱接口](tasks/VW-616-city-concave-profile-prism-consumer.md) |
-| READY | VW-617 | [玩家任意尺寸矩形窗门的可调用墙面分区](tasks/VW-617-city-wall-rect-opening-partition.md) |
+| PREP_REVIEWED | VW-615 | [真实城市烘焙器的轮廓适用域](tasks/VW-615-city-bake-profile-convexity-gate.md) |
+| PREP_REVIEWED | VW-616 | [凹形轮廓转换为现有凸棱柱接口](tasks/VW-616-city-concave-profile-prism-consumer.md) |
+| PREP_REVIEWED | VW-617 | [玩家任意尺寸矩形窗门的可调用墙面分区](tasks/VW-617-city-wall-rect-opening-partition.md) |
 | WAIT_INPUT | VW-618 | [门窗洞边的可编辑窗台/侧壁/上沿映射](tasks/VW-618-city-opening-reveal-component-adapter.md) |
-| READY | VW-619 | [实际门窗宿主与墙面局部坐标提取](tasks/VW-619-city-aperture-real-host-local-frame.md) |
-| READY | VW-620 | [都市实心core与显示用空心楼层壳体的转换接口](tasks/VW-620-city-core-shell-preview-adapter.md) |
-| READY | VW-621 | [墙体内外不同材质的实际显示分层](tasks/VW-621-city-wall-inner-outer-finish-layers.md) |
+| REVISE | VW-619 | [实际门窗宿主与墙面局部坐标提取](tasks/VW-619-city-aperture-real-host-local-frame.md) |
+| REVISE | VW-620 | [都市实心core与显示用空心楼层壳体的转换接口](tasks/VW-620-city-core-shell-preview-adapter.md) |
+| PREP_REVIEWED | VW-621 | [墙体内外不同材质的实际显示分层](tasks/VW-621-city-wall-inner-outer-finish-layers.md) |
 | WAIT_INPUT | VW-622 | [凹形分片后原表面身份与跨片纹理复用](tasks/VW-622-city-convex-pieces-surface-identity.md) |
 | WAIT_INPUT | VW-623 | [实际墙面分区的几何资源成本对照](tasks/VW-623-city-opening-partition-cost-baseline.md) |
 
