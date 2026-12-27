@@ -9,7 +9,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。637 个登记编号已完整映射：P0 17、P1 108、P2 291、P3 221（12-27 14:07新增美术规则前置）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。641 个登记编号已完整映射：P0 17、P1 112、P2 291、P3 221（12-27 15:24新增四项V2美术前置）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -22,6 +22,9 @@
 
 
 
+
+## 2026-12-27 15:24 Opus V2 四项可行性前置
+[新工作包 VW-645–648](batches/opus-v2-street-visual-prerequisites-20261227-1524.md)：4 P1 WAIT_INPUT（所有者给执行端真实候选后才领取），调性键、街段基准线、高低与焦点关系、夜间三段光。641–643原验收与树位漂移不重复。641总号17/112/291/221，218来源/400候选不变，产品main不改。
 
 ## 2026-12-27 15:20 三篇街景稳定性研究
 [真实树位漂移根因与采样研究](batches/research-20261227-1520-street-placement-stability.md)：#216–218，累计218来源。11 seed 第16棵树位移1.954–2.400m；用完整真计划对照，11/11整个街景JSON相同。补643现合同，先精准修复；非周期混合设施只作未来提案。637登记/400候选不变、产品main不动。
@@ -1945,3 +1948,10 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-642 | [五类真实都市建筑的比例与层次输入取证](tasks/VW-642-art-urban-building-composition-evidence.md) |
 | PARTIAL | VW-643 | [街道与环境构图的真实可表达范围](tasks/VW-643-art-street-landscape-composition-evidence.md) |
 | PARTIAL | VW-644 | [都市与林间风格的独立审美参考材料](tasks/VW-644-art-two-style-reference-evidence-board.md) |
+
+| 状态 | 编号 | 任务 |
+|---|---|---|
+| WAIT_INPUT | VW-645 | [影格 V2 街段调性键与真实材质选择端口](tasks/VW-645-art-v2-district-tone-key-consumer.md) |
+| WAIT_INPUT | VW-646 | [影格 V2 完整街段基准线与高低节奏候选](tasks/VW-646-art-v2-street-datum-height-rhythm-consumer.md) |
+| WAIT_INPUT | VW-647 | [影格 V2 一街一主角及真实招牌取舍](tasks/VW-647-art-v2-street-focus-signal-budget-consumer.md) |
+| WAIT_INPUT | VW-648 | [影格 V2 夜间三段亮度和成组亮窗显示消费](tasks/VW-648-art-v2-night-height-band-consumer.md) |
