@@ -14,3 +14,6 @@ Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012
 实际失败：projectPointsToBestPlane([[0,0,0],[1,0,0],[1,1,1],[0,1,0]],{fixedIndices:[0,1,2,3]}) 输出不共面原值但maxResidual=0。
 验收边界：不能以忽略固定点方式报零误差；不共面全锁冲突明确拒绝或标不满足、量化真实残差；合法平面/自由点/边界输入性能和原始虚拟装饰数据保留。
 本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
+
+## 2026-12-28 01:20 E组新增实际复验（REVISE）
+真实立面锁前三非共线点，第四自由点z+.2m，明明存在平面却拒绝。优先判断固定点可行性，再投影自由点。 保留6/6原测；见[三源与五项新反例](../batches/research-20261228-0120-required-layout-and-projection.md)。积累共同封装，不重复派、不增加编号、不推main。

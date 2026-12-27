@@ -12,3 +12,6 @@ Greg J. Badros, Alan Borning, Peter J. Stuckey (2001), The Cassowary Linear Arit
 
 ## 2026-12-27 17:20 实际扩大样本与研究补充
 #228给真实区域尺寸上下界、对齐、整体尺寸约束的研究线索。新651仅有限实际立面消费；这里保留硬约束冲突明确不可行，软偏好才可松动。 详[1200栋实际生成与三源](../batches/research-20261227-1720-constrained-facade-variation.md)。原验收/优先级不变。
+
+## 2026-12-28 01:20 E组新增实际复验（REVISE）
+实际三seed要求两边距各0.6W却ok、剩余宽负。校验联合硬条件及正整数开间、正开间宽。 保留6/6原测；见[三源与五项新反例](../batches/research-20261228-0120-required-layout-and-projection.md)。积累共同封装，不重复派、不增加编号、不推main。

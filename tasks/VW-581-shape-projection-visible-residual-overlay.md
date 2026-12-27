@@ -14,3 +14,6 @@ Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012
 实际失败：computeResidualOverlay([[0,0]],[[NaN,0]]) 返回 WITHIN_TOLERANCE、violations=0、maxResidual=NaN。
 验收边界：非有限残差/阈值/迭代数据拒绝，不得出现NaN也满足；合法数据超预算与无改变两类状态准确；从真实原始/候选点算而非自报。
 本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
+
+## 2026-12-28 01:20 E组新增实际复验（REVISE）
+真实四点平移4e-7m、tol=1e-7，报告4违反但maxResidual=0。原始数值和显示精度分离，位移与约束残差分开。 保留6/6原测；见[三源与五项新反例](../batches/research-20261228-0120-required-layout-and-projection.md)。积累共同封装，不重复派、不增加编号、不推main。
