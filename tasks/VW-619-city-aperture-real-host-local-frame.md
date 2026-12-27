@@ -29,3 +29,6 @@ VW-619 REVISE：实际同 lot seed17 冒充11旧缺陷已拒 VERSION_MISMATCH；
 
 ## 2026-12-27 19:20 真联合取证
 619宿主/版本仍原号修；真实手动z中心与617单侧偏.2，657仅其后用明确锚点与源边界，不掩盖本原任务假源。 [详细报告](../batches/research-20261227-1920-tiny-glade-building-chemistry.md)。原状态不变。
+
+## 2026-12-28 01:28 共同封装（PARTIAL）
+已根独验 [HOST-PORT-SHELL-1](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/HOST-PORT-SHELL-1)，静态真当前605同源的主段单层单面成员、显示壳/锚点共同API。9正34反、根额外27真拒绝、累计及增量逆向精确；旧裸输入仅UNVERIFIED。已过部分不重领，真实物理/生产/屏幕和旧固定源WAIT。详 [结案](../batches/host-port-shell-1-packaging-20261228-0128.md)。

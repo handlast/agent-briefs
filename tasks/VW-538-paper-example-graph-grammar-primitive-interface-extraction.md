@@ -52,3 +52,6 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 PARTIAL：传真实sourceParts后旧平移500m已拒并去重；但只给knownIds、省略sourceParts时同一真实ID+500m仍返回origin[480.4987,-17.2]。限制当前功能为必传可信源与几何版本的路径，不信ID-only；独立夹具可明示UNVERIFIED。
 九份R2原件和报告10/10字节/SHA、9/9独立基线树及反向应用、原自测9/9（真实Node24/Three r180）；7个不涉及grammar的联合树 c38cec3a791957cc14b0cd4a3072291c58ace912，另加588八件 ea193a5ee2251f43c30411468aed345c936c6a7b；590不能直接共同应用，grammar.mjs:222冲突。保留旧反例真实修复及合法核心，独立定向4 REVISE、5 PARTIAL；GPU/浏览器/生产WAIT。
 详见[本批精准返工](../batches/helium-rework-r2-20261227-1050.md)。保留已证部分，不重写、不认定生产通过。
+
+## 2026-12-28 01:28 共同封装（PARTIAL）
+已根独验 [HOST-PORT-SHELL-1](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/HOST-PORT-SHELL-1)，静态真当前605同源的主段单层单面成员、显示壳/锚点共同API。9正34反、根额外27真拒绝、累计及增量逆向精确；旧裸输入仅UNVERIFIED。已过部分不重领，真实物理/生产/屏幕和旧固定源WAIT。详 [结案](../batches/host-port-shell-1-packaging-20261228-0128.md)。

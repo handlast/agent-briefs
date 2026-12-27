@@ -25,3 +25,6 @@ VW-620 REVISE：NaN groundH 已拒 INVALID_SPEC，真588改高8联合仍成功 f
 
 ## 2026-12-27 13:50 三份来源与真实反例补充
 按[屋顶覆盖与参数特征身份合同](../batches/research-20261227-1350-roof-coverage-feature-identity.md)中本编号的条目，保留已证功能，真实核当前生成或编辑版本和局部面属性；未满足依赖标WAIT。不重复编号，状态维持REVISE。
+
+## 2026-12-28 01:28 共同封装（PARTIAL）
+已根独验 [HOST-PORT-SHELL-1](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/HOST-PORT-SHELL-1)，静态真当前605同源的主段单层单面成员、显示壳/锚点共同API。9正34反、根额外27真拒绝、累计及增量逆向精确；旧裸输入仅UNVERIFIED。已过部分不重领，真实物理/生产/屏幕和旧固定源WAIT。详 [结案](../batches/host-port-shell-1-packaging-20261228-0128.md)。
