@@ -9,7 +9,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。643 个登记编号已完整映射：P0 17、P1 114、P2 291、P3 221（12-27 16:50新增两项住宅消费者）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。645 个登记编号已完整映射：P0 17、P1 116、P2 291、P3 221（12-27 17:20新增两项真实立面消费者）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -22,6 +22,9 @@
 
 
 
+
+## 2026-12-27 17:20 受约束立面变体与1200栋实测
+[三来源与扩大样本](batches/research-20261227-1720-constrained-facade-variation.md)：40种子1200栋含110住宅，110/110固定坡度/格栅，配色完全绑定层数；649/650已发，新增651/652 P1 READY负责不等宽开间/合法装饰挂接，现645/650/542/543/576补证。645登记/230来源/398候选不变，产品main不动。
 
 ## 2026-12-27 16:50 真实住宅HTML与屋顶三源研究
 [8栋真实预览独验及三研究](batches/research-20261227-1650-house-viewer-roof-variants.md)：HTML 13/13模块、8栋六缓冲及10612三角来源一致；屏幕/GPU未验。固定坡度与商业首层缺点明确。649/650 P1 READY，已有屋面与色板任务补实测；643登记/227来源，398候选不变。产品main不动。
@@ -1978,3 +1981,5 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-648 | [影格 V2 夜间三段亮度和成组亮窗显示消费](tasks/VW-648-art-v2-night-height-band-consumer.md) |
 | READY | VW-649 | [真实种子住宅屋顶坡度与朝向消费者](tasks/VW-649-house-roof-parameter-consumer.md) |
 | READY | VW-650 | [住宅入口与店面语义选择](tasks/VW-650-residential-frontage-entrance-consumer.md) |
+| READY | VW-651 | [真实立面开间的受约束变体](tasks/VW-651-facade-constrained-bay-variation-consumer.md) |
+| READY | VW-652 | [真实立面格栅与遮阳语义挂接](tasks/VW-652-facade-anchored-detail-variation-consumer.md) |

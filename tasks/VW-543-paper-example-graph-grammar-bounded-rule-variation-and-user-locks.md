@@ -32,3 +32,6 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
 - 迭代器锁与边界检查已修，但100到100零变化仍称changed_indices=[0]，缺实际合法规则/几何搜索及无解处理。
 - 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
+
+## 2026-12-27 17:20 实际扩大样本与研究补充
+#228强调有约束变化，继续实际规则/锁定/无解合同；新651使用真实有限界面而不是拿自报changed_indices作为证据。已证原核心保留，不重复造求解器。 详[1200栋实际生成与三源](../batches/research-20261227-1720-constrained-facade-variation.md)。原验收/优先级不变。

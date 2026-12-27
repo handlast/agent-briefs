@@ -32,3 +32,6 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 - 固定9b03fe4，10/10补丁字节/SHA/tree精确；随附实际原单测13/13。
 - 提供valid_hosts可拒ghost，但省略可选参数仍选ghost；无真实端口/适用几何。
 - 原编号与优先级不变。保留有效修正，真实GPU/实战WAIT_INPUT，不自动派发、不改产品。
+
+## 2026-12-27 17:20 实际扩大样本与研究补充
+原真实宿主缺口继续精确返工；110住宅每个格栅槽固定5根，新652仅做实际消费者，原542不要重写生成器；省略valid_hosts不能默认为可信源。 详[1200栋实际生成与三源](../batches/research-20261227-1720-constrained-facade-variation.md)。原验收/优先级不变。

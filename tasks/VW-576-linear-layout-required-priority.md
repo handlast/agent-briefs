@@ -9,3 +9,6 @@ Greg J. Badros, Alan Borning, Peter J. Stuckey (2001), The Cassowary Linear Arit
 实际两楼配置、某个软偏好与必需边界冲突、两条必需互斥显式拒绝、相同优先级稳定；交真实输入、合法输出及可运行页面/诚实WAIT。
 ## 交付边界
 固定产品 main `c24d267347167d932f0bc8b84139ff7ddfd53852`（tree `031f1e56c44b5c59385326641c1f3e8a7841e388`）。优先仓内真实 city/district、grammar、bake、render、app 与真实 Three r180 加载器 `tools/vw138_three_loader.mjs`，非测试模拟。当前任务只作虚拟装饰与展示、后续自由建造前置，原始权威只读，不改实战、碰撞、结构、角色能力，不做现实工程/武器或物理损伤。使用实际可获得的源；三层独立候选不在main不能冒充。独立纯文本patch、新增预览/模块/文档、基线/候选tree、SHA256与字节、实际输入输出及复跑命令，真截图才叫像素证据，软件CPU/GPU/实机分列，无环境标WAIT_INPUT。禁止推产品main、远端分支/PR、自行派代理或外联，由所有者确认发送回执。
+
+## 2026-12-27 17:20 实际扩大样本与研究补充
+#228给真实区域尺寸上下界、对齐、整体尺寸约束的研究线索。新651仅有限实际立面消费；这里保留硬约束冲突明确不可行，软偏好才可松动。 详[1200栋实际生成与三源](../batches/research-20261227-1720-constrained-facade-variation.md)。原验收/优先级不变。

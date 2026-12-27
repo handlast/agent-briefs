@@ -6,3 +6,6 @@ P1 / READY（仅已获所有者指派、勿重复领）。
 
 ## 共同执行边界
 仅虚构游戏建造与静态预览。精确独立基线 [review/art-grammar-1](https://github.com/handlast/vector-world/tree/review/art-grammar-1) commit `60b086bf24ee2de539083231789032951184d3bb` tree `9c7ac29492ce8518ccd5242b0c2521561c07c578`；产品main c24d267不动。实际 `planDistrict(seed,30,'terrace')→generateBuilding(lot,seed)→bakeSector(parts,{keyColors:paletteColors,owner})`，不手造一栋房子、不静默替换stock、既有玩家编辑优先。独立正例、至少3个适用反例、联合真实几何、A/B/A及精确反向patch，身份/材质/源与有效域；无GPU/屏幕像素/UI输入不假证。只本地工作，不推远端、不自派模型、不外联；[自测合同](../HELIUM-SELF-CHECK.md)，独立纯文本patch + 精确tree/SHA/bytes/复跑命令由所有者确认回执。详[实际住宅与三研究](../batches/research-20261227-1650-house-viewer-roof-variants.md)。
+
+## 2026-12-27 17:20 实际扩大样本与研究补充
+#228 §9.1 支持跨面一致性与整楼主要入口的有条件数量约束，实际扩样84栋单canopy、26栋双；按合法主/次用途分配，不禁玩家合理第二入口。 详[1200栋实际生成与三源](../batches/research-20261227-1720-constrained-facade-variation.md)。原验收/优先级不变。
