@@ -9,13 +9,16 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。578 个登记编号已完整映射：P0 14、P1 68、P2 275、P3 221（23:20研究新增）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。585 个登记编号已完整映射：P0 16、P1 71、P2 277、P3 221（12-27 10:03真实缺口新增）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
 当前优先工作包：① VW-100+130 真实体验入口基线；② VW-424+425 眼睛真实数据与公共复用验收；③ VW-464/472/488/504/512 联合门禁；④ VW-149 合法构件编译接口核对。阻塞任务先核实解锁条件。所有者另行授权的执行端可按最新索引自动领取具备执行条件的既有 P0/P1；先查状态、依赖与当前领取情况，跳过已经接手、完成/归档、阻塞或状态未确认项；不能把研究草稿、P2/P3、缺证据的条目当作自动执行任务。Dot 不重复派发，继续研究拆解、接收复验、更新排序。不改产品 main、不迁移编号。任务状态仍以本 README 最新表和各任务证据为准。
 
 **2026-12-26 10:20 最新模型调度约束：** Astra、Neon、Sol、Opus 为稀缺高等模型，P0/P1 不等于立即启动。先积累同类补丁/任务及真实输入、明确共同缺口、独立反例和可逆交付，再集中启动；未具备把握时只整理队列和积累材料，不自动开模型。执行端仍可准备合格任务，具体阈值见 [execution-plan.md](execution-plan.md) 与 [priority-index.json](priority-index.json)。不使用 Fast/Ultra；等级不变。
+
+## 2026-12-27 10:03 最新任务增量（VW586–592）
+[新增7项P0/P1/P2任务与领取规则](batches/priority-refill-20261227-1003.md)：P0两项，586由Dot现有云Astra自动化保留（禁止另抢），587待586真实候选后独立复验；P1三个可由已授权执行端领取，588真实高度端口、589局部随机流与无歧义键、590楼层/立面真实源标签；P2两个，591源色/实际烘焙双域，592屋顶/檐脊候选锚点适配（待输入）。不发P3，不重复原174/181/459/460/574等工作，不把候选当生产，主线c24d267未改。实际可立即领取的是588–590及所有者手动指派591；其余按真实依赖解锁。累计585登记，P0/P1/P2/P3=16/71/277/221。
 
 ## VW-425 公共静态验收入口（2026-12-26 14:50）
 
@@ -1514,6 +1517,13 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-583 | [实际预览阴影目标与控制器的回收边界](tasks/VW-583-three-render-target-control-lifecycle.md) |
 | PARTIAL | VW-584 | [真实街区预览切换的显示资源复用](tasks/VW-584-three-preview-scene-switch-reuse.md) |
 | REVISE | VW-585 | [真实浏览器预览资源变化观测](tasks/VW-585-three-renderer-info-visual-lifecycle.md) |
+| RESERVED_ASTRA | VW-586 | [十一批真实通用工具联合候选（首阶段）](tasks/VW-586-eleven-toolchain-joint-candidate.md) |
+| WAIT_INPUT | VW-587 | [十一批候选的独立消费者交错与冲突复验](tasks/VW-587-joint-consumer-semantic-conflict-replay.md) |
+| READY | VW-588 | [真实城市生成器的自由高度与楼层参数端口](tasks/VW-588-city-generator-height-parameter-port.md) |
+| READY | VW-589 | [同一构件的随机参数局部稳定与无歧义分域](tasks/VW-589-stable-local-random-keys.md) |
+| READY | VW-590 | [生成器原生楼层和立面标签的真实来源输出](tasks/VW-590-generator-authoritative-floor-facade-tags.md) |
+| READY | VW-591 | [真实城市烘焙色与源色材质工具的双域接口](tasks/VW-591-material-source-baked-color-domain.md) |
+| WAIT_INPUT | VW-592 | [屋顶可编辑参数与檐口屋脊装饰的真实锚点适配](tasks/VW-592-roof-detail-anchor-handoff.md) |
 
 
 **2026-12-26 00:48 第43批独立验收结案（VW-513–520）**：8/8补丁SHA/字节/独立tree匹配，16/16原单测；Node24.24三次真实单栋capture，两种种子共23,160法线，A1/A2全7缓冲一致。6 PARTIAL/2 REVISE；无生产或GPU/实战验证。
