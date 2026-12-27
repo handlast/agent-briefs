@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T19:59:00+08:00",
+  "updated_at": "2026-12-27T20:20:00+08:00",
   "snapshot": {
     "scope": "652 unique registered VW task files",
     "briefs_commit": "c674ccd1746d01b1b32fbe2c34c443e71a1aa589",
@@ -46,7 +46,7 @@
   "blocked_status_overlay": {
     "current_readme": "39 88 148-149 151-156 592 605 613 618 622-623",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
-    "reserved_astra": "VW-658: WALL-OPENING-1 private offline candidate independently verified, PARTIAL; no duplicate. 657/659 still WAIT; no public or main release.",
+    "reserved_astra": "VW-658 private offline PARTIAL completed; 350/351 EYE-SOURCE-2 returned, independent check pending, no duplicate. 657/659 WAIT.",
     "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
   },
   "reference_overlay": {
@@ -939,6 +939,14 @@
       "to": "unchanged",
       "reason": "Explicit generator aesthetic grammar vs player arbitrary legal material/thickness/shape; preserve IDs and all-material abstract game state interface; research #243–245, Talos candidate only",
       "unlock_condition": "Same authorized dependencies; no new automatic tasks."
+    },
+    {
+      "date": "2026-12-27T20:20:00+08:00",
+      "vw": "657/659",
+      "from": "existing",
+      "to": "unchanged",
+      "reason": "15 actual geometry comparisons and 30 actual anchor resize/undo; coordinate baseline conversion verified, not new task",
+      "unlock_condition": "Authorized actual two private packages and joint edit API; WAIT_INPUT"
     }
   ],
   "research_priority_overrides": [

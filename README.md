@@ -22,6 +22,8 @@
 
 **19:50–19:52** [三源、真实混搭构件及模式边界/Talos 调研](batches/research-20261227-1950-material-layers-identity-and-mode-policy.md)：新增研究#243–245；真实3件36tri/独立材质厚度、617序号复用反例。自动生成遵守审美，玩家自由建造不受审美硬限制；所有材质预留统一虚构游戏状态接口。沿174/179/628/636/659/125/452现有任务，不另造工具。652登记/245来源，产品main不动，Talos仅候选显示层。
 
+**20:20** [厚度锚点三源及真实两包消费](batches/research-20261227-2020-thickness-anchor-frame-consumer.md)：15组对齐、30组min/center锚编辑及撤销，原错误偏差0.30m→4.51e-7m；657/659原号补证，仍WAIT有权输入，658静态不重复。652登记/248来源，产品main不动。Talos方向已取消。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
