@@ -1,6 +1,6 @@
 # VW-607｜城市预览构建中途失败的资源收尾
 
-状态：REVISE，优先级 P1。已获所有者授权的执行端按无重复认领状态领取。
+状态：PREP_REVIEWED（北京12:26 R2根验）
 
 city/render.mjs 43–190在返回city.dispose前分阶段创建真实bake/纹理/材质/实例；旧585测成功后释放，未覆盖构建尚未返回对象时失败。独立薄构建包装或最小可逆候选，真实Three资源对象与几何、受控在两个不同阶段抛异常，验证此前已创建资源逐个只释放一次，不动已经显示的旧city；成功返回后由调用方持有。不得用假dispose计数冒充真实资源/GPU。
 
@@ -14,3 +14,7 @@ city/render.mjs 43–190在返回city.dispose前分阶段创建真实bake/纹理
 REVISE：真实Geometry dispose事件监听抛错，unwind中断；更早已跟踪资源事件0，第二次unwind=0且disposed=true，漏回收。逐资源finally并聚合错误、关闭后拒track，保留真实资源清单。独立buildCityWithUnwind只是阶段子集，不冒充完整createCity。
 29项（P3最后22 READY，P1 606–612七项）实际回稿，33/33附件字节、29/29patch SHA及独立树、反向应用全部精确，P1联合tree5d0434f400a0343e785261496931fd23b7cf887f、29联合tree0f48a25b8005ddbdfac55abaa369ef82a8083753。根实际Node24真实Three r180七P1 32/32断言；P3原测试固定其他环境fixture目录，根以仓内R3真实重新采集seed11 nw/ne及seed17 nw、同rev独立A2，测试代码不改仅运行时绑定本次实际目录，60/60通过；另rev3 A2七缓冲相等但3门禁拒及550旧快照拒。GPU/浏览器/实际眼睛/生产均未验；2 PREP、18 PARTIAL、9 REVISE。三族common分别6/8/7份字节一致，归组时去重。
 详见[本批复验](../batches/p3-cleanup-and-p1-lifecycle-20261227-1140.md)，原编号处理，缺真实GPU/实战保持WAIT，未改main。
+
+
+## 2026-12-27 12:26 R2 独立复验
+PREP_REVIEWED：旧dispose listener异常继续收尾6/6，限登记资源范围；未验完整createCity/GPU释放。。详[九项复验](../batches/lifecycle-p3-r2-20261227-1226.md)。不修改产品main、未验真实GPU/生产。

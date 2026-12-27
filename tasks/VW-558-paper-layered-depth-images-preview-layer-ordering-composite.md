@@ -17,3 +17,7 @@ Jonathan Shade, Steven J. Gortler, Li-wei He, Richard Szeliski (1998), *Layered 
 REVISE：原2/2通过，但depth_z=NaN仍进入排序并合成(0.5,0,0.5,1)；拒无效/非有限深度与不确定排序；保留正常alpha核心。
 29项（P3最后22 READY，P1 606–612七项）实际回稿，33/33附件字节、29/29patch SHA及独立树、反向应用全部精确，P1联合tree5d0434f400a0343e785261496931fd23b7cf887f、29联合tree0f48a25b8005ddbdfac55abaa369ef82a8083753。根实际Node24真实Three r180七P1 32/32断言；P3原测试固定其他环境fixture目录，根以仓内R3真实重新采集seed11 nw/ne及seed17 nw、同rev独立A2，测试代码不改仅运行时绑定本次实际目录，60/60通过；另rev3 A2七缓冲相等但3门禁拒及550旧快照拒。GPU/浏览器/实际眼睛/生产均未验；2 PREP、18 PARTIAL、9 REVISE。三族common分别6/8/7份字节一致，归组时去重。
 详见[本批复验](../batches/p3-cleanup-and-p1-lifecycle-20261227-1140.md)，原编号处理，缺真实GPU/实战保持WAIT，未改main。
+
+
+## 2026-12-27 12:26 R2 独立复验
+PREP_REVIEWED：NaN/Inf/重复排序键旧例已拒4/4，限离线层合成；实际眼睛像素仍WAIT。。详[九项复验](../batches/lifecycle-p3-r2-20261227-1226.md)。不修改产品main、未验真实GPU/生产。

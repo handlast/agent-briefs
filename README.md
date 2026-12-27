@@ -23,6 +23,9 @@
 
 
 
+## 2026-12-27 12:26 九项返工复验最新状态
+[九项R2复核](batches/lifecycle-p3-r2-20261227-1226.md)：2 PREP（558/607）、1 PARTIAL（612）、6 REVISE（536/552/560共同假独立、606/609/611实际配置或状态错误）。联合49/49原测试，但仍存在实际可复现反例；三项眼睛门禁归为一个现有425共同缺口，不分别重写。未封装候选387=72/235/80，P3零READY/40/131/29/21，625唯一编号分级17/98/289/221不变。产品main未改。
+
 ## 2026-12-27 12:20 双模式种子/风格最新批次
 [9项新任务](batches/seed-style-dual-mode-20261227-1220.md)：625唯一号 P0=17/P1=98/P2=289/P3=221。真实city仍把街根seed传给所有楼体，lot.seed改变不生效；先种子端口、风格解析、实际字段能力，旧格式和真实七缓冲保留。不重做589/174/179/619/612；6项可领取（其中3 P2仅人工）、3 WAIT。三份新来源：198聚落分层、199 CGA style、200地方建筑规则。先共用工具，后批量建筑样板。
 
@@ -1546,7 +1549,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-555 | [多次可见采样的分层记录插入](tasks/VW-555-paper-layered-depth-images-visible-sample-layer-insertion.md) |
 | PARTIAL | VW-556 | [变长深度层的紧凑表示与独立解码](tasks/VW-556-paper-layered-depth-images-packed-variable-layer-image.md) |
 | PARTIAL | VW-557 | [视图变换后的采样覆盖范围与缺口标记](tasks/VW-557-paper-layered-depth-images-resampling-footprint-and-coverage.md) |
-| REVISE | VW-558 | [静态显示预览的深度顺序与合成对照](tasks/VW-558-paper-layered-depth-images-preview-layer-ordering-composite.md) |
+| PREP_REVIEWED | VW-558 | [静态显示预览的深度顺序与合成对照](tasks/VW-558-paper-layered-depth-images-preview-layer-ordering-composite.md) |
 | PARTIAL | VW-559 | [静态多视图缓存的误差和资源盈亏点](tasks/VW-559-paper-layered-depth-images-view-reuse-resource-budget.md) |
 | REVISE | VW-560 | [新机位静态预览的独立证据门禁](tasks/VW-560-paper-layered-depth-images-independent-new-view-evidence-gate.md) |
 | REVISE | VW-561 | [预览多件外观编辑的原子操作组](tasks/VW-561-preview-command-atomic-group.md) |
@@ -1853,12 +1856,12 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 | WAIT_INPUT | VW-605 | [真实高度与生成时语义标签端口联合](tasks/VW-605-joint-generator-height-tag-options.md) |
 | REVISE | VW-606 | [街区切换时界面配置与实际场景一致](tasks/VW-606-city-preview-config-publication.md) |
-| REVISE | VW-607 | [城市预览构建中途失败的资源收尾](tasks/VW-607-city-preview-construction-unwind.md) |
+| PREP_REVIEWED | VW-607 | [城市预览构建中途失败的资源收尾](tasks/VW-607-city-preview-construction-unwind.md) |
 | PREP_REVIEWED | VW-608 | [真实城市对象释放后的终态保护](tasks/VW-608-city-preview-instance-terminal-state.md) |
 | REVISE | VW-609 | [昼夜预设与新阴影纹理原子切换](tasks/VW-609-city-preset-shadow-transaction.md) |
 | PREP_REVIEWED | VW-610 | [玩家预览显示开关的完整合法状态](tasks/VW-610-city-feature-option-validation.md) |
 | REVISE | VW-611 | [基准或场景循环失败后恢复玩家状态](tasks/VW-611-city-preview-benchmark-cancel-recovery.md) |
-| REVISE | VW-612 | [虚构建筑宽深参数配方保存与重开](tasks/VW-612-editable-building-recipe-source-roundtrip.md) |
+| PARTIAL | VW-612 | [虚构建筑宽深参数配方保存与重开](tasks/VW-612-editable-building-recipe-source-roundtrip.md) |
 | WAIT_INPUT | VW-613 | [屏幕拖动到一次真实建造提交的联合消费](tasks/VW-613-joint-editor-gesture-command-consumer.md) |
 | READY | VW-614 | [预览WebGL资源计数按实际上下文隔离](tasks/VW-614-preview-webgl-resource-context-boundary.md) |
 

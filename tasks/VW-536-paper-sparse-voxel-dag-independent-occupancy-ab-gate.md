@@ -1,6 +1,6 @@
 # VW-536｜静态场景派生占用压缩：真实静态场景派生占用的独立A/B/A
 
-状态：REVISE（由所有者指派后领取）
+状态：REVISE（北京12:26 R2根验）
 固定产品main：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world），tree `0738805e6b949020a3b9575502c6ccff714609ed`。
 
 ## 来源与范围
@@ -21,3 +21,7 @@ A1/A2真实来源及七缓冲精确，B实际不同；压缩前后逐格精确�
 REVISE：旧4/4同rev独立重采测试过；把A1整个目录复制到另路径仍run_aba_occupancy_gate SELF_CHECK_PASS；真实新scene_revision=3但七缓冲相同报source diverged。区分源几何相等与观测身份，绑定真实独立采集，不靠同路径/记录SHA。
 29项（P3最后22 READY，P1 606–612七项）实际回稿，33/33附件字节、29/29patch SHA及独立树、反向应用全部精确，P1联合tree5d0434f400a0343e785261496931fd23b7cf887f、29联合tree0f48a25b8005ddbdfac55abaa369ef82a8083753。根实际Node24真实Three r180七P1 32/32断言；P3原测试固定其他环境fixture目录，根以仓内R3真实重新采集seed11 nw/ne及seed17 nw、同rev独立A2，测试代码不改仅运行时绑定本次实际目录，60/60通过；另rev3 A2七缓冲相等但3门禁拒及550旧快照拒。GPU/浏览器/实际眼睛/生产均未验；2 PREP、18 PARTIAL、9 REVISE。三族common分别6/8/7份字节一致，归组时去重。
 详见[本批复验](../batches/p3-cleanup-and-p1-lifecycle-20261227-1140.md)，原编号处理，缺真实GPU/实战保持WAIT，未改main。
+
+
+## 2026-12-27 12:26 R2 独立复验
+REVISE：三门禁共同根因：同真实A1目录拷贝，测试helper给不同自报capture_id和新inode，B真实seed17，仍SELF_CHECK_PASS/verified。几何等价rev3修复保留，复用425真实独立采集一次共同合同，不再各写门禁。。详[九项复验](../batches/lifecycle-p3-r2-20261227-1226.md)。不修改产品main、未验真实GPU/生产。

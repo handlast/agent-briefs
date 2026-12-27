@@ -17,3 +17,7 @@ Jonathan Shade, Steven J. Gortler, Li-wei He, Richard Szeliski (1998), *Layered 
 REVISE：原2/2过；A1复制到新目录仍SELF_CHECK_PASS，A2 rev3七缓冲相同报source mismatch；根不承认独立A/B/C/A2。必须绑定真实采集流程与候选新视角，GPU等WAIT。
 29项（P3最后22 READY，P1 606–612七项）实际回稿，33/33附件字节、29/29patch SHA及独立树、反向应用全部精确，P1联合tree5d0434f400a0343e785261496931fd23b7cf887f、29联合tree0f48a25b8005ddbdfac55abaa369ef82a8083753。根实际Node24真实Three r180七P1 32/32断言；P3原测试固定其他环境fixture目录，根以仓内R3真实重新采集seed11 nw/ne及seed17 nw、同rev独立A2，测试代码不改仅运行时绑定本次实际目录，60/60通过；另rev3 A2七缓冲相等但3门禁拒及550旧快照拒。GPU/浏览器/实际眼睛/生产均未验；2 PREP、18 PARTIAL、9 REVISE。三族common分别6/8/7份字节一致，归组时去重。
 详见[本批复验](../batches/p3-cleanup-and-p1-lifecycle-20261227-1140.md)，原编号处理，缺真实GPU/实战保持WAIT，未改main。
+
+
+## 2026-12-27 12:26 R2 独立复验
+REVISE：同536/552，复制真实A1并变自报capture_id仍SELF_CHECK_PASS；仅公共425实际采集可信，不要重复发三套假门禁。。详[九项复验](../batches/lifecycle-p3-r2-20261227-1226.md)。不修改产品main、未验真实GPU/生产。
