@@ -286,3 +286,13 @@ Astra 独立基线 c24d267/tree031f1e56c44b5c59385326641c1f3e8a7841e388，候选
 **下一联合验收**：首先核真生成器的两栋实际host一组固定seed/A1→编辑B→撤销A2，对成员身份按权威来源关联，不用标签字符串猜父子或以32位随机值相等证明同一构件。对纯局部装饰参数隔离与真实尺寸必须改变的几何分开量度；用真实稳定ID与独立用途键（材质、占用亮度、屋顶装饰等）明确类型域，不让拼接分隔符混淆。遍历变序、增层顺序、取消编辑、并发完成顺序、重复合法键/非法键、旧版本保持输出等均有明确反例；旧存档/旧seed行为若要变更需版本化、可回退，不做无证据的全城重新随机。无真实自由高度端口时仍WAIT_INPUT，不制造新工具或样板。
 
 累计185份来源、578登记任务。09:40实际5h和周均重置100%，材料321/289第十一批新云Astra High Standard已启动；09:50实查仍运行，未把启动当完成。09:40邮件18页无新回，产品main不变。本轮不新增任务。
+
+
+## 2026-12-27 10:24：真实编辑器输入通道与新任务 #186–188
+- #186 [Three.js r180 Raycaster源码](https://raw.githubusercontent.com/mrdoob/three.js/r180/src/core/Raycaster.js)：透视/正交相机射线、layers、结果顺序与真实交点；实际city/app.mjs 239–243仅dblclick计算NDC、render.mjs 296–303的pickMember过滤可见mesh并只返回ID。屏幕坐标、真实LOD拾取、相机投影候选需要不同事实/验证，不能把交点冒充实际像素。本轮实际新593/594/600/601/603/604及458/459/538/563。
+- #187 [Three.js r180 TransformControls源码](https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/controls/TransformControls.js)：控制器区分对象和相机，使用局部/世界轴与控制平面、激活/终止事件。实际仓当前仅有OrbitControls（city/app.mjs 75）；不能直接假定TransformControls已vendor。借鉴控制参数而非直接缩放整栋几何，不移植新库。对应595/596/598/601/602。
+- #188 [W3C Pointer Events Level 3](https://www.w3.org/TR/2026/REC-pointerevents3-20260630/)（2026-06-30推荐版，Patrick H. Lauke/Robert Flack编辑）：指针捕获、取消、lostpointercapture、coalesced真实样本与predicted区分；实际city/app.mjs 212既有dirty rAF循环，可在真实输入上限次调用而非重复计算。对应597/598/599；无真实浏览器环境如实WAIT，不把合成序列称UI实拍。
+
+已实际发布 [VW593–604十二项独立P1/P2](preview-edit-input-20261227-1024.md)，其中593–599七P1、600–604五P2。总597项16/78/282/221。旧任务失败按 [精准返工](helium-rework-20261227-1024.md) 单列；不为新编号丢弃可信内核。处理两波10份实际回执：12/12附件、独立10树及正反应用匹配、联合tree526314085fc1c25d2f03ae2a75bb1fc1bf769b72、10组原测过；新增反例及原编号结论见README。合格原件进入私有封装池，不向用户逐批发送，不公开附件。第十一批材料工具之前发现真实颜色域差异，本轮591未传metal色槽，1451/1468与真实aCol差>1e-6，最大0.0009799216；基线实四槽复算max2.15e-8。588高度候选首层/occluder/instanced props不随改高、590标签仍由字符串猜测、460实际候选硬编、462自报宿主、569负旧revision；按原编号回修。
+
+VW586 TOOLCHAIN-JOINT-1已实做十一批候选joint tree d5fdbc1880f872af3ae1a4c2f68cf9896b3a0fc4；157原路径字节一致、11索引、178测（88Py+90Node）及11列二阶组合实跑，根四实际Library摘要吻合、未独立执行。提交方观察到台座原尺寸失配、立面host缺变更版本、实例批重复释放事件三个现实缺口，需要587独立判断影响及是否值得局部优化；未证实生产、GPU、UI。用户10:25明确不再逐批发补丁给他，内部保存再封装，未合格旧号打回；仅有真实必要性才优化。累计188份研究，主线未改。
