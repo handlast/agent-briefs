@@ -51,3 +51,7 @@ PARTIAL不变。参考RFC8785合法消息的可重复序列化，同ID同内容�
 
 ## 2026-12-28 06:05 A2 共同封装已领取
 唯一云 Astra High Standard 已开始461/463真实静态局部外观与命令合同共同封装，保持现有状态/优先级，勿重复领，等根独验。 [夜间共同接口计划](../batches/cloud-astra-shared-interface-roadmap-20261228-0029.md)。
+
+
+## 2026-12-28 06:18 LOCAL-EDIT-COMMAND-1 独验归档（PARTIAL）
+真实当前活键＋严格单件命令白名单、同ID同内容幂等、异载荷及错scope/过期拒绝；账本不冒充网络或完整历史。 根60项、前置58项及22脚本过，额外seed31两栋真实复验。 [关闭本批与明确未验域](../batches/local-edit-command-1-packaging-20261228-0618.md)。不重复领原片，旧425/GPU/生产WAIT。

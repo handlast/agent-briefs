@@ -1,0 +1,7 @@
+# 2026-12-28 06:18 北京｜第19套 LOCAL-EDIT-COMMAND-1 实际独验归档
+
+[工具归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOCAL-EDIT-COMMAND-1)，archive/verified-tools commit3ce2be67226bd150b8590c50514ac59b7249ebb2 / tree9e33a5b4e00ed6c9f7b3f3274376a46bce68a8ad，10文件+总索引11/11核对。VW-461/463静态PARTIAL，真实当前单件外观编辑可调用，旧原片不直接并入。
+- 旧三seed跨源同名、重复成员、未知intent、改宽后重签rev全部真实复现，保留白名单/有界ledger与单件覆盖核心。A2复用A1实际当前活键、唯一PREVIEW线性RGB写者及活动顶点归属。当前版本、真实对象身份、命令ID分离；重复同payload返回REPLAY不重复写，异payload/错scope/旧代/不支持字段拒绝。256成功ID上限，显式恢复是新命令，不是完整历史。原始真实建筑数据与未选保持。
+- A2 10正27反+联合10正13反共60项，根独立实际重跑60项、A1 58项及22前置脚本均过。实际额外seed31双楼，389成员；A→B相继真实24顶点写、迟到A重放不覆盖B，旧rev/另一楼同ID/裸写冲突拒绝，显式恢复24顶点后七数组原样，另一楼保持；同色零写不增编辑rev/Three版本、变高/恢复旧key失效，重新选择才可以写。seed31 detail实际24顶点、rev3/colorVersion2/replay、全部恢复。真实Three发布读回是CPU/对象证据，不是原生GPU或屏幕。
+- A1 tree2f3891cb807c142bbf6e3f28dbca3c50e3dbba2d → A2 tree4e423b2db17ef83df09dbc643a1fa841e654099d；根两路径独立正逆精确并回main干净。增量43606B SHA2fd81ac59514321c6860ba16fa8bdc8bb6f1a9fb397a96a82c408ed0804e3bf0，逆43626B SHA2c8d442ecc299ca57ba69862515673d1191a15e399d36704550821d70bface24；累计426735B SHAf0518b9f1d2bb0e6fa75f171718a1e5895667e132cec56520c4371e8240cb176，逆427107B SHA3c7dd954c86c8e850b253c3d85aa4a04e739c858da6f8db894c6a6f5746fa8a8。归档两条择一。
+- 固定源VW425提交方A1/A2实际均exit1源漂移，不改变旧pin；宽深真源、任意材质/几何、完整撤销、跨进程身份、真实玩家/生产/GPU/网络仍WAIT。主线c24d267不动。A3先评估实际独立A/B/A与真正可调用联合闭环；不建立新假认证。当前05:47刷新后余额实查69%/周39%、credits0，按夜间规则逐一选择。652登记、302来源不增。
