@@ -20,3 +20,6 @@ R2重复楼3/3拒成功，保持。实际预算1仍在3种子只留下signBox而
 
 ## 22:40 R3 根独验
 R3预算1三seed实际箱面完整，保留。真实生成楼有block无lot，现仅检查lot.block会跳过。绑定真实lot/seed/街段，同面真实几何；不能仅靠ID片段、可选关闭开口检测来验收。 [复核](../batches/art-track2-r3-review-20261227-2240.md)。P1 REVISE不变。
+
+## 22:50 三源及实际消费者补充
+真实NW+NE输入 expectedBlock NW/allowCrossBlock false 三seed仍接受；真实b.block与lot源需显式绑定，不拿同block等同同街段、不得仅用名称判面。完整招牌分组保留，关联发光件一并处理（无可靠源关系WAIT，不猜），保持其他几何和灯。 [报告](../batches/research-20261227-2250-attached-display-transforms.md)。保持P1 REVISE，不新编号或重复首版。
