@@ -36,3 +36,7 @@ PARTIAL不变。当前真实对象/源与定位地址分离；参考RFC6901/9562
 
 ## 2026-12-28 05:48 A1 共同封装已领取
 已由唯一云 Astra High Standard 开始实际 VW-457/458/459 共同封装。此编号暂勿重复领取、原状态/优先级保持，待独立验收后更新。详[夜间共同接口计划](../batches/cloud-astra-shared-interface-roadmap-20261228-0029.md)。
+
+
+## 2026-12-28 06:04 SEMANTIC-SOURCE-1 独验归档（PARTIAL）
+真实与当前同桥活键、结构化地址共查；同seed独立实例、同内容恢复新代、旧键及跨楼拒绝。 限实际静态工具共同域，58项与22前置脚本根复跑通过，seed29额外真源验证。 [根复验报告](../batches/semantic-source-1-packaging-20261228-0604.md)。不重复领旧补丁，旧固定源、生产、GPU等WAIT；不改main。
