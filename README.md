@@ -24,6 +24,8 @@
 
 **20:20** [厚度锚点三源及真实两包消费](batches/research-20261227-2020-thickness-anchor-frame-consumer.md)：15组对齐、30组min/center锚编辑及撤销，原错误偏差0.30m→4.51e-7m；657/659原号补证，仍WAIT有权输入，658静态不重复。652登记/248来源，产品main不动。Talos方向已取消。
 
+**20:24** [EYE-SOURCE-2静态来源独验完成](batches/eye-source-2-packaging-20261227-2024.md)：20/20，53,244真实静态三角，48源文件不变，350/351有限PARTIAL，已私有封装不重领静态部分。生产main不变。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
@@ -944,8 +946,8 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 | --- | --- | --- |
 | PARTIAL | VW-348 | [真实绘制三角形与构件身份溯源](tasks/VW-348-paper-visibility-buffer-draw-provenance.md) |
 | PREP_REVIEWED | VW-349 | [紧凑可见身份编码与完整代价](tasks/VW-349-paper-visibility-buffer-id-codec.md) |
-| REVISE | VW-350 | [独立可见性采样真值](tasks/VW-350-paper-visibility-buffer-visibility-oracle.md) |
-| REVISE | VW-351 | [按可见三角形恢复位置法线材质](tasks/VW-351-paper-visibility-buffer-attribute-reconstruction.md) |
+| PARTIAL | VW-350 | [独立可见性采样真值](tasks/VW-350-paper-visibility-buffer-visibility-oracle.md) |
+| PARTIAL | VW-351 | [按可见三角形恢复位置法线材质](tasks/VW-351-paper-visibility-buffer-attribute-reconstruction.md) |
 | PARTIAL | VW-352 | [有界可见身份摘要与模型输入预算](tasks/VW-352-paper-visibility-buffer-tile-summary.md) |
 | PARTIAL | VW-353 | [同帧可见性快照与失效合同](tasks/VW-353-paper-visibility-buffer-snapshot-validity.md) |
 | PARTIAL | VW-354 | [WebGL2整数身份缓冲能力与读回成本](tasks/VW-354-paper-visibility-buffer-webgl-readback.md) |

@@ -32,3 +32,6 @@ REVISE：负word/depth、fake哨兵及跨源重复bare tri_id已拒；真实两�
 
 ## 2026-12-27 17:50 根独验
 REVISE：registry读取world/lot/revision/source_bundle及buffer.file；真实R3 record.json为world_id/building_id/scene_revision/source_bundle_sha256及buffer.path，两真实nw_01/ne_01均EMPTY_SOURCE_FIELD:world。另以自签7文件内容'not real geometry'及形式合法hash，伪record仍注册。复用可信R3/EYE-STATIC-1采集与源校验，不能只读自报manifest。 详[八项实际联合复验](../batches/house-art-and-manual-eye-rework-20261227-1750.md)。不推产品main、不新编号。
+
+## 20:24 有限静态封装完成（PARTIAL）
+真实EYE-SOURCE-2同次425采集、静态建筑来源/属性消费者已独立20/20，拒伪登记、真跨源/错版本，私有包树9c7c2e0a048daffd1ebaefecdbbf5acd5a097634。原求交、可见性及实战未采用，原完整任务未验收；不要重复静态已完成范围或将回件称为生产接入。[独验](../batches/eye-source-2-packaging-20261227-2024.md)。
