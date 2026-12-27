@@ -38,6 +38,8 @@
 
 **21:44** [美术线七项独立复验](batches/art-track2-seven-review-20261227-2144.md)：7/7原测及原件/逆tree准确；653/655旧重复修复但实际联合悬饰件42、半圆越界；654有限PREP，另6精准REVISE。645/648重复叠加、646空覆盖、647重复主角、648虚假mask。准备同类三项联合封装，659独立READY不受影响。
 
+**21:50–21:54** [三源与659及美术R2根复验](batches/research-20261227-2150-pure-style-overrides-and-659-review.md)：659 33/33＋12/12正常组合通过，两个混合字段被静默忽略，原号小返工；645/648真实六楼重复/切换/恢复均需修；653/654/655R2 3/3、下半圆修复但悬件42/重复宿主仍有，Astra正在联合。652登记/257来源，产品main不动。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
@@ -2025,4 +2027,4 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | WAIT_INPUT | VW-656 | [自由建造临时对齐辅助线与可见建议消费者](tasks/VW-656-preview-snap-guide-real-consumer.md) |
 | PARTIAL | VW-657 | [手动墙片与开口的真实坐标及锚定联合消费](tasks/VW-657-manual-wall-opening-anchor-consumer.md) |
 | PARTIAL | VW-658 | [真实墙体矩形洞口与内外材质层联合消费者](tasks/VW-658-wall-opening-finish-joint-consumer.md) |
-| READY | VW-659 | [玩家选材与真实厚度独立编辑消费](tasks/VW-659-manual-material-independent-thickness-consumer.md) |
+| REVISE | VW-659 | [玩家选材与真实厚度独立编辑消费](tasks/VW-659-manual-material-independent-thickness-consumer.md) |

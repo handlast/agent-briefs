@@ -17,3 +17,7 @@ P1 / REVISE（21:44实际回件已复核，勿重复领取首版）
 
 ## 21:44 根独立复核及最新状态
 REVISE：空mask {}被当作 PROVIDED，实际重复night aSem继续衰减。必须使用原始状态、无屏幕证据WAIT，杜绝伪mask。 详[七项真复核](../batches/art-track2-seven-review-20261227-2144.md)。保持原编号和优先级，旧状态为历史；只虚构游戏静态建造显示，UI/生产仍WAIT。
+
+
+## 21:50 三源及六栋真实楼回归
+6/6夜间重复衰减及night→day未恢复原始aSem；以真实原发光而非前一派生输出计算、选择幂等、恢复准确，屏幕mask未经真实绑定不声称PROVIDED。保留原几何/合法显示。 [三源及实测](../batches/research-20261227-2150-pure-style-overrides-and-659-review.md)。
