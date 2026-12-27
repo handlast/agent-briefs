@@ -25,3 +25,7 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 
 ## 2026-12-27 13:40 根独验
 VW-479 REVISE：坡度0.5→0.8真数据变化已修；把新版state_hash和第一face.geom_hash替换为旧值仍报hash_changed=false及该面retained。需要从实际几何计算hash，而非信任自报。同6×12狭长矩形四面apex同一个点，不能冒充纵向完整屋脊，先限定或真实覆盖。保留有证编辑核心。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+
+## 2026-12-27 13:50 三份来源与真实反例补充
+按[屋顶覆盖与参数特征身份合同](../batches/research-20261227-1350-roof-coverage-feature-identity.md)中本编号的条目，保留已证功能，真实核当前生成或编辑版本和局部面属性；未满足依赖标WAIT。不重复编号，状态维持REVISE。

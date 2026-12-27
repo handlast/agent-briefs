@@ -25,3 +25,7 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 
 ## 2026-12-27 13:40 根独验
 VW-478 REVISE：错UV/首点法线等旧反例已修，翻转真实第二顶点法线仍valid；逐三角三顶点法线/语义/实际源、索引和覆盖；不能只验首顶点。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+
+## 2026-12-27 13:50 三份来源与真实反例补充
+按[屋顶覆盖与参数特征身份合同](../batches/research-20261227-1350-roof-coverage-feature-identity.md)中本编号的条目，保留已证功能，真实核当前生成或编辑版本和局部面属性；未满足依赖标WAIT。不重复编号，状态维持REVISE。

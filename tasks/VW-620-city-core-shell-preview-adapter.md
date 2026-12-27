@@ -21,3 +21,7 @@ REVISE：实际588联合groundH8→floor0顶8.16，旧失配已修；但显式sp
 
 ## 2026-12-27 13:40 根独验
 VW-620 REVISE：NaN groundH 已拒 INVALID_SPEC，真588改高8联合仍成功 floor0.y1=8.16、25件；但真实同lot的seed17楼冒充seed11仍出7层壳体、首层顶5.6138641300285235。壳体应使用真实生成/编辑版本，不自签spec，不重新设计壳体。605仍WAIT待实际联合。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+
+## 2026-12-27 13:50 三份来源与真实反例补充
+按[屋顶覆盖与参数特征身份合同](../batches/research-20261227-1350-roof-coverage-feature-identity.md)中本编号的条目，保留已证功能，真实核当前生成或编辑版本和局部面属性；未满足依赖标WAIT。不重复编号，状态维持REVISE。

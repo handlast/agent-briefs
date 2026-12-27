@@ -21,3 +21,7 @@ REVISE：历史异楼已拒；同一真实lot nw_01上generateBuilding(lot,17)�
 
 ## 2026-12-27 13:40 根独验
 VW-619 REVISE：实际同 lot seed17 冒充11旧缺陷已拒 VERSION_MISMATCH；但复制同 ID 第二构件且平移+5m仍接受，sourceRev 4be1975f48a6a9f2，真实588合法 groundH8 的 lintel 被判错版本（actual8 expected5.045067926333286）。按真实可编辑来源统一明确版本及唯一构件，不以重新生成默认楼替代实际合法编辑。既有坐标核心保留。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+
+## 2026-12-27 13:50 三份来源与真实反例补充
+按[屋顶覆盖与参数特征身份合同](../batches/research-20261227-1350-roof-coverage-feature-identity.md)中本编号的条目，保留已证功能，真实核当前生成或编辑版本和局部面属性；未满足依赖标WAIT。不重复编号，状态维持REVISE。
