@@ -21,3 +21,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 ## 22:50 独立验收：REVISE
 实际88/140边，普通Fraction独立13558对0差；共线端点误判重叠、1mm交叉误判分离、重复ID/NaN可过；缺真正的分割、邻接、增删及保留拓扑。须完整编辑实例和拓扑对照。
 独立候选树精确匹配，原样测试通过；未修改生产，GPU/实战 WAIT_INPUT。保留有用内核，以上差距未解决前不要宣称整项通过。
+
+## 2026-12-28 01:50 C组实际独验（REVISE）
+真实地块边中点的T形端接3/3未检测；显式分类端点-内点并真实连接验证。 保留原7/7测试，见[三源与真反例](../batches/research-20261228-0150-city-identity-transform-topology.md)。既有编号等待共同封装，不重复领取，不改main。

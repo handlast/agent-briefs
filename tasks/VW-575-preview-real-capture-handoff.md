@@ -18,3 +18,6 @@
 实际失败：validateCaptureReceipt({pngPath:'nonexistent.png',rendererString:'WebGL fake'}) 返回READY_FOR_VISUAL_REVIEW。
 验收边界：不存在的文件、伪renderer、纯标签、复制A1均WAIT_INPUT或拒绝。只接受实际可核文件、真实采集身份与A1/B/A2文件来源；无浏览器保持WAIT，不伪造截图，不再扩自报字段工具。
 本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
+
+## 2026-12-28 01:50 共同封装（WAIT_INPUT，申请已可用）
+仅真静态缓冲捕获请求，实际图/独立像素证据未得，伪PNG与错机位拒绝。 [第14套可用归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/PREVIEW-CONSUMER-SAVE-1)，详[结案](../batches/preview-consumer-save-1-packaging-20261228-0150.md)；已验部分不重领，旧固定源/GPU/生产WAIT。

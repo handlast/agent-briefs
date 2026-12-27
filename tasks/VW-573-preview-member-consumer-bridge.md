@@ -18,3 +18,6 @@
 实际失败：对seed11、17真实生成器的nw_01/core/main，position SHA确实不同；同 worldId/revision/building/memberId 的旧键仍 lookup.ok=true。
 验收边界：身份绑定真实场景版本/种子或独立生成摘要，变更前旧键不能命中不同几何；真实两楼、切seed、LOD变动、缺version与重复key反例；不得把任意自报版本当来源。
 本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
+
+## 2026-12-28 01:50 共同封装（PARTIAL）
+真实静态配方/LOD/房间来源限定域已根独验。 [第14套可用归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/PREVIEW-CONSUMER-SAVE-1)，详[结案](../batches/preview-consumer-save-1-packaging-20261228-0150.md)；已验部分不重领，旧固定源/GPU/生产WAIT。

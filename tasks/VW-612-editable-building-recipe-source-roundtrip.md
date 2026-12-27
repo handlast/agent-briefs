@@ -22,3 +22,6 @@ PARTIAL：旧80x4/缺版本拒，6–40宽深配方有限可用；七hash实际�
 
 ## 2026-12-27 13:40 根独验
 VW-612 PARTIAL：真宽深配方现有真实七缓冲含triangle_member，原6/6；但 caller-declared sourceVersion='deadbee' 配对 expectedSourceVersion 同为deadbee仍生成387件；区别受信任调用者比较与实际产品源码验证。绑定真实版本和风格/种子约束前不得宣称可信存档权威；高度仍WAIT，保留实际宽深。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+## 2026-12-28 01:50 共同封装（PARTIAL）
+真实静态配方/LOD/房间来源限定域已根独验。 [第14套可用归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/PREVIEW-CONSUMER-SAVE-1)，详[结案](../batches/preview-consumer-save-1-packaging-20261228-0150.md)；已验部分不重领，旧固定源/GPU/生产WAIT。

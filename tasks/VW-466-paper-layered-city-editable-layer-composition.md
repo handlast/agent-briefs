@@ -21,3 +21,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 ## 22:50 独立验收：REVISE
 普通覆盖保留16/29未编辑、撤销可恢复；但受保护邻地重叠230.198822/228.565894m²仍通过，任意allow_override_protected绕过，重复layer ID和嵌套对象别名导致base变化。应验证实际空间拓扑和保护权限且隔离复制。
 独立候选树精确匹配，原样测试通过；未修改生产，GPU/实战 WAIT_INPUT。保留有用内核，以上差距未解决前不要宣称整项通过。
+
+## 2026-12-28 01:50 C组实际独验（REVISE）
+nw_01编辑替换payload.id为保护ne_01，实际3/3产生重复ID，必须唯一身份及保护边界。 保留原7/7测试，见[三源与真反例](../batches/research-20261228-0150-city-identity-transform-topology.md)。既有编号等待共同封装，不重复领取，不改main。

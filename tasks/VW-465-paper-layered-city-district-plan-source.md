@@ -21,3 +21,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 ## 22:50 独立验收：REVISE
 真实47地块、274街景、20672建筑构件；实际接口缺x、31个合法null cornerYaw被拒，须转换却伪造yaw和覆盖seed。伪ghost、illegal block、几何hash、道路来源、seed改999仍过。修复源绑定及原始字段适配，真实整区再测试。
 独立候选树精确匹配，原样测试通过；未修改生产，GPU/实战 WAIT_INPUT。保留有用内核，以上差距未解决前不要宣称整项通过。
+
+## 2026-12-28 01:50 C组实际独验（REVISE）
+真实另一seed地块列表换入旧seed外壳仍3/3被接受。绑定实际源，区分合法编辑与未经验证的重签。 保留原7/7测试，见[三源与真反例](../batches/research-20261228-0150-city-identity-transform-topology.md)。既有编号等待共同封装，不重复领取，不改main。

@@ -21,3 +21,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 ## 22:50 独立验收：PARTIAL
 30/30基本key绑定有用，但真实30锚位置改变最大.427m、16类变化，跨世界移动1000m仍BOUND、重复ID覆盖，分割静默；只部分可用，须约束源和拆迁身份。
 独立候选树精确匹配，原样测试通过；未修改生产，GPU/实战 WAIT_INPUT。保留有用内核，以上差距未解决前不要宣称整项通过。
+
+## 2026-12-28 01:50 C组实际独验（REVISE）
+两条同ID真实地块记录后一条+.1m，3/3仍绑定；拒重复数据源/错代。 保留原7/7测试，见[三源与真反例](../batches/research-20261228-0150-city-identity-transform-topology.md)。既有编号等待共同封装，不重复领取，不改main。

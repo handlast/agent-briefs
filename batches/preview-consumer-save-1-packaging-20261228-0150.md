@@ -1,0 +1,4 @@
+# PREVIEW-CONSUMER-SAVE-1 第14套独验归档及第四包
+572/573/612静态PARTIAL；575仅真实静态捕获申请、未得像素/真实GPU，WAIT_INPUT。第14套 [工具归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/PREVIEW-CONSUMER-SAVE-1)，commit31dc6e76bdf6cecded3418dda8a3f12dc46af6c0/treee542f0f10a39e01e7fdd5f8f371ce4fb6c50bc83，13/13回读，根累计与HOST相对增量树84424abe0a1a79d41cc5a0cb53055e58fe87f0ad正反准确。根60项联合、17故障、原4回归、60552/52、HOST9正34反；三个真实seed实际LOD索引和逐detail memberAt，黑白aCol差异与恢复精确，旧代/伪键拒绝；宽深UNVERIFIED，三房间已证未测绘、无真实截图。旧固定源R3/VW425 WAIT，不改hash/main。
+ 
+第四包 DISPLAY-RESOURCE-1 已实际启动唯一云Astra High Standard，预留582/606/585/565（后者B组同生命周期真缺口）。前置PREVIEW+四原件真实树fdda83f9dad7b52e5c150767720026b09a182ff0，4/4原脚本通过但跨registry误释/最后借阅者释放泄漏/配置去重/伪统计待修。优先实际共用资源使用与释放，资源、配置和未证统计不混淆。568暂不另领。完成后独验及正常额度再判断下一步。研究C组五反例见 [01:50三源](research-20261228-0150-city-identity-transform-topology.md)。
