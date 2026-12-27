@@ -94,3 +94,7 @@ Work/Codex 5h 正常刷新为100%，周59%、credits0。GENERATOR-HEIGHT-TAGS-1�
 ## 07:10 INSTANCE-APPEARANCE-1结案
 第23套 INSTANCE-APPEARANCE-1 根独验。568限定静态PARTIAL，51项及额外seed59/61实际两视图48顶点改色；另一方七数组不动、实际normal篡改拒读/编辑，释放重借恢复，真实dispose事件各一次。旧四属性误报实证。独立快照14独立缓冲、跨实例共享0B，seed11 all双份1263168B仅发布副本；安全共享及收益仍WAIT，屏幕/GPU/生产/旧425 WAIT。不重复领、不变优先级或产品main。
 [报告](../batches/instance-appearance-1-packaging-20261228-0710.md)
+
+
+## 07:11 LAYOUT-EDIT-1 已领取
+真18%周31%，唯一Astra High Standard最后一小片，576/577原各8正12反过；三真实seed上 .6W+.6W仍误通过、缺rightMargin仍建会话、取消不恢复。只做绑定当前真实建筑/立面规划包络的可行开间与锁定/预览/取消事务，软偏好不限制自由玩家，真实生成器写回未支持则WAIT。不重复领，不扩大578–581，不变优先级/主线，终态独验。

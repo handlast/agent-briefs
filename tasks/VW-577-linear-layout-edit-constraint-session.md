@@ -21,3 +21,7 @@ Greg J. Badros, Alan Borning, Peter J. Stuckey (2001), The Cassowary Linear Arit
 
 ## 2026-12-28 03:20 共同封装准备（未新派发）
 REVISE不变：保持旧锁定冲突与最新缺边距/cancel真实反例。复用可验证编辑会话，合法提交与锁状态独立，取消恢复上次合法proposal，失败不移历史。不增加非真实约束支持。 [三源与候选复验矩阵](../batches/research-20261228-0320-appearance-history-reversible-state.md)。
+
+
+## 07:11 LAYOUT-EDIT-1 已领取
+真18%周31%，唯一Astra High Standard最后一小片，576/577原各8正12反过；三真实seed上 .6W+.6W仍误通过、缺rightMargin仍建会话、取消不恢复。只做绑定当前真实建筑/立面规划包络的可行开间与锁定/预览/取消事务，软偏好不限制自由玩家，真实生成器写回未支持则WAIT。不重复领，不扩大578–581，不变优先级/主线，终态独验。
