@@ -62,6 +62,8 @@
 
 **23:54** [夜间8项增量前置](batches/overnight-incremental-prep-20261227-2352.md)；六新补丁真实独立树及5件产品共同树、5/5原测试；647 R5三seed9组真实通过，限静态PARTIAL，第11套归档。 [14项冷启动综合工具验收](batches/helium-cold-start-tool-acceptance-20261227-2300.md)正式可领取；605材料齐，保留Dot夜间联合封装，619/620/538后续同源联合。652/269，main不动。
 
+**00:02** [34项蜂群增量候选／五组封装池](batches/helium-34-incremental-candidates-20261228-0002.md)，普通补丁5正8反，高风险8正12反，联合6正8反；[强化交付硬门槛](HELIUM-SELF-CHECK.md)。不改原分级、已验范围不重做，缺依赖WAIT；652登记/269资料，产品main不动。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
