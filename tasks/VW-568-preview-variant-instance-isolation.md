@@ -17,3 +17,7 @@ OpenUSD 官方教程 Authoring Variants，24.08 版本：https://openusd.org/24.
 
 ## 2026-12-28 00:50 B组增量独立复验（REVISE）
 真实三seed 修改共享geometry.normal.array[0] 0.25 后verifyBaseIntact仍true。保留原本字典隔离，必须保护实际全属性/index及两真实实例资源消费/生命周期；与565/582共同。 8/8 原测保留；本失败实证详[本轮架构论文与B组联合反例](../batches/research-20261228-0050-shared-module-contracts-and-appearance.md)。先积累共同封装，等待所有者指派，不重复派、新编号或推main；真实运行/GPU仍按未测声明。
+
+
+## 2026-12-28 02:50 封装准备补证（非新派发）
+REVISE不变。先复用已验DISPLAY所有权/ENGINE范围，区别共享只读底模与合法独立外观；旧normal反例及position/normal/uv/color/aSem/index逐项完整性和实际资源释放需真实复跑。无共享实例则不假称通过。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).

@@ -24,3 +24,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 21:02 扩展版本独立复验（更新上一版判定）
 最新状态：PARTIAL。3,130/3,130真实member定位及逆序查找命中，跨seed及重复命中拒绝。rule_revision完全未参与resolve，旧revision/scene_revision、rev0/NaN/bool与伪源均仍命中，分隔符可造成key碰撞。保留有界真实ID定位内核；仍须严格revision/owner/源绑定及可逆地址编码。 GPU/编辑器实战/联机未验；不改生产。
+
+
+## 2026-12-28 02:50 封装准备补证（非新派发）
+PARTIAL不变。当前真实对象/源与定位地址分离；参考RFC6901/9562，任意分隔地址须可逆，ID相同不证明当前对象，旧rev/同名错seed/跨host及重复明确拒。A1候选。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).

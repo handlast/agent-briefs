@@ -39,3 +39,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 21:02 扩展版本独立复验（更新上一版判定）
 最新状态：PARTIAL。扩展顺序版本、重复ID、声明scope拒绝/忽略有普通域实证；同ID异payload甚至跨scope均duplicate_ignored，伪称scope可写另一楼target、ghost、member_id/空poly/NaN、空字段、bool revision均accepted。保留简单账本内核；须真实身份与字段白名单、同ID异payload冲突、严格类型和事务校验，联机保持WAIT。 GPU/编辑器实战/联机未验；不改生产。
+
+
+## 2026-12-28 02:50 封装准备补证（非新派发）
+PARTIAL不变。参考RFC8785合法消息的可重复序列化，同ID同内容幂等，异内容冲突；先核当前对象及允许的intent、字段，历史状态与真实显示不得在拒绝时改变。A2待A1，联机WAIT。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).

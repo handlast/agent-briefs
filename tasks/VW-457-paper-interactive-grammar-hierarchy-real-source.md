@@ -20,3 +20,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 21:02 扩展版本独立复验（更新上一版判定）
 最新状态：PARTIAL。六栋真实3,130项身份统计，原生parent缺失如实标记，缓冲单比特篡改及重复ID、反range能拒绝。仍接受重签伪source/seed/role、越界/重叠/分数范围、空ID、ghost parent。仅保留真实数据审计，必须用R3完整来源校验，不把声明当层级。 GPU/编辑器实战/联机未验；不改生产。
+
+
+## 2026-12-28 02:50 封装准备补证（非新派发）
+PARTIAL不变。605真实generateTaggedBuilding同次证据优先，父级/材质/列无真标签不造；用validateTagsAgainstBuilding校验当前实际楼与标签，读到同名异seed/新对象须拒。A1候选。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).

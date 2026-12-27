@@ -30,3 +30,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 - [替换候选PR #3](https://github.com/handlast/vector-world/pull/3)，head `218dec9e3306d1460468eb0c879743143a762e69`；该任务独立SHA/bytes/候选tree/新增文件manifest精确核对。
 - 真实387/578成员、七缓冲完整B；复制A1目录为A2并写伪distinct capture_id，仍OFFLINE_PREP_PASS。必须实际独立采集，而非凭目录/inode/自报ID证明。
 - 保留已修正功能、维持P0/REVISE；离线范围，GPU/实战WAIT_INPUT。不合入，不自动重新派发。
+
+
+## 2026-12-28 02:50 封装准备补证（非新派发）
+REVISE不变。不能用复制A2/新token/自报摘要证明重跑；由当前源执行真实独立A1/B/A2，检查完整几何/实际活动索引及目标外一致性；不改旧R3/VW425 pin，跨进程真链缺失WAIT。A3待真实A1/A2消费。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).

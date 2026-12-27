@@ -20,3 +20,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 21:02 扩展版本独立复验（更新上一版判定）
 最新状态：PARTIAL。深复制基线、规则版本失配拒绝已有改善；仍接受任意字段、ID/role/LOD/空poly/NaN/负版本；override值本身别名污染、重复覆盖计2，真实+2/+6m盲用旧win1。仅普通同ID覆盖，不能用来反写权威或未经确认重绑。 GPU/编辑器实战/联机未验；不改生产。
+
+
+## 2026-12-28 02:50 封装准备补证（非新派发）
+PARTIAL不变。覆盖只支持真实可消费编辑字段，使用HOST当前代与ENGINE真实会话，禁止旧同名自动重绑；恢复、重复、跨seed、重新载入、不可变基线真联合。A2待A1。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).

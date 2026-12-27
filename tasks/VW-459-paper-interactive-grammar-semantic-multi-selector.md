@@ -24,3 +24,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 21:02 扩展版本独立复验（更新上一版判定）
 最新状态：PARTIAL。扩展可拒未知键、真实role/LOD查询可跑，但实际R3无显式floor/facade，六栋20个真窗口语义查询仍报错，column/material未支持；缺字段可被其他谓词短路隐藏，重复/空ID/None role/bool=int接受。保留已验证显式字段过滤，需从真实源衍生并校验语义字段、拒未知/混源。 GPU/编辑器实战/联机未验；不改生产。
+
+
+## 2026-12-28 02:50 封装准备补证（非新派发）
+PARTIAL不变。用605 toSelectorMetadata投影真实标签，投影先核实际源；伪f999不得靠ID正则推断，未知/缺tag/重复/隐藏LOD明确处理。A1候选，现有活动范围可复用。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).
