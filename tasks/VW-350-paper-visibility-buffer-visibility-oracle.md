@@ -1,6 +1,6 @@
 # VW-350｜论文拆解：独立可见性采样真值
 
-状态：READY（由所有者指派后领取）
+状态：REVISE（北京13:40最新根独验；仅离线工具）
 产品固定基线：`149ce7a9807f399219a0905b68eff081053c9367`（handlast/vector-world）。
 
 ## 方法来源及边界
@@ -16,3 +16,7 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 - 仅新增独立的 `tools/vw_visibility_350/`、配套 `tests/test_vw_visibility_350.*`、`docs/research/VW-350-VISIBILITY.md` 中必要文件。不依赖本批未回执任务，不改生产，不自行派代理、不推产品或手稿仓。
 - 固定精确基线及候选 tree；实际调用链与原输入来源/字节/SHA、受限合同、可直接复跑命令、独立参考与反例原始结果、性能实测环境和范围分开列。不要用由候选自身生成的期望值当独立验收，不用假数据填源缺口。
 - 单独发送纯文本 `VW-350.patch`，报告 SHA256、字节数、测试通过/失败、PREP候选范围或PARTIAL/WAIT_INPUT原因；与其他任务4–10项批量回执，所有者手动确认发送。不用ZIP、不包含私人配置/日志。
+
+
+## 2026-12-27 13:40 根独验
+VW-350 REVISE：真实首三角5x5双离线参考25像素0差、最大depth浮差4.44e-16；不同真实几何共享同tri_id=0仍exact_match=true。先拒重复/不稳定身份，比较应说明深度误差阈值而非同ID就视为正确。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。

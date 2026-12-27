@@ -1,6 +1,6 @@
 # VW-479｜直骨架自动屋顶：拖动墙体后屋顶局部更新和保留身份
 
-状态：READY（由所有者指派后领取）
+状态：REVISE（北京13:40最新根独验；仅离线工具）
 固定产品main：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world），tree `0738805e6b949020a3b9575502c6ccff714609ed`。
 
 ## 来源与范围
@@ -21,3 +21,7 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 ## 2026-12-25 独立复验：REVISE
 真实宽度变化四面均变，但坡度从0.5→0.8时四面全标保留、state hash相同。须把真实坡度与变形几何纳入变化检测，独立重算而非只比较平面足迹。
 保留原有限内核；本次仅离线，禁止直接合入生产，提供原编号独立文本补丁及真实证据。
+
+
+## 2026-12-27 13:40 根独验
+VW-479 REVISE：坡度0.5→0.8真数据变化已修；把新版state_hash和第一face.geom_hash替换为旧值仍报hash_changed=false及该面retained。需要从实际几何计算hash，而非信任自报。同6×12狭长矩形四面apex同一个点，不能冒充纵向完整屋脊，先限定或真实覆盖。保留有证编辑核心。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。

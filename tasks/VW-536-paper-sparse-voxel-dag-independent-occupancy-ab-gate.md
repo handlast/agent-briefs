@@ -1,6 +1,6 @@
 # VW-536｜静态场景派生占用压缩：真实静态场景派生占用的独立A/B/A
 
-状态：REVISE（北京12:26 R2根验）
+状态：REVISE（北京13:40最新根独验；仅离线工具）
 固定产品main：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world），tree `0738805e6b949020a3b9575502c6ccff714609ed`。
 
 ## 来源与范围
@@ -25,3 +25,7 @@ REVISE：旧4/4同rev独立重采测试过；把A1整个目录复制到另路径
 
 ## 2026-12-27 12:26 R2 独立复验
 REVISE：三门禁共同根因：同真实A1目录拷贝，测试helper给不同自报capture_id和新inode，B真实seed17，仍SELF_CHECK_PASS/verified。几何等价rev3修复保留，复用425真实独立采集一次共同合同，不再各写门禁。。详[九项复验](../batches/lifecycle-p3-r2-20261227-1226.md)。不修改产品main、未验真实GPU/生产。
+
+
+## 2026-12-27 13:40 根独验
+VW-536/552/560 均 REVISE 同一缺陷：直接读取旧目录现在诚实 UNKNOWN，有实质进步；但三个公开 run_live_* 仍接受任意runner，返回 STATIC_REFERENCE_PASS 的注入runner把同一真实A1目录分别拷入A1/A2、B取真实seed17，三者都SELF_CHECK_PASS / provenance_verified=True / observation_identity_distinct=True。实际根使用默认425真独立采集536已PASS（752→463→752，rev1/2/3，13488.787ms）说明真正可信路径可用。不要再各自重写或重跑三套相同门禁：将实际425进程调用与测试替身分离，只有可信路径可报独立来源，复用一次真实采集产生的只读结果；不要给任意注入回调相同信任等级。GPU/实际眼睛仍WAIT。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。

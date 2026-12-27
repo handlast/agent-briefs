@@ -1,6 +1,6 @@
 # VW-619｜实际门窗宿主与墙面局部坐标提取
 
-状态：REVISE（北京12:10 R2根验；仅精准反例返工）
+状态：REVISE（北京13:40最新根独验；仅离线工具）
 
 seed11/17真实nw_01都有gf/front/doorTransom、doorStile及plinth/lintel，实际几何位置、中心不同。使用真实构件选择与确定性局部坐标/逆变换，明确tier、face、当前宿主几何版本、边界范围；实际成员ID作为引用而不是猜类型，仅明确提供的真实宿主；同时区别可编辑局部窗口候选与整楼仍有core堵住。用真实两樓、旋转不同面、变尺寸旧引用、伪宿主/面法线/错误边界/NaN独验。与177合法尺寸规则、590生成时标签、538端点不同，输出门窗分区实际调用的host frame。
 
@@ -17,3 +17,7 @@ REVISE：lot/host nw_01传ne_01实际building及ne_01/gf/front/doorTransom，竟
 
 ## 2026-12-27 12:10 R2 独立复验
 REVISE：历史异楼已拒；同一真实lot nw_01上generateBuilding(lot,17)作为seed11输入却被接受（sourceRev 8cfa45dc001ba5fb）。真实building缺seed字段，必须从真实生成/编辑版本绑定，并拒不同seed/缺身份；不重写坐标提取。 [六项复验](../batches/profile-opening-r2-20261227-1210.md)。原生GPU/UI/实战 WAIT_INPUT。
+
+
+## 2026-12-27 13:40 根独验
+VW-619 REVISE：实际同 lot seed17 冒充11旧缺陷已拒 VERSION_MISMATCH；但复制同 ID 第二构件且平移+5m仍接受，sourceRev 4be1975f48a6a9f2，真实588合法 groundH8 的 lintel 被判错版本（actual8 expected5.045067926333286）。按真实可编辑来源统一明确版本及唯一构件，不以重新生成默认楼替代实际合法编辑。既有坐标核心保留。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。

@@ -1,6 +1,6 @@
 # VW-612｜虚构建筑宽深参数配方保存与重开
 
-状态：PARTIAL（北京12:26 R2根验）
+状态：PARTIAL（北京13:40最新根独验；仅离线工具）
 
 569只保存外观schemeId/showHints及seed/lotId，缺几何编辑参数；此项仅实际城市生成器已有合法frontageW/lotDepth的可再编辑配方，保存seed、districtCount、lotId、稳定源版本、显式宽深、恢复时校验当前实际lot，真实同源geometry A/B/A；未知字段/旧版本/失败全不写。不要复制几何数组或声称高度已通过；高度依赖588/605标WAIT。不重新实现569外观保存和561历史栈。
 
@@ -18,3 +18,7 @@ REVISE：与真实FREEDRAW宽深6–40合同不兼容，save+materialize接受80
 
 ## 2026-12-27 12:26 R2 独立复验
 PARTIAL：旧80x4/缺版本拒，6–40宽深配方有限可用；七hash实际第七是paletteColors非triangle_member，不能宣称包含真实构件归属。后续复用R3并与624/619绑定版本，非重写宽深。。详[九项复验](../batches/lifecycle-p3-r2-20261227-1226.md)。不修改产品main、未验真实GPU/生产。
+
+
+## 2026-12-27 13:40 根独验
+VW-612 PARTIAL：真宽深配方现有真实七缓冲含triangle_member，原6/6；但 caller-declared sourceVersion='deadbee' 配对 expectedSourceVersion 同为deadbee仍生成387件；区别受信任调用者比较与实际产品源码验证。绑定真实版本和风格/种子约束前不得宣称可信存档权威；高度仍WAIT，保留实际宽深。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。

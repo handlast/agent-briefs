@@ -1,6 +1,6 @@
 # VW-606｜街区切换时界面配置与实际场景一致
 
-状态：REVISE（北京12:26 R2根验）
+状态：REVISE（北京13:40最新根独验；仅离线工具）
 
 city/app.mjs 151–160先remove/dispose旧city再createCity；233–236先改S.count/seed再buildCity。限定独立预览应用层配置提交：成功才发布新seed/count/coldLog与显示状态，失败告知并保留上次合法画面和控件；复用584资源交换，不再发明复用池，也不改生产。真实1/10栋和seed11/17、受控失败、重复请求；无浏览器仅真Three Scene、实际配置状态，界面像素WAIT。
 
@@ -18,3 +18,7 @@ REVISE：实际同seed/count/preset改geo=false被sameBuildConfig误去重（geo
 
 ## 2026-12-27 12:26 R2 独立复验
 REVISE：真实createCityFn使用未知preset仍ok=true，publisher.state.preset=not-a-preset，city实际night。复用610合法配置并确认真实消费，保留原flag去重和提交后回调隔离。。详[九项复验](../batches/lifecycle-p3-r2-20261227-1226.md)。不修改产品main、未验真实GPU/生产。
+
+
+## 2026-12-27 13:40 根独验
+VW-606 REVISE：未知preset已拒，真city.publish({on:{geo:true}})仍ok=true且真实uFa四个NaN；复用已通过610/608的完整字段或明确默认合并，验证真实消费者，不另造配置工具。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。

@@ -1,6 +1,6 @@
 # VW-357｜论文拆解：射线坐标变换与极端输入合同
 
-状态：READY（由所有者指派后领取）
+状态：PREP_REVIEWED（北京13:40最新根独验；仅离线工具）
 产品固定基线：`149ce7a9807f399219a0905b68eff081053c9367`（handlast/vector-world）。
 
 ## 来源与适用边界
@@ -16,3 +16,7 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 - 只新增独立 `tools/vw_watertight_357/`、`tests/test_vw_watertight_357.*`、`docs/research/VW-357-WATERTIGHT.md` 中必要文件；不依赖同批候选，不修改生产、不自行派代理、不推送。
 - 提供精确基线及候选tree、真实输入来源及SHA/字节、验证合同、复跑命令、独立实际证据/失败分类、环境及实际成本。不可用的源或浏览器如实记 WAIT_INPUT，不能拿合成输入冒充真实场景或GPU。
 - 独立纯文本 `VW-357.patch`，SHA256/实际字节及测试报告，4–10项合并一次所有者人工确认回执，不用 ZIP、不传私人配置和原始敏感日志。
+
+
+## 2026-12-27 13:40 根独验
+VW-357/358/359/361 PREP_REVIEWED（有限数学核心）：实际 R3 同首个三角离线坐标变换、投影内部边判、精确有理数参考内部交集、AABB exact_fallback 分别有独立消费，从真实静态缓冲提取，不是眼睛生产或GPU/BVH；真实共享边/整栋覆盖/性能还需联合。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。

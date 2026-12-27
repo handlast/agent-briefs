@@ -1,6 +1,6 @@
 # VW-552：真实只读稀疏索引独立验收门禁
 
-状态：REVISE（北京12:26 R2根验）
+状态：REVISE（北京13:40最新根独验；仅离线工具）
 
 ## 论文与限界
 Sylvain Lefebvre, Hugues Hoppe (2006), *Perfect Spatial Hashing*, ACM TOG 25(3):579–588, DOI 10.1145/1141911.1141926，[作者](https://hhoppe.com/proj/perfecthash/)。研究静态稀疏图形记录的紧凑只读直接查询，区别 VW529–536 的占用树共享及其他空间层级。只针对自制游戏静态建筑显示/离线眼睛数据，非物理、碰撞、瞄准或导航。原向量、渲染权威及生产路径不改；不把整数索引格子当建造网格；不得将论文耗时当本引擎实测。
@@ -21,3 +21,7 @@ REVISE：原2/2复跑，A1复制目录仍run_psh_aba_gate SELF_CHECK_PASS；独�
 
 ## 2026-12-27 12:26 R2 独立复验
 REVISE：同536，共同反例真实源A1复制并自签manifest仍SELF_CHECK_PASS，复用公共真实采集合同，不重写独立索引。。详[九项复验](../batches/lifecycle-p3-r2-20261227-1226.md)。不修改产品main、未验真实GPU/生产。
+
+
+## 2026-12-27 13:40 根独验
+VW-536/552/560 均 REVISE 同一缺陷：直接读取旧目录现在诚实 UNKNOWN，有实质进步；但三个公开 run_live_* 仍接受任意runner，返回 STATIC_REFERENCE_PASS 的注入runner把同一真实A1目录分别拷入A1/A2、B取真实seed17，三者都SELF_CHECK_PASS / provenance_verified=True / observation_identity_distinct=True。实际根使用默认425真独立采集536已PASS（752→463→752，rev1/2/3，13488.787ms）说明真正可信路径可用。不要再各自重写或重跑三套相同门禁：将实际425进程调用与测试替身分离，只有可信路径可报独立来源，复用一次真实采集产生的只读结果；不要给任意注入回调相同信任等级。GPU/实际眼睛仍WAIT。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。

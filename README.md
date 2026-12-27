@@ -23,6 +23,9 @@
 
 
 
+## 2026-12-27 13:40 20份Helium新回执独验
+[20项复验](batches/helium-20-rework-g3-20261227-1340.md)：实际23原件、20/20独立tree及逆向，联合Python58/58及Node6/6。7有限(349/357/358/359/361/609/611)、1部分(612)、12精准返工。真实588改高8仍可生成620壳体25件且顶8.16，619合法编辑被拒；三套门禁仍可注入伪runner，根默认425实采536有证。G3真实4644个图元ID编码往返全一致；350/351身份缺口。393候选72/239/82不变，633登记及P3零READY；206来源，产品main不动。
+
 ## 2026-12-27 13:20 三份规范：种子与风格版本定向返工
 [三份规范与真实缺口](batches/research-20261227-1320-style-version-contract.md)：#204–206（SemVer、JSON Schema、RFC 8785），直接完善624/626/632既有修复合同：版本不可静默替换、有限域、真实源与七缓冲、实际昼夜消费；629/630源证据等级边界。206来源，不新增重复任务，633号及状态不变，产品main不动。
 
@@ -870,8 +873,8 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 | --- | --- | --- |
 | PARTIAL | VW-348 | [真实绘制三角形与构件身份溯源](tasks/VW-348-paper-visibility-buffer-draw-provenance.md) |
 | PREP_REVIEWED | VW-349 | [紧凑可见身份编码与完整代价](tasks/VW-349-paper-visibility-buffer-id-codec.md) |
-| PREP_REVIEWED | VW-350 | [独立可见性采样真值](tasks/VW-350-paper-visibility-buffer-visibility-oracle.md) |
-| PREP_REVIEWED | VW-351 | [按可见三角形恢复位置法线材质](tasks/VW-351-paper-visibility-buffer-attribute-reconstruction.md) |
+| REVISE | VW-350 | [独立可见性采样真值](tasks/VW-350-paper-visibility-buffer-visibility-oracle.md) |
+| REVISE | VW-351 | [按可见三角形恢复位置法线材质](tasks/VW-351-paper-visibility-buffer-attribute-reconstruction.md) |
 | PARTIAL | VW-352 | [有界可见身份摘要与模型输入预算](tasks/VW-352-paper-visibility-buffer-tile-summary.md) |
 | PARTIAL | VW-353 | [同帧可见性快照与失效合同](tasks/VW-353-paper-visibility-buffer-snapshot-validity.md) |
 | PARTIAL | VW-354 | [WebGL2整数身份缓冲能力与读回成本](tasks/VW-354-paper-visibility-buffer-webgl-readback.md) |
@@ -1867,9 +1870,9 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | REVISE | VW-606 | [街区切换时界面配置与实际场景一致](tasks/VW-606-city-preview-config-publication.md) |
 | PREP_REVIEWED | VW-607 | [城市预览构建中途失败的资源收尾](tasks/VW-607-city-preview-construction-unwind.md) |
 | PREP_REVIEWED | VW-608 | [真实城市对象释放后的终态保护](tasks/VW-608-city-preview-instance-terminal-state.md) |
-| REVISE | VW-609 | [昼夜预设与新阴影纹理原子切换](tasks/VW-609-city-preset-shadow-transaction.md) |
+| PREP_REVIEWED | VW-609 | [昼夜预设与新阴影纹理原子切换](tasks/VW-609-city-preset-shadow-transaction.md) |
 | PREP_REVIEWED | VW-610 | [玩家预览显示开关的完整合法状态](tasks/VW-610-city-feature-option-validation.md) |
-| REVISE | VW-611 | [基准或场景循环失败后恢复玩家状态](tasks/VW-611-city-preview-benchmark-cancel-recovery.md) |
+| PREP_REVIEWED | VW-611 | [基准或场景循环失败后恢复玩家状态](tasks/VW-611-city-preview-benchmark-cancel-recovery.md) |
 | PARTIAL | VW-612 | [虚构建筑宽深参数配方保存与重开](tasks/VW-612-editable-building-recipe-source-roundtrip.md) |
 | WAIT_INPUT | VW-613 | [屏幕拖动到一次真实建造提交的联合消费](tasks/VW-613-joint-editor-gesture-command-consumer.md) |
 | READY | VW-614 | [预览WebGL资源计数按实际上下文隔离](tasks/VW-614-preview-webgl-resource-context-boundary.md) |

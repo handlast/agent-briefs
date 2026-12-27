@@ -1,6 +1,6 @@
 # VW-611｜基准或场景循环失败后恢复玩家状态
 
-状态：REVISE（北京12:26 R2根验）
+状态：PREP_REVIEWED（北京13:40最新根独验；仅离线工具）
 
 city/app.mjs 257–345 bench/runLifecycleTest设置benching=true，经过多个await和state修改，结尾才恢复；异常或取消可能令正常loop永远跳过。仅现有测量控制流程，明确一次运行所有权、失败finally恢复相机/seed/count/benching/dirty，异步结果不能覆盖新测量。复用真实现有city与相机、受控frame故障；不造新GPU计时器，真实GPU缺则WAIT。
 
@@ -18,3 +18,7 @@ REVISE：getState首次抛错在try之前已设置activeRunId，随后运行RUN_
 
 ## 2026-12-27 12:26 R2 独立复验
 REVISE：旧getState锁泄漏已修；setState改benching=true后抛异常导致active=false但benching=true遗留。标记需要恢复早于调用，部分失败仍恢复或明确recoveryFailed。。详[九项复验](../batches/lifecycle-p3-r2-20261227-1226.md)。不修改产品main、未验真实GPU/生产。
+
+
+## 2026-12-27 13:40 根独验
+VW-611 PREP_REVIEWED（限现有状态恢复函数）：7/7原测；根额外部分setState修改benching后抛错，恢复后benching=false, active=false, dirty=true；不证明真实持续UI/取消/相机全覆盖，后续与真实应用层联合。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。

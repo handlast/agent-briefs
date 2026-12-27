@@ -1,6 +1,6 @@
 # VW-609｜昼夜预设与新阴影纹理原子切换
 
-状态：REVISE（北京12:26 R2根验）
+状态：PREP_REVIEWED（北京13:40最新根独验；仅离线工具）
 
 city/render.mjs 212–253先写S.preset及统一光照uniform，再rebakeShadow；如果后段失败可能出现新预设颜色+旧阴影。仅做现有preset切换的实际有效显示资源协调，失败保留原均匀值、原纹理及状态，成功新旧只交接一次；不改美术参数或重做阴影。真实day/dusk/night A/B/A（按仓实际preset键），独立注入阴影构建失败并核真实uniform/texture引用与dispose；CPU和像素分列。
 
@@ -18,3 +18,7 @@ REVISE：真实city注入只含有效tex但缺U/V等的影子烘焙结果，stag
 
 ## 2026-12-27 12:26 R2 独立复验
 REVISE：真实旧Three texture dispose监听异常使applyPresetAtomic抛错但state.preset=day、shadow已替换，rolledBack undefined。提交后释放失败单独报告已提交和清理错误，复用607；旧坏载荷门禁保留。。详[九项复验](../batches/lifecycle-p3-r2-20261227-1226.md)。不修改产品main、未验真实GPU/生产。
+
+
+## 2026-12-27 13:40 根独验
+VW-609 PREP_REVIEWED（限实际静态Three原子切换）：6/6原测含实际旧纹理dispose监听抛错，已明确committed=true与cleanupError，旧坏载荷测试仍过。GPU/原生界面WAIT。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。

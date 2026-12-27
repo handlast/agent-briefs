@@ -1,6 +1,6 @@
 # VW-475｜直骨架自动屋顶：L形和凹形建筑的内缩分裂事件
 
-状态：READY（由所有者指派后领取）
+状态：REVISE（北京13:40最新根独验；仅离线工具）
 固定产品main：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world），tree `0738805e6b949020a3b9575502c6ccff714609ed`。
 
 ## 来源与范围
@@ -21,3 +21,7 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 ## 2026-12-25 独立复验：REVISE
 原公开L/T/U样例V−E分别3/4/4，断开的骨架仍PASS；空事件与负时间仍过。必须验证完整连通骨架或明确返回不支持，独立核验边来源、事件时间及域内几何。
 保留原有限内核；本次仅离线，禁止直接合入生产，提供原编号独立文本补丁及真实证据。
+
+
+## 2026-12-27 13:40 根独验
+VW-475 REVISE：等翼U等有限拓扑已绿，但把矩形skeleton.vertices[0]挪到(-4,0)在原轮廓之外仍valid；要求边端点对应独立源、整段在域内（凹边要查跨出）、非自相交，保留合规R/L/T/U范围。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
