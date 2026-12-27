@@ -20,3 +20,6 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 
 ## 2026-12-27 13:40 根独验
 VW-350 REVISE：真实首三角5x5双离线参考25像素0差、最大depth浮差4.44e-16；不同真实几何共享同tri_id=0仍exact_match=true。先拒重复/不稳定身份，比较应说明深度误差阈值而非同ID就视为正确。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+## 2026-12-27 15:50 EYE-STATIC-1 及属性域证据
+保持 REVISE：真实两栋首三角均word=1，但来源构件不同；先绑定确切地块/来源/修订再比较，拒绝跨楼或跨seed复用，真屏幕缺口不冒充。 详[独验与三源](../batches/eye-static-1-review-20261227-1550.md)。

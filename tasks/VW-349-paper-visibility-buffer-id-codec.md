@@ -20,3 +20,6 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 
 ## 2026-12-27 13:40 根独验
 VW-349 PREP_REVIEWED：实际 R3 seed11 nw_01（position SHA72c2a4664aa303f1c704fe167d9bc90f3ffd3b8cac238c3584ef9c92e266e0fe）真实4644个triangle_member与三角序号32位编码往返全一致，387不同owner；仅静态身份codec，不证实际可见像素。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+## 2026-12-27 15:50 EYE-STATIC-1 及属性域证据
+已被 EYE-STATIC-1 真静态消费，nw/ne两个地块独立 A/B/A；32位局部编码word=1跨楼相同，须搭配真实来源/地块/修订。不重复派该号。 详[独验与三源](../batches/eye-static-1-review-20261227-1550.md)。

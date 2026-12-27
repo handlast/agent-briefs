@@ -20,3 +20,6 @@ Sven Woop、Carsten Benthin、Ingo Wald (2013), *Watertight Ray/Triangle Interse
 
 ## 2026-12-27 13:40 根独验
 VW-357/358/359/361 PREP_REVIEWED（有限数学核心）：实际 R3 同首个三角离线坐标变换、投影内部边判、精确有理数参考内部交集、AABB exact_fallback 分别有独立消费，从真实静态缓冲提取，不是眼睛生产或GPU/BVH；真实共享边/整栋覆盖/性能还需联合。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+## 2026-12-27 15:50 EYE-STATIC-1 及属性域证据
+已被 EYE-STATIC-1 真静态消费，局部坐标不可当屏幕深度；根实测两真实楼三阶段法线一致。无需重新实现原内核。 详[独验与三源](../batches/eye-static-1-review-20261227-1550.md)。

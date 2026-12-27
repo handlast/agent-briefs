@@ -20,3 +20,6 @@ Christopher A. Burns、Warren A. Hunt (2013), *The Visibility Buffer: A Cache-Fr
 
 ## 2026-12-27 13:40 根独验
 VW-351 REVISE：真实首个三角 snapshot.tri_id=999 存在map[0]，reconstruct_attributes(...,0)仍返回tri_id=0；必须绑定真实索引和版本。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+## 2026-12-27 15:50 EYE-STATIC-1 及属性域证据
+保持 REVISE：原 tri_id 与 map键错配需拒；真实两栋三阶段共53244三角首/第二/第三法线一致、0退化/反向，因此仅当前平面样本可代表，后续非同法线面角必须区分域，不插值离散标签。 详[独验与三源](../batches/eye-static-1-review-20261227-1550.md)。
