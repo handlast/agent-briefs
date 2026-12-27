@@ -9,3 +9,6 @@ P1 / REVISE（17:50 已交 HOUSE-ART-2 封装修订，勿重复领）
 
 ## 2026-12-27 17:50 根独验
 实际count3 spacing .6合法；count9 spacing .12接受8处相邻重叠（实际hash8d15bc711fd6）。源槽、合法密度/间距、拒重叠、重复/恢复稳定。保留可编辑正例。REVISE。 详[八项实际联合复验](../batches/house-art-and-manual-eye-rework-20261227-1750.md)。HOUSE-ART-2已接手对应范围，勿重复领取。不推产品main、不新编号。
+
+## 2026-12-27 18:06 HOUSE-ART-2 根独验
+PREP_REVIEWED：实际窗宿主包络、合法格栅重排/删减、拒绝重叠，保留非编辑角色。 23/23真实城市测试，额外38栋145464三角；精确回退。已私有封装，勿重复领取原范围；候选未公开。详[统一复验](../batches/house-art-2-packaging-20261227-1806.md)。

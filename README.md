@@ -8,6 +8,8 @@
 - **2026-12-26 23:44起，Helium交付硬门槛**：[自测正反例合同](HELIUM-SELF-CHECK.md)。每项必须先跑真实正例、至少3个独立适用反例、相关历史失败回归及有条件的联合入口；明确未测/WAIT_INPUT。SELF_CHECK_PASS不等于Dot最终验收。不另派或追溯删除旧任务。
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
+**2026-12-27 18:06**：[HOUSE-ART-2 四项住宅增量封装独验](batches/house-art-2-packaging-20261227-1806.md)，23/23原仓回归，额外15种子38住宅145464三角逐源核对，正反tree精确；649/651/652有限PREP、650有限PARTIAL，四项私有封装已完成，产品main和已公开艺术候选均不动。646登记、233来源，已回未封装398（74/243/81）；屏幕/原生GPU/实战仍WAIT_INPUT。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。646 个登记编号已完整映射：P0 17、P1 117、P2 291、P3 221（12-27 17:50新增一项弧形显示消费者）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
@@ -1985,8 +1987,8 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-646 | [影格 V2 完整街段基准线与高低节奏候选](tasks/VW-646-art-v2-street-datum-height-rhythm-consumer.md) |
 | READY | VW-647 | [影格 V2 一街一主角及真实招牌取舍](tasks/VW-647-art-v2-street-focus-signal-budget-consumer.md) |
 | READY | VW-648 | [影格 V2 夜间三段亮度和成组亮窗显示消费](tasks/VW-648-art-v2-night-height-band-consumer.md) |
-| REVISE | VW-649 | [真实种子住宅屋顶坡度与朝向消费者](tasks/VW-649-house-roof-parameter-consumer.md) |
-| REVISE | VW-650 | [住宅入口与店面语义选择](tasks/VW-650-residential-frontage-entrance-consumer.md) |
-| REVISE | VW-651 | [真实立面开间的受约束变体](tasks/VW-651-facade-constrained-bay-variation-consumer.md) |
-| REVISE | VW-652 | [真实立面格栅与遮阳语义挂接](tasks/VW-652-facade-anchored-detail-variation-consumer.md) |
+| PREP_REVIEWED | VW-649 | [真实种子住宅屋顶坡度与朝向消费者](tasks/VW-649-house-roof-parameter-consumer.md) |
+| PARTIAL | VW-650 | [住宅入口与店面语义选择](tasks/VW-650-residential-frontage-entrance-consumer.md) |
+| PREP_REVIEWED | VW-651 | [真实立面开间的受约束变体](tasks/VW-651-facade-constrained-bay-variation-consumer.md) |
+| PREP_REVIEWED | VW-652 | [真实立面格栅与遮阳语义挂接](tasks/VW-652-facade-anchored-detail-variation-consumer.md) |
 | READY | VW-653 | [弧形饰边剖面真实凸片消费](tasks/VW-653-curved-trim-convex-piece-consumer.md) |

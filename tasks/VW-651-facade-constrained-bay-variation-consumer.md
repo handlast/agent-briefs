@@ -9,3 +9,6 @@ P1 / REVISE（17:50 已交 HOUSE-ART-2 封装修订，勿重复领）
 
 ## 2026-12-27 17:50 根独验
 真实nw_06两合法非均宽[2.8,4.4]/[4.2,3] touched=0、position均503ec3aff2cb；正测仅验布局合计不执行实际变体。ID实际win0/sill0/head0/vmul0_1/screen0等不是/b数字/；NaN锁值仍接受。原规划有限核心保留，但实际生成器变体未消费。REVISE。 详[八项实际联合复验](../batches/house-art-and-manual-eye-rework-20261227-1750.md)。HOUSE-ART-2已接手对应范围，勿重复领取。不推产品main、不新编号。
+
+## 2026-12-27 18:06 HOUSE-ART-2 根独验
+PREP_REVIEWED：异宽开间真实驱动窗、框、柱、灯；守恒及锁定负例通过，限定一个临街面、同数量。 23/23真实城市测试，额外38栋145464三角；精确回退。已私有封装，勿重复领取原范围；候选未公开。详[统一复验](../batches/house-art-2-packaging-20261227-1806.md)。

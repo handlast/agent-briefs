@@ -12,3 +12,6 @@ P1 / REVISE（17:50 已交 HOUSE-ART-2 封装修订，勿重复领）
 
 ## 2026-12-27 17:50 根独验
 真实sw_05移除5件但两个灯仍在；expectedLotId='fake'接受（spec.id undefined，实际building.id存在）；primaryFaces=[]接受并删10件但仍两灯。不能删storefront留空冒充住宅门，须源身份/合法入口及配套一致；真实通行WAIT。REVISE。 详[八项实际联合复验](../batches/house-art-and-manual-eye-rework-20261227-1750.md)。HOUSE-ART-2已接手对应范围，勿重复领取。不推产品main、不新编号。
+
+## 2026-12-27 18:06 HOUSE-ART-2 根独验
+PARTIAL（已封装有限显示范围）：合法非空入口选面、原身份核对、替代框窗与配套灯；未提供真实通行、住宅门廊/实体入口。 23/23真实城市测试，额外38栋145464三角；精确回退。已私有封装，勿重复领取原范围；候选未公开。详[统一复验](../batches/house-art-2-packaging-20261227-1806.md)。

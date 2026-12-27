@@ -9,3 +9,6 @@ P1 / REVISE（17:50 已交 HOUSE-ART-2 封装修订，勿重复领）
 
 ## 2026-12-27 17:50 根独验
 真实屋顶改position；nw_06连续x=.6重复yaw 0→π/2→π，回z/1:3仍π/2，原503ec3aff2cb与2816980e67ea→dae6e6ac92c9→1554bf9415b3不等；spec.gableRise 1.511875与实际3.260651脱节，occluders仍旧。相对原真实source spec派生、配套一致、重复与撤销回真。REVISE。 详[八项实际联合复验](../batches/house-art-and-manual-eye-rework-20261227-1750.md)。HOUSE-ART-2已接手对应范围，勿重复领取。不推产品main、不新编号。
+
+## 2026-12-27 18:06 HOUSE-ART-2 根独验
+PREP_REVIEWED：原地块再生双坡方向、坡度与材质，遮挡盒同步，重复无累积，默认可精确回退。四坡及曲面仍未实现。 23/23真实城市测试，额外38栋145464三角；精确回退。已私有封装，勿重复领取原范围；候选未公开。详[统一复验](../batches/house-art-2-packaging-20261227-1806.md)。
