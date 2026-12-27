@@ -17,6 +17,10 @@
 
 **2026-12-26 10:20 最新模型调度约束：** Astra、Neon、Sol、Opus 为稀缺高等模型，P0/P1 不等于立即启动。先积累同类补丁/任务及真实输入、明确共同缺口、独立反例和可逆交付，再集中启动；未具备把握时只整理队列和积累材料，不自动开模型。执行端仍可准备合格任务，具体阈值见 [execution-plan.md](execution-plan.md) 与 [priority-index.json](priority-index.json)。不使用 Fast/Ultra；等级不变。
 
+
+## 2026-12-27 10:36 最新回执：593–604
+[精准返工](batches/helium-rework-20261227-1036.md)：12项均实际收件、12/12独立树与反向回退；联合执行原自测27/27，但独立反例11 REVISE、598 PARTIAL，仅保留有限控制算法。按原编号修复版本绑定、输入边界及实际交互，不能再当READY重新认领。旧模型/额度与分级不变，597个编号、不另建重复任务，原件保留供后续封装。
+
 ## 2026-12-27 10:24 最新增量：真实玩家编辑交互与返工
 
 [新P1/P2任务593–604](batches/preview-edit-input-20261227-1024.md)：新增12项，P1 593–599（真实canvas→ray、当前LOD点选、轴/面拖动、Pointer生命周期、OrbitControls仲裁、拖动采样调度），P2 600–604（屏幕吸附、手柄拾取优先、数字输入、相机聚焦、框选）。真实city/app.mjs 75/119/212/239–243和render.mjs 296–303前置已核；研究#186–188为Three r180 Raycaster/TransformControls、W3C Pointer Events 3。全部READY但P2仅所有者手动派发；不重复已有生成/验收工具。总597项，P0/P1/P2/P3=16/78/282/221。
