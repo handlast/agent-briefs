@@ -72,3 +72,7 @@ Work/Codex 5h 正常刷新为100%，周59%、credits0。GENERATOR-HEIGHT-TAGS-1�
 
 ## 06:33 B-HISTORY实际启动
 实际5h56%、周37%、credits0。唯一云Astra High Standard APPEARANCE-HISTORY-1 已启动561/562真实多件颜色事务及正常撤销/重做。A3最新共同树、原两份回件已核。566目录留后续，不重复领此二票，main不改。
+
+
+## 2026-12-28 06:46 B-HISTORY 独立验收结案
+第21套 APPEARANCE-HISTORY-1 已独验并入独立归档，561/562限定静态PARTIAL，不重复领取。真实2–32件同楼线性颜色组、独占64成功组且满额仍可撤销重做；根55项与额外seed41/43，48顶点每组、恢复七缓冲全等、正逆精确。旧425/屏幕/GPU/生产WAIT，暂存整份色数组，未改权威几何。不改变原任务整体优先级；[报告](../batches/appearance-history-1-packaging-20261228-0646.md)。
