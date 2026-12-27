@@ -1,6 +1,6 @@
 # VW-634｜相同模板多次放置的唯一实例与原型身份
 
-状态：REVISE（北京13:50最新根独验；保留已证有限核心）
+状态：REVISE（北京14:20根独验，保留真实可证部分）
 
 真实重现stock bake两不同位置同ID、memberAt无法区分；在独立用户放置调用层给稳定新实例ID与可追溯原型ID，保持源语义，不由32bit hash代替权威身份、不覆盖已有成员。对真实窗楣至少两复制件真实bake、全三角memberAt分别匹配，删/撤销候选后未选件ID不变；拒重复已存在ID、跨宿主误用、空ID、未知LOD、伪来源、缺真实成员绑定。区别458的生成实例查找，不重写所有权工具，输出给633/636。
 
@@ -18,3 +18,7 @@
 
 ## 2026-12-27 13:50 根独验
 VW-634 REVISE：真实两个instance ID、正常偏移及undo核心通过；caller默认sourceBound=true使伪prototype id 'nonexistent_prototype' 仍登记，显式instanceId='canvas_b/fake'也进入canvas_a，返回浅冻结内部origin可被调用者直接修改（+5m改变ledger.parts）。绑定实际模板/手动创建源，instance scope、唯一性和嵌套不可变；合法新创建模板不是“必须来自旧楼”。保留实际复制/历史，不重写。。实际633/634/635联合有界正例24三角、3→5m、A/B/A相同；详[五项复验](../batches/manual-style-five-review-20261227-1350.md)。不冒充生产/实际UI，待真实依赖后联合，不新编号。
+
+
+## 2026-12-27 14:20 根独验
+VW-634：深冻结及scope前缀有改进，但同prototype ID再注册不同origin=[99,0]可直接覆盖，copy旧对象仍使用新原型；copy.id==prototype.id(canvas_a/a)仍接受，undoLast和deleteInstance接口从旧版删除。恢复已通过的原接口和既有语义，禁止同一已有版本覆盖及原型/实例身份冲突，勿从头写。。详[九项复验](../batches/art-prep-nine-review-20261227-1420.md)。 不重复新编号，不推main，不声称GPU/生产/真玩家交互通过。

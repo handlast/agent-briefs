@@ -1,6 +1,6 @@
 # VW-626｜可版本化的建筑风格预设和继承解析
 
-状态：REVISE（北京13:50最新根独验；保留已证有限核心）
+状态：REVISE（北京14:20根独验，保留真实可证部分）
 
 复用VW159/160中性字段及179软偏好；独立可调用型式注册/解析器接受styleId/version/baseStyle、明确支持字段和真实规则来源、有效尺寸范围、材料role及用户明确覆盖值，未知/未实现字段标PROPOSAL_ONLY；两测试风格仅中性示例，不先造文化造型。不同seed不改变选择的styleId，默认无样式覆盖实际现有生成不变。拒继承环/未知父/冲突硬域/非法材质，不把默认美观变成强制设计。与174全局约束不同，仅style namespace和可验证覆盖优先次序。
 
@@ -25,3 +25,7 @@ REVISE：activeFields错误接受floorRange[-1,900]、baseLitProb NaN、wallRole
 
 ## 2026-12-27 13:50 根独验
 VW-626 R2 REVISE：原版本注册和父引用锁定、非法NaN字段等原测试过；公开getChain返回内部对象，直接改父fields.baseLitProb 0.45→0.99使现有子风格跟变；floorRange接受[2.25,5.75]，不是整数楼层。真正隔离注册内容、返回深冻结/副本与最终继承域有效性。版本约束不等于实际风格生成，628仍WAIT。。实际633/634/635联合有界正例24三角、3→5m、A/B/A相同；详[五项复验](../batches/manual-style-five-review-20261227-1350.md)。不冒充生产/实际UI，待真实依赖后联合，不新编号。
+
+
+## 2026-12-27 14:20 根独验
+VW-626：getChain修改父字段实际拒、整数楼层修；R3缩减R2的11支持字段为5且删除materialRoles/hardDomains/PROPOSAL_ONLY/default passthrough。实际resolve(null)抛错，neutral_compact userOverrides floorRange=[30,40]通过越过原父/子限制2..8；保留R2功能只修根因，真实未消费字段忠实标提案。。详[九项复验](../batches/art-prep-nine-review-20261227-1420.md)。 不重复新编号，不推main，不声称GPU/生产/真玩家交互通过。

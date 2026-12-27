@@ -72,3 +72,6 @@ Astra、Neon、Sol、Opus 都是稀缺高等模型，**没有把握前不启动*
 
 ## 14:07 主人授权安排美术升级
 [641–644 Helium前置和ART-GRAMMAR-1](batches/art-direction-prerequisites-20261227-1407.md)：4个P1 READY；旧HTML实际19模块原样，Astra应形成可复用美术规则，Helium准备输入及批量实现，Opus关键审美。优先都市，乡间林风第二阶段；不重复160/162/627/631，不做硬编码样板替代工具。637唯一登记P0=17/P1=108/P2=291/P3=221。
+
+## 14:20 新回执与Astra真实材料
+[九项复验](batches/art-prep-nine-review-20261227-1420.md)：641–644四PARTIAL，根已独立准确重放旧shader候选到base，17/17真测；原视觉材料可用作后续Astra参考。633/634/635/626/632五精准返工且保留真实正常输入核心。[212源/90楼与街景证据](batches/research-20261227-1420-visual-composition-evidence.md)；400候选72/243/85，637登记。用户授权下一阶段Astra优先ART-GRAMMAR-1，明确可复用风格参数/街道构图，不用硬编码单例。等实际额度才启动，不改main。

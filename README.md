@@ -23,6 +23,10 @@
 
 
 
+## 2026-12-27 14:20 美术前置四项与自由建造五项独验
+[九项复验](batches/art-prep-nine-review-20261227-1420.md)：4 PARTIAL＋5 REVISE。根实际取旧材质候选4原文件，当前main同旧基线blob完全匹配、独立tree902af727，真17/17；另九补丁联合9/9。真实可用资料可供Astra准备，非全部工具通过。633–635正常联合24三角、3→5m与A/B/A仍成立，但有实际回归。396→400候选72/243/85，637登记不变。
+[三篇审美实证和90楼实测](batches/research-20261227-1420-visual-composition-evidence.md)：累计212来源，真实街道几何、16棵树的位置跨3seed与10/30栋完全相同；人尺度、立面层次、情境绿植作为Astra设计参考，不硬套分数。不直接合入产品main，准备ART-GRAMMAR-1。
+
 ## 2026-12-27 14:07 主人授权美术升级安排
 [四项P1前置与Astra工作包](batches/art-direction-prerequisites-20261227-1407.md)：641–644 Helium READY，核真美术候选、建筑比例、街景构图和两风格参考。此前展示HTML 19/19等同main；高级模型先设计可复用规则，非单栋硬编码样板。637唯一登记17/108/291/221，待额度/实际前置再开ART-GRAMMAR-1。产品main不改。
 
@@ -1928,7 +1932,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 | 状态 | 编号 | 任务 |
 |---|---|---|
-| READY | VW-641 | [旧高质量美术候选与当前展示的实际迁移预检](tasks/VW-641-art-actual-candidate-baseline-replay.md) |
-| READY | VW-642 | [五类真实都市建筑的比例与层次输入取证](tasks/VW-642-art-urban-building-composition-evidence.md) |
-| READY | VW-643 | [街道与环境构图的真实可表达范围](tasks/VW-643-art-street-landscape-composition-evidence.md) |
-| READY | VW-644 | [都市与林间风格的独立审美参考材料](tasks/VW-644-art-two-style-reference-evidence-board.md) |
+| PARTIAL | VW-641 | [旧高质量美术候选与当前展示的实际迁移预检](tasks/VW-641-art-actual-candidate-baseline-replay.md) |
+| PARTIAL | VW-642 | [五类真实都市建筑的比例与层次输入取证](tasks/VW-642-art-urban-building-composition-evidence.md) |
+| PARTIAL | VW-643 | [街道与环境构图的真实可表达范围](tasks/VW-643-art-street-landscape-composition-evidence.md) |
+| PARTIAL | VW-644 | [都市与林间风格的独立审美参考材料](tasks/VW-644-art-two-style-reference-evidence-board.md) |

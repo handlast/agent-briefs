@@ -1,8 +1,12 @@
 # VW-641｜旧高质量美术候选与当前展示的实际迁移预检
 
-状态：READY，优先级 P1，主人14:07授权Helium做高模前置；现有任务不重复认领。
+状态：PARTIAL（北京14:20根独验，保留真实可证部分）
 
 当前HTML内嵌19模块与main逐字节一致；此前视觉改进候选 d55e2bbcd92f75ee9b01c2f457c76e53d32a94cb 确认改了city/shaders.mjs及tw_live_material_bridge.js和2测试，基线10a9fb36；Opus方向文档 art/vw-tokyo-art-direction / 792de394dce59c8e75dc7e30f439b7b88295b9f9。请在当前真实main的独立worktree只读核对可复用候选，比较源码和实际参数消费者，不直接合入；给Astra一份最小差异/依赖/冲突清单、可采纳的视觉改进片段和真实验证命令。沿用162/VW425而非造新测试台。实际同几何seed11/17、day/night 统一相机配置，验证真实七缓冲/材料及光照字段；实际WebGL2有环境才出像素，否则WAIT。明确旧候选没有改建筑语法，不能把材质改善冒充建筑设计。拒伪候选、错基线、重签伪几何、缺依赖时继续显示通过。
 
 ## 共同行为边界
 产品main精确c24d267347167d932f0bc8b84139ff7ddfd53852 / tree031f1e56c44b5c59385326641c1f3e8a7841e388；只读分析/独立最小验证候选，不改产品main、正式入口、权威几何/实战、资源限制，不建远端分支/PR、不外联；按[HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 给真实正例、至少3个适用独立反例、真实依赖证据和回退。交简明资料或独立纯文本补丁/报告/精确SHA及bytes，由所有者确认发送；未测浏览器/GPU/真实画面明示WAIT_INPUT，不制作假截图，不以漂亮样板代工具。已有任务复用，不重新制作159/160/162/627/628/631或风格注册器。若素材不可访问明确说明。
+
+
+## 2026-12-27 14:20 根独验
+VW-641 PARTIAL：来件明确外部候选未取得，真正重放的是stock；validatePreflightRequest在候选='deadbeef'、claimedGeometrySignature='forged_other'情况下仍返回true，所谓第七缓冲是palette而不是真实triangle_member，不作证明门禁。**根实际补齐其关键前置**：从公开仓取到 d55e2bbcd92f75ee9b01c2f457c76e53d32a94cb 视觉候选四个原件，检查基线10a9fb36与当前c24d267四路径blob全部逐字节一致（city/shaders b683177、tw_live_material_bridge 1b01fab、tw-city.test d8fb267、tw_live_material_bridge.test 34ccd8c）。原样四文件置入独立当前基线，git tree 902af7277228ce2d3511cb8807793b8959a8bfe3，Node24/Three真测试17/17、逆应用检查通过；未合入main，真实屏幕/GPU实战WAIT。逐字节候选patch 44946B，SHA256 88a299d3c19ed299785a9c4be3cab9962870c2dfcf6de94381adf430619b972f，根已保存。该候选只改善材料/光照，不改建筑语法。另Opus原文已核 [docs/vw_tokyo_art_direction.md](https://github.com/handlast/vector-world/blob/art/vw-tokyo-art-direction/docs/vw_tokyo_art_direction.md)，原blob de4bdf8a4d6ce61ffce4bf481ffd79ab3ce54389。。详[九项复验](../batches/art-prep-nine-review-20261227-1420.md)。 不重复新编号，不推main，不声称GPU/生产/真玩家交互通过。
