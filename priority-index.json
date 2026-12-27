@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T19:44:00+08:00",
+  "updated_at": "2026-12-27T19:57:00+08:00",
   "snapshot": {
     "scope": "652 unique registered VW task files",
     "briefs_commit": "c674ccd1746d01b1b32fbe2c34c443e71a1aa589",
@@ -931,6 +931,14 @@
       },
       "reason": "Owner explicitly requests independent material and player-selected actual thickness; real private candidate supports geometry for both roles, consumer has no same-ID material edit",
       "unlock_condition": "Owner-authorized actual ManualParts candidate, no fake geometry; WAIT_INPUT"
+    },
+    {
+      "date": "2026-12-27T19:51:00+08:00",
+      "vw": "174/179/628/636/659",
+      "from": "existing",
+      "to": "unchanged",
+      "reason": "Explicit generator aesthetic grammar vs player arbitrary legal material/thickness/shape; preserve IDs and all-material abstract game state interface; research #243–245, Talos candidate only",
+      "unlock_condition": "Same authorized dependencies; no new automatic tasks."
     }
   ],
   "research_priority_overrides": [

@@ -12,3 +12,7 @@
 实际失败：validateGrammarSpec({schemaVersion:SCHEMA_VERSION,intent:'residential',width:10,depth:10,floors:1,constraints:[{id:'x',priority:'INVALID'}]}) 返回 ok:true,requiredCount:0,softCount:0。
 验收边界：必须拒绝未知优先级且明确错误；同时检测重复约束id、NaN/非法范围与不可满足必需约束，不得忽略再宣称有效。旧PREP_REVIEWED稿保留，当前新候选REVISE。
 本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
+
+
+## 2026-12-27 19:51 明确两种建造模式
+自动种子模式执行审美语法；玩家模式允许任意合法材质/厚度/位置和不规则混搭，审美约束只是可见建议或玩家明确选择，禁止静默修正。只对真实几何/身份/有限值/资源预算作硬门禁。参考[三个真实构件及三源复验](../batches/research-20261227-1950-material-layers-identity-and-mode-policy.md)；原状态和范围不变。
