@@ -34,3 +34,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 2026-12-28 02:50 封装准备补证（非新派发）
 REVISE不变。不能用复制A2/新token/自报摘要证明重跑；由当前源执行真实独立A1/B/A2，检查完整几何/实际活动索引及目标外一致性；不改旧R3/VW425 pin，跨进程真链缺失WAIT。A3待真实A1/A2消费。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).
+
+
+## 2026-12-28 04:20 当前实例与重新定位补证（非新派发）
+独立真实重新生成的A2必须取得新当前键；A2内容相等但旧A键仍失效，且复制记录换token不能证明独立。保持旧源码门禁与真实完整缓冲/源域/目标外检查。 [三源与实际待复跑矩阵](../batches/research-20261228-0420-current-instance-and-rebinding.md)。本轮仅资料/归档接口核对，不升级既有状态或优先级。

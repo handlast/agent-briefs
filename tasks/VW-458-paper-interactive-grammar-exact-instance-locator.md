@@ -28,3 +28,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 2026-12-28 02:50 封装准备补证（非新派发）
 PARTIAL不变。当前真实对象/源与定位地址分离；参考RFC6901/9562，任意分隔地址须可逆，ID相同不证明当前对象，旧rev/同名错seed/跨host及重复明确拒。A1候选。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).
+
+
+## 2026-12-28 04:20 当前实例与重新定位补证（非新派发）
+同seed同几何独立会话、回到A内容但新对象代，以及旧605原件在自身上下文有效但当前HOST已切换三类必须区别。复用当前的PREVIEW/host而不新建registry；真实范围和临时渲染索引不是身份。 [三源与实际待复跑矩阵](../batches/research-20261228-0420-current-instance-and-rebinding.md)。本轮仅资料/归档接口核对，不升级既有状态或优先级。

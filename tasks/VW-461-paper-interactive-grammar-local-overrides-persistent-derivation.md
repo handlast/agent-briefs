@@ -24,3 +24,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 2026-12-28 02:50 封装准备补证（非新派发）
 PARTIAL不变。覆盖只支持真实可消费编辑字段，使用HOST当前代与ENGINE真实会话，禁止旧同名自动重绑；恢复、重复、跨seed、重新载入、不可变基线真联合。A2待A1。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).
+
+
+## 2026-12-28 04:20 当前实例与重新定位补证（非新派发）
+保存的是配方与可解释定位描述，不是活动引用。对象重生后须明确重新选择并确证新当前目标；无法唯一重定位应保留旧覆盖冲突而非自动将其写到同名新成员。只限已可消费显示色，其他仍WAIT。 [三源与实际待复跑矩阵](../batches/research-20261228-0420-current-instance-and-rebinding.md)。本轮仅资料/归档接口核对，不升级既有状态或优先级。
