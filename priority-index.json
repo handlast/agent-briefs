@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T21:26:00+08:00",
+  "updated_at": "2026-12-27T21:28:00+08:00",
   "snapshot": {
     "scope": "652 unique registered VW task files",
     "briefs_commit": "c674ccd1746d01b1b32fbe2c34c443e71a1aa589",
@@ -46,7 +46,7 @@
   "blocked_status_overlay": {
     "current_readme": "39 88 148-149 151-156 592 605 613 618 622-623",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
-    "reserved_astra": "636/657实际已回、独验18/18但真实交错原子性/撤销REVISE，准备单Astra联合修复、未启动; 659 WAIT, do not duplicate. 350/351 and 658 archived limited static.",
+    "reserved_astra": "FREE-BUILD-CLOSURE-1 running: exclusive 636/657 joint REVISE, prior Helium source reviewed; 659 WAIT, do not duplicate. 350/351 and 658 archived limited static.",
     "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
   },
   "reference_overlay": {
