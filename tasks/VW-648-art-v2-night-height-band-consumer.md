@@ -21,3 +21,6 @@ REVISE：空mask {}被当作 PROVIDED，实际重复night aSem继续衰减。必
 
 ## 21:50 三源及六栋真实楼回归
 6/6夜间重复衰减及night→day未恢复原始aSem；以真实原发光而非前一派生输出计算、选择幂等、恢复准确，屏幕mask未经真实绑定不声称PROVIDED。保留原几何/合法显示。 [三源及实测](../batches/research-20261227-2150-pure-style-overrides-and-659-review.md)。
+
+## 22:25 R2 根独验：精准返工，不重做通过部分
+R2六楼night/dusk/day切回幂等已过，保留。1280×720但pixels=[0]、source=fake，6/6标PROVIDED。真实数据尺寸/长度和源楼/相机/帧/语义绑定不可缺；未真实屏幕捕获则WAIT_INPUT，不将公式当像素，不发明真实住房分组。 [三源及 R2 独验](../batches/research-20261227-2220-street-datum-sign-atomic-r2.md)。原编号、优先级和REVISE状态保留；只虚构静态建筑显示，真实屏幕/生产仍WAIT。

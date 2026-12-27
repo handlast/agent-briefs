@@ -24,3 +24,6 @@ REVISE：真实相同cool重复导致色hash e6dd6576682b→ef2891e3e22e；缺�
 
 ## 21:50 三源及六个真实楼回归
 6/6重复/切换/stock恢复颜色失败，真实几何不变。由可信原始颜色和当前选择计算，同选择幂等、A→B=原→B、stock恢复原色、真实token绑定，旧版不明拒绝/WAIT；玩家显式选色优先。不要创建新框架。 [三源与实测](../batches/research-20261227-2150-pure-style-overrides-and-659-review.md)。
+
+## 22:25 R2 根独验：精准返工，不重做通过部分
+R2正常六楼配色幂等/stock恢复已过，保留。实际伪造携带 toneBase 的真实构件原色，6/6 stock恢复被污染。原可信源状态需绑定楼体/真实version，不能由调用方伪字段覆盖；合法玩家选色/版本更新不能被旧缓存复写。 [三源及 R2 独验](../batches/research-20261227-2220-street-datum-sign-atomic-r2.md)。原编号、优先级和REVISE状态保留；只虚构静态建筑显示，真实屏幕/生产仍WAIT。
