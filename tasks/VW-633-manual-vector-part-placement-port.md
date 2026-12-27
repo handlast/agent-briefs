@@ -28,3 +28,7 @@ VW-633：过去height1e100拒、局部baseY精度检查有用，新增正常范�
 
 ## 2026-12-27 18:21 更新
 共享实际构件创建入口、有限合法矩形；旧真实精度门禁保留。 已私有封装为有限 PREP_REVIEWED，勿重复领取独立旧范围。[实际验收](../batches/manual-part-1-packaging-20261227-1821.md)。
+
+
+## 2026-12-27 19:32 主人明确材质与厚度分离
+实际同一厚度wood/concrete position相等，真实独立0.02/0.6；不新增几何内核。 [用户要求与4组真实复验](../batches/user-thickness-independent-material-20261227-1932.md)。原状态不变。

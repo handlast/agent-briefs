@@ -22,3 +22,7 @@ MANUAL-PART-1已独立验收私有候选，空集合0tri/0verts、双件24tri、
 
 ## 2026-12-27 19:20 真联合取证
 MANUAL-PART-1候选仍私有，真实创建/取消/撤销已有；657墙生成作为后续应用，不重造集合，仍等待有权依赖。 [详细报告](../batches/research-20261227-1920-tiny-glade-building-chemistry.md)。原状态不变。
+
+
+## 2026-12-27 19:32 主人明确材质与厚度分离
+自由选材与厚度分别作为同一实例参数；659补独立材质替换消费者，不重造集合。 [用户要求与4组真实复验](../batches/user-thickness-independent-material-20261227-1932.md)。原状态不变。
