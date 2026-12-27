@@ -30,3 +30,7 @@ PARTIAL不变：真实角色目录及实际候选方案可保留；旧paletteCol
 
 ## 2026-12-28 06:20 已验A2接口下的历史准备（非新派发）
 目录仅展开当前真实可选角色/静态RGB，未具真实原子组前不直接批量写；返回palette/spec/instances独立或只读普通数据。两真实楼可作为B-HISTORY消费场景，不复制另一套写口。 [三源与实际待执行序列](../batches/research-20261228-0620-appearance-history-transition-tests.md)。本轮仅接口与历史证据核对，无新实测、旧状态/优先级保持。
+
+
+## 06:48 VARIANT-ROLE-1 已领取
+唯一云 Astra High Standard，实际5h43%周35% credits0；566原8正12反已复跑、旧别名已由本次原件修，基于B-HISTORY实际当前角色与线性RGB/唯一写者，限制单次2–32件，整楼超限诚实报告。只做静态显示，待独立复验，不重复领或改原优先级/生产main。
