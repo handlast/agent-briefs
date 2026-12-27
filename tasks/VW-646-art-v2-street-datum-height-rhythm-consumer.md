@@ -1,6 +1,6 @@
 # VW-646｜影格 V2 完整街段基准线与高低节奏候选
 
-P1 / READY（16:05 所有者已批准独立候选且真实输入已公开；无重复领取）
+P1 / REVISE（21:44实际回件已复核，勿重复领取首版）
 
 使用实际 ART-GRAMMAR-1 完整 planDistrict 与各 lot source spec/真实墙身高度；在切 count 前计算街段基座/冠部对齐或明确拉开，保留住宅低点与楼型比例，候选真正进入生成器而不是画标记。Opus 的0.8m及档位是美术目标，0.4m仅可选当前实战模数，不全局禁止尺寸。重点考察合法建筑身份、顶标高、开间和原地块；现有588/589/590相关内核先复用，禁止把凹壳/实心内核当真实门洞。相同 seed 不同 count 共享楼体与街段决策一致；对错街段、非法负/分数档超域、纯显示count导致邻楼改变三类反例；独立A/B/A。不要为达到样式重排真实道路或修改玩家未选楼。
 
@@ -10,3 +10,7 @@ P1 / READY（16:05 所有者已批准独立候选且真实输入已公开；无�
 
 ## 2026-12-27 16:05 所有者批准独立候选分支，输入已解锁
 真实 [ART-GRAMMAR-1 公开独立候选](https://github.com/handlast/vector-world/tree/review/art-grammar-1)，commit `60b086bf24ee2de539083231789032951184d3bb`，tree `9c7ac29492ce8518ccd5242b0c2521561c07c578`，九路径已逐一回读，main 仍 c24d267。执行者可 `git fetch origin review/art-grammar-1` 后 `git worktree add --detach ../vw-art-review 60b086bf24ee2de539083231789032951184d3bb` 验 `git write-tree`；不必手动等待原件。仍只在独立工作区、不能推 main/远端分支，不假证实际GPU或实战。详[分支交接](../batches/art-grammar-1-public-handoff-20261227-1605.md)。
+
+
+## 21:44 根独立复核及最新状态
+REVISE：真实前10栋计划变高但未实际消费新参数；空计划checked=0 invariant=true。实际几何生成和非零覆盖后才通过。 详[七项真复核](../batches/art-track2-seven-review-20261227-2144.md)。保持原编号和优先级，旧状态为历史；只虚构游戏静态建造显示，UI/生产仍WAIT。

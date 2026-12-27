@@ -8,3 +8,6 @@
 ## 20:50 已回件独立复核
 真实office列变更14、原默认保留，重复实际槽ID仍被接受且输出1重复；REVISE验证原始槽唯一、合法宿主版本，明确拒绝不改变原状。
 [真实复核及三源](../batches/research-20261227-2050-repeat-edit-and-ownership-review.md)。按原号定向处理，不重复领取初版；仅虚构游戏静态显示/编辑。
+
+## 21:44 根独立复核及最新状态
+PREP_REVIEWED：真实旧重复构件拒绝、columns→checker aSem恢复；有限静态核心PREP_REVIEWED。与655联用悬件42，联合待。勿重新领取初版。 详[七项真复核](../batches/art-track2-seven-review-20261227-2144.md)。保持原编号和优先级，旧状态为历史；只虚构游戏静态建造显示，UI/生产仍WAIT。
