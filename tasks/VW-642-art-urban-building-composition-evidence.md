@@ -20,3 +20,6 @@ VW-642 PARTIAL：实际3种seed×5种真实原型代表共15楼的参数、真�
 ## 2026-12-27 16:05 所有者批准独立候选分支，输入已解锁
 真实 [ART-GRAMMAR-1 公开独立候选](https://github.com/handlast/vector-world/tree/review/art-grammar-1)，commit `60b086bf24ee2de539083231789032951184d3bb`，tree `9c7ac29492ce8518ccd5242b0c2521561c07c578`，九路径已逐一回读，main 仍 c24d267。执行者可 `git fetch origin review/art-grammar-1` 后 `git worktree add --detach ../vw-art-review 60b086bf24ee2de539083231789032951184d3bb` 验 `git write-tree`；不必手动等待原件。仍只在独立工作区、不能推 main/远端分支，不假证实际GPU或实战。详[分支交接](../batches/art-grammar-1-public-handoff-20261227-1605.md)。
 既有 PARTIAL 验收状态保留，后续实际候选工作现在可领取；不重复认领、不重做初版材料。
+
+## 2026-12-27 16:20 所有者住宅验收
+针对实际公开候选的house变体，在seed11/17/23使用真实完整计划选住宅，根实测8栋可生成、2/3层和896–2132三角；屋顶同类，不能声称完整风格。交可交互HTML/实渲染截图（不可用则WAIT），不手工搭建或改生成器。详[三篇研究和真实数据](../batches/research-20261227-1620-house-generation-grammar.md)。不新增任务号，保持原工程消费边界。
