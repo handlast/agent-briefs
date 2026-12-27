@@ -1,6 +1,6 @@
 # VW-624｜街区根种子与楼体种子明确分域
 
-状态：READY，优先级 P1。已获授权的执行端仅按无重复认领状态领取。
+状态：PARTIAL（北京13:10根独验，原正例有限）
 
 当前district.mjs:144派生lot.seed，但render.mjs:55/capture:153仍传根seed；真实nw_01仅变lot.seed完全不变。仅独立调用层支持legacy-root（默认不变）与显式per-lot mode；稳定结构化根/lot key或用户明确指定的楼体seed，与589局部随机函数区分，不重新实现PRNG。独立真实seed11/17及count2/30，默认七缓冲逐字节不变；拒负、NaN、重复/未知lot、模式冲突。明示算法版本与同名楼体不同源，不能让hash代替身份。
 
@@ -14,3 +14,7 @@
 
 ## 共同约束与交付
 精确产品main `c24d267347167d932f0bc8b84139ff7ddfd53852` / tree `031f1e56c44b5c59385326641c1f3e8a7841e388`。仅虚构游戏静态/建造工具，真实Three r180/data/geometry/R3/VW425优先复用；不改生产入口、权威实战、现实工程/武器、不推产品main、不建远端branch/PR、不自派代理或外联。可逆独立patch、精确tree/SHA256/bytes、命令、真实输入输出、至少3个独立适用反例及历史失败复跑、实际联合尽可能；按[自测合同](../HELIUM-SELF-CHECK.md)。UI/原生GPU/实战未验一律WAIT。未取得真实候选/依赖不模拟；不重复已有589/174/179/619/612等，不拿样板代工具。P1仅已获授权者按状态和依赖无重复领取；P2人工。回件须所有者确认。
+
+
+## 2026-12-27 13:10 独立复验
+PARTIAL：真实per-lot→单楼override相邻楼6已算缓冲不动，legacy→override未选ne_01也换种；同lot改宽pos变但identityKey相同，缺真实triangle_member，传入lots需当前真实源绑定。625保留WAIT。。详[六项复验](../batches/seed-style-review-20261227-1310.md)，实际GPU/UI/实战WAIT，产品main不改。

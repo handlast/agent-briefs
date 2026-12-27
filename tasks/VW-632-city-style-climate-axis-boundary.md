@@ -1,6 +1,6 @@
 # VW-632｜气候与光影独立于文化造型的实际能力表
 
-状态：READY，优先级 P2。由所有者手动指派后领取。
+状态：REVISE（北京13:10根独验，原正例有限）
 
 当前city/day/dusk/night和twFinish真实入口有证，雨/风/雾/雪未证则仅PROPOSAL_ONLY。以同真实建筑seed、style不变，检查现有实际昼夜切换的材质和光源字段，几何/构件ID保持；未知气候不能静默替换都市风格或假称有真实天气。用原有VW150/160/609和现有render接口，不增加shader、天气模拟或新演示场景。报告哪些已经能独立调、哪些需要后续输入，P2人工。
 
@@ -14,3 +14,7 @@
 
 ## 共同约束与交付
 精确产品main `c24d267347167d932f0bc8b84139ff7ddfd53852` / tree `031f1e56c44b5c59385326641c1f3e8a7841e388`。仅虚构游戏静态/建造工具，真实Three r180/data/geometry/R3/VW425优先复用；不改生产入口、权威实战、现实工程/武器、不推产品main、不建远端branch/PR、不自派代理或外联。可逆独立patch、精确tree/SHA256/bytes、命令、真实输入输出、至少3个独立适用反例及历史失败复跑、实际联合尽可能；按[自测合同](../HELIUM-SELF-CHECK.md)。UI/原生GPU/实战未验一律WAIT。未取得真实候选/依赖不模拟；不重复已有589/174/179/619/612等，不拿样板代工具。P1仅已获授权者按状态和依赖无重复领取；P2人工。回件须所有者确认。
+
+
+## 2026-12-27 13:10 独立复验
+REVISE：真实天气PROPOSAL_ONLY可保；audit复制同一geomSig仍报正，styleId='nonexistent'仍通过。根真实city.setPreset四次几何SHA同而uExposure不同，候选应真实切换读回并绑定有效style，不重造预设。。详[六项复验](../batches/seed-style-review-20261227-1310.md)，实际GPU/UI/实战WAIT，产品main不改。

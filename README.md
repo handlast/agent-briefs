@@ -23,6 +23,9 @@
 
 
 
+## 2026-12-27 13:10 双模式种子/风格六项回执独验
+[六项复验](batches/seed-style-review-20261227-1310.md)：4 PARTIAL(624/627/629/630)、2 REVISE(626/632)，真实6/6独立+联合。per-lot内单栋换种未选楼不变，legacy转override则邻楼改变；风格范围/版本和实际气候消费须补。文化资料只取已证限定实例，未证尺寸不入规则。393未封装候选=72/239/82；633号17/104/291/221，P3无READY，625/628/631仍WAIT。产品main未改。
+
 ## 2026-12-27 12:50 自由搭建向量单件最新批次
 [633–640任务](batches/manual-vector-assembly-20261227-1250.md)：3 P1 READY及5待实际输入。真实stock bake同ID复制无法区分两个实例；未知LOD、零厚、NaN aSem未拒。先做单件放置、唯一复制和真实局部尺寸，再组命令/吸附持久关系/有界阵列模板。三篇论文201–203，不造完整建筑样板、不重做旧174/176/177/537/538/576/577/595/600。633个任务17/104/291/221，203来源。
 
@@ -1885,15 +1888,15 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 | 状态 | 编号 | 任务 |
 |---|---|---|
-| READY | VW-624 | [街区根种子与楼体种子明确分域](tasks/VW-624-city-seed-scope-routing.md) |
+| PARTIAL | VW-624 | [街区根种子与楼体种子明确分域](tasks/VW-624-city-seed-scope-routing.md) |
 | WAIT_INPUT | VW-625 | [街区内独立重生成一栋楼而不扰邻楼](tasks/VW-625-city-single-building-seed-override.md) |
-| READY | VW-626 | [可版本化的建筑风格预设和继承解析](tasks/VW-626-city-style-pack-resolver.md) |
-| READY | VW-627 | [风格字段真实消费矩阵与退回边界](tasks/VW-627-city-style-actual-capability-consumer.md) |
+| REVISE | VW-626 | [可版本化的建筑风格预设和继承解析](tasks/VW-626-city-style-pack-resolver.md) |
+| PARTIAL | VW-627 | [风格字段真实消费矩阵与退回边界](tasks/VW-627-city-style-actual-capability-consumer.md) |
 | WAIT_INPUT | VW-628 | [同一建筑风格预设驱动真实构件参数](tasks/VW-628-city-style-to-geometry-parameter-bridge.md) |
-| READY | VW-629 | [傣族、佤族、拉祜族建筑语法的资料合同](tasks/VW-629-style-evidence-dai-wa-lahu.md) |
-| READY | VW-630 | [俄罗斯族、日本街头和美国街头的类型与地域参考](tasks/VW-630-style-evidence-russian-japan-us.md) |
+| PARTIAL | VW-629 | [傣族、佤族、拉祜族建筑语法的资料合同](tasks/VW-629-style-evidence-dai-wa-lahu.md) |
+| PARTIAL | VW-630 | [俄罗斯族、日本街头和美国街头的类型与地域参考](tasks/VW-630-style-evidence-russian-japan-us.md) |
 | WAIT_INPUT | VW-631 | [街区种子与地形语境的分层接入](tasks/VW-631-district-layout-style-context-bridge.md) |
-| READY | VW-632 | [气候与光影独立于文化造型的实际能力表](tasks/VW-632-city-style-climate-axis-boundary.md) |
+| REVISE | VW-632 | [气候与光影独立于文化造型的实际能力表](tasks/VW-632-city-style-climate-axis-boundary.md) |
 
 
 | 状态 | 编号 | 任务 |
