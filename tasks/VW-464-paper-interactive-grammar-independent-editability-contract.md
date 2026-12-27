@@ -38,3 +38,7 @@ REVISE不变。不能用复制A2/新token/自报摘要证明重跑；由当前�
 
 ## 2026-12-28 04:20 当前实例与重新定位补证（非新派发）
 独立真实重新生成的A2必须取得新当前键；A2内容相等但旧A键仍失效，且复制记录换token不能证明独立。保持旧源码门禁与真实完整缓冲/源域/目标外检查。 [三源与实际待复跑矩阵](../batches/research-20261228-0420-current-instance-and-rebinding.md)。本轮仅资料/归档接口核对，不升级既有状态或优先级。
+
+
+## 2026-12-28 06:20 A3 共同封装已领取
+唯一Astra High Standard 已开始真实独立A/B/A静态复跑，复用归档A1/A2，现状态REVISE/P0不改、勿重复领，等待实际独立证据。不修改旧固定源pin或生产main。 [夜间共同接口计划](../batches/cloud-astra-shared-interface-roadmap-20261228-0029.md)。
