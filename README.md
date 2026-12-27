@@ -9,7 +9,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。625 个登记编号已完整映射：P0 17、P1 98、P2 289、P3 221（12-27 12:20新增分层种子与风格工具）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。633 个登记编号已完整映射：P0 17、P1 104、P2 291、P3 221（12-27 12:50新增自由搭建向量单件）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -22,6 +22,9 @@
 
 
 
+
+## 2026-12-27 12:50 自由搭建向量单件最新批次
+[633–640任务](batches/manual-vector-assembly-20261227-1250.md)：3 P1 READY及5待实际输入。真实stock bake同ID复制无法区分两个实例；未知LOD、零厚、NaN aSem未拒。先做单件放置、唯一复制和真实局部尺寸，再组命令/吸附持久关系/有界阵列模板。三篇论文201–203，不造完整建筑样板、不重做旧174/176/177/537/538/576/577/595/600。633个任务17/104/291/221，203来源。
 
 ## 2026-12-27 12:26 九项返工复验最新状态
 [九项R2复核](batches/lifecycle-p3-r2-20261227-1226.md)：2 PREP（558/607）、1 PARTIAL（612）、6 REVISE（536/552/560共同假独立、606/609/611实际配置或状态错误）。联合49/49原测试，但仍存在实际可复现反例；三项眼睛门禁归为一个现有425共同缺口，不分别重写。未封装候选387=72/235/80，P3零READY/40/131/29/21，625唯一编号分级17/98/289/221不变。产品main未改。
@@ -1891,3 +1894,15 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-630 | [俄罗斯族、日本街头和美国街头的类型与地域参考](tasks/VW-630-style-evidence-russian-japan-us.md) |
 | WAIT_INPUT | VW-631 | [街区种子与地形语境的分层接入](tasks/VW-631-district-layout-style-context-bridge.md) |
 | READY | VW-632 | [气候与光影独立于文化造型的实际能力表](tasks/VW-632-city-style-climate-axis-boundary.md) |
+
+
+| 状态 | 编号 | 任务 |
+|---|---|---|
+| READY | VW-633 | [真实向量部件的独立放置端口](tasks/VW-633-manual-vector-part-placement-port.md) |
+| READY | VW-634 | [相同模板多次放置的唯一实例与原型身份](tasks/VW-634-manual-copy-instance-identity.md) |
+| READY | VW-635 | [玩家按指定局部轴拉伸真实单件的尺寸端口](tasks/VW-635-manual-member-axis-resize-consumer.md) |
+| WAIT_INPUT | VW-636 | [空白画布放置、编辑、删除的真实向量集合](tasks/VW-636-manual-vector-collection-command-consumer.md) |
+| WAIT_INPUT | VW-637 | [临时吸附与玩家确认的持久连接分离](tasks/VW-637-manual-snap-opt-in-persistent-link.md) |
+| WAIT_INPUT | VW-638 | [已确认连接关系下的共用尺寸联动](tasks/VW-638-manual-locked-relation-resize-consumer.md) |
+| WAIT_INPUT | VW-639 | [玩家将多个合法构件组合保存为可重用模板](tasks/VW-639-manual-group-template-relative-transform.md) |
+| WAIT_INPUT | VW-640 | [玩家明确重复摆放构件的有界间距与数量端口](tasks/VW-640-manual-repeated-component-array-port.md) |
