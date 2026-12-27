@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T21:54:00+08:00",
+  "updated_at": "2026-12-27T22:00:00+08:00",
   "snapshot": {
     "scope": "652 unique registered VW task files",
     "briefs_commit": "c674ccd1746d01b1b32fbe2c34c443e71a1aa589",
@@ -46,7 +46,7 @@
   "blocked_status_overlay": {
     "current_readme": "39 88 148-149 151-156 592 605 613 618 622-623",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
-    "reserved_astra": "FACADE-TRIM-JOINT-1 running exclusively 653/654/655, R2 received but only reference; 636/657 static complete and archived; 659 REVISE small field validation for Helium; 645/648 targeted same-source visual rework, 646/647 REVISE.",
+    "reserved_astra": "FACADE-TRIM-JOINT-1 completed and independently archived; 653/654/655 static PARTIAL no duplicate; 636/657 static PARTIAL; 659 narrow field REVISE and 645–648 targeted REVISE; no active Astra.",
     "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
   },
   "reference_overlay": {
@@ -1010,6 +1010,16 @@
       ],
       "change": "659 narrow input REVISE; 645/648 supplemental true regressions; R2 reference only",
       "evidence": "batches/research-20261227-2150-pure-style-overrides-and-659-review.md"
+    },
+    {
+      "date": "2026-12-27T22:00:00+08:00",
+      "ids": [
+        653,
+        654,
+        655
+      ],
+      "change": "limited offline joint PARTIAL, independent archive complete",
+      "evidence": "batches/facade-trim-joint-1-packaging-20261227-2200.md"
     }
   ],
   "research_priority_overrides": [
