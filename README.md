@@ -46,6 +46,10 @@
 
 **22:20–22:25** [三源与影格 R2 四项独验](batches/research-20261227-2220-street-datum-sign-atomic-r2.md)：#258–260，R2原四文件4/4，六楼配色及夜景分别6/6正常恢复；646实际90楼中84楼474细件压扁、647预算1丢招牌面、645伪来源/648伪mask各6/6接受。四项保持P1 REVISE，12切片明确根因，不新编号。652登记/260来源；产品main不动，613唯一Astra执行。
 
+**22:36** [EDITOR-GESTURE-1 真鼠标封装独验](batches/editor-gesture-1-packaging-20261227-2236.md)：76/76＋软件浏览器鼠标A/B/A与DPR2额外3项，613有限静态PARTIAL，8套归档；真人/触控/原生GPU/生产WAIT。637/638/656缺各自真实前置，不自动接手。
+
+**22:40** [影格R3实际独验](batches/art-track2-r3-review-20261227-2240.md)：5原件hash、4/4原测、90楼0压扁、3组招牌箱面完整；仍有464实例、197光源、233遮挡数据未随高程移动，30/30 stock位置漂移；6楼显示正常恢复各4/6，旧色覆盖6/6、完整伪mask6/6接受。645/648保留REVISE供Dot共同封装，646/647交Helium精准前置。652/260，主线不改。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
@@ -1967,7 +1971,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PREP_REVIEWED | VW-610 | [玩家预览显示开关的完整合法状态](tasks/VW-610-city-feature-option-validation.md) |
 | PREP_REVIEWED | VW-611 | [基准或场景循环失败后恢复玩家状态](tasks/VW-611-city-preview-benchmark-cancel-recovery.md) |
 | PARTIAL | VW-612 | [虚构建筑宽深参数配方保存与重开](tasks/VW-612-editable-building-recipe-source-roundtrip.md) |
-| READY_PREP | VW-613 | [屏幕拖动到一次真实建造提交的联合消费](tasks/VW-613-joint-editor-gesture-command-consumer.md) |
+| PARTIAL | VW-613 | [屏幕拖动到一次真实建造提交的联合消费](tasks/VW-613-joint-editor-gesture-command-consumer.md) |
 | READY | VW-614 | [预览WebGL资源计数按实际上下文隔离](tasks/VW-614-preview-webgl-resource-context-boundary.md) |
 
 | PREP_REVIEWED | VW-615 | [真实城市烘焙器的轮廓适用域](tasks/VW-615-city-bake-profile-convexity-gate.md) |

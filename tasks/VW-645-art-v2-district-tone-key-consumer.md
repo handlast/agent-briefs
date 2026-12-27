@@ -27,3 +27,6 @@ REVISE：真实相同cool重复导致色hash e6dd6576682b→ef2891e3e22e；缺�
 
 ## 22:25 R2 根独验：精准返工，不重做通过部分
 R2正常六楼配色幂等/stock恢复已过，保留。实际伪造携带 toneBase 的真实构件原色，6/6 stock恢复被污染。原可信源状态需绑定楼体/真实version，不能由调用方伪字段覆盖；合法玩家选色/版本更新不能被旧缓存复写。 [三源及 R2 独验](../batches/research-20261227-2220-street-datum-sign-atomic-r2.md)。原编号、优先级和REVISE状态保留；只虚构静态建筑显示，真实屏幕/生产仍WAIT。
+
+## 22:40 R3 根独验
+R3伪toneBase已拒；真多seed恢复仅4/6，同ID合法改色6/6错恢复，原因真实生成器没有lot/seed/version返回。共享真实源身份、每次合法显示源变更正确恢复；Dot联合保留勿重领。 [复核](../batches/art-track2-r3-review-20261227-2240.md)。P1 REVISE不变。

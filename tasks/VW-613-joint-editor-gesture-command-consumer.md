@@ -1,6 +1,6 @@
 # VW-613｜屏幕拖动到一次真实建造提交的联合消费
 
-状态：READY_PREP，P1；22:15 实际同树前置41/41，限定联合编辑消费者的准备已解锁，保留真实浏览器/生产WAIT。由Dot集中封装，勿重复领取子任务。
+状态：PARTIAL，P1；22:35已实际联合封装并公开归档。单真实静态画布软件WebGL鼠标程序化交互、宽高厚度水平移动和一次事务均通过；真人、触控、大场景、原生GPU、生产仍WAIT。勿重复领取已封装子任务。
 
 等待593/594/595/596/597/598/599的实际修订及FREEDRAW-1有权原件，复用各现有模块，不重造坐标或控制器。以真实玩家事件→选择→轴/面量→stage合法宽深→一次commit或cancel/undo的端到端链与确定性事件交错验收；明确SCXML式完整步骤边界，在真正发布后才通知回调；高频事件、重入、取消、画布重建、旧rev不修改原建筑。只针对真实编辑玩法的整合，缺依赖不得发布实现。
 
@@ -17,3 +17,6 @@
 
 ## 22:15 实际真实前置
 已验证FREE-BUILD-CLOSURE-1+659R2+EDIT-INPUT-1+真实594/597/598/599同树63331e23bfbd3b18fa0a8edf9b2b33ed5a657526，相关41/41，仅真实输入原测不是完整UI。保留真实鼠标事件/OrbitControls独立条件；只调用现有静态事务，不造第二套编辑工具。 [实测](../batches/manual-material-1-and-editor-joint-prep-20261227-2215.md)。
+
+## 22:36 真实鼠标工具封装
+76/76根独验、软件WebGL实际A/B/A，DPR2额外三项（真宽2.3→2.76747、隐藏取消、外部栈顶保护）；正反树精确。 [归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/EDITOR-GESTURE-1) / [验收报告](../batches/editor-gesture-1-packaging-20261227-2236.md)。只单网格独立静态矩形编辑，不假证完整游戏。

@@ -1,0 +1,5 @@
+# EDITOR-GESTURE-1 第八套独立归档
+
+[公开归档可复用正反补丁、指南和报告](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/EDITOR-GESTURE-1)。原候选 8c8e70824a3e34b04859ffae030cbfe9116726cc，实际根76/76（41+24+11）和独立真实浏览器软件WebGL A/B/A；原图 A/A2 SHA256 5f34a38bfed400759021dabcd1a570c567546c30573616c097c38fe73e86f3f9、B 6fb6746bc414f8f2e1f1953b66f415d2c399baf350b334c8ba22267ca69d0b93。额外根DPR2 CSS920/buffer1840，真实宽2.3→2.767470106881528m、一次提交撤销；隐藏构件拒绝，外部编辑栈顶保护。真人、触控、原生GPU、大场景、实战生产未验。
+归档仅把内置 GUIDE 本机绝对路径替换占位，非代码修改；累计前后树实际重放归档候选9731d18792a7de5854c3ac6cb8c0bbd26fa9fe6d，逆向031f1e56c44b5c59385326641c1f3e8a7841e388；forward431762B SHA f0da04bd2f15acde9d95ba84659b63bfad0c02323cea1ba15d97b414a3c2b09c、reverse432006B SHA f60935fbefbf7199d3ef91448bf7f407675027b9cc7201c767b851f8d6370332。归档commit82cda4cc7d603dd0bc8e25e71f0b60e91a9327c9/tree65fe17f9676247fe07e7995902aef6b5397806ee，8/8远端文件SHA回读。
+613 P1 PARTIAL：单真实静态编辑画布、矩形挤出件、鼠标拖宽高厚度与水平平移、一次commit/cancel/undo；继承closure/659/EDIT-INPUT-1和593–599，勿重复叠加。637/638/656保留WAIT，需538/619等真实宿主/吸附前置。产品main未变。

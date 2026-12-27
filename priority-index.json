@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T22:15:00+08:00",
+  "updated_at": "2026-12-27T22:40:00+08:00",
   "snapshot": {
     "scope": "652 unique registered VW task files",
-    "briefs_commit": "c674ccd1746d01b1b32fbe2c34c443e71a1aa589",
+    "briefs_commit": "9d5d57da96abc54d90a668a0bae7515a7e827518",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -44,9 +44,9 @@
     "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-227 236-251 276-306 315-338 340-347 364-387 412-418 442-448 465-471 473-480 489-493 495-503 521-528 531-536 545-560"
   },
   "blocked_status_overlay": {
-    "current_readme": "39 88 148-149 151-156 592 605 613 618 622-623",
+    "current_readme": "39 88 148-149 151-156 592 605 618 622-623",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
-    "reserved_astra": "659 static PARTIAL independently archived; 613 limited READY_PREP real 41/41 same tree, reserved for Dot Astra next joint task; 637/638/656 WAIT actual dependencies; 645–648 targeted REVISE; avoid duplicates.",
+    "reserved_astra": "659/613 limited PARTIAL independently archived, 613 software-browser mouse completed; 645/648 R3 actual returned, reserve for Dot joint source-bound display consumer after quota/inputs confirmed (REVISE until accepted); 646/647 targeted Helium rework; 637/638/656 WAIT actual dependencies. No duplicates.",
     "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
   },
   "reference_overlay": {
@@ -448,10 +448,10 @@
         599
       ],
       "why": "真实city配置/释放/开关/异步恢复与建筑配方，613只做实际交互链",
-      "next_gate": "606–612独立READY，613依赖真实回执",
+      "next_gate": "613 limited static consumer archived; real production/touch WAIT. 606–612 independent actual status only.",
       "cost": "small",
       "dependencies": [
-        "613 waiting repaired 593–599 and FREEDRAW-1"
+        "613 archived EDITOR-GESTURE-1, do not re-run static scope"
       ]
     },
     {
@@ -1029,6 +1029,25 @@
       ],
       "change": "659 limited PARTIAL;613 READY_PREP only actual joint tool inputs, browser WAIT",
       "evidence": "batches/manual-material-1-and-editor-joint-prep-20261227-2215.md"
+    },
+    {
+      "date": "2026-12-27T22:36:00+08:00",
+      "ids": [
+        613
+      ],
+      "change": "verified limited browser static PARTIAL, 8th archive",
+      "evidence": "batches/editor-gesture-1-packaging-20261227-2236.md"
+    },
+    {
+      "date": "2026-12-27T22:40:00+08:00",
+      "ids": [
+        645,
+        646,
+        647,
+        648
+      ],
+      "change": "R3 old defects mostly fixed; new source/aux state drift independent tests; REVISE, 645/648 reserved for joint source consumer",
+      "evidence": "batches/art-track2-r3-review-20261227-2240.md"
     }
   ],
   "research_priority_overrides": [
