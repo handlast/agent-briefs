@@ -258,3 +258,15 @@ Astra 独立基线 c24d267/tree031f1e56c44b5c59385326641c1f3e8a7841e388，候选
 这是调用计划的二阶覆盖，不是17个已经通过的测试，也不覆盖调用顺序、几何近退化、多状态或生产行为。联合候选还必须：①原10份单包合同逐项复跑（不可省，初始baseline也核）；②挑真实共享宿主的 FREEDRAW→FACADE/FURNITURE/BUILDING-DETAILS、编辑→烘焙→拾取/LOD、树/街具共享材质→释放→另一模块再次拾取等带状态和正反例的交错序列；③仅有实际兼容接口才串数据，例如开放屋顶网/静态VEC1不假称可被城市棱柱或生产消费；④按共同原始不变量及各模块限定合同判定，真实模块输出与基线/独立版本比对，单包通过+联合失败时提升既有P0/P1验收合同，保留最小复现、确切包和原因，不默认全部返工。组合方案包含全调用以及无调用对照，不额外制造测试框架、不生成样板，尚待真正执行。
 
 08:40查证云线程未恢复，实际5h64%周56%，未启动第十一批，原准备材料已保存。产品main仍c24d267、优先级/578任务不变。本轮累计179份来源，不重复派任务。
+
+## 2026-12-27 09:20：自由高度、可控选区与通用构件控制（研究 #180–182）
+
+- #180 Trimble SketchUp, [Pushing and Pulling Shapes into 3D](https://help.sketchup.com/en/sketchup/pushing-and-pulling-shapes-3d)，2026-09-29更新。真实建模交互把命中的面、拖动距离、预览、数字精确输入和确认/取消分开，允许靠合法几何进行体积增减。映射VW174/177/180–182/460–462/576–577。借鉴交互，不复制产品实现；我们的虚构建造引擎只能对真实可表达的语义构件操作，不以整体缩放/显示假洞替代真更改。
+- #181 Lars Krecklau, Leif Kobbelt (2012), [Interactive modeling by procedural high-level primitives](https://doi.org/10.1016/j.cag.2012.03.028), Computers & Graphics 36(5):376–386，[RWTH作者全文](https://www.graphics.rwth-aachen.de/media/papers/krecklau_2012_smi_011.pdf#page=1)。以参数化模块、少数几何控制柄、上下文相机和组合模块，让非专业用户可编辑复杂规则；明确易用模式只能修改暴露的参数。映射174/181/459/473–480/538/576–577；现有屋顶、家具、围栏、门窗和墙体各暴露实际合法参数，不要为每一种房子写一个特殊操作，也不用另造一套脚本语言。论文大规模实时限制不等于我们的测量。
+- #182 Diego Jesus, Gustavo Patow, António Coelho, António Augusto Sousa (2018), [Generalized selections for direct control in procedural buildings](https://doi.org/10.1016/j.cag.2018.02.003), Computers & Graphics 72:106–121；[出版摘要](https://www.sciencedirect.com/science/article/abs/pii/S0097849318300232)，全文本轮未独立取得。提供由若干点选推断同语义/层级/几何候选集的思路，保留“选区+操作”以继续编辑；推断有歧义。本项目先用可验证、可预览的显式role/material/LOD过滤，不引入遗传算法，不因相似颜色自动选中其他楼层或宿主。对应459/460/462/538/561/577及108/155真来源合同。
+
+**真实源码增量发现（静态）**：精确基线 [grammar.mjs](https://github.com/handlast/vector-world/blob/c24d267347167d932f0bc8b84139ff7ddfd53852/web/tw-buildings/city/grammar.mjs) blob a8f231227b1c4b67efc72ab22436382ed85f3807：65–70行读取真实地块宽深，77–177层数、首层高、标准层高按类型/种子派生；180行体量高 `groundH + (floors - 1) * floorH`，不含女儿墙、屋顶设备等顶部附加构件；225–247行重新推导spec、以floorY0确定主顶/屋顶。249–259实心内核依赖主顶，不能据窗格外观宣称真实通行。更重要的是297–300行按floors循环消费同一个生成器随机流，层数改变可能连带后续装饰变化，须用真实源输出验证是否影响未选构件，不能凭同seed宣称局部编辑稳定。候选FREEDRAW-1的`editor.mjs` stage只接收frontageW/lotDepth/finish；现成`drag.test.mjs`明确拒height/floors/lock并测试给原lot额外height/floors仍同源输出；VW459 selector仅role/material/LOD，floor/facade没有可靠原标签，不准由ID字符串猜。此前已有限采用，不等于高度编辑完成。
+
+**下一轮精准验收**：①先在合法生成器预览端真实开放高度或层数的规范输入，分清固定楼层数调整层高与改变整数层数两种操作；明确输入冲突/不合法时拒绝，保留原spec权威，未开放则WAIT_INPUT。②同一seed、宿主、材质，用真实楼体基座、层高/总高、屋面、门窗锚点与未选构件源身份检验，建筑增删层时明确哪些构件消失/新增，并核随机流造成的非预期变化；不以缩放整个网格或更换seed冒充自由高度。③若层/立面来源还不存在，保持459拒绝，不虚构标签；新增真实标签后方可提供单件/同类/同宿主选择。④用现有181阶段/撤销、459选择、屋顶/门窗/其他候选实际接口，分别测试单工具和合法联合；不承诺真实洞口/碰撞/GPU/游戏UI直到执行独立验证。
+
+这些反馈已映射现有返工编号，不重复派发，不新增样板。09:10已查18页无新回，云连接尚未恢复，5h64%周56%，产品main/578登记任务不变；累计182份来源。
