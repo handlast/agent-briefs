@@ -1,6 +1,6 @@
 # VW-351｜论文拆解：按可见三角形恢复位置法线材质
 
-状态：REVISE（北京13:40最新根独验；仅离线工具）
+状态：REVISE（16:40）
 产品固定基线：`149ce7a9807f399219a0905b68eff081053c9367`（handlast/vector-world）。
 
 ## 方法来源及边界
@@ -26,3 +26,6 @@ VW-351 REVISE：真实首个三角 snapshot.tri_id=999 存在map[0]，reconstruc
 
 ## 2026-12-27 16:10 R2 根独验
 真实两楼居中坐标重建最大误差3.55e-15m/1.78e-15m，错key拒、法线分域有用；bool False被当0、bary=(-1,1,1)外推、NaN position令输出法线/位置NaN仍接受。保持REVISE，严格输入域和输出有限，并绑定现有真实EYE-STATIC-1源。详[两项真复验](../batches/eye-350-351-r2-review-20261227-1610.md)。
+
+## 2026-12-27 16:40 联合返修根独验
+REVISE：bool key、负bary、NaN等原例已拒；真实两楼首面中心3.55e-15/1.78e-15m。caller可同时伪造SourceBinding与entry源、填格式合法假hash，仍输出虚构位置；与350共同复用真实来源结构，已证透视/法线数学保留。 详[六项真复验](../batches/manual-style-eye-six-rework-20261227-1640.md)。不推产品main，不新编号。

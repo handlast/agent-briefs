@@ -23,6 +23,9 @@
 
 
 
+## 2026-12-27 16:40 六项返修联合真复验
+[实际复验](batches/manual-style-eye-six-rework-20261227-1640.md)：6/6原补丁精确，独立正反及联合tree一致，4/4 JS脚本+9/9 Python；626/632有限离线PREP，另外4 REVISE，实际3→5→3m A/B/A恢复。398候选=73/243/82；另待住宅HTML。产品main不动。
+
 ## 2026-12-27 16:20 住宅真实种子与三篇形状语法研究
 [三篇和8个实际house输出](batches/research-20261227-1620-house-generation-grammar.md)：#222–224，224来源。3 seed 8栋住宅均真实生成，75–178部件，896–2132三角；4栋2层4栋3层、同一双坡屋顶类别，不宣称完整住宅样式。更新642现有验收，主人要求Helium真实HTML三种子，不手改生成器。641注册、398候选不变，产品main不动。
 
@@ -1936,13 +1939,13 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 |---|---|---|
 | PARTIAL | VW-624 | [街区根种子与楼体种子明确分域](tasks/VW-624-city-seed-scope-routing.md) |
 | WAIT_INPUT | VW-625 | [街区内独立重生成一栋楼而不扰邻楼](tasks/VW-625-city-single-building-seed-override.md) |
-| REVISE | VW-626 | [可版本化的建筑风格预设和继承解析](tasks/VW-626-city-style-pack-resolver.md) |
+| PREP_REVIEWED | VW-626 | [可版本化的建筑风格预设和继承解析](tasks/VW-626-city-style-pack-resolver.md) |
 | PARTIAL | VW-627 | [风格字段真实消费矩阵与退回边界](tasks/VW-627-city-style-actual-capability-consumer.md) |
 | WAIT_INPUT | VW-628 | [同一建筑风格预设驱动真实构件参数](tasks/VW-628-city-style-to-geometry-parameter-bridge.md) |
 | PARTIAL | VW-629 | [傣族、佤族、拉祜族建筑语法的资料合同](tasks/VW-629-style-evidence-dai-wa-lahu.md) |
 | PARTIAL | VW-630 | [俄罗斯族、日本街头和美国街头的类型与地域参考](tasks/VW-630-style-evidence-russian-japan-us.md) |
 | WAIT_INPUT | VW-631 | [街区种子与地形语境的分层接入](tasks/VW-631-district-layout-style-context-bridge.md) |
-| REVISE | VW-632 | [气候与光影独立于文化造型的实际能力表](tasks/VW-632-city-style-climate-axis-boundary.md) |
+| PREP_REVIEWED | VW-632 | [气候与光影独立于文化造型的实际能力表](tasks/VW-632-city-style-climate-axis-boundary.md) |
 
 
 | 状态 | 编号 | 任务 |

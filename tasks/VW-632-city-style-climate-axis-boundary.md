@@ -1,6 +1,6 @@
 # VW-632｜气候与光影独立于文化造型的实际能力表
 
-状态：REVISE（16:00）
+状态：PREP_REVIEWED（有限离线，16:40）
 
 当前city/day/dusk/night和twFinish真实入口有证，雨/风/雾/雪未证则仅PROPOSAL_ONLY。以同真实建筑seed、style不变，检查现有实际昼夜切换的材质和光源字段，几何/构件ID保持；未知气候不能静默替换都市风格或假称有真实天气。用原有VW150/160/609和现有render接口，不增加shader、天气模拟或新演示场景。报告哪些已经能独立调、哪些需要后续输入，P2人工。
 
@@ -32,3 +32,6 @@ VW-632：R3另复制了整份StylePackRegistry到vw632StyleRef，实际传626的
 
 ## 2026-12-27 16:00 R3/R4 根独验
 复用真626、实际 city.setPreset 成功，uExposure day1.02/dusk1.04/night1.08，preset真实；但实际createCity没有消费resolvedStyle，base vs compact 两风格首block七buffer完全相同；allStyleIdentical只比较回填的ref，且现在只验证第一个block的17652三角。真昼夜 readback可保，不能宣称真实风格独立切换/整城七缓冲或天气已实现。 见[五项返修独验](../batches/manual-style-r3-r4-review-20261227-1600.md)。原始补丁与真实回执已私存，不推产品main。
+
+## 2026-12-27 16:40 联合返修根独验
+PREP_REVIEWED（有限离线能力表）真实city.setPreset及4块54852三角七缓冲检查，通过并明确UNCONSUMED_BY_STOCK_CREATE_CITY；天气不支持。以后实接风格是独立既有任务，不能将此能力表冒充风格切换。 详[六项真复验](../batches/manual-style-eye-six-rework-20261227-1640.md)。不推产品main，不新编号。
