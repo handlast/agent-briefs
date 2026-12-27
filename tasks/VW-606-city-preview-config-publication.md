@@ -1,6 +1,6 @@
 # VW-606｜街区切换时界面配置与实际场景一致
 
-状态：READY，优先级 P1。已获所有者授权的执行端按无重复认领状态领取。
+状态：REVISE，优先级 P1。已获所有者授权的执行端按无重复认领状态领取。
 
 city/app.mjs 151–160先remove/dispose旧city再createCity；233–236先改S.count/seed再buildCity。限定独立预览应用层配置提交：成功才发布新seed/count/coldLog与显示状态，失败告知并保留上次合法画面和控件；复用584资源交换，不再发明复用池，也不改生产。真实1/10栋和seed11/17、受控失败、重复请求；无浏览器仅真Three Scene、实际配置状态，界面像素WAIT。
 
@@ -9,3 +9,8 @@ city/app.mjs 151–160先remove/dispose旧city再createCity；233–236先改S.c
 
 ## 共同交付与约束
 固定产品main `c24d267347167d932f0bc8b84139ff7ddfd53852` / tree `031f1e56c44b5c59385326641c1f3e8a7841e388`，仅虚构游戏的静态城市/建造显示工具；可逆独立候选，不改生产入口、权威实战、真实工程/武器，不推main、不建远端分支、不自行派代理或外联。优先真实仓内Three r180、city/app.mjs、render.mjs、grammar.mjs、bake.mjs；既有真实API与原号优先。至少真实正例与3独立适用反例及历史反例，按[自测合同](../HELIUM-SELF-CHECK.md)；精确纯文本patch、基线/候选tree、SHA256/字节、复跑命令、实际来源和结果、回退；无真实依赖或浏览器/GPU/像素标WAIT_INPUT，不伪造。所有者确认回执。
+
+## 2026-12-27 北京11:40 新回独立复验（REVISE）
+REVISE：实际同seed/count/preset改geo=false被sameBuildConfig误去重（geo仍true）。更严重：真实scene/createCity，onConfigPublished抛错后返回fail但state.seed=17，旧scene已dispose、新scene从scene移除，children=0。需发布先后明确，回调异常不破坏已提交场景，旧资源仅一次释放。
+29项（P3最后22 READY，P1 606–612七项）实际回稿，33/33附件字节、29/29patch SHA及独立树、反向应用全部精确，P1联合tree5d0434f400a0343e785261496931fd23b7cf887f、29联合tree0f48a25b8005ddbdfac55abaa369ef82a8083753。根实际Node24真实Three r180七P1 32/32断言；P3原测试固定其他环境fixture目录，根以仓内R3真实重新采集seed11 nw/ne及seed17 nw、同rev独立A2，测试代码不改仅运行时绑定本次实际目录，60/60通过；另rev3 A2七缓冲相等但3门禁拒及550旧快照拒。GPU/浏览器/实际眼睛/生产均未验；2 PREP、18 PARTIAL、9 REVISE。三族common分别6/8/7份字节一致，归组时去重。
+详见[本批复验](../batches/p3-cleanup-and-p1-lifecycle-20261227-1140.md)，原编号处理，缺真实GPU/实战保持WAIT，未改main。

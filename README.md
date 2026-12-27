@@ -22,6 +22,9 @@
 
 
 
+
+## 2026-12-27 11:40 新回执：22个P3 READY及7个P1已复核
+[29项独立复验](batches/p3-cleanup-and-p1-lifecycle-20261227-1140.md)：29项（P3最后22 READY，P1 606–612七项）实际回稿，33/33附件字节、29/29patch SHA及独立树、反向应用全部精确，P1联合tree5d0434f400a0343e785261496931fd23b7cf887f、29联合tree0f48a25b8005ddbdfac55abaa369ef82a8083753。根实际Node24真实Three r180七P1 32/32断言；P3原测试固定其他环境fixture目录，根以仓内R3真实重新采集seed11 nw/ne及seed17 nw、同rev独立A2，测试代码不改仅运行时绑定本次实际目录，60/60通过；另rev3 A2七缓冲相等但3门禁拒及550旧快照拒。GPU/浏览器/实际眼睛/生产均未验；2 PREP、18 PARTIAL、9 REVISE。三族common分别6/8/7份字节一致，归组时去重。 22项P3 READY全收，当前P3无READY、39有限、131部分、30返工、21早期未确认。9项精准返工，保留有效核心；原357未封装编号级粗筛新增24、减去重复已封531–535，现381（58/234/89），不是文件数。616总编号/优先级不变，产品main未修改。
 ## 2026-12-27 11:37 未封装候选归组清单
 [357项编号级粗筛账本](batches/packaging-backlog-20261227-1137.md)：56有限验收、221部分通过、80精准返工；不是精确文件数/全体可直接封装，也不算未返回任务。先让Helium核真实原件及现有工具、去重复、按依赖分出高价值小组，保留已证内核，不重新派同号或擅自改优先级。独立P3批量清账仍由所有者指派；当前616编号与分级不变。
 ## 2026-12-27 11:20 新增真实轮廓与墙体开口九项
@@ -1476,12 +1479,12 @@ Viktor Kämpe、Erik Sintorn、Ulf Assarsson（2013），*High Resolution Sparse
 | --- | --- | --- |
 | REVISE | VW-529 | [眼睛的真实静态建筑占用数据合同](tasks/VW-529-paper-sparse-voxel-dag-actual-source-occupancy-contract.md) |
 | REVISE | VW-530 | [向量表面到二值占用采样的独立真值](tasks/VW-530-paper-sparse-voxel-dag-surface-sampling-oracle.md) |
-| READY | VW-531 | [稀疏八叉树占用基线](tasks/VW-531-paper-sparse-voxel-dag-octree-occupancy-reference.md) |
-| READY | VW-532 | [自底向上相同子树合并](tasks/VW-532-paper-sparse-voxel-dag-bottom-up-subtree-sharing.md) |
-| READY | VW-533 | [紧凑节点表与独立完整解码](tasks/VW-533-paper-sparse-voxel-dag-packed-node-table-and-decoder.md) |
-| READY | VW-534 | [共享数据中的空间路径及观察来源](tasks/VW-534-paper-sparse-voxel-dag-spatial-path-and-provenance.md) |
-| READY | VW-535 | [分区构建、共享率和资源预算](tasks/VW-535-paper-sparse-voxel-dag-chunk-build-memory-budget.md) |
-| READY | VW-536 | [真实静态场景派生占用的独立A/B/A](tasks/VW-536-paper-sparse-voxel-dag-independent-occupancy-ab-gate.md) |
+| PARTIAL | VW-531 | [稀疏八叉树占用基线](tasks/VW-531-paper-sparse-voxel-dag-octree-occupancy-reference.md) |
+| PARTIAL | VW-532 | [自底向上相同子树合并](tasks/VW-532-paper-sparse-voxel-dag-bottom-up-subtree-sharing.md) |
+| PARTIAL | VW-533 | [紧凑节点表与独立完整解码](tasks/VW-533-paper-sparse-voxel-dag-packed-node-table-and-decoder.md) |
+| PARTIAL | VW-534 | [共享数据中的空间路径及观察来源](tasks/VW-534-paper-sparse-voxel-dag-spatial-path-and-provenance.md) |
+| PARTIAL | VW-535 | [分区构建、共享率和资源预算](tasks/VW-535-paper-sparse-voxel-dag-chunk-build-memory-budget.md) |
+| REVISE | VW-536 | [真实静态场景派生占用的独立A/B/A](tasks/VW-536-paper-sparse-voxel-dag-independent-occupancy-ab-gate.md) |
 
 
 ### 论文研究第46批：从范例学习非网格图语法（22:20）
@@ -1516,14 +1519,14 @@ Sylvain Lefebvre、Hugues Hoppe（2006），*Perfect Spatial Hashing*，ACM TOG 
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-545 | [眼睛真实静态稀疏查询键合同](tasks/VW-545-paper-perfect-spatial-hash-actual-static-sparse-key-contract.md) |
-| READY | VW-546 | [有限域无冲突偏移表构建](tasks/VW-546-paper-perfect-spatial-hash-bounded-offset-table-construction.md) |
-| READY | VW-547 | [缺失键判定与完整负载回读](tasks/VW-547-paper-perfect-spatial-hash-membership-and-exact-payload.md) |
-| READY | VW-548 | [空间相干查询与访问局部性实测](tasks/VW-548-paper-perfect-spatial-hash-spatial-locality-trace.md) |
-| READY | VW-549 | [二进制偏移表与记录表编码](tasks/VW-549-paper-perfect-spatial-hash-binary-table-codec.md) |
-| READY | VW-550 | [静态快照版本失效与安全重建](tasks/VW-550-paper-perfect-spatial-hash-revision-and-immutable-snapshot.md) |
-| READY | VW-551 | [构建成本与内存盈亏点](tasks/VW-551-paper-perfect-spatial-hash-build-memory-cost.md) |
-| READY | VW-552 | [真实只读稀疏索引独立验收门禁](tasks/VW-552-paper-perfect-spatial-hash-independent-real-sparse-index-gate.md) |
+| PARTIAL | VW-545 | [眼睛真实静态稀疏查询键合同](tasks/VW-545-paper-perfect-spatial-hash-actual-static-sparse-key-contract.md) |
+| PARTIAL | VW-546 | [有限域无冲突偏移表构建](tasks/VW-546-paper-perfect-spatial-hash-bounded-offset-table-construction.md) |
+| PARTIAL | VW-547 | [缺失键判定与完整负载回读](tasks/VW-547-paper-perfect-spatial-hash-membership-and-exact-payload.md) |
+| PARTIAL | VW-548 | [空间相干查询与访问局部性实测](tasks/VW-548-paper-perfect-spatial-hash-spatial-locality-trace.md) |
+| PARTIAL | VW-549 | [二进制偏移表与记录表编码](tasks/VW-549-paper-perfect-spatial-hash-binary-table-codec.md) |
+| PARTIAL | VW-550 | [静态快照版本失效与安全重建](tasks/VW-550-paper-perfect-spatial-hash-revision-and-immutable-snapshot.md) |
+| PARTIAL | VW-551 | [构建成本与内存盈亏点](tasks/VW-551-paper-perfect-spatial-hash-build-memory-cost.md) |
+| REVISE | VW-552 | [真实只读稀疏索引独立验收门禁](tasks/VW-552-paper-perfect-spatial-hash-independent-real-sparse-index-gate.md) |
 
 
 ### 论文研究第48批：多视图深度样本与静态预览（23:20）
@@ -1532,14 +1535,14 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| READY | VW-553 | [固定机位深度图实际来源与坐标合同](tasks/VW-553-paper-layered-depth-images-actual-pinned-view-depth-source.md) |
-| READY | VW-554 | [像素反投影与多视图坐标变换](tasks/VW-554-paper-layered-depth-images-depth-reprojection-coordinate-reference.md) |
-| READY | VW-555 | [多次可见采样的分层记录插入](tasks/VW-555-paper-layered-depth-images-visible-sample-layer-insertion.md) |
-| READY | VW-556 | [变长深度层的紧凑表示与独立解码](tasks/VW-556-paper-layered-depth-images-packed-variable-layer-image.md) |
-| READY | VW-557 | [视图变换后的采样覆盖范围与缺口标记](tasks/VW-557-paper-layered-depth-images-resampling-footprint-and-coverage.md) |
-| READY | VW-558 | [静态显示预览的深度顺序与合成对照](tasks/VW-558-paper-layered-depth-images-preview-layer-ordering-composite.md) |
-| READY | VW-559 | [静态多视图缓存的误差和资源盈亏点](tasks/VW-559-paper-layered-depth-images-view-reuse-resource-budget.md) |
-| READY | VW-560 | [新机位静态预览的独立证据门禁](tasks/VW-560-paper-layered-depth-images-independent-new-view-evidence-gate.md) |
+| PARTIAL | VW-553 | [固定机位深度图实际来源与坐标合同](tasks/VW-553-paper-layered-depth-images-actual-pinned-view-depth-source.md) |
+| PARTIAL | VW-554 | [像素反投影与多视图坐标变换](tasks/VW-554-paper-layered-depth-images-depth-reprojection-coordinate-reference.md) |
+| PARTIAL | VW-555 | [多次可见采样的分层记录插入](tasks/VW-555-paper-layered-depth-images-visible-sample-layer-insertion.md) |
+| PARTIAL | VW-556 | [变长深度层的紧凑表示与独立解码](tasks/VW-556-paper-layered-depth-images-packed-variable-layer-image.md) |
+| PARTIAL | VW-557 | [视图变换后的采样覆盖范围与缺口标记](tasks/VW-557-paper-layered-depth-images-resampling-footprint-and-coverage.md) |
+| REVISE | VW-558 | [静态显示预览的深度顺序与合成对照](tasks/VW-558-paper-layered-depth-images-preview-layer-ordering-composite.md) |
+| PARTIAL | VW-559 | [静态多视图缓存的误差和资源盈亏点](tasks/VW-559-paper-layered-depth-images-view-reuse-resource-budget.md) |
+| REVISE | VW-560 | [新机位静态预览的独立证据门禁](tasks/VW-560-paper-layered-depth-images-independent-new-view-evidence-gate.md) |
 | REVISE | VW-561 | [预览多件外观编辑的原子操作组](tasks/VW-561-preview-command-atomic-group.md) |
 | PARTIAL | VW-562 | [可见编辑历史、撤销与重做](tasks/VW-562-preview-command-history-cursor.md) |
 | PARTIAL | VW-563 | [成员身份到实际属性缓冲元素范围](tasks/VW-563-preview-buffer-member-spans.md) |
@@ -1843,13 +1846,13 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 **2026-12-27 09:50 研究#183–185：随机流局部隔离** Salmon等2011 [Parallel Random Numbers: As Easy as 1, 2, 3](https://doi.org/10.1145/2063384.2063405)，Steele/Lea/Flood2014 [Fast Splittable Pseudorandom Number Generators](https://doi.org/10.1145/2660193.2660195)，[NumPy2.0 Parallel random number generation](https://numpy.org/doc/2.0/reference/random/parallel.html)。真源rng.mjs小探针：现有unit拼接存在分隔符及类型歧义，顺序流仿8→9层后下一随机值.028800986→.083797849；不是实楼测试。真grammar按楼共用顺序流供部分空调/屋面附属等，已有另一些窗格以局部key取值。补已有174/181/459–462/504/512/561/577及108/155身份合同，真实稳定ID+用途分域、乱序/增层/取消/回放，旧seed兼容，不用随机值作权威ID、不引入库。[交接](batches/packaging-hypotheses-20261227-0050.md)。185来源578号，main不变，额度重置，第十一批已开尚在运行。
 
 | WAIT_INPUT | VW-605 | [真实高度与生成时语义标签端口联合](tasks/VW-605-joint-generator-height-tag-options.md) |
-| READY | VW-606 | [街区切换时界面配置与实际场景一致](tasks/VW-606-city-preview-config-publication.md) |
-| READY | VW-607 | [城市预览构建中途失败的资源收尾](tasks/VW-607-city-preview-construction-unwind.md) |
-| READY | VW-608 | [真实城市对象释放后的终态保护](tasks/VW-608-city-preview-instance-terminal-state.md) |
-| READY | VW-609 | [昼夜预设与新阴影纹理原子切换](tasks/VW-609-city-preset-shadow-transaction.md) |
-| READY | VW-610 | [玩家预览显示开关的完整合法状态](tasks/VW-610-city-feature-option-validation.md) |
-| READY | VW-611 | [基准或场景循环失败后恢复玩家状态](tasks/VW-611-city-preview-benchmark-cancel-recovery.md) |
-| READY | VW-612 | [虚构建筑宽深参数配方保存与重开](tasks/VW-612-editable-building-recipe-source-roundtrip.md) |
+| REVISE | VW-606 | [街区切换时界面配置与实际场景一致](tasks/VW-606-city-preview-config-publication.md) |
+| REVISE | VW-607 | [城市预览构建中途失败的资源收尾](tasks/VW-607-city-preview-construction-unwind.md) |
+| PREP_REVIEWED | VW-608 | [真实城市对象释放后的终态保护](tasks/VW-608-city-preview-instance-terminal-state.md) |
+| REVISE | VW-609 | [昼夜预设与新阴影纹理原子切换](tasks/VW-609-city-preset-shadow-transaction.md) |
+| PREP_REVIEWED | VW-610 | [玩家预览显示开关的完整合法状态](tasks/VW-610-city-feature-option-validation.md) |
+| REVISE | VW-611 | [基准或场景循环失败后恢复玩家状态](tasks/VW-611-city-preview-benchmark-cancel-recovery.md) |
+| REVISE | VW-612 | [虚构建筑宽深参数配方保存与重开](tasks/VW-612-editable-building-recipe-source-roundtrip.md) |
 | WAIT_INPUT | VW-613 | [屏幕拖动到一次真实建造提交的联合消费](tasks/VW-613-joint-editor-gesture-command-consumer.md) |
 | READY | VW-614 | [预览WebGL资源计数按实际上下文隔离](tasks/VW-614-preview-webgl-resource-context-boundary.md) |
 

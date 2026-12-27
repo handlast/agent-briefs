@@ -395,3 +395,6 @@
 - [VW-521 联机建造草稿的真实数据源与权威边界](../tasks/VW-521-paper-crdt-replica-boundary-audit.md)
 - [VW-528 联机编辑草稿的独立收敛与单一事实门禁](../tasks/VW-528-paper-crdt-independent-convergence-and-authority-gate.md)
 
+
+## 11:40–11:45增量
+[新29项复验与状态](p3-cleanup-and-p1-lifecycle-20261227-1140.md)：其中531–535为旧已封装编号的新版本，不重复；其余24个新增未封装编号，当前**381**（58有限、234部分、89返工），细节见该链接。本页357列表保留11:37历史，后续归组必须使用两页联合去重。

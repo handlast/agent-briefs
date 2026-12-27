@@ -1,6 +1,6 @@
 # VW-610｜玩家预览显示开关的完整合法状态
 
-状态：READY，优先级 P1。已获所有者授权的执行端按无重复认领状态领取。
+状态：PREP_REVIEWED，优先级 P1。已获所有者授权的执行端按无重复认领状态领取。
 
 独立实测真实createCity(...parseOff(''))后setFlags({geo:true})，uFa四分量全非有限（JSON null）且显示状态被覆盖。现有flags.mjs FEATURE_KEYS是事实源。定义明确完整状态与部分更新的区别（任选一种符合现有调用），拒未知、非布尔、NaN、缺失且不修改旧状态；合法开关只改必要uniform/可见性/索引，真实A/B/A回退，一次只做此真实入口。
 
@@ -9,3 +9,8 @@
 
 ## 共同交付与约束
 固定产品main `c24d267347167d932f0bc8b84139ff7ddfd53852` / tree `031f1e56c44b5c59385326641c1f3e8a7841e388`，仅虚构游戏的静态城市/建造显示工具；可逆独立候选，不改生产入口、权威实战、真实工程/武器，不推main、不建远端分支、不自行派代理或外联。优先真实仓内Three r180、city/app.mjs、render.mjs、grammar.mjs、bake.mjs；既有真实API与原号优先。至少真实正例与3独立适用反例及历史反例，按[自测合同](../HELIUM-SELF-CHECK.md)；精确纯文本patch、基线/候选tree、SHA256/字节、复跑命令、实际来源和结果、回退；无真实依赖或浏览器/GPU/像素标WAIT_INPUT，不伪造。所有者确认回执。
+
+## 2026-12-27 北京11:40 新回独立复验（PREP_REVIEWED）
+PREP_REVIEWED：真实city合法patch geo=false保留完整布尔flags，uniform有限；旧直接setFlags非有限例由包装修复，范围只验证调用guard的路径，不改真实入口。
+29项（P3最后22 READY，P1 606–612七项）实际回稿，33/33附件字节、29/29patch SHA及独立树、反向应用全部精确，P1联合tree5d0434f400a0343e785261496931fd23b7cf887f、29联合tree0f48a25b8005ddbdfac55abaa369ef82a8083753。根实际Node24真实Three r180七P1 32/32断言；P3原测试固定其他环境fixture目录，根以仓内R3真实重新采集seed11 nw/ne及seed17 nw、同rev独立A2，测试代码不改仅运行时绑定本次实际目录，60/60通过；另rev3 A2七缓冲相等但3门禁拒及550旧快照拒。GPU/浏览器/实际眼睛/生产均未验；2 PREP、18 PARTIAL、9 REVISE。三族common分别6/8/7份字节一致，归组时去重。
+详见[本批复验](../batches/p3-cleanup-and-p1-lifecycle-20261227-1140.md)，原编号处理，缺真实GPU/实战保持WAIT，未改main。
