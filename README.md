@@ -26,6 +26,8 @@
 
 **20:24** [EYE-SOURCE-2静态来源独验完成](batches/eye-source-2-packaging-20261227-2024.md)：20/20，53,244真实静态三角，48源文件不变，350/351有限PARTIAL，已私有封装不重领静态部分。生产main不变。
 
+**20:27 主人明确归档规则**：所有者要求验收封装成果以后直接放仓库留档，不用在聊天中发压缩包。统一入口：[vector-world 独立工具归档分支](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools)，commit `b5eed32f2ff30563bc1a7c6d8a382437a32b7b83`，已回读14/14。WALL-OPENING-1 与 EYE-SOURCE-2 的可用正反补丁、指南、报告、例子及SHA均在此。这里是归档不是实际应用，不直接推产品main；以后已独立验收的纯文本小包在该独立分支追加，任何敏感/内部日志不公开。原报告的‘私有交付’描述是历史时间状态。Talos已取消，不派迁移任务。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
