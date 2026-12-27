@@ -1,6 +1,6 @@
 # VW-636｜空白画布放置、编辑、删除的真实向量集合
 
-状态：REVISE，优先级 P1；21:26 已收件并独验，保留实际move核心，勿重新领取初版。
+状态：PARTIAL，P1；21:40 静态共享事务联合独验通过，已归档，UI/生产仍待，勿重复领取。
 
 等633/634/635实际可用。在独立可调用向量集合上支持add/move/resize/remove原子提交、预览与撤销，以实际源成员及版本为真值、逐件调用现有bakeSector；重复ID/非法厚度/未知LOD/seedVal NaN及跨宿主命令拒绝。空集合为空合法状态，不生成整栋样板，错误不污染历史。复用561/562历史合同和597/599已有输入，不重写事务框架；实际真实两模板形成微小可验证组合，独立前后7缓冲及全部三角归属，旧入口不变。
 
@@ -36,3 +36,7 @@ MANUAL-PART-1现已公开归档；原create/copy/resize/remove/undo不改，新�
 
 ## 21:26 已收原件、真实返工
 独立正反tree与联合18/18均通过。受控回调内嵌写后因错误ID拒绝，实际未选件移动、rev2→3；撤销恢复旧version=1，旧expectedVersion仍可启动新操作，必须以当期revision/令牌区别。统一受控事务与657交错撤销，失败不污染状态、历史；拟单一Astra集中，不另领初版。 [独验](../batches/research-20261227-2120-edit-transaction-undo.md).
+
+
+## 21:40 联合封装通过
+FREE-BUILD-CLOSURE-1已验28/28原/新增与6/6独立交错；实际重入拒绝、旧版本保护和撤销归属通过。共享事务供659真实消费，不重复领。 [归档](https://github.com/handlast/vector-world/tree/660be414e52e067118c1e5d4a2a4b236d60b7ce1/archives/verified-tools/FREE-BUILD-CLOSURE-1)。
