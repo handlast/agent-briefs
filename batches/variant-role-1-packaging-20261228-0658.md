@@ -1,0 +1,3 @@
+# VARIANT-ROLE-1 第22套独立工具
+第22套 VARIANT-ROLE-1 已根独验：566限定静态PARTIAL，47项及额外seed47 all/53 detail，413/322个适用件如实报告超限，显式组72/48顶点，仅颜色变化、撤销重做七数组精确。原8正12反通过，旧深拷贝修复保留，旧扩展字段和当前性缺口通过真实当前源规避。2–32件，64组既有容量；全楼/GPU/生产/旧425 WAIT。不重领，优先级不变。
+候选树 5eeaca2346a91b9d3747977cb64c4f1995ef6d3c，B基线 0799b8bc7948c305b430c7e15830f8384c49e511，正逆后干净main。原模型所报前置B55/A3 46/A2 60/A1 58及22原脚本通过，根本轮独跑47项及额外实际种子。archive 705f3a0db1f2cbbde0b5915cb84a06349a0f78e4/tree e5053574290b98e3944d91ca8ad0b739a8f2419f，9/9回读；[GUIDE](https://github.com/handlast/vector-world/blob/archive/verified-tools/archives/verified-tools/VARIANT-ROLE-1/GUIDE.md)。实际额度30%周33%。下一步先核568实际属性遗漏与共享生命周期，不改生产。
