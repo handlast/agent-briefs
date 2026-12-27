@@ -18,3 +18,7 @@ Robert Nystrom (2014), Game Programming Patterns, Command（作者书稿，非�
 
 ## 2026-12-28 03:20 共同封装准备（未新派发）
 PARTIAL不变：历史游标必须与同一真实颜色事务的成功结果一起提交。三笔→撤两→重做一→新编辑，丢弃旧redo尾且失败不移游标；新加载版本不能用旧键。UI/GPU/生产WAIT。 [三源与候选复验矩阵](../batches/research-20261228-0320-appearance-history-reversible-state.md)。
+
+
+## 2026-12-28 05:20 共事务边界补证（非新派发）
+真实外观共同写入成功才移动游标并截断redo尾；失败、过期、取消、零变更不追加，重新载入旧引用失效，必要时同步重入检查。仅现存静态接口。 [三源及待实跑矩阵](../batches/research-20261228-0520-commit-boundary-and-stale-command.md)。本轮仅准备文档，旧状态、优先级保持。

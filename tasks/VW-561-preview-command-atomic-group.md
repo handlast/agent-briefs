@@ -23,3 +23,7 @@ Robert Nystrom (2014), Game Programming Patterns, Command（作者书稿，非�
 
 ## 2026-12-28 03:20 共同封装准备（未新派发）
 REVISE不变：历史A→B后旧A直接undo覆盖B是真旧反例。统一ENGINE当前写色会话、原子回退及失败不移历史，真实两楼、多目标/跨源/失效版本、按序撤B再撤A，实际缓冲恢复；不承诺选择性撤销。 [三源与候选复验矩阵](../batches/research-20261228-0320-appearance-history-reversible-state.md)。
+
+
+## 2026-12-28 05:20 共事务边界补证（非新派发）
+多目标真实前置先过，内部步骤不代表最终提交；首项后故障注入，独立读全部缓冲/版本及历史；无法完整回退则明确失败和失效，不自报原子。保持旧A拒撤覆盖B。 [三源及待实跑矩阵](../batches/research-20261228-0520-commit-boundary-and-stale-command.md)。本轮仅准备文档，旧状态、优先级保持。

@@ -43,3 +43,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 2026-12-28 02:50 封装准备补证（非新派发）
 PARTIAL不变。参考RFC8785合法消息的可重复序列化，同ID同内容幂等，异内容冲突；先核当前对象及允许的intent、字段，历史状态与真实显示不得在拒绝时改变。A2待A1，联机WAIT。 详[三源与共同调用计划](../batches/research-20261228-0250-identity-path-and-edit-contract.md).
+
+
+## 2026-12-28 05:20 共事务边界补证（非新派发）
+请求标识幂等与当前版本条件分开：只同一实际会话已成功记录的同ID同合法payload认重试，不写新代/不增历史；不同payload、跨scope/旧身份、未知intent拒绝。 [三源及待实跑矩阵](../batches/research-20261228-0520-commit-boundary-and-stale-command.md)。本轮仅准备文档，旧状态、优先级保持。
