@@ -19,3 +19,6 @@ Three.js 官方 BufferAttribute 文档（技术文档，未标单篇出版日期
 实际失败：真实createColorSubrangeSession()；对同一member两次应用0x445566，第二次 uploadBytes=288，version 1→2。
 验收边界：无变化时不修改数组、不追加updateRange、不增version、uploadBytes=0；对真实不连续/共享范围报告限制或确证隔离；覆盖不同成员、恢复原色与非目标缓冲哈希。
 本轮必须先复现上面旧失败，再改最小有效范围，按 [HELIUM-SELF-CHECK.md](../HELIUM-SELF-CHECK.md) 完成真实正例、原反例和至少3个独立适用新旧反例、联合入口或诚实WAIT_INPUT，保留预先期望与实际结果。交回精确原件 SHA/字节、基线/候选tree、补丁、真实测试命令。不得更换原反例使其假绿，不改生产或擅自推main；默认优先复用原已回JS候选，不重造独立假校验器。
+
+## 2026-12-28 00:50 B组增量独立复验（REVISE）
+真实三seed detail frameT0 改色返回ok，非目标24顶点变化，目标24顶点变化0。优先复用563真实范围；原同色零上传已修，不重复。 8/8 原测保留；本失败实证详[本轮架构论文与B组联合反例](../batches/research-20261228-0050-shared-module-contracts-and-appearance.md)。先积累共同封装，等待所有者指派，不重复派、新编号或推main；真实运行/GPU仍按未测声明。
