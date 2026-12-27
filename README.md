@@ -18,6 +18,8 @@
 
 **19:32** [主人明确材质与厚度独立、真实四组复验](batches/user-thickness-independent-material-20261227-1932.md)：wood/concrete均2cm及60cm真实12三角、同厚度同position、改厚度保留材质，4组撤销精确。633/635几何已有，659 P1 WAIT_INPUT同ID选材与厚度的独立消费；657/658保留任务，确保材质层不重设总厚度。652登记/242来源/395未封装，main不动。
 
+**19:44** WALL-OPENING-1 已启动现有617R2/621R2的可信内核联合修复，658范围暂保留等待该候选，勿重复领取；657/659待有权输入。只私有、main不变。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
@@ -2004,5 +2006,5 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-655 | [非主立面真实窗边与阴影层次消费者](tasks/VW-655-secondary-facade-window-trim-consumer.md) |
 | WAIT_INPUT | VW-656 | [自由建造临时对齐辅助线与可见建议消费者](tasks/VW-656-preview-snap-guide-real-consumer.md) |
 | WAIT_INPUT | VW-657 | [手动墙片与开口的真实坐标及锚定联合消费](tasks/VW-657-manual-wall-opening-anchor-consumer.md) |
-| READY | VW-658 | [真实墙体矩形洞口与内外材质层联合消费者](tasks/VW-658-wall-opening-finish-joint-consumer.md) |
+| WAIT_INPUT | VW-658 | [真实墙体矩形洞口与内外材质层联合消费者](tasks/VW-658-wall-opening-finish-joint-consumer.md) |
 | WAIT_INPUT | VW-659 | [玩家选材与真实厚度独立编辑消费](tasks/VW-659-manual-material-independent-thickness-consumer.md) |

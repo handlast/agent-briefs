@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T19:32:00+08:00",
+  "updated_at": "2026-12-27T19:44:00+08:00",
   "snapshot": {
     "scope": "652 unique registered VW task files",
-    "briefs_commit": "4858b54f46d06af100dd63ca05168d822984fd42",
+    "briefs_commit": "c674ccd1746d01b1b32fbe2c34c443e71a1aa589",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -46,7 +46,7 @@
   "blocked_status_overlay": {
     "current_readme": "39 88 148-149 151-156 592 605 613 618 622-623",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
-    "reserved_astra": "",
+    "reserved_astra": "VW-658: WALL-OPENING-1, 617R2 / 621R2 originals. Wait for the candidate and independent acceptance; do not duplicate.",
     "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
   },
   "reference_overlay": {
