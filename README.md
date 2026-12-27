@@ -18,7 +18,7 @@
 
 **19:32** [主人明确材质与厚度独立、真实四组复验](batches/user-thickness-independent-material-20261227-1932.md)：wood/concrete均2cm及60cm真实12三角、同厚度同position、改厚度保留材质，4组撤销精确。633/635几何已有，659 P1 WAIT_INPUT同ID选材与厚度的独立消费；657/658保留任务，确保材质层不重设总厚度。652登记/242来源/395未封装，main不动。
 
-**19:44** WALL-OPENING-1 已启动现有617R2/621R2的可信内核联合修复，658范围暂保留等待该候选，勿重复领取；657/659待有权输入。只私有、main不变。
+**19:59** [WALL-OPENING-1独立封装完成](batches/wall-opening-1-packaging-20261227-1959.md)：24/24实际复跑、正反tree精确、窗洞0→12→0，658有限PARTIAL，静态范围勿重复领取；657/659待有权输入。私有交付，产品main不变。
 
 **19:50–19:52** [三源、真实混搭构件及模式边界/Talos 调研](batches/research-20261227-1950-material-layers-identity-and-mode-policy.md)：新增研究#243–245；真实3件36tri/独立材质厚度、617序号复用反例。自动生成遵守审美，玩家自由建造不受审美硬限制；所有材质预留统一虚构游戏状态接口。沿174/179/628/636/659/125/452现有任务，不另造工具。652登记/245来源，产品main不动，Talos仅候选显示层。
 
@@ -2008,5 +2008,5 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-655 | [非主立面真实窗边与阴影层次消费者](tasks/VW-655-secondary-facade-window-trim-consumer.md) |
 | WAIT_INPUT | VW-656 | [自由建造临时对齐辅助线与可见建议消费者](tasks/VW-656-preview-snap-guide-real-consumer.md) |
 | WAIT_INPUT | VW-657 | [手动墙片与开口的真实坐标及锚定联合消费](tasks/VW-657-manual-wall-opening-anchor-consumer.md) |
-| WAIT_INPUT | VW-658 | [真实墙体矩形洞口与内外材质层联合消费者](tasks/VW-658-wall-opening-finish-joint-consumer.md) |
+| PARTIAL | VW-658 | [真实墙体矩形洞口与内外材质层联合消费者](tasks/VW-658-wall-opening-finish-joint-consumer.md) |
 | WAIT_INPUT | VW-659 | [玩家选材与真实厚度独立编辑消费](tasks/VW-659-manual-material-independent-thickness-consumer.md) |
