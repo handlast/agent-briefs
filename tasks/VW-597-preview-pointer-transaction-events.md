@@ -11,3 +11,7 @@
 REVISE：pointerDown(clientX/Y=NaN,rev=1)接受，随后无坐标/无rev的pointerUp提交NaN；拒非法起点/缺固定版本，不得提交，保留生命周期核心。
 2026-12-27 10:36 北京，593–604两批全部收到：12独立patch+2报告，14/14附件字节与SHA一致，12/12单独树/逆向恢复一致，联合树4b1fe89a7d0ca15c45b0176fe98d4abc9d91febd；Node24真实Three r180合并后自带27/27通过，独立反例11 REVISE+1 PARTIAL。全数保留原件，合格核心可复用但不得宣称全工具可用。无真实浏览器/GPU/生产接入；不推产品main。
 详见[精准返工批次](../batches/helium-rework-20261227-1036.md)。不另建任务号，不认定原件已可接入。
+## 2026-12-27 10:58 R2 独立验收
+REVISE：旧NaN/缺rev起点及终点已拒；但真实控制回调onRelease重入pointerUp，同一pointerId=1/rev=1得到两次commit，坐标(4,5)/(1,2)，commitCount=2。先终态/捕获状态再调用外部回调，异常/取消复跑。
+593–604 R2独立证据：14/14附件字节/SHA吻合，12/12独立精确树和反向应用，联合tree 41f9f8f9bd407c60f38b3e93b34073283ee3f6e7，Node24真实Three r180联合39/39。根上轮12反例逐项复跑均消除；seed11/17独立真实bake→中心ray→真实构件→事件模型→coalescer最终(228,250)各一次。进一步发现4个具体阻塞：错误mesh/bake、release重入、start重入、视口外框误选。5 PREP_REVIEWED、3 PARTIAL、4 REVISE。不以事件模型冒充真实浏览器或实际几何提交。
+[本批验收](../batches/editor-input-r2-20261227-1058.md)。
