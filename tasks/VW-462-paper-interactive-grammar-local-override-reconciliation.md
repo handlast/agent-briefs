@@ -39,3 +39,6 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 
 ## 21:02 扩展版本独立复验（更新上一版判定）
 最新状态：PARTIAL。扩展可拒角色错、缺目标与占用目标，具备简单三类分类；真实+2m双中心仍把旧win1判valid、+6m旧win1已偏离中心仍valid，跨scene/owner、字典key与实际member不同、缺role、重复调用仍valid。不得把分类当完整安全迁移；区分exact和经授权语义引用，歧义保留待选。 GPU/编辑器实战/联机未验；不改生产。
+
+## 2026-12-27 10:24 Dot 独立复验：REVISE
+固定 c24d267 实际基线，原件SHA/字节、独立候选tree及单件正反应用均吻合；10组原测试脚本在真实Node24/Three r180全部通过，但独立探针结果如下。跨楼候选id只需自报lotId匹配即applied；需真实候选与版本绑定。 保留已证核心，针对本反例最小范围返工，以真正独立来源和实际消费复跑，不重开新编号、不以自报通过为验收。 浏览器/GPU/生产入口均WAIT_INPUT，不改main。
