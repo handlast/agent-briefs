@@ -1,6 +1,6 @@
 # VW-606｜街区切换时界面配置与实际场景一致
 
-状态：REVISE（北京13:40最新根独验；仅离线工具）
+状态：PARTIAL（02:34 最新独验，静态实际配置及关闭异常通过；GPU/UI/生产WAIT）
 
 city/app.mjs 151–160先remove/dispose旧city再createCity；233–236先改S.count/seed再buildCity。限定独立预览应用层配置提交：成功才发布新seed/count/coldLog与显示状态，失败告知并保留上次合法画面和控件；复用584资源交换，不再发明复用池，也不改生产。真实1/10栋和seed11/17、受控失败、重复请求；无浏览器仅真Three Scene、实际配置状态，界面像素WAIT。
 
@@ -25,3 +25,7 @@ VW-606 REVISE：未知preset已拒，真city.publish({on:{geo:true}})仍ok=true�
 
 ## 2026-12-28 02:08 第15套归档（PARTIAL，异常关闭REVISE）
 正常真实配置替换及发布时scene.add/remove注入恢复通过，新增根实际dispose异常：removed监听器在移除后抛错，group已脱离但getCity仍旧。此异常关闭REVISE，其他已验静态域PARTIAL，不能宣称完整异常关闭。 [工具与独立复跑](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/DISPLAY-RESOURCE-1)，详[结案](../batches/display-resource-1-packaging-20261228-0208.md)。已过部分不重领，main不动。
+
+
+## 2026-12-28 02:34 第17套归档
+已独立复现及修复第15套真实移除后异常。移除前抛错保留记录及资源，移除后清空并释放一次，显式错误，重复关闭及重新发布正确。根3/3、旧20/20、资源37/37，seed17额外复验，正逆精确。[增量工具](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/RESOURCE-CLOSE-1)；[结案](../batches/resource-close-1-packaging-20261228-0234.md)。不重复派；回收自身异常/外部重挂、GPU/UI/生产未验。

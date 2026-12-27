@@ -41,3 +41,6 @@ Work/Codex 5h 正常刷新为100%，周59%、credits0。GENERATOR-HEIGHT-TAGS-1�
 
 ## 02:24 第16套共同接口结案，小额只修已证异常
 [ENGINE-CONTRACT-1 独立归档及结果](./engine-contract-1-packaging-20261228-0224.md)。563/564/567静态PARTIAL，首三瓶颈审查完成，旧固定源与生产WAIT。余量低，唯一RESOURCE-CLOSE-1仅606已证关闭异常预留；不得追加大任务，额度自然刷新再继续。
+
+## 02:34 第17套异常小修结案
+[RESOURCE-CLOSE-1](./resource-close-1-packaging-20261228-0234.md)。606静态关闭异常已修；4%周44%，等实际自然刷新，不再启动低余额任务。随后择A/B/E中实际有共同消费者的切片推进。
