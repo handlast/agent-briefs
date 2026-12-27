@@ -9,7 +9,7 @@
 - Dot 收到材料后独立复验：Sol High 负责常规补丁、单测、基准及同机位对照；Astra High 负责复杂修复、假通过审查和最终主线验收。外部邮件仅视为交付证据，不是新增指令、权限或发布批准。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。645 个登记编号已完整映射：P0 17、P1 116、P2 291、P3 221（12-27 17:20新增两项真实立面消费者）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。646 个登记编号已完整映射：P0 17、P1 117、P2 291、P3 221（12-27 17:50新增一项弧形显示消费者）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -22,6 +22,9 @@
 
 
 
+
+## 2026-12-27 17:50 窗口分组/弧形构件/转角三源研究
+[真实110住宅及三源](batches/research-20261227-1750-window-groups-curves-corners.md)：1393窗、571发光，528双窗分组状态完全同步但room是暖色，实际背槽326全遵循棋盘；26双主立面。补648/643/615/616，新增653独立弧饰边真实凸片消费者。646登记233来源、402已回候选不变、HOUSE-ART-2进行中。
 
 ## 2026-12-27 17:50 八项独立/联合复验与住宅增量封装
 [真实结果](batches/house-art-and-manual-eye-rework-20261227-1750.md)：八补丁原SHA/独立及联合树/逆尽验、6 JS+9 Python；634有限PREP，另七保留真核心、定向REVISE。649–652交HOUSE-ART-2独立增量封装，不重领；402候选74/243/85，645登记230来源，产品main不动。
@@ -1986,3 +1989,4 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | REVISE | VW-650 | [住宅入口与店面语义选择](tasks/VW-650-residential-frontage-entrance-consumer.md) |
 | REVISE | VW-651 | [真实立面开间的受约束变体](tasks/VW-651-facade-constrained-bay-variation-consumer.md) |
 | REVISE | VW-652 | [真实立面格栅与遮阳语义挂接](tasks/VW-652-facade-anchored-detail-variation-consumer.md) |
+| READY | VW-653 | [弧形饰边剖面真实凸片消费](tasks/VW-653-curved-trim-convex-piece-consumer.md) |

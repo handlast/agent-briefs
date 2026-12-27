@@ -23,3 +23,6 @@ VW-643 PARTIAL：实际街道布局、固定道路宽及树数等提取有用；
 ## 2026-12-27 16:05 所有者批准独立候选分支，输入已解锁
 真实 [ART-GRAMMAR-1 公开独立候选](https://github.com/handlast/vector-world/tree/review/art-grammar-1)，commit `60b086bf24ee2de539083231789032951184d3bb`，tree `9c7ac29492ce8518ccd5242b0c2521561c07c578`，九路径已逐一回读，main 仍 c24d267。执行者可 `git fetch origin review/art-grammar-1` 后 `git worktree add --detach ../vw-art-review 60b086bf24ee2de539083231789032951184d3bb` 验 `git write-tree`；不必手动等待原件。仍只在独立工作区、不能推 main/远端分支，不假证实际GPU或实战。详[分支交接](../batches/art-grammar-1-public-handoff-20261227-1605.md)。
 既有 PARTIAL 验收状态保留，后续实际候选工作现在可领取；不重复认领、不重做初版材料。
+
+## 2026-12-27 17:50 真样本与研究补充
+真实110house中26双canopy（110front+26left），seed11 sw_05两面真实灯。优先街道/面向关系及共有转角语义；不以减少构件数作美术硬门槛，650正在Astra封装修订不重复领取。 详[三源及实测](../batches/research-20261227-1750-window-groups-curves-corners.md)。原优先级/验收状态不变。

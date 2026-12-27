@@ -17,3 +17,6 @@ REVISE：有效U形但origin=[NaN,0]真实bakeConcaveParts产生NaN position。�
 
 ## 2026-12-27 12:10 R2 独立复验
 PREP_REVIEWED：历史NaN origin拒绝，U/L凹片真实bake有限；仅合法输入、非泛孔/任意材质。 [六项复验](../batches/profile-opening-r2-20261227-1210.md)。原生GPU/UI/实战 WAIT_INPUT。
+
+## 2026-12-27 17:50 真样本与研究补充
+#232借曲线部件参数化，653负责显示弧段合法凸片消费；复用原凹轮廓/凸片接口，不新造大范围布尔或假通行。 详[三源及实测](../batches/research-20261227-1750-window-groups-curves-corners.md)。原优先级/验收状态不变。
