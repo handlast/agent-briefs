@@ -1867,3 +1867,5 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | WAIT_INPUT | VW-623 | [实际墙面分区的几何资源成本对照](tasks/VW-623-city-opening-partition-cost-baseline.md) |
 
 - 北京11:54 [14项独验](batches/profile-opening-rework-20261227-1154.md)：8旧返修有限通过，6新P1定向返工；15补丁联合29/29不等于真实UI/实战。先封装旧项，不重复造工具。
+
+- 北京11:50研究 [三份一手文档→六个既有P1返工](batches/research-20261227-1150-profile-boundary-identity.md)，不新增重复编号；未封装候选387。
