@@ -42,6 +42,8 @@
 
 **22:00** [FACADE-TRIM-JOINT-1 联合工具独验并归档](batches/facade-trim-joint-1-packaging-20261227-2200.md)：8/8＋10/10额外真楼、49窗147饰件归零/恢复，653–655限定静态PARTIAL勿重复领。累计六套独立归档，产品main不变。
 
+**22:15** [659R2已验归档与613真实前置](batches/manual-material-1-and-editor-joint-prep-20261227-2215.md)：34/34＋12/12，659静态范围完成；同树实际41/41前置，613限定READY_PREP，不当UI/生产通过。七套独立归档。主线不变。
+
 ## 当前任务优先级（2026-12-26 01:05）
 统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
@@ -1963,7 +1965,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PREP_REVIEWED | VW-610 | [玩家预览显示开关的完整合法状态](tasks/VW-610-city-feature-option-validation.md) |
 | PREP_REVIEWED | VW-611 | [基准或场景循环失败后恢复玩家状态](tasks/VW-611-city-preview-benchmark-cancel-recovery.md) |
 | PARTIAL | VW-612 | [虚构建筑宽深参数配方保存与重开](tasks/VW-612-editable-building-recipe-source-roundtrip.md) |
-| WAIT_INPUT | VW-613 | [屏幕拖动到一次真实建造提交的联合消费](tasks/VW-613-joint-editor-gesture-command-consumer.md) |
+| READY_PREP | VW-613 | [屏幕拖动到一次真实建造提交的联合消费](tasks/VW-613-joint-editor-gesture-command-consumer.md) |
 | READY | VW-614 | [预览WebGL资源计数按实际上下文隔离](tasks/VW-614-preview-webgl-resource-context-boundary.md) |
 
 | PREP_REVIEWED | VW-615 | [真实城市烘焙器的轮廓适用域](tasks/VW-615-city-bake-profile-convexity-gate.md) |
@@ -2029,4 +2031,4 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | WAIT_INPUT | VW-656 | [自由建造临时对齐辅助线与可见建议消费者](tasks/VW-656-preview-snap-guide-real-consumer.md) |
 | PARTIAL | VW-657 | [手动墙片与开口的真实坐标及锚定联合消费](tasks/VW-657-manual-wall-opening-anchor-consumer.md) |
 | PARTIAL | VW-658 | [真实墙体矩形洞口与内外材质层联合消费者](tasks/VW-658-wall-opening-finish-joint-consumer.md) |
-| REVISE | VW-659 | [玩家选材与真实厚度独立编辑消费](tasks/VW-659-manual-material-independent-thickness-consumer.md) |
+| PARTIAL | VW-659 | [玩家选材与真实厚度独立编辑消费](tasks/VW-659-manual-material-independent-thickness-consumer.md) |
