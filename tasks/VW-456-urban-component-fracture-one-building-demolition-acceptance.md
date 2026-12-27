@@ -20,3 +20,6 @@ Matthias Müller, Nuttapong Chentanez, Tae-Yong Kim (2013), *Real Time Dynamic F
 
 ## 独立复验返工（12月25日 20:04 回执）
 状态：REVISE。两种独立原件均已复验。扩展版确实独立重新采集 A1(seed11 387件/4644三角)、B(seed17 578件/6936三角)、A2(seed11)，A1/A2七缓冲逐字节一致。但复用A1冒A2、改role/geometry/index/world/revision、B错源/空/只改摘要、全伪空A均PASS；磁盘伪record改role/world并重签非法index仍PASS。小版只比较总量，异ID/负体积/重复ID/无ID等8类也假PASS。必须调用真实R3完整输入及合法索引校验、绑定真实源/世代/成员和七缓冲、验证非空及独立采集，逐成员属性/几何独立正确性和实际有区分的B；明确只读离线模型验证，非生产／原生GPU／游戏实测。
+
+## 2026-12-27 10:12 独立返工复验：REVISE（保留静态内容真值）
+固定c24d267，原件SHA/字节、独立tree 07d718d98c0cf86820dcd7b4e4cdffce5cc36333和正反应用吻合，6/6原测；原全伪合成记录已拒，真实生成内容检查可保留。根只真实采A1(seed11)和B(seed17)，深复制A1为A2，将run_nonce/capture_id/capture_timestamp_ns三个标签都换掉（timestamp用'not-even-a-timestamp'），默认verify_aba仍返回valid=true、r3_independently_verified=true，errors=[]。参考采集按(seed,world,revision)缓存，第三阶段并未独立执行；内容正确不证明A2真实再生成。明确只读静态等价结果与三次真正独立的采集流程分离，复用已有425/R3实际入口，须由验收端实际独立执行并保存三阶段结果，不以nonce/ID/time等自报名充当独立证据；缺真实输入WAIT_INPUT。禁止重复发框架或把离线当实战。
