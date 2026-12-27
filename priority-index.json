@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T21:44:00+08:00",
+  "updated_at": "2026-12-27T21:48:00+08:00",
   "snapshot": {
     "scope": "652 unique registered VW task files",
     "briefs_commit": "c674ccd1746d01b1b32fbe2c34c443e71a1aa589",
@@ -46,7 +46,7 @@
   "blocked_status_overlay": {
     "current_readme": "39 88 148-149 151-156 592 605 613 618 622-623",
     "note": "Read current task and README before dispatch. P0 with BLOCKED/HOLD/WAIT_INPUT cannot be implemented until evidence or permitted interface is available. Legacy 53 task links without status-row use LEGACY_UNCONFIRMED.",
-    "reserved_astra": "636/657 static completed and archived; 659 READY; 653/654/655 received, 654 PREP_REVIEWED limited, 653/655 REVISE, candidate for same-source joint art tool; 645–648 received and REVISE; do not duplicate original tasks.",
+    "reserved_astra": "FACADE-TRIM-JOINT-1 running exclusively for 653/654/655; no duplicate. 636/657 static complete and archived, 659 READY separate Helium, 645–648 targeted REVISE.",
     "reserved_review": "587 PARTIAL，三个具体缺口待获得实际候选并按原号返工"
   },
   "reference_overlay": {
