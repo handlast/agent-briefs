@@ -10,3 +10,6 @@
 
 ## 2026-12-27 14:20 根独验
 VW-643 PARTIAL：实际街道布局、固定道路宽及树数等提取有用；根实际三seed和两count树坐标/街道几何不变。validateLandscapeProbe({seed:11,count:30,propPosition:[1,100,1]})仍true，无真实实例绑定。只采真实读取的资料，不能自报fakeProp=false当来源；森林/水岸/曲道路仅提案，当前范围诚实。。详[九项复验](../batches/art-prep-nine-review-20261227-1420.md)。同轮补充[三源/90楼真实数据](../batches/research-20261227-1420-visual-composition-evidence.md)，供Astra设计参考。 不重复新编号，不推main，不声称GPU/生产/真玩家交互通过。
+
+## 2026-12-27 14:50 后续研究补充（仍 PARTIAL，等真实 ART-GRAMMAR-1 候选）
+区分实际街道位置、灯和绿植与可调颜色；比较真实人眼和街区远景，固定布局不伪称种子改变。 见[三篇实证和源码量化](../batches/research-20261227-1450-art-composition-followup.md)。不另造验证器、不重复认领，无真候选暂待。

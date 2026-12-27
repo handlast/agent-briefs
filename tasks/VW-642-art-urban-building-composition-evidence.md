@@ -10,3 +10,6 @@
 
 ## 2026-12-27 14:20 根独验
 VW-642 PARTIAL：实际3种seed×5种真实原型代表共15楼的参数、真实bake与5类型已证，可直接用数据；首层/开间/退入参数有值，窗墙比诚实WAIT，勿当视觉偏好。另根实读实际90楼各类范围见下列研究补充。validateSampleInput接受lot={id:'fake',archetype:'office'},parts=[]，不能当真实源门禁；保留真实消费者数据，不要求再写一套验证平台。。详[九项复验](../batches/art-prep-nine-review-20261227-1420.md)。同轮补充[三源/90楼真实数据](../batches/research-20261227-1420-visual-composition-evidence.md)，供Astra设计参考。 不重复新编号，不推main，不声称GPU/生产/真玩家交互通过。
+
+## 2026-12-27 14:50 后续研究补充（仍 PARTIAL，等真实 ART-GRAMMAR-1 候选）
+住宅/都市不同尺度的变化，检查真实五类及多种子实际构件、楼体与街区关系，不机械最大化熵。 见[三篇实证和源码量化](../batches/research-20261227-1450-art-composition-followup.md)。不另造验证器、不重复认领，无真候选暂待。

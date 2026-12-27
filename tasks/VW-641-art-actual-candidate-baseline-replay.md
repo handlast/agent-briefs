@@ -10,3 +10,6 @@
 
 ## 2026-12-27 14:20 根独验
 VW-641 PARTIAL：来件明确外部候选未取得，真正重放的是stock；validatePreflightRequest在候选='deadbeef'、claimedGeometrySignature='forged_other'情况下仍返回true，所谓第七缓冲是palette而不是真实triangle_member，不作证明门禁。**根实际补齐其关键前置**：从公开仓取到 d55e2bbcd92f75ee9b01c2f457c76e53d32a94cb 视觉候选四个原件，检查基线10a9fb36与当前c24d267四路径blob全部逐字节一致（city/shaders b683177、tw_live_material_bridge 1b01fab、tw-city.test d8fb267、tw_live_material_bridge.test 34ccd8c）。原样四文件置入独立当前基线，git tree 902af7277228ce2d3511cb8807793b8959a8bfe3，Node24/Three真测试17/17、逆应用检查通过；未合入main，真实屏幕/GPU实战WAIT。逐字节候选patch 44946B，SHA256 88a299d3c19ed299785a9c4be3cab9962870c2dfcf6de94381adf430619b972f，根已保存。该候选只改善材料/光照，不改建筑语法。另Opus原文已核 [docs/vw_tokyo_art_direction.md](https://github.com/handlast/vector-world/blob/art/vw-tokyo-art-direction/docs/vw_tokyo_art_direction.md)，原blob de4bdf8a4d6ce61ffce4bf481ffd79ab3ce54389。。详[九项复验](../batches/art-prep-nine-review-20261227-1420.md)。 不重复新编号，不推main，不声称GPU/生产/真玩家交互通过。
+
+## 2026-12-27 14:50 后续研究补充（仍 PARTIAL，等真实 ART-GRAMMAR-1 候选）
+实际同机位比较、真实 role 关联的可见色与权威几何身份，禁止把原始色板Y作为像素指标。 见[三篇实证和源码量化](../batches/research-20261227-1450-art-composition-followup.md)。不另造验证器、不重复认领，无真候选暂待。
