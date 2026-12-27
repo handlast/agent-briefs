@@ -35,3 +35,7 @@ REVISE：旧bool/NaN/bary拒，数学内核保留；共享350 registry拒实际R
 
 ## 20:24 有限静态封装完成（PARTIAL）
 真实EYE-SOURCE-2同次425采集、静态建筑来源/属性消费者已独立20/20，拒伪登记、真跨源/错版本，私有包树9c7c2e0a048daffd1ebaefecdbbf5acd5a097634。原求交、可见性及实战未采用，原完整任务未验收；不要重复静态已完成范围或将回件称为生产接入。[独验](../batches/eye-source-2-packaging-20261227-2024.md)。
+
+## 20:50 已回件独立复核
+R5实际共用注册器能接六真实R3，仍接受自签合成几何当来源；此R5不用于可信来源。现有EYE-SOURCE-2静态入口已验不重复，原PARTIAL。
+[真实复核及三源](../batches/research-20261227-2050-repeat-edit-and-ownership-review.md)。按原号定向处理，不重复领取初版；仅虚构游戏静态显示/编辑。

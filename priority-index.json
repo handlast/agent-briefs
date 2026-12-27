@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-27T20:42:00+08:00",
+  "updated_at": "2026-12-27T20:50:00+08:00",
   "snapshot": {
     "scope": "652 unique registered VW task files",
     "briefs_commit": "c674ccd1746d01b1b32fbe2c34c443e71a1aa589",
@@ -955,6 +955,14 @@
       "to": "636/657 READY; 659 WAIT_INPUT",
       "reason": "Authorized archive of independently verified MANUAL-PART, WALL-OPENING, EDIT-INPUT; actual common tree 20 tests",
       "unlock_condition": "636/657 separate modules; 659 after real 636 common transaction; full UI/gpu not proven"
+    },
+    {
+      "date": "2026-12-27T20:50:00+08:00",
+      "vw": "653/654/655",
+      "from": "READY",
+      "to": "REVISE",
+      "reason": "Wholly received exact patch trees; repeated application duplicates 6/42 IDs; duplicate input slot accepted. Same P1 priority, narrow rework.",
+      "unlock_condition": "Actual corrected originals; do not repeat initial submission."
     }
   ],
   "research_priority_overrides": [
