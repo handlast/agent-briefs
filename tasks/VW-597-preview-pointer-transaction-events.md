@@ -1,6 +1,6 @@
 # VW-597｜真实拖动指针捕获、取消和唯一提交
 
-状态：REVISE，优先级 P1。已获所有者授权的执行端按无重复认领状态领取。
+状态：PREP_REVIEWED（北京11:54根独验；限定离线，等待封装）
 
 #188 W3C [Pointer Events 3](https://www.w3.org/TR/2026/REC-pointerevents3-20260630/)（2026-06-30）。旧181/561事务逻辑不绑定浏览器事件，本任务仅做实际preview组件中的pointerId捕获/释放生命周期：pointerdown固定来源/版本，move只预览，up最多一次提交，pointercancel/lostpointercapture/Escape/detach取消且不遗留pending。绑定已有commit/cancel入口或真实依赖未到则只交事件组件。真浏览器事件有则复跑；无则清楚区分事件序列模型，异ID、重复up、移出画布、取消后迟到move不能改已提交状态。
 
@@ -15,3 +15,6 @@ REVISE：pointerDown(clientX/Y=NaN,rev=1)接受，随后无坐标/无rev的point
 REVISE：旧NaN/缺rev起点及终点已拒；但真实控制回调onRelease重入pointerUp，同一pointerId=1/rev=1得到两次commit，坐标(4,5)/(1,2)，commitCount=2。先终态/捕获状态再调用外部回调，异常/取消复跑。
 593–604 R2独立证据：14/14附件字节/SHA吻合，12/12独立精确树和反向应用，联合tree 41f9f8f9bd407c60f38b3e93b34073283ee3f6e7，Node24真实Three r180联合39/39。根上轮12反例逐项复跑均消除；seed11/17独立真实bake→中心ray→真实构件→事件模型→coalescer最终(228,250)各一次。进一步发现4个具体阻塞：错误mesh/bake、release重入、start重入、视口外框误选。5 PREP_REVIEWED、3 PARTIAL、4 REVISE。不以事件模型冒充真实浏览器或实际几何提交。
 [本批验收](../batches/editor-input-r2-20261227-1058.md)。
+
+## 2026-12-27 11:54 独立复验
+PREP_REVIEWED：onRelease重入pointerUp旧例仅一次提交；真实浏览器顺序仍WAIT。。证据与原件见[14项复验](../batches/profile-opening-rework-20261227-1154.md)。原生GPU/UI/实战 WAIT_INPUT。

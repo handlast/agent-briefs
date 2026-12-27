@@ -1,6 +1,6 @@
 # VW-569｜外观编辑会话保存与可见结果导出
 
-状态：READY（仅所有者指派后领取），优先级 P2；独立预览实现，不等其他候选。
+状态：PREP_REVIEWED（北京11:54根独验；限定离线，等待封装）
 
 ## 来源
 OpenUSD 官方教程 Authoring Variants，24.08 版本：https://openusd.org/24.08/tut_authoring_variants.html 。借鉴备选方案、局部覆盖强弱顺序、编辑层与合成导出分离；不引入USD依赖或照搬其完整优先级规则。
@@ -22,3 +22,7 @@ OpenUSD 官方教程 Authoring Variants，24.08 版本：https://openusd.org/24.
 REVISE：负rev/回退已拒，但Number.MAX_SAFE_INTEGER+1=9007199254740992被序列化、重载并提交。版本必须safe integer且溢出fail-closed；重复/旧版本拒绝，保留实际rebake。
 九份R2原件和报告10/10字节/SHA、9/9独立基线树及反向应用、原自测9/9（真实Node24/Three r180）；7个不涉及grammar的联合树 c38cec3a791957cc14b0cd4a3072291c58ace912，另加588八件 ea193a5ee2251f43c30411468aed345c936c6a7b；590不能直接共同应用，grammar.mjs:222冲突。保留旧反例真实修复及合法核心，独立定向4 REVISE、5 PARTIAL；GPU/浏览器/生产WAIT。
 详见[本批精准返工](../batches/helium-rework-r2-20261227-1050.md)。保留已证部分，不重写、不认定生产通过。
+
+
+## 2026-12-27 11:54 独立复验
+PREP_REVIEWED：超安全整数rev序列化/加载均拒，旧反例过；保留有限variant会话工具。。证据与原件见[14项复验](../batches/profile-opening-rework-20261227-1154.md)。原生GPU/UI/实战 WAIT_INPUT。

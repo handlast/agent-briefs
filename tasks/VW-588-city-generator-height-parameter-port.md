@@ -1,6 +1,6 @@
 # VW-588｜真实城市生成器的自由高度与楼层参数端口
 
-状态：READY，优先级 P1。可由已获所有者授权的执行者按最新认领/依赖状态领取。
+状态：PREP_REVIEWED（北京11:54根独验；限定离线，等待封装）
 
 区别 VW174/175的规则草稿、181的交互会话、460的锚点重排，本项只补**现有真实生成器未消费height/floors的参数入口**。真实grammar.mjs 65–70只读frontageW/lotDepth，180计算groundH+(floors−1)*floorH，225–247重推spec；已交FREEDRAW-1实际仅支持宽/深/finish。全文参考 #181 [Krecklau/Kobbelt 2012](https://doi.org/10.1016/j.cag.2012.03.028)。
 
@@ -16,3 +16,7 @@
 REVISE：真实合法groundH=8通过，旧lintel/occluder/instances确已改走生成器；然而新增公开generateBuilding(lot,11,{floors:0,groundH:3,floorH:3,totalH:0})绕过wrapper仍生成78构件且spec.floors=0。统一真实入口验证，禁止原始spec spread；与590第三参数实际冲突，待联合。
 九份R2原件和报告10/10字节/SHA、9/9独立基线树及反向应用、原自测9/9（真实Node24/Three r180）；7个不涉及grammar的联合树 c38cec3a791957cc14b0cd4a3072291c58ace912，另加588八件 ea193a5ee2251f43c30411468aed345c936c6a7b；590不能直接共同应用，grammar.mjs:222冲突。保留旧反例真实修复及合法核心，独立定向4 REVISE、5 PARTIAL；GPU/浏览器/生产WAIT。
 详见[本批精准返工](../batches/helium-rework-r2-20261227-1050.md)。保留已证部分，不重写、不认定生产通过。
+
+
+## 2026-12-27 11:54 独立复验
+PREP_REVIEWED：raw spec非法调用被拒；真实高度重生成和590同调用387件/387tags/groundH8通过。605尚需联合合同，不宣称已完成。。证据与原件见[14项复验](../batches/profile-opening-rework-20261227-1154.md)。原生GPU/UI/实战 WAIT_INPUT。

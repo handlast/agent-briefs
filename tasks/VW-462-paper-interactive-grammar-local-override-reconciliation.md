@@ -1,6 +1,6 @@
 # VW-462｜交互建筑语法与自由建造：结构变化下失效修改的安全重绑定
 
-状态：READY（由所有者指派后领取）
+状态：PREP_REVIEWED（北京11:54根独验；限定离线，等待封装）
 固定产品main：`9b03fe4767bcee809bf2a7d79878bca23d84a215`（handlast/vector-world）。
 
 ## 来源与范围
@@ -47,3 +47,7 @@ Markus Lipp, Peter Wonka, Michael Wimmer (2008), *Interactive Visual Editing of 
 REVISE：旧跨楼伪lot已拒；真实同楼两候选的同一pending entry，select第一候选后再select第二候选均applied=true且原entry仍pending。需不可重放的终态与显式新事务，保留真实候选筛选。
 九份R2原件和报告10/10字节/SHA、9/9独立基线树及反向应用、原自测9/9（真实Node24/Three r180）；7个不涉及grammar的联合树 c38cec3a791957cc14b0cd4a3072291c58ace912，另加588八件 ea193a5ee2251f43c30411468aed345c936c6a7b；590不能直接共同应用，grammar.mjs:222冲突。保留旧反例真实修复及合法核心，独立定向4 REVISE、5 PARTIAL；GPU/浏览器/生产WAIT。
 详见[本批精准返工](../batches/helium-rework-r2-20261227-1050.md)。保留已证部分，不重写、不认定生产通过。
+
+
+## 2026-12-27 11:54 独立复验
+PREP_REVIEWED：同冲突候选重放被终态拒绝，旧反例过；只有限冲突选择接口。。证据与原件见[14项复验](../batches/profile-opening-rework-20261227-1154.md)。原生GPU/UI/实战 WAIT_INPUT。

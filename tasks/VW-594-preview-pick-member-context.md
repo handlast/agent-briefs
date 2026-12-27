@@ -1,6 +1,6 @@
 # VW-594｜真实点选返回当前LOD成员与编辑上下文
 
-状态：REVISE，优先级 P1。已获所有者授权的执行端按无重复认领状态领取。
+状态：PREP_REVIEWED（北京11:54根独验；限定离线，等待封装）
 
 #186 Raycaster r180；实际city/render.mjs 296–303 pickMember只返回id，过滤当前visible的block/street；bakeSector.memberAt映射当前启用索引。为编辑器提供最小真实选中记录（owner/member/明确场景及几何rev、active tier、真实hit.faceIndex、世界点/法线可用时），而非新眼睛权威或替换108/155。真两楼旋转、macro/detail切换、重建后旧pick、隐藏mesh、错索引/非目标host拒，明确不支持未纳入的实例/叶卡。
 
@@ -15,3 +15,6 @@ REVISE：真实Three射线命中box时，错误owner/伪memberAt/非法activeTie
 REVISE：旧错owner/非法tier/缺版本已拒；两个真实seed11/17的真实bake + 不属于该bake的BoxGeometry Mesh（同owner/rev），仍pick.ok=true且冒认nw_01/core/main。必须验证mesh.geometry与当前baked.geometry实际引用/索引绑定，并复跑旧例；不重复重写射线。
 593–604 R2独立证据：14/14附件字节/SHA吻合，12/12独立精确树和反向应用，联合tree 41f9f8f9bd407c60f38b3e93b34073283ee3f6e7，Node24真实Three r180联合39/39。根上轮12反例逐项复跑均消除；seed11/17独立真实bake→中心ray→真实构件→事件模型→coalescer最终(228,250)各一次。进一步发现4个具体阻塞：错误mesh/bake、release重入、start重入、视口外框误选。5 PREP_REVIEWED、3 PARTIAL、4 REVISE。不以事件模型冒充真实浏览器或实际几何提交。
 [本批验收](../batches/editor-input-r2-20261227-1058.md)。
+
+## 2026-12-27 11:54 独立复验
+PREP_REVIEWED：错BoxGeometry/当前baked引用校验反例通过；只真实bake绑定的pick，不代表原生屏幕UI。。证据与原件见[14项复验](../batches/profile-opening-rework-20261227-1154.md)。原生GPU/UI/实战 WAIT_INPUT。

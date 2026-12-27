@@ -1865,3 +1865,5 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | READY | VW-621 | [墙体内外不同材质的实际显示分层](tasks/VW-621-city-wall-inner-outer-finish-layers.md) |
 | WAIT_INPUT | VW-622 | [凹形分片后原表面身份与跨片纹理复用](tasks/VW-622-city-convex-pieces-surface-identity.md) |
 | WAIT_INPUT | VW-623 | [实际墙面分区的几何资源成本对照](tasks/VW-623-city-opening-partition-cost-baseline.md) |
+
+- 北京11:54 [14项独验](batches/profile-opening-rework-20261227-1154.md)：8旧返修有限通过，6新P1定向返工；15补丁联合29/29不等于真实UI/实战。先封装旧项，不重复造工具。

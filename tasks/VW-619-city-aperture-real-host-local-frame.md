@@ -1,6 +1,6 @@
 # VW-619｜实际门窗宿主与墙面局部坐标提取
 
-状态：READY，优先级 P1。由已获所有者授权执行端按无重复认领状态领取。
+状态：REVISE（北京11:54根独验；仅定向返修）
 
 seed11/17真实nw_01都有gf/front/doorTransom、doorStile及plinth/lintel，实际几何位置、中心不同。使用真实构件选择与确定性局部坐标/逆变换，明确tier、face、当前宿主几何版本、边界范围；实际成员ID作为引用而不是猜类型，仅明确提供的真实宿主；同时区别可编辑局部窗口候选与整楼仍有core堵住。用真实两樓、旋转不同面、变尺寸旧引用、伪宿主/面法线/错误边界/NaN独验。与177合法尺寸规则、590生成时标签、538端点不同，输出门窗分区实际调用的host frame。
 
@@ -9,3 +9,7 @@ seed11/17真实nw_01都有gf/front/doorTransom、doorStile及plinth/lintel，实
 
 ## 共同约束与交付
 固定 `c24d267347167d932f0bc8b84139ff7ddfd53852` / `031f1e56c44b5c59385326641c1f3e8a7841e388`。只做虚构游戏通用建筑编辑与静态预览，真实Three r180/district/grammar/bake的合法可调用源，不修改生产入口、权威实战/碰撞、现实工程/武器、不推main、不建远端分支、不自行派代理/外联。真实正例、至少3独立适用反例、历史失败复跑并尽可能实际联合，按[原合同](../HELIUM-SELF-CHECK.md)。交独立可应用纯文本patch、精确tree/SHA256/bytes、命令、实际输入输出、回退与限制。UI/显示像素/原生GPU等缺输入必须WAIT。所有者人工确认收件。
+
+
+## 2026-12-27 11:54 独立复验
+REVISE：lot/host nw_01传ne_01实际building及ne_01/gf/front/doorTransom，竟返回host nw_01。严格绑定真实building/member owner、版本，同一事实源，拒跨楼及伪造。。证据与原件见[14项复验](../batches/profile-opening-rework-20261227-1154.md)。原生GPU/UI/实战 WAIT_INPUT。
