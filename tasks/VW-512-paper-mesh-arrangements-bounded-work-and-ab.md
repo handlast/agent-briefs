@@ -27,3 +27,8 @@ Qingnan Zhou, Eitan Grinspun, Denis Zorin, Alec Jacobson (2016), *Mesh Arrangeme
 - [替换候选PR #3](https://github.com/handlast/vector-world/pull/3)，head `218dec9e3306d1460468eb0c879743143a762e69`；该任务独立SHA/bytes/候选tree/新增文件manifest精确核对。
 - 伪record_sha256='not-a-hash'、伪state_sha256='fake'、伪B='changed'、复制A1改run_id仍返回A1=A2/B不同/独立=True；必须真实完整重新捕获并绑定源/实际缓冲。
 - 保留已修正功能、维持P0/REVISE；离线范围，GPU/实战WAIT_INPUT。不合入，不自动重新派发。
+
+
+## 08:50 研究补证（不改变原状态/优先级）
+已有REVISE。旧471证实单节点10万边仍在1节点预算通过，有限类型也可别名；工作负载不能仅数成员、不能隐含性能优越，需实际遍历边、三角及字节，完整独立A/B/A对应真实源；无真实输出不能靠任意state_hash/run_id补。若结果相同可停止下游重算，但必须有实际同一来源/值/版本等价与独立全量基准。
+[三源与原接口实际反例](../batches/research-20261228-0850-dependency-closure-and-work-budget.md)。仅现存任务备料。

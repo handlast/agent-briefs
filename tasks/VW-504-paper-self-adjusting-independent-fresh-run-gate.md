@@ -27,3 +27,8 @@ A1/A2不同进程或独立状态；B与C有实际非零差；故意丢失动态�
 - [替换候选PR #3](https://github.com/handlast/vector-world/pull/3)，head `218dec9e3306d1460468eb0c879743143a762e69`；该任务独立SHA/bytes/候选tree/新增文件manifest精确核对。
 - run_gate(sequence=[])返回passed=True/0 revisions；只A1也passed=True/1 revision。须拒缺B/C/A2、非法顺序、零覆盖和重复revision，验证真正四步。
 - 保留已修正功能、维持P0/REVISE；离线范围，GPU/实战WAIT_INPUT。不合入，不自动重新派发。
+
+
+## 08:50 研究补证（不改变原状态/优先级）
+已有REVISE，不重复派。Bazel文档说明未登记真实读取的增量计算不可靠，必须从实际生成器→编译/眼睛/显示消费者追证依赖，只有真正恢复和独立全量重算对照才可认为等价；空/单阶段此前失效反例保留。A1/B/C/A2或明确合法序列须真实数据、变动耗费节点及实际边数、未选楼不动；不要引用新规划候选自报当源生成器执行。
+[三源与原接口实际反例](../batches/research-20261228-0850-dependency-closure-and-work-budget.md)。仅现存任务备料。
