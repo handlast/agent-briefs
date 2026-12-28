@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**18:48｜直接拖动版已交付** [CREATIVE-DIRECT-1](batches/creative-direct-1-ui-feedback-20261228-1848.md)：去大面板，真实构件宽高厚手柄、材料、撤销，三轴实际预览且松手一次事务；Sol13+2，根真宽2.84→4.11→2.84，零异常/联网。归档0cdcd1d5 7/7，第二版HTML已发，等待玩家反馈；第一人称和角色WAIT，main不动。
+
 **18:40｜用户试玩后调整** [街角工坊真实入口与反馈](batches/creative-browser-1-real-playable-20261228-1839.md)：限定观察建造PASS，归档128a70be 8/8；根离线启动、原生Sol实际选中放置及厚0.72、长seed均通过，HTML已给用户。但用户明确不接受工程调参界面，要求Tiny Glade式场景直拖/简洁工具；原生Sol独立增量在途。第一人称/角色/存档等仍WAIT，674任务不变，main不动。
 
 **18:35** [第一人称花枝鼠Demo七件根与原生Sol独验](batches/helium-fp-demo-independent-sol-review-20261228-1835.md)：145/145正逆精确，但正常HTML不能启动（node:fs、/research404）；临时诊断出图全黑，第三视角未移动，已有件选中及存档几何偏移，具体REVISE。真实事务/种子/角色几何部分保留，原生GPU联机WAIT，Astra最小入口仍在途。674任务不变，main不动。

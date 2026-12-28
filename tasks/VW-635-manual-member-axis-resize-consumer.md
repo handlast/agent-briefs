@@ -38,3 +38,7 @@ REVISE：旧梯形、LOD/Float32反例拒，轴对齐实际联合正例可用；
 
 ## 2026-12-27 19:32 主人明确材质与厚度分离
 真实z改尺.02→.05、.6→.63四组保持材质与其余尺寸、undo精确；不重领。 [用户要求与4组真实复验](../batches/user-thickness-independent-material-20261227-1932.md)。原状态不变。
+
+
+## 18:48｜第二版实际用户反馈改动
+[CREATIVE-DIRECT-1真实入口](../batches/creative-direct-1-ui-feedback-20261228-1848.md)。仅已实际支持的场景拖拽、选中、颜色/三轴尺寸与撤销有效；未完范围仍REVISE/WAIT，保原有验收/优先级、不重领及改main。

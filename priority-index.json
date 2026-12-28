@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T18:40:00+08:00",
+  "updated_at": "2026-12-28T18:48:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "16eecffb836073f22f81e32d3277ad866ca78968",
@@ -1292,6 +1292,12 @@
       "kind": "creative_browser_first_user_playable_and_feedback",
       "condition": "Root and native Sol real UI limited pass; owner rejects form-based operation, prioritizes direct in-scene gesture/compact tool UI. Separate native Sol revision in progress; no new ID or main changes",
       "evidence": "batches/creative-browser-1-real-playable-20261228-1839.md"
+    },
+    {
+      "at": "2026-12-28T18:48:00+08:00",
+      "kind": "owner_feedback_direct_build_controls",
+      "condition": "Actual independent Sol 13+2, root real width drag/undo, true geometry draft and one board commit, new delivered HTML. Existing priority counts unchanged; no product main merge",
+      "evidence": "batches/creative-direct-1-ui-feedback-20261228-1848.md"
     }
   ],
   "research_priority_overrides": [
