@@ -58,3 +58,7 @@ VW-643 PARTIAL：实际街道布局、固定道路宽及树数等提取有用；
 ## 18:10｜所有者定向发布第一人称可玩建造Demo
 按[六包具体分工](../batches/helium-first-person-creative-demo-20261228-1810.md)复用原有接口，严格真实消费/8正12反及联合6正8反；原状态、已验范围及认领不变，缺依赖或实际浏览器标WAIT，不重复领，不改main。
 D/E/F实际复跑见[独立报告](../batches/helium-def-independent-review-20261228-1810.md)；新回件不等于原任务全过关。
+
+
+## 18:20｜三源与可玩Demo真实入口补证
+[源码/真实输入与验收](../batches/research-20261228-1820-first-person-creative-feedback.md)，沿18:10原工作包，只增可区分的实际消费验收，不重领或重写原工具；原状态、依赖、优先级不变。缺实际浏览器时WAIT，Dot补测，不推产品main。

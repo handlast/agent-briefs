@@ -40,3 +40,7 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 ## 18:04｜A/B/C三包四件真实独验
 shader真可见但方向sheen仍是UV标量近似，半物理光照不声称完整各向异性；底层sem与albedo必须按来源验证。 [89/89与真实隔离出图](../batches/helium-abc-material-real-consumer-independent-review-20261228-1804.md)。原范围与优先级保留，新增REVISE不冒充生产接入，不重复新增工具。
+
+
+## 18:20｜三源与可玩Demo真实入口补证
+[源码/真实输入与验收](../batches/research-20261228-1820-first-person-creative-feedback.md)，沿18:10原工作包，只增可区分的实际消费验收，不重领或重写原工具；原状态、依赖、优先级不变。缺实际浏览器时WAIT，Dot补测，不推产品main。

@@ -44,3 +44,7 @@
 
 ## 18:04｜A/B/C三包四件真实独验
 真实bake/shader底层新增已证但无正常入口、内外同涂和非法道路语义绕过需返修。真实PBR参照不等于已加载。 [89/89与真实隔离出图](../batches/helium-abc-material-real-consumer-independent-review-20261228-1804.md)。原范围与优先级保留，新增REVISE不冒充生产接入，不重复新增工具。
+
+
+## 18:20｜三源与可玩Demo真实入口补证
+[源码/真实输入与验收](../batches/research-20261228-1820-first-person-creative-feedback.md)，沿18:10原工作包，只增可区分的实际消费验收，不重领或重写原工具；原状态、依赖、优先级不变。缺实际浏览器时WAIT，Dot补测，不推产品main。

@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T18:10:00+08:00",
+  "updated_at": "2026-12-28T18:20:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "16eecffb836073f22f81e32d3277ad866ca78968",
@@ -1272,6 +1272,13 @@
       "vw": "680/681 plus 633/636/659/657, 624/625/626, 612/573/575, 641/642/643, 425",
       "condition": "Actual first-person creative build demo, six packages, 8+12− per code package, 6+8− joint; real browser and consumer evidence or WAIT; new P1 680–681 only; original WAIT and accepted scopes preserved",
       "evidence": "batches/helium-first-person-creative-demo-20261228-1810.md"
+    },
+    {
+      "at": "2026-12-28T18:20:00+08:00",
+      "kind": "first_person_creative_ui_public_source_research",
+      "vw": "680/681/613/575 621/671/431/434/643",
+      "condition": "Three original sources; true pointer lock lifecycle and single-camera ownership; retain old screens, do not duplicate ongoing Helium, true material/runtime and resource evidence; Astra High started minimal integration",
+      "evidence": "batches/research-20261228-1820-first-person-creative-feedback.md"
     }
   ],
   "research_priority_overrides": [

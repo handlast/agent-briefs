@@ -3,3 +3,7 @@
 固定产品main c24d267347167d932f0bc8b84139ff7ddfd53852 / tree 031f1e56c44b5c59385326641c1f3e8a7841e388，先核最新；手建从[合装真实工具链](https://github.com/handlast/vector-world/tree/6d02fe09e13c43eb79245e3866443f9b7091c061/archives/verified-tools/CONSOLIDATED-MAIN-CHAINS-1)的 forward.patch 精确得到 tree 926cd4e7fc78a058d4e16bbdd77a4cca14620be9；景观从公开 ART 60b086bf24ee2de539083231789032951184d3bb / 9c7ac29492ce8518ccd5242b0c2521561c07c578 及 LOOKDEV/MIRROR 独立归档（实际确认后选择；不盲叠）。仅虚构生活/自由建造演示、独立候选，不改生产、main或其它玩法，不另造游戏引擎。不得复制未获许可资源。分包独立、同一共享接口不并发修改；先认领并确认实际基线，已在途/完成跳过。
 硬验收：每个代码包至少8个独立正例、12个有针对性的反例，联合至少6正8反；原回归与适用历史反例真实复跑，禁止只测试新helper、自报哈希、自比同对象或手工伪A2。使用正常页面入口、真实输入事件、实际构件源/ID/版本与渲染缓冲、独立A1→B→回退/重新执行A2，未选对象不变。输入边界、重复事件/旧revision、cancel、退出指针锁、失焦、重载、非法材质/尺寸/源、资源释放、未知键至少覆盖适用项。无WebGL2仅交可复跑代码及命令并标WAIT_INPUT，不能拿模拟像素冒充；Dot另跑真实Chromium WebGL2（软件与原生GPU分开）。最终至少一个普通用户实际能启动的HTML入口或明确本地HTTP启动命令，控制说明、原始截图/操作日志（有则提交）、精确正逆patch/tree/SHA256/bytes、未通过及原因；用户验收前不推main。
 [工作包 B](../batches/helium-first-person-creative-demo-20261228-1810.md)
+
+
+## 18:20｜三源与可玩Demo真实入口补证
+[源码/真实输入与验收](../batches/research-20261228-1820-first-person-creative-feedback.md)，沿18:10原工作包，只增可区分的实际消费验收，不重领或重写原工具；原状态、依赖、优先级不变。缺实际浏览器时WAIT，Dot补测，不推产品main。
