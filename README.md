@@ -1,3 +1,5 @@
+> 02:20研究：[真实回执来源、重复请求和真实事务三源](batches/research-20261229-0220-real-command-receipt-origin.md)。三独立真实board同名版本不同身份；move回执无op字段、undo恢复旧head但revision递增；6条已有P0/P1/P2验收增量。407来源/674任务，main不动。
+
 > 02:20：[五材质实际建造音效有限通过](batches/creative-sound-1-independent-20261229-0220.md)。107/107、根/Sol真浏览器实际5次放置均异音，叠峰.24、撤销/静音不响、画面几何不漂移；外部音频关闭和公共helper误用增量验收，31/31归档，产品main不动。
 
 > 02:01：[夜间17件精确独验与返工](batches/helium-night-seventeen-independent-review-20261229-0201.md)。五批22原附件、17 patch、3组正逆、368/368原测试（含14旧兄弟）过；独立真消费者发现多个假通过，5种真实音色有限内核择优Astra合装，其他精准返工；39/39隔离归档，main不动。

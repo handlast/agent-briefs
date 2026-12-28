@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T02:01:00+08:00",
+  "updated_at": "2026-12-29T02:20:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "bc54b6810e88f5c43932cdf0962ae79068c6af18",
@@ -1386,6 +1386,12 @@
       "kind": "helium_seventeen_night_independent_review",
       "condition": "17 patches, 22 technical originals, 3 exact reverse trees, 368 original test scenarios incl. 14 old siblings. Independent counterexamples retained; original five PCM profiles chosen for narrowly scoped Astra sound integration. No rank or new ID changes.",
       "evidence": "batches/helium-night-seventeen-independent-review-20261229-0201.md"
+    },
+    {
+      "at": "2026-12-29T02:20:00+08:00",
+      "kind": "actual_commit_receipt_source_and_intent",
+      "condition": "Real three board sources and actual move/undo/copy operation receipt, precise existing acceptance, no new IDs, no rank or status upgrades.",
+      "evidence": "batches/research-20261229-0220-real-command-receipt-origin.md"
     }
   ],
   "research_priority_overrides": [
@@ -1561,29 +1567,40 @@
     "status": "OWNER_MANUAL_DISPATCH; no acceptance or priority change"
   },
   "latest_research_dispatch": {
-    "at": "2026-12-29T01:50:00+08:00",
-    "path": "batches/research-20261229-0150-vegetation-life-and-shape.md",
+    "at": "2026-12-29T02:20:00+08:00",
+    "path": "batches/research-20261229-0220-real-command-receipt-origin.md",
     "source_range": [
-      402,
-      404
+      405,
+      407
     ],
-    "source_total": 404,
+    "source_total": 407,
     "reused_vw": [
-      328,
-      329,
-      643,
-      645,
-      432,
-      563,
-      565,
-      582,
+      636,
+      637,
+      638,
+      174,
+      175,
+      176,
+      179,
+      457,
+      460,
+      462,
       424,
       425,
-      464
+      464,
+      472,
+      488,
+      504,
+      512,
+      187,
+      393,
+      430,
+      573,
+      575
     ],
     "new_vw_ids": 0,
     "detail_slices": 6,
-    "status": "ACCEPTANCE_SUPPLEMENT / P2 328-329 owner manual, existing in-flight no duplicates"
+    "status": "ACCEPTANCE_SUPPLEMENT / existing in-flight no duplicate claims"
   },
   "abc_closure_receipt": {
     "at": "2026-12-29T00:30:00+08:00",
