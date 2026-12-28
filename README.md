@@ -1,3 +1,5 @@
+> 20:35：Sol 实测五份返修 116/116，A/C 有限保留、B/D/E 三包6编号明确返工。[最新任务批次](batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。不增加编号；所有者已授权。
+
 > 20:27：[Tiny Glade 穿模、接缝与公开证据逐任务挂靠](batches/tiny-glade-intersection-acceptance-20261228-2027.md)。扩充现有关系/开口/屋顶实际验收，无重复编号。
 
 > 2026-12-28 20:20：系统材质-构件研究 #390–392 与移动端交互、几何实证进展：[本批记录](batches/research-20261228-2020-material-geometry.md)。累计392来源、674任务；复用已有编号，未改产品 main。

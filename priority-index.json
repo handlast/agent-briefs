@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T19:45:00+08:00",
+  "updated_at": "2026-12-28T20:35:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "bc54b6810e88f5c43932cdf0962ae79068c6af18",
@@ -1424,28 +1424,28 @@
     }
   ],
   "latest_receipt_overlay": {
-    "received": "2026-12-28T19:32:37+08:00",
-    "review": "batches/helium-gridless-material-independent-review-20261228-1937.md",
+    "received": "2026-12-28T19:58:33+08:00",
+    "review": "batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md",
     "status_groups": [
-      {
-        "ids": [
-          187,
-          393,
-          430
-        ],
-        "status": "LIMITED_PREP"
-      },
       {
         "ids": [
           431,
           434
         ],
-        "status": "PARTIAL"
+        "status": "LIMITED_PREP"
       },
       {
         "ids": [
           621,
-          671,
+          671
+        ],
+        "status": "PREP_REVIEWED"
+      },
+      {
+        "ids": [
+          187,
+          393,
+          430,
           659,
           633,
           636
@@ -1454,8 +1454,8 @@
       }
     ],
     "pending": [],
-    "next_dispatch": "batches/helium-player-building-priority-20261228-1937.md",
-    "statistics": "batches/task-statistics-20261228-1937.md",
-    "previous_review": "batches/helium-sun-and-shared-surface-rev2-review-20261228-1943.md"
+    "next_dispatch": "batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md",
+    "previous_review": "batches/helium-gridless-material-independent-review-20261228-1937.md",
+    "statistics": "batches/task-statistics-20261228-1937.md"
   }
 }

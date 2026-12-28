@@ -36,3 +36,6 @@ GPU Gems真实三投影参考，限石/水泥等非定向面，木/拉丝保局�
 
 ## 2026-12-28 19:37｜新回执独验及精准调度
 **最新增量 LIMITED_PREP**：独立可应用树3be4d65453546f1fb5d46a9e8fe01193b7aae9ae/回退精准；6/6，真实局部木纹横移、竖移、旋转综合最大aUv差6.67e-16。现有创作事务CREATE_FIELDS不接uvAnchor，未接实际玩家操作，因此仅有限准备、不重复内核。 [验收记录](../batches/helium-gridless-material-independent-review-20261228-1937.md)。 [19:37 定向工作包](../batches/helium-player-building-priority-20261228-1937.md)。不改变旧有限验收范围和产品main，不修改现有UI，与Sol地板修复不重复。
+
+## 2026-12-28 20:35｜Sol 独验返修调度
+**最新增量 REVISE**：B：真实board move后adapter.undo错删锚点，旧预览在锚点更新后仍可提交；显式world移动后撤销变local，UV差0.397312。合法bark copy先写后抛且revision变化。必须真实同一原子事务、版本和恢复。 [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。

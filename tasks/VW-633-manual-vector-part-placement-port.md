@@ -72,3 +72,6 @@ VW-633：过去height1e100拒、局部baseY精度检查有用，新增正常范�
 
 ## 2026-12-28 19:37｜新回执独验及精准调度
 **最新增量 REVISE**：有限数输入rayOrigin.y=1e308/host.y=-1e308产生hit:true及NaN横纵坐标/Infinity距离；实际水平面适配只接外传AABB常量，没有真宿主身份/版本/旋转后有限边界验证。Sol正在基于真实可玩入口修地板顶面，Helium仅修独立通用适配边界并等待合装，不碰app。 [验收记录](../batches/helium-gridless-material-independent-review-20261228-1937.md)。 [19:37 定向工作包](../batches/helium-player-building-priority-20261228-1937.md)。不改变旧有限验收范围和产品main，不修改现有UI，与Sol地板修复不重复。
+
+## 2026-12-28 20:35｜Sol 独验返修调度
+**最新增量 REVISE**：E：极端有限溢出拒绝修复保留；真实45°板4×2的AABB空角(2,2)误hit=true、Three Raycaster实际0；不存在hostId/version亦误接受，必须从真实board验证源身份/版本/代际与真实多边形。 [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。

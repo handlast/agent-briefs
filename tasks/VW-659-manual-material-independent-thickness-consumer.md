@@ -67,3 +67,6 @@ MANUAL-PART-1真实包已归档。659不另造账本，不与636同时修改其�
 
 ## 2026-12-28 19:37｜新回执独验及精准调度
 **最新增量 REVISE**：实际旧端口MAX_DIM_M=1000且可创建深9m；新目录直接拒9m作为>8限制，造成独立合法参数不一致。复用真实合同及实际部件消费；不新增不明厚度限制，不承诺任意极端有效。 [验收记录](../batches/helium-gridless-material-independent-review-20261228-1937.md)。 [19:37 定向工作包](../batches/helium-player-building-priority-20261228-1937.md)。不改变旧有限验收范围和产品main，不修改现有UI，与Sol地板修复不重复。
+
+## 2026-12-28 20:35｜Sol 独验返修调度
+**最新增量 REVISE**：D：9m通过，但499.99/500m通过、500.01/1000m真实port拒绝INVALID_SOURCE_SPAN；目录声称共享1000m合同不实，需对齐创建/移动/resize实际合同，不新定硬编码限。 [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。

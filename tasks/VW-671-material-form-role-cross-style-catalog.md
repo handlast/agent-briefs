@@ -60,3 +60,6 @@
 
 ## 2026-12-28 19:37｜新回执独验及精准调度
 **最新增量 REVISE**：同一真实棱柱木材与全域wood语义覆盖的aUv不一致：faceBasis仍用旧sem；道路paint仅限制semOverride，albedoOverride=[1,0,0]实际改变aCol。必须明确材质基材与显示域，完整保护禁止覆盖的两种属性及内外套件，不让饰面覆盖真实洞。 [验收记录](../batches/helium-gridless-material-independent-review-20261228-1937.md)。 [19:37 定向工作包](../batches/helium-player-building-priority-20261228-1937.md)。不改变旧有限验收范围和产品main，不修改现有UI，与Sol地板修复不重复。
+
+## 2026-12-28 20:35｜Sol 独验返修调度
+**最新增量 PREP_REVIEWED**：C：六种world/local×all/inner/outer真实UV逐值差0；三类road override全拒；真旋转墙洞孔中心0 hit、实体2 hit，仅离线显示验收，不推main。 [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。

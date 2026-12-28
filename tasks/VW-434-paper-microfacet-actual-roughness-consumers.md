@@ -56,3 +56,6 @@ shader真可见但方向sheen仍是UV标量近似，半物理光照不声称完�
 
 ## 2026-12-28 19:37｜新回执独验及精准调度
 **最新增量 PARTIAL_VISUAL / 434原REVISE**：独立实际软件Chromium WebGL2同机位A/B/A，8程序、18 draw、37476城市三角均相同，GL 0，无网络/页面错误，A1/A2像素完全一致，B变化限街景顶部区域。场景旧手建仍平涂，未有四材料同反照率的实际消费者像素证据；新增反序smoothstep(.05,.018,...)在GLSL中边界顺序不合法，需改定义明确形式和真实近远比较。不能宣称改善效果或真GPU。 [验收记录](../batches/helium-gridless-material-independent-review-20261228-1937.md)。 [19:37 定向工作包](../batches/helium-player-building-priority-20261228-1937.md)。不改变旧有限验收范围和产品main，不修改现有UI，与Sol地板修复不重复。
+
+## 2026-12-28 20:35｜Sol 独验返修调度
+**最新增量 LIMITED_PREP**：A：此次反序smoothstep修复在软件WebGL2同机位A/B/A像素相同，GL0，有限正确性通过；不证明视觉优化，另一个反序line149留独立欠账。 [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。
