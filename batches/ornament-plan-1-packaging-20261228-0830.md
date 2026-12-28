@@ -1,0 +1,3 @@
+# ORNAMENT-PLAN-1 第25套独立工具
+第25套 ORNAMENT-PLAN-1 独验。578/579/581限定PLAN_ONLY，根107项（9+19、9+14、9+18、11+18），额外seed73宏真实signFace、79 detail真实frameT0，三锁、圆64边界、7实际CPU线层及14释放事件/二次不重，取消及布局变更旧源拒，两楼七缓冲不动。真实饰件候选可调用，几何写回/像素/GPU/生产/旧425/580接缝WAIT；不重领、不变优先级和主线。
+候选树a5fce9734d0dcbfbe28141cf295e5a861d74c38d，LAYOUT基线e0772e7d32e22e784743c3cb3f2dce0249c51dbf，精确逆回干净main。子任务12真实样本、7前置及22旧脚本通过（本轮根独验107及两新种子）。archive e699afa8e8c0b9f9f14ed4fbe61e8b0e7e807995/tree 0fc1baf62a631b00ab269d66917fa3ca66d8f851 9/9；[GUIDE](https://github.com/handlast/vector-world/blob/archive/verified-tools/archives/verified-tools/ORNAMENT-PLAN-1/GUIDE.md)。实际5h82%周97%，下一片580真实边对齐，已备真实反例，不重做候选拟合。
