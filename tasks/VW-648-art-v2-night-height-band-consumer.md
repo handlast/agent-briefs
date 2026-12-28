@@ -30,3 +30,6 @@ R3原假短mask拒、切换部分正常；多seed恢复4/6，合法真源无lot/
 
 ## 23:00 联合工具独验归档
 真实共同源 34/34及额外六楼12分叉，昼夜与色调独立切换恢复，无真实像素一律WAIT。第九套[可用工具](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/STYLE-SOURCE-1)，[报告](../batches/style-source-1-recovered-20261227-2300.md)。限静态属性可用P1 PARTIAL，不复领此范围。真实屏幕/生产仍待验。
+
+## 12:44 所有者派发画面表现学习批（复用原号）
+最后实际昼暮夜同机位联合截图，对已有显示值做配方，不重做静态亮窗接口。 [六包与公开资料](../batches/helium-visual-lookdev-learning-20261228-1244.md)。原优先级/验收状态不变，已有在途跳过，未证真屏幕保持WAIT，不碰生产。

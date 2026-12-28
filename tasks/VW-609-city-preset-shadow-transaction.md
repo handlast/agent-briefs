@@ -22,3 +22,6 @@ REVISE：真实旧Three texture dispose监听异常使applyPresetAtomic抛错但
 
 ## 2026-12-27 13:40 根独验
 VW-609 PREP_REVIEWED（限实际静态Three原子切换）：6/6原测含实际旧纹理dispose监听抛错，已明确committed=true与cleanupError，旧坏载荷测试仍过。GPU/原生界面WAIT。。详[20项独验](../batches/helium-20-rework-g3-20261227-1340.md)；保持真实GPU/UI/生产WAIT，不推产品main，不重复派现有号。
+
+## 12:44 所有者派发画面表现学习批（复用原号）
+仅复用已验原子切换、释放和实际回退，不重复领取静态工具；阴影实测包配合原有消费者。 [六包与公开资料](../batches/helium-visual-lookdev-learning-20261228-1244.md)。原优先级/验收状态不变，已有在途跳过，未证真屏幕保持WAIT，不碰生产。

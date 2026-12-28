@@ -35,3 +35,6 @@ VW-632：R3另复制了整份StylePackRegistry到vw632StyleRef，实际传626的
 
 ## 2026-12-27 16:40 联合返修根独验
 PREP_REVIEWED（有限离线能力表）真实city.setPreset及4块54852三角七缓冲检查，通过并明确UNCONSUMED_BY_STOCK_CREATE_CITY；天气不支持。以后实接风格是独立既有任务，不能将此能力表冒充风格切换。 详[六项真复验](../batches/manual-style-eye-six-rework-20261227-1640.md)。不推产品main，不新编号。
+
+## 12:44 所有者派发画面表现学习批（复用原号）
+现有真实day/dusk预设上试验太阳、天空/地面填充、空气透视和曝光，不新天气系统，不重做有限能力表。 [六包与公开资料](../batches/helium-visual-lookdev-learning-20261228-1244.md)。原优先级/验收状态不变，已有在途跳过，未证真屏幕保持WAIT，不碰生产。

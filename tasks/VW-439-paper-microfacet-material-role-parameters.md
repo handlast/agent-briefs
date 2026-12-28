@@ -20,3 +20,6 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 ## 2026-12-25 17:11 独立复验：REVISE
 固定10a9fb36，原1/1与精确SHA/bytes/tree匹配。原1/1；真三都市1802件16实际角色，字面4候选仅concrete+glass=263/1802配，brick/brushed_metal无实际role→sem适配。实际city混凝土 .86/.04、玻璃 .09/.24/.06、金属 .36/.34/.62，与候选参数定义不同且实际为经验pow非GGX。候选参数美术草稿非校准；需真实角色/材质槽/合法参数映射、拒不认识的角色和bool/None，玻璃透射不混同反射，保持实际源属性并分别标现行/候选。 仅按该编号补实证、不改生产或推送，真实GPU与实战WAIT_INPUT，交原始独立文本patch。
+
+## 12:44 所有者派发画面表现学习批（复用原号）
+从真实角色和已有粗糙度/高光/skyEnv出发做真实近景比较，保留源属性，未知角色不得硬套。 [六包与公开资料](../batches/helium-visual-lookdev-learning-20261228-1244.md)。原优先级/验收状态不变，已有在途跳过，未证真屏幕保持WAIT，不碰生产。

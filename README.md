@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**12:44** [Helium画面表现学习六包](batches/helium-visual-lookdev-learning-20261228-1244.md)：公开Three.js开发示例、Mini Worlds等，复用10原号，现有真实材质、日光/雾/阴影与构图，最后联合可选预设；各包独立A/B/A。与12:20聚落前置并行，不再独立造工具、不推产品main。672登记与优先级不变。
+
 **12:20** [Helium真实消费者前置六包](batches/helium-real-settlement-consumer-prep-20261228-1220.md)，用户明确继续派发：660/673、223/224、465/469、676、677、664共9原号。优先公共空地实际不建楼与同源坡路，不新增独立校验器。 [三源](batches/research-20261228-1220-semantic-ground-geometry-consumption.md)341编号、672任务，631/674/675/679仍WAIT。
 
 **12:18** [聚落11份补丁两批独验](batches/helium-settlement-eleven-independent-review-20261228-1218.md)：220/220，全部精确应用逆回；4 PARTIAL/7 REVISE，真实公共地块仍生成实体、菜地穿进core、源未绑定。先统一真实坡街及公共地块消费，不再堆独立工具，672号不变。

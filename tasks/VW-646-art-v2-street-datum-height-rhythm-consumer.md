@@ -26,3 +26,6 @@ R3三seed90栋474压扁归零，保留。真实变高后464实例、197光源、
 
 ## 23:16 R4 独立验收
 真实90/90 stock原字段不变、0压扁、464实例197光源233遮挡同步，实际CPU三组下游验证与10楼示例过关，独立正反树精确。[第十套归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/DISTRICT-DATUM-1)，[根报告](../batches/district-datum-r4-review-20261227-2316.md)。限定PARTIAL勿再领取静态范围，真实生产/屏幕仍WAIT。
+
+## 12:44 所有者派发画面表现学习批（复用原号）
+复用已归档静态基准线成果，不重复领取，通过真实展示观察现有不同高度的街段层次。 [六包与公开资料](../batches/helium-visual-lookdev-learning-20261228-1244.md)。原优先级/验收状态不变，已有在途跳过，未证真屏幕保持WAIT，不碰生产。

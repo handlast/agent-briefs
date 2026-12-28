@@ -33,3 +33,6 @@ R3伪toneBase已拒；真多seed恢复仅4/6，同ID合法改色6/6错恢复，�
 
 ## 23:00 联合工具独验归档
 真实共同源 34/34及额外六楼12分叉，显式新色/版本独立恢复、跨源拒。第九套[可用工具](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/STYLE-SOURCE-1)，[报告](../batches/style-source-1-recovered-20261227-2300.md)。限静态属性可用P1 PARTIAL，不复领此范围。真实屏幕/生产仍待验。
+
+## 12:44 所有者派发画面表现学习批（复用原号）
+最后联合显示成果可选预设，依实际前置；复用STYLE-SOURCE-1，不重做色板/归档。 [六包与公开资料](../batches/helium-visual-lookdev-learning-20261228-1244.md)。原优先级/验收状态不变，已有在途跳过，未证真屏幕保持WAIT，不碰生产。
