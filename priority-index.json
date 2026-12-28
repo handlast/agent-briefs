@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T07:10:00+08:00",
+  "updated_at": "2026-12-29T07:20:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "10731353108468ed1adb1523eadd64938a746fb3",
+    "briefs_commit": "f0b3c7b82780e8808cd627046b465c324d1adc93",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1621,23 +1621,24 @@
     "status": "OWNER_MANUAL_DISPATCH; no acceptance or priority change"
   },
   "latest_research_dispatch": {
-    "at": "2026-12-29T06:50:00+08:00",
-    "path": "batches/research-20261229-0650-creative-camera-access.md",
+    "at": "2026-12-29T07:20:00+08:00",
+    "path": "batches/research-20261229-0720-material-end-envelope.md",
     "source_range": [
-      432,
-      434
+      435,
+      437
     ],
-    "source_total": 434,
+    "source_total": 437,
     "reused_vw": [
-      597,
-      598,
-      603,
-      593,
-      599,
+      635,
       613,
-      680,
-      604,
-      600,
+      671,
+      659,
+      656,
+      637,
+      638,
+      640,
+      657,
+      658,
       424,
       425,
       464,
@@ -1648,7 +1649,7 @@
     ],
     "new_vw_ids": 0,
     "detail_slices": 6,
-    "status": "ACCEPTANCE_SUPPLEMENT / actual camera access and focal target; existing claims protected"
+    "status": "ACCEPTANCE_SUPPLEMENT / actual logical vs occupied terminal envelope; no change to priorities and claims"
   },
   "abc_closure_receipt": {
     "at": "2026-12-29T00:30:00+08:00",

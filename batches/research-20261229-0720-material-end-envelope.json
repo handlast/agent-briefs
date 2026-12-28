@@ -1,0 +1,1527 @@
+[
+  {
+    "recipe": "slats",
+    "axis": "widthM",
+    "A": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.82,
+            0.18
+          ],
+          [
+            0.82,
+            0.18
+          ],
+          [
+            0.82,
+            1.38
+          ],
+          [
+            -0.82,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.64,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "slats"
+        }
+      },
+      "revision": 11,
+      "depth": 11,
+      "version": 11,
+      "bounds": {
+        "physicalX": [
+          -0.8199999928474426,
+          0.8199999928474426
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.82,
+          0.82
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        7.152557324197062e-09,
+        4.76837147544984e-09
+      ],
+      "children": 6,
+      "triangles": 72,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "dd0d812cc688fe2df8f1605a705988e63c5b997444cad724fce704966434758f",
+        "7274345239d8724aa35064d9953b825e028c43c3a8f803d8b312686b6e55c61b",
+        "fc75f791fbdc2ef85fb0d1550ee71087749475a4bfb9ac35a304f058844f7cf5",
+        "dbf225c5c1b2d990e06c06175f4dedeb7f0ef8e207da2ba384980a55ccebece9",
+        "b3e46c59a08ffa7554583405e361648813e6ff9b579453bad8d26ff6d0eac5bc",
+        "7afe6b29afff76a3e576020b0a686c142ad22b1220f5e388dfb10fafdb07026b"
+      ],
+      "ui": "柜台 · 1.64 × 1.2 × 0.18 m",
+      "footer": "构法已更新 · 保留材质、尺寸和构件身份",
+      "gl": 0,
+      "recordsHash": "c2a33940d38fe6e6885a7a513cea520fbc2b6ca8831af3c3ca3615b8d49c2d02"
+    },
+    "B": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.895,
+            0.18
+          ],
+          [
+            0.895,
+            0.18
+          ],
+          [
+            0.895,
+            1.38
+          ],
+          [
+            -0.895,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.79,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "slats"
+        }
+      },
+      "revision": 12,
+      "depth": 12,
+      "version": 12,
+      "bounds": {
+        "physicalX": [
+          -0.8949999809265137,
+          0.7450000047683716
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.895,
+          0.895
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        0.14999999523162844,
+        4.76837147544984e-09
+      ],
+      "children": 6,
+      "triangles": 72,
+      "positiveRay": 1,
+      "tailRay": {
+        "axis": "x",
+        "point": [
+          0.8200000023841858,
+          0.7799999999999999
+        ],
+        "hits": 0
+      },
+      "bufferHashes": [
+        "f5a9c068d291dee7bf947817298ed98b2af6f7d66ec92cafd96d76d5e1b306cd",
+        "7274345239d8724aa35064d9953b825e028c43c3a8f803d8b312686b6e55c61b",
+        "fc75f791fbdc2ef85fb0d1550ee71087749475a4bfb9ac35a304f058844f7cf5",
+        "a5ee785ea65c4d7b46e2e3606a6d846ce02e13e4d54cef43dbf283f74cc5da6e",
+        "b3e46c59a08ffa7554583405e361648813e6ff9b579453bad8d26ff6d0eac5bc",
+        "7afe6b29afff76a3e576020b0a686c142ad22b1220f5e388dfb10fafdb07026b"
+      ],
+      "ui": "柜台 · 1.79 × 1.2 × 0.18 m",
+      "footer": "宽度已更新 · 1.79 米",
+      "gl": 0,
+      "recordsHash": "9f28c04935fb69a11bf6e59ac6a145f03f4ce03bdf2ea679499f0a37a1c05855"
+    },
+    "A2": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.82,
+            0.18
+          ],
+          [
+            0.82,
+            0.18
+          ],
+          [
+            0.82,
+            1.38
+          ],
+          [
+            -0.82,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.64,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "slats"
+        }
+      },
+      "revision": 13,
+      "depth": 11,
+      "version": 11,
+      "bounds": {
+        "physicalX": [
+          -0.8199999928474426,
+          0.8199999928474426
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.82,
+          0.82
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        7.152557324197062e-09,
+        4.76837147544984e-09
+      ],
+      "children": 6,
+      "triangles": 72,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "dd0d812cc688fe2df8f1605a705988e63c5b997444cad724fce704966434758f",
+        "7274345239d8724aa35064d9953b825e028c43c3a8f803d8b312686b6e55c61b",
+        "fc75f791fbdc2ef85fb0d1550ee71087749475a4bfb9ac35a304f058844f7cf5",
+        "dbf225c5c1b2d990e06c06175f4dedeb7f0ef8e207da2ba384980a55ccebece9",
+        "b3e46c59a08ffa7554583405e361648813e6ff9b579453bad8d26ff6d0eac5bc",
+        "7afe6b29afff76a3e576020b0a686c142ad22b1220f5e388dfb10fafdb07026b"
+      ],
+      "ui": "柜台 · 1.64 × 1.2 × 0.18 m",
+      "footer": "已撤销上一步",
+      "gl": 0,
+      "recordsHash": "c2a33940d38fe6e6885a7a513cea520fbc2b6ca8831af3c3ca3615b8d49c2d02"
+    },
+    "err": [],
+    "external": []
+  },
+  {
+    "recipe": "thinRibs",
+    "axis": "widthM",
+    "A": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.575,
+            0.18
+          ],
+          [
+            0.575,
+            0.18
+          ],
+          [
+            0.575,
+            1.38
+          ],
+          [
+            -0.575,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.15,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "thinRibs"
+        }
+      },
+      "revision": 11,
+      "depth": 11,
+      "version": 11,
+      "bounds": {
+        "physicalX": [
+          -0.574999988079071,
+          0.574999988079071
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.575,
+          0.575
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        1.1920928910669204e-08,
+        4.76837147544984e-09
+      ],
+      "children": 5,
+      "triangles": 60,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "01835f0fefc7bfc42a9a448888683a3b2f88111597ae019c90ca085b83ba727d",
+        "5e7625d6f15df633d7848c5cfc265efb5ee2301cd93597dbe07dbbc0d5a11738",
+        "b9e893d41bbf7300fa035b1693eb96b326cd5d0a4cb9b97d05dd2a6de1698656",
+        "783bfbeedff035f5fa2b133246381aafa2311b1280646b1276c377867ba1f749",
+        "bca39f7f9298e2edd8abbb49f5fde560a4b0b530d0e18dcfb1b7bfeff4d895d9",
+        "ec2d8ad54cb27e2e847c553012007d17f333e722086509e93adaab1bde580260"
+      ],
+      "ui": "柜台 · 1.15 × 1.2 × 0.18 m",
+      "footer": "构法已更新 · 保留材质、尺寸和构件身份",
+      "gl": 0,
+      "recordsHash": "0586b97243e13bc6cb6fe47af6f2f7c32d9b2c4c9324eafaa10007bfad8037c3"
+    },
+    "B": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.66,
+            0.18
+          ],
+          [
+            0.66,
+            0.18
+          ],
+          [
+            0.66,
+            1.38
+          ],
+          [
+            -0.66,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.32,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "thinRibs"
+        }
+      },
+      "revision": 12,
+      "depth": 12,
+      "version": 12,
+      "bounds": {
+        "physicalX": [
+          -0.6600000262260437,
+          0.49000000953674316
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.66,
+          0.66
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        0.16999999046325687,
+        4.76837147544984e-09
+      ],
+      "children": 5,
+      "triangles": 60,
+      "positiveRay": 1,
+      "tailRay": {
+        "axis": "x",
+        "point": [
+          0.5750000047683717,
+          0.7799999999999999
+        ],
+        "hits": 0
+      },
+      "bufferHashes": [
+        "2f4a6a85f6da1266cba9a44043482bb834a0dfe8df5ca859ec8e4113d46aad2d",
+        "5e7625d6f15df633d7848c5cfc265efb5ee2301cd93597dbe07dbbc0d5a11738",
+        "b9e893d41bbf7300fa035b1693eb96b326cd5d0a4cb9b97d05dd2a6de1698656",
+        "27748fc4b596b88ae1d2fe0d1bd6244c4604c613c0ee6335ff1f6d0908ce746c",
+        "bca39f7f9298e2edd8abbb49f5fde560a4b0b530d0e18dcfb1b7bfeff4d895d9",
+        "ec2d8ad54cb27e2e847c553012007d17f333e722086509e93adaab1bde580260"
+      ],
+      "ui": "柜台 · 1.32 × 1.2 × 0.18 m",
+      "footer": "宽度已更新 · 1.32 米",
+      "gl": 0,
+      "recordsHash": "f902ff23930f8d6a1a64429c0d10cde92c6a1a4a96506364880237937b18e306"
+    },
+    "A2": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.575,
+            0.18
+          ],
+          [
+            0.575,
+            0.18
+          ],
+          [
+            0.575,
+            1.38
+          ],
+          [
+            -0.575,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.15,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "thinRibs"
+        }
+      },
+      "revision": 13,
+      "depth": 11,
+      "version": 11,
+      "bounds": {
+        "physicalX": [
+          -0.574999988079071,
+          0.574999988079071
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.575,
+          0.575
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        1.1920928910669204e-08,
+        4.76837147544984e-09
+      ],
+      "children": 5,
+      "triangles": 60,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "01835f0fefc7bfc42a9a448888683a3b2f88111597ae019c90ca085b83ba727d",
+        "5e7625d6f15df633d7848c5cfc265efb5ee2301cd93597dbe07dbbc0d5a11738",
+        "b9e893d41bbf7300fa035b1693eb96b326cd5d0a4cb9b97d05dd2a6de1698656",
+        "783bfbeedff035f5fa2b133246381aafa2311b1280646b1276c377867ba1f749",
+        "bca39f7f9298e2edd8abbb49f5fde560a4b0b530d0e18dcfb1b7bfeff4d895d9",
+        "ec2d8ad54cb27e2e847c553012007d17f333e722086509e93adaab1bde580260"
+      ],
+      "ui": "柜台 · 1.15 × 1.2 × 0.18 m",
+      "footer": "已撤销上一步",
+      "gl": 0,
+      "recordsHash": "0586b97243e13bc6cb6fe47af6f2f7c32d9b2c4c9324eafaa10007bfad8037c3"
+    },
+    "err": [],
+    "external": []
+  },
+  {
+    "recipe": "runningBond",
+    "axis": "height",
+    "A": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.9,
+            0.18
+          ],
+          [
+            0.9,
+            0.18
+          ],
+          [
+            0.9,
+            1.8399999999999999
+          ],
+          [
+            -0.9,
+            1.8399999999999999
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.8,
+          "depthM": 0.18,
+          "height": 1.66,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "runningBond"
+        }
+      },
+      "revision": 11,
+      "depth": 11,
+      "version": 11,
+      "bounds": {
+        "physicalX": [
+          -0.8999999761581421,
+          0.8999999761581421
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.840000033378601
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.9,
+          0.9
+        ],
+        "logicalY": [
+          0.18,
+          1.8399999999999999
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        2.384185793236071e-08,
+        -3.33786012163273e-08
+      ],
+      "children": 31,
+      "triangles": 372,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "89a702abfaf1041e037688bfa5e02435b32e0d1f56c297e4c27c1b43cfb32fa6",
+        "b63001f15169987134172bb399f7d6a9bab5bc79e1aaf636ce9c8d845d8e40c6",
+        "a411c4c3fdf10b05d01d7c9c9a47c578eae538804bbfa086fff5ce3047bdb100",
+        "14a79afb5da38f83d130646b0c0e7f05f9d18cac62ed684921fa6ad69858166d",
+        "61a249a98122c1400dca71e3c93c57a323115d644527cee9e874e8294b3b83e2",
+        "89a44b6a08103dbeae4c285b1f05e84899e5ee60aed431c7756bf3f6458c4f3c"
+      ],
+      "ui": "柜台 · 1.8 × 1.66 × 0.18 m",
+      "footer": "构法已更新 · 保留材质、尺寸和构件身份",
+      "gl": 0,
+      "recordsHash": "18228d05a91933fe06cb59b09dc587aea477c8fac831a6a93bc4010039d5952b"
+    },
+    "B": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.9,
+            0.18
+          ],
+          [
+            0.9,
+            0.18
+          ],
+          [
+            0.9,
+            1.855
+          ],
+          [
+            -0.9,
+            1.855
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.8,
+          "depthM": 0.18,
+          "height": 1.675,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "runningBond"
+        }
+      },
+      "revision": 12,
+      "depth": 12,
+      "version": 12,
+      "bounds": {
+        "physicalX": [
+          -0.8999999761581421,
+          0.8999999761581421
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.840000033378601
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.9,
+          0.9
+        ],
+        "logicalY": [
+          0.18,
+          1.855
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        2.384185793236071e-08,
+        0.014999966621398908
+      ],
+      "children": 31,
+      "triangles": 372,
+      "positiveRay": 1,
+      "tailRay": {
+        "axis": "y",
+        "point": [
+          -0.675,
+          1.8475000166893005
+        ],
+        "hits": 0
+      },
+      "bufferHashes": [
+        "89a702abfaf1041e037688bfa5e02435b32e0d1f56c297e4c27c1b43cfb32fa6",
+        "b63001f15169987134172bb399f7d6a9bab5bc79e1aaf636ce9c8d845d8e40c6",
+        "a411c4c3fdf10b05d01d7c9c9a47c578eae538804bbfa086fff5ce3047bdb100",
+        "14a79afb5da38f83d130646b0c0e7f05f9d18cac62ed684921fa6ad69858166d",
+        "61a249a98122c1400dca71e3c93c57a323115d644527cee9e874e8294b3b83e2",
+        "89a44b6a08103dbeae4c285b1f05e84899e5ee60aed431c7756bf3f6458c4f3c"
+      ],
+      "ui": "柜台 · 1.8 × 1.68 × 0.18 m",
+      "footer": "高度已更新 · 1.675 米",
+      "gl": 0,
+      "recordsHash": "5a188dace6f18312983167580ec9008d1fe60d7888ad74730dd3de0bcca7a8a1"
+    },
+    "A2": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.9,
+            0.18
+          ],
+          [
+            0.9,
+            0.18
+          ],
+          [
+            0.9,
+            1.8399999999999999
+          ],
+          [
+            -0.9,
+            1.8399999999999999
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.8,
+          "depthM": 0.18,
+          "height": 1.66,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "runningBond"
+        }
+      },
+      "revision": 13,
+      "depth": 11,
+      "version": 11,
+      "bounds": {
+        "physicalX": [
+          -0.8999999761581421,
+          0.8999999761581421
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.840000033378601
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.9,
+          0.9
+        ],
+        "logicalY": [
+          0.18,
+          1.8399999999999999
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        2.384185793236071e-08,
+        -3.33786012163273e-08
+      ],
+      "children": 31,
+      "triangles": 372,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "89a702abfaf1041e037688bfa5e02435b32e0d1f56c297e4c27c1b43cfb32fa6",
+        "b63001f15169987134172bb399f7d6a9bab5bc79e1aaf636ce9c8d845d8e40c6",
+        "a411c4c3fdf10b05d01d7c9c9a47c578eae538804bbfa086fff5ce3047bdb100",
+        "14a79afb5da38f83d130646b0c0e7f05f9d18cac62ed684921fa6ad69858166d",
+        "61a249a98122c1400dca71e3c93c57a323115d644527cee9e874e8294b3b83e2",
+        "89a44b6a08103dbeae4c285b1f05e84899e5ee60aed431c7756bf3f6458c4f3c"
+      ],
+      "ui": "柜台 · 1.8 × 1.66 × 0.18 m",
+      "footer": "已撤销上一步",
+      "gl": 0,
+      "recordsHash": "18228d05a91933fe06cb59b09dc587aea477c8fac831a6a93bc4010039d5952b"
+    },
+    "err": [],
+    "external": []
+  },
+  {
+    "recipe": "precast",
+    "axis": "widthM",
+    "A": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -1.1125,
+            0.18
+          ],
+          [
+            1.1125,
+            0.18
+          ],
+          [
+            1.1125,
+            1.38
+          ],
+          [
+            -1.1125,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 2.225,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "precast"
+        }
+      },
+      "revision": 11,
+      "depth": 11,
+      "version": 11,
+      "bounds": {
+        "physicalX": [
+          -1.1124999523162842,
+          1.1124999523162842
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -1.1125,
+          1.1125
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        4.768371586472142e-08,
+        4.76837147544984e-09
+      ],
+      "children": 4,
+      "triangles": 48,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "6467f940c96650c81a306bb9a95adbed88782045bf4c77328a8a8e81e66b9330",
+        "a2d2bbca682be0bf4fc185c54df5d23ae81acecb457612b930c318526530c942",
+        "8f601ff86fa22cabd1b5e8238920f0b0e1d4f81d62b9688d369fc1f7604413a0",
+        "5581c52ee7ac15efe7afad6bc80366207b7678c36c48c5b274771621eeeb834f",
+        "2118174b037685bbf08a9f1148ede3c9b363552ccd9ff25ab5f06a2b4058d95a",
+        "175d0d64ffbb19ae42b2602fdd2699af5a78545163bf3bb608dd4aebbe2f6585"
+      ],
+      "ui": "柜台 · 2.23 × 1.2 × 0.18 m",
+      "footer": "构法已更新 · 保留材质、尺寸和构件身份",
+      "gl": 0,
+      "recordsHash": "737f6995b6ca28ae73b332ffa9130bfbac1f91368607d4e51f0bb819a1659f8b"
+    },
+    "B": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -1.1225,
+            0.18
+          ],
+          [
+            1.1225,
+            0.18
+          ],
+          [
+            1.1225,
+            1.38
+          ],
+          [
+            -1.1225,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 2.245,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "precast"
+        }
+      },
+      "revision": 12,
+      "depth": 12,
+      "version": 12,
+      "bounds": {
+        "physicalX": [
+          -1.122499942779541,
+          1.1024999618530273
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -1.1225,
+          1.1225
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        0.02000003814697271,
+        4.76837147544984e-09
+      ],
+      "children": 4,
+      "triangles": 48,
+      "positiveRay": 1,
+      "tailRay": {
+        "axis": "x",
+        "point": [
+          1.1124999809265137,
+          0.58
+        ],
+        "hits": 0
+      },
+      "bufferHashes": [
+        "55dcbff702bb1f7af9345ed8a03e86651a1bc69fb59655706800d435bd834afa",
+        "a2d2bbca682be0bf4fc185c54df5d23ae81acecb457612b930c318526530c942",
+        "8f601ff86fa22cabd1b5e8238920f0b0e1d4f81d62b9688d369fc1f7604413a0",
+        "f098795b475404ec2ef9f5f33827ffc65ef692991eaa0cd5368a8fbb2f8838c4",
+        "2118174b037685bbf08a9f1148ede3c9b363552ccd9ff25ab5f06a2b4058d95a",
+        "175d0d64ffbb19ae42b2602fdd2699af5a78545163bf3bb608dd4aebbe2f6585"
+      ],
+      "ui": "柜台 · 2.25 × 1.2 × 0.18 m",
+      "footer": "宽度已更新 · 2.245 米",
+      "gl": 0,
+      "recordsHash": "5fa669dc56c8d55f54c354e5f26d3d7e0f80c6911a4a61076682424b701cf43f"
+    },
+    "A2": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -1.1125,
+            0.18
+          ],
+          [
+            1.1125,
+            0.18
+          ],
+          [
+            1.1125,
+            1.38
+          ],
+          [
+            -1.1125,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 2.225,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ],
+          "construction": "precast"
+        }
+      },
+      "revision": 13,
+      "depth": 11,
+      "version": 11,
+      "bounds": {
+        "physicalX": [
+          -1.1124999523162842,
+          1.1124999523162842
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -1.1125,
+          1.1125
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        4.768371586472142e-08,
+        4.76837147544984e-09
+      ],
+      "children": 4,
+      "triangles": 48,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "6467f940c96650c81a306bb9a95adbed88782045bf4c77328a8a8e81e66b9330",
+        "a2d2bbca682be0bf4fc185c54df5d23ae81acecb457612b930c318526530c942",
+        "8f601ff86fa22cabd1b5e8238920f0b0e1d4f81d62b9688d369fc1f7604413a0",
+        "5581c52ee7ac15efe7afad6bc80366207b7678c36c48c5b274771621eeeb834f",
+        "2118174b037685bbf08a9f1148ede3c9b363552ccd9ff25ab5f06a2b4058d95a",
+        "175d0d64ffbb19ae42b2602fdd2699af5a78545163bf3bb608dd4aebbe2f6585"
+      ],
+      "ui": "柜台 · 2.23 × 1.2 × 0.18 m",
+      "footer": "已撤销上一步",
+      "gl": 0,
+      "recordsHash": "737f6995b6ca28ae73b332ffa9130bfbac1f91368607d4e51f0bb819a1659f8b"
+    },
+    "err": [],
+    "external": []
+  },
+  {
+    "recipe": "solid",
+    "axis": "widthM",
+    "A": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.82,
+            0.18
+          ],
+          [
+            0.82,
+            0.18
+          ],
+          [
+            0.82,
+            1.38
+          ],
+          [
+            -0.82,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.64,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ]
+        }
+      },
+      "revision": 10,
+      "depth": 10,
+      "version": 10,
+      "bounds": {
+        "physicalX": [
+          -0.8199999928474426,
+          0.8199999928474426
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.82,
+          0.82
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        7.152557324197062e-09,
+        4.76837147544984e-09
+      ],
+      "children": 1,
+      "triangles": 12,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "40623cea6b1da9d51c87dcaa0c9e9a282127852225c745df5537f239a5822f4a",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "cb1deedaaf102e7e1c889a3ba34355dc72d7f61dad03cc36f8d1d414700a7a16",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "ui": "柜台 · 1.64 × 1.2 × 0.18 m",
+      "footer": "构法未变",
+      "gl": 0,
+      "recordsHash": "894872e1f903eaf24612ae680c9200239fd40564f91f35e234fe32bfd8439b59"
+    },
+    "B": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.895,
+            0.18
+          ],
+          [
+            0.895,
+            0.18
+          ],
+          [
+            0.895,
+            1.38
+          ],
+          [
+            -0.895,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.79,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ]
+        }
+      },
+      "revision": 11,
+      "depth": 11,
+      "version": 11,
+      "bounds": {
+        "physicalX": [
+          -0.8949999809265137,
+          0.8949999809265137
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.895,
+          0.895
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        1.907348634588857e-08,
+        4.76837147544984e-09
+      ],
+      "children": 1,
+      "triangles": 12,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "0cfb466839ddbbb95b9b3e08acbb4b86657b0719c8e86a2bb5ae5e79d754c154",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "a162f8b1dae2f812efbda905b087e2fa932246e4b0c8a2c8414d3216be064aa4",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "ui": "柜台 · 1.79 × 1.2 × 0.18 m",
+      "footer": "宽度已更新 · 1.79 米",
+      "gl": 0,
+      "recordsHash": "fe6378575552ba7c52c1779c7a68b0d06de46be3a138774bc001d134371ddc1f"
+    },
+    "A2": {
+      "selected": "corner/柜台",
+      "source": {
+        "id": "corner/柜台",
+        "role": "wood",
+        "color": 13797961,
+        "poly": [
+          [
+            -0.82,
+            0.18
+          ],
+          [
+            0.82,
+            0.18
+          ],
+          [
+            0.82,
+            1.38
+          ],
+          [
+            -0.82,
+            1.38
+          ]
+        ],
+        "z": [
+          -0.09,
+          0.09
+        ],
+        "origin": [
+          0,
+          0.56
+        ],
+        "yaw": 0,
+        "lod": "detail",
+        "seedVal": 0.1,
+        "meta": {
+          "yawRad": 0,
+          "widthM": 1.64,
+          "depthM": 0.18,
+          "height": 1.2,
+          "baseY": 0.18,
+          "origin": [
+            0,
+            0.56
+          ]
+        }
+      },
+      "revision": 12,
+      "depth": 10,
+      "version": 10,
+      "bounds": {
+        "physicalX": [
+          -0.8199999928474426,
+          0.8199999928474426
+        ],
+        "physicalY": [
+          0.18000000715255737,
+          1.3799999952316284
+        ],
+        "physicalZ": [
+          -0.09000000119209295,
+          0.08999997615814204
+        ],
+        "logicalX": [
+          -0.82,
+          0.82
+        ],
+        "logicalY": [
+          0.18,
+          1.38
+        ],
+        "logicalZ": [
+          -0.09,
+          0.09
+        ]
+      },
+      "gaps": [
+        7.152557324197062e-09,
+        4.76837147544984e-09
+      ],
+      "children": 1,
+      "triangles": 12,
+      "positiveRay": 1,
+      "tailRay": null,
+      "bufferHashes": [
+        "40623cea6b1da9d51c87dcaa0c9e9a282127852225c745df5537f239a5822f4a",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "cb1deedaaf102e7e1c889a3ba34355dc72d7f61dad03cc36f8d1d414700a7a16",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "ui": "柜台 · 1.64 × 1.2 × 0.18 m",
+      "footer": "已撤销上一步",
+      "gl": 0,
+      "recordsHash": "894872e1f903eaf24612ae680c9200239fd40564f91f35e234fe32bfd8439b59"
+    },
+    "err": [],
+    "external": []
+  }
+]
