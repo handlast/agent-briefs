@@ -35,3 +35,8 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 
 ## 2026-12-28 02:20 D组真实独立复验（REVISE）
 真实role/id不同字段分隔组合产生同签名3/3；改结构化类型与字段边界。 保留原7/7自测，见[三源及真缺口](../batches/research-20261228-0220-graph-signature-source-topology.md)，不重新发同号、不改main。
+
+
+## 2026-12-28 09:44 新版本独验：REVISE
+9/9原测通过，delimiter collision旧修复保留，但 {v:Date(0)} 和 {v:{}} 同SHA；稀疏 Array(1) 被接受，两个不同孤立 UTF-16 代理码经UTF8替换而同SHA。明确支持普通无原型/普通记录的精确字段、密实数组、合法字符串或可逆编码；拒绝非支持对象和循环/稀疏。仅候选索引，不作权威身份。
+[实际复验与精准返工](../batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)。原级别、旧成果可用范围保留，不将本轮新版本当PASS。

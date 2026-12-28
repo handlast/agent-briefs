@@ -17,3 +17,8 @@
 
 ## 2026-12-28 09:20 降重前置：三源与真实补丁
 [三源和真实diff核对](../batches/research-20261228-0920-module-boundaries-and-single-loader.md)：318 Sangal2005依赖矩阵、319 Node24明确入口、320 WHATWG模块映射。EDITOR累计与659独立两个文件新增正文189/247行完全相同；EDIT-INPUT index仅185→188行，新增共享视图检查导出，旧行保留，仍须共同调用。直接复用现有入口，不因路径重合重写原工具。586/587既有11件首阶段与新26件区分，Helium仅公开前置、禁止认领私有保留或已验范围；613/570只补真实跨消费者和模块身份证据。无新任务编号，原P级和验收状态不变，缺实际输入WAIT；不改产品main或生产。
+
+
+## 2026-12-28 09:44 新版本独验：REVISE
+Node18提交方10/10，支持环境Node24.24.0在测试第74行 neg_duplicate_query_url_blocked_by_loader 失败。真实 import URL?v=dup 与 canonical namespace 对象不同，但 BufferGeometry 和 Vector3 构造器仍相同，assertSameThreeInstance 返回ok:true；旧测试把不同wrapper一定拒绝当默认语义错误。区分已解析规范URL/命名空间与真正核心类身份；不要硬改vendor或生产loader，不把改变测试为跳过当修复。实际不同构造器应拒、同core不同wrapper明确分类，必要时在现有消费入口显式限定canonical URL；原生浏览器仍WAIT。
+[实际复验与精准返工](../batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)。原级别、旧成果可用范围保留，不将本轮新版本当PASS。

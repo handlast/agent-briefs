@@ -1,0 +1,11 @@
+# 09:44 Helium 两份回执独立复验
+实际收到公开前置审计18,354 B SHA256 f2c901cb203f1e49b78a77b9339f9442ecfc8bb310c9ea01d260a66ea918374d；四份补丁原字节/报告5文件完全匹配。Helium所称 26->14步是分基线安装集，不是单一树；真实279/189/55路径统计既有根审计一致。
+## 两条主链联合预检
+根实装 EDITOR-GESTURE-1 全累计、排除重复docs索引的 LOCAL-EDIT-COMMAND-1累计和后续7个增量，从产品main c24d267精确得候选树 e87b694e57c0b118af84aeb5e6d48b004b6cfe86。Node24.24.0真实 Three r180：editor+input 65/65，seam 61/61/12真实记录。代码同树可运行两个原测试集，**不意味着跨消费者共同事务或生产通过**。09:44启动唯一 Astra 6.3 High Standard 第一阶段合并两链为累计入口、薄公共API、单一索引及真实跨消费者联合验证；新候选尚待验收。不混四新返工，ART和固定源眼睛另保实际基线。产品main未改。
+## 新四原编号精准返工
+基线 c24d267 tree031f1e56c44b5c59385326641c1f3e8a7841e388。四份独立前向与逆向树一致，12路径无重叠联合 tree f3565a1ea2245e86f00da2ae4a9911e7fc740f0c，完整反向回到主线树。
+- VW-537 9595B SHA256 3b5f6f7e3fa73296ed86e7ced878cd5fdf240d2faa91757a0202ba561ba3ea85 tree1b8a2c714f3f84834a2d84f001e92e8221a3cae1：真实seed11同深spT/spB正常；把实际spB前深度改NaN仍返回 CANDIDATE_3D_SHARED_EDGE；把spB轮廓换为相同AABB且底部仅一个尖点的三角形，仍判整边。只能保留真实世界AABB候选，禁止将投影极值等同实际边。复用 580 当前源局部真轮廓边，逐端点反向对应、验证有限输入及身份；三角/点接触分型，不焊接，不重做 AABB。10/10原自测通过不覆盖这些反例。
+- VW-539 6492B SHA256 37304da4475de3cae03c0a320b70d96adf347a3411c924b652faf17c6d1881fc treec06b1074aa01c1ef283a1355200223a55b264b75：9/9原测通过，delimiter collision旧修复保留，但 {v:Date(0)} 和 {v:{}} 同SHA；稀疏 Array(1) 被接受，两个不同孤立 UTF-16 代理码经UTF8替换而同SHA。明确支持普通无原型/普通记录的精确字段、密实数组、合法字符串或可逆编码；拒绝非支持对象和循环/稀疏。仅候选索引，不作权威身份。
+- VW-540 9437B SHA256 881258aebaf047bcd0f39382da9c877c945d601e5e69fed5088d45cd2ea14024 treee44f9153b25c6583877e6a93e6766f54e2e21eb7：9/9原测通过，旧非法预算与proper crossing修复保留；两个不连通三角形分别闭合，6节点却重复遍历一组三角形，返回 ok:true nodeCount:6 area:4；非相邻顶点触边的轮廓也返回 planarValid:true。真实遍历去重并要求单环访问全节点，验证非相邻相切、重复坐标/重叠、面积有限，预算覆盖所有阶段。复用既有轮廓稳健判据。
+- VW-570 11589B SHA256 4927f07d98de8ce244c907d4daafbe48cd64b37b4f330bcd07f9ba06792d894a tree0061562c3024f2cba51e886f22b12aa21b177f1c：Node18提交方10/10，支持环境Node24.24.0在测试第74行 neg_duplicate_query_url_blocked_by_loader 失败。真实 import URL?v=dup 与 canonical namespace 对象不同，但 BufferGeometry 和 Vector3 构造器仍相同，assertSameThreeInstance 返回ok:true；旧测试把不同wrapper一定拒绝当默认语义错误。区分已解析规范URL/命名空间与真正核心类身份；不要硬改vendor或生产loader，不把改变测试为跳过当修复。实际不同构造器应拒、同core不同wrapper明确分类，必要时在现有消费入口显式限定canonical URL；原生浏览器仍WAIT。
+全部新版本REVISE，不丢已验旧核心、不重复派发。537、570既有P1精准返工；539、540 P2仅所有者指派或之前批准，等待授权，不自动执行；不另建工具。根未测生产GPU/真实屏幕/固定源，WAIT。云单一在途；实查启动前5h60%、周94%，白天保留30%。

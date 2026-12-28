@@ -35,3 +35,8 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 
 ## 2026-12-28 02:20 D组真实独立复验（REVISE）
 真实节点闭环maxNodes=NaN仍过；正安全整数预算，图拓扑不是几何有效。 保留原7/7自测，见[三源及真缺口](../batches/research-20261228-0220-graph-signature-source-topology.md)，不重新发同号、不改main。
+
+
+## 2026-12-28 09:44 新版本独验：REVISE
+9/9原测通过，旧非法预算与proper crossing修复保留；两个不连通三角形分别闭合，6节点却重复遍历一组三角形，返回 ok:true nodeCount:6 area:4；非相邻顶点触边的轮廓也返回 planarValid:true。真实遍历去重并要求单环访问全节点，验证非相邻相切、重复坐标/重叠、面积有限，预算覆盖所有阶段。复用既有轮廓稳健判据。
+[实际复验与精准返工](../batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)。原级别、旧成果可用范围保留，不将本轮新版本当PASS。

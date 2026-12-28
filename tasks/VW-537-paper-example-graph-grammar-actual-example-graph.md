@@ -57,3 +57,8 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 ## 08:20 研究补证（维持原状态/优先级）
 AABB或2D投影相同均不是实际邻接。三seed真实源front lintel/上层spB投影边相同但前缘深度差0.02，正例为f1/spT与f2/spB在同局部框架下三维端点反向对应。以真实源两端坐标、world/lot/owner/member/LOD/current代、共享长度和语义区别候选/实证，不混淆同几何接触和权威拓扑；不存在/重复/层厚差不伪造图边。
 [三源与根实测](../batches/research-20261228-0820-actual-edge-alignment-and-local-repair.md)。仅现有任务备料。
+
+
+## 2026-12-28 09:44 新版本独验：REVISE
+真实seed11同深spT/spB正常；把实际spB前深度改NaN仍返回 CANDIDATE_3D_SHARED_EDGE；把spB轮廓换为相同AABB且底部仅一个尖点的三角形，仍判整边。只能保留真实世界AABB候选，禁止将投影极值等同实际边。复用 580 当前源局部真轮廓边，逐端点反向对应、验证有限输入及身份；三角/点接触分型，不焊接，不重做 AABB。10/10原自测通过不覆盖这些反例。
+[实际复验与精准返工](../batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)。原级别、旧成果可用范围保留，不将本轮新版本当PASS。

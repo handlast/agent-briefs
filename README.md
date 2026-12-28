@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**2026-12-28 09:44** [两封回执和四项新版本精准返工](batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)：26套两链实际合成树e87b694e，65+61原测试通过（尚非跨消费者联合），唯一Astra High Standard进行合并。537/539/540原10+9+9过但独立反例失败，570支持Node24原反例失败；4项REVISE，原成果保留，产品main不动。
+
 这里是 Vector World 的公开任务交接仓，不是产品代码仓。
 
 - Dot 把任务草稿放进 `tasks/`，由仓库所有者把入口交给另一个 agent。草稿只有得到所有者指派才开工。
@@ -1627,9 +1629,9 @@ Paul Merrell（2023），*Example-Based Procedural Modeling Using Graph Grammars
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| PARTIAL | VW-537 | [从真实向量建筑提取范例关系图](tasks/VW-537-paper-example-graph-grammar-actual-example-graph.md) |
+| REVISE | VW-537 | [从真实向量建筑提取范例关系图](tasks/VW-537-paper-example-graph-grammar-actual-example-graph.md) |
 | PARTIAL | VW-538 | [可复用构件原语和连接端口提取](tasks/VW-538-paper-example-graph-grammar-primitive-interface-extraction.md) |
-| PARTIAL | VW-539 | [局部相似的规范化匹配](tasks/VW-539-paper-example-graph-grammar-local-similarity-canonical.md) |
+| REVISE | VW-539 | [局部相似的规范化匹配](tasks/VW-539-paper-example-graph-grammar-local-similarity-canonical.md) |
 | REVISE | VW-540 | [含闭环的图语法规则推导](tasks/VW-540-paper-example-graph-grammar-cycle-aware-rule-induction.md) |
 | PARTIAL | VW-541 | [角度图的非网格几何落位](tasks/VW-541-paper-example-graph-grammar-angle-graph-coordinate-fit.md) |
 | PARTIAL | VW-542 | [局部语法与装饰构件的语义挂接](tasks/VW-542-paper-example-graph-grammar-style-aware-decoration-rules.md) |
@@ -1686,7 +1688,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-567 | [默认外观与局部手工覆盖的显式顺序](tasks/VW-567-preview-variant-override-precedence.md) |
 | PARTIAL | VW-568 | [共享模板的独立实例外观选择](tasks/VW-568-preview-variant-instance-isolation.md) |
 | PREP_REVIEWED | VW-569 | [外观编辑会话保存与可见结果导出](tasks/VW-569-preview-variant-session-roundtrip.md) |
-| PREP_REVIEWED | VW-570 | [真实仓内 Three.js Node 加载器](tasks/VW-570-vendor-three-real-node-loader.md) |
+| REVISE | VW-570 | [真实仓内 Three.js Node 加载器](tasks/VW-570-vendor-three-real-node-loader.md) |
 | PARTIAL | VW-571 | [复用真实城市预览的独立浏览器入口](tasks/VW-571-browser-real-city-preview-bootstrap.md) |
 | REVISE | VW-572 | [真实家具输入的浏览器适配](tasks/VW-572-room-json-browser-adapter.md) |
 | REVISE | VW-573 | [真实展示成员统一消费接口](tasks/VW-573-preview-member-consumer-bridge.md) |
