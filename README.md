@@ -1,3 +1,5 @@
+> 20:37：[五种真实材质可玩编辑器及真机待验边界](batches/creative-material-editor-1-actual-20261228-2037.md)；归档30/30无产品main变更，旧回件独立隔离。
+
 > 20:35：Sol 实测五份返修 116/116，A/C 有限保留、B/D/E 三包6编号明确返工。[最新任务批次](batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。不增加编号；所有者已授权。
 
 > 20:27：[Tiny Glade 穿模、接缝与公开证据逐任务挂靠](batches/tiny-glade-intersection-acceptance-20261228-2027.md)。扩充现有关系/开口/屋顶实际验收，无重复编号。

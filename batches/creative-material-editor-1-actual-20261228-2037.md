@@ -1,0 +1,6 @@
+# CREATIVE-MATERIAL-EDITOR-1｜20:37 实际可玩（非主线）
+基线38c4db0e3d8158c7706306d7910c01a974d0bc2f，候选tree920122362fa9f41b30566ab04b8d01d2e365eba9，root独立索引正反精确复验。独立归档 [1f6f55af08bd5383d5239de9108414d951ac9005](https://github.com/handlast/vector-world/tree/1f6f55af08bd5383d5239de9108414d951ac9005/archives/verified-tools/CREATIVE-MATERIAL-EDITOR-1) 与分离的[返修实测原件](https://github.com/handlast/vector-world/tree/1f6f55af08bd5383d5239de9108414d951ac9005/archives/reviewed-receipts/HELIUM-MATERIAL-GRIDLESS-REV2-20261228-2035)，30/30文件 SHA 回读一致。仅 archive/verified-tools 候选分支，产品 main c24d267347167d932f0bc8b84139ff7ddfd53852 未修改。
+- 真木6、砖36、水泥6、金属框24、玻璃框+面板30（24框+6真正 alpha 玻璃片），同默认1.8×1.8×0.18m 源墙。真实子棱柱/三角归属父层，一个事务。工具构法有实体/竖栏/错缝砌块/预制板/薄肋条/透空框架/边框+面板可选；不强约束材料与形态。真实yaw+局部tilt，三尺寸独立，撤销精确。第三轴待支持；预算256子件/父、1024总量，超限拒绝且不改历史。
+- 15/15量化/真实源族、26/26旧回归；真实 standalone 软件 Chromium WebGL2 桌面五族完整编辑，430×900模拟触屏五族放置，金属及玻璃全拖调/转/撤销；子件真实点击父件、构法切换及undo、超限真拒，0异常及外网请求。无硬件GPU、真机Android或物理折射/生产碰撞/其它玩法承诺。
+- HTML 1,469,594 B，SHA256 c3f53478aedfa149b3fd0cd3f7f48c9b99de036a715e60d455eaecd72c87838a；已在Dot交付用户。
+- 下一步用户实际体验反馈，不重复加架构。19:58 Helium回件按[20:35返修任务](helium-material-gridless-rev3-real-consumer-20261228-2035.md)处理：A/C有限保留，B/D/E原编号返修，与本真实编辑器不互相覆盖。不将其未验证模块标为可用。
