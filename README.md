@@ -1,3 +1,5 @@
+> 03:20研究：[旋转后屋脊与檐口真实几何三源](batches/research-20261229-0320-roof-rotation-local-geometry.md)。24真墙组全自验valid，6长方形转角后6面双端纵脊→4面单峰/坡.25或.5；6真实0.4m檐口消失，10面积误差。P2提升474/477仅人工择优，6原任务增量，413来源/674任务，main不动。
+
 > 02:50研究：[路径自动开洞真实坐标三源](batches/research-20261229-0250-path-wall-opening-real-frame.md)。18组真实墙/转角/基高直接联接，15拒绝、3误开洞；探针坐标规范后18/18实际洞中心6→0且实体/上沿仍6。六条现有P0/P1/P2增量，410来源/674任务，main不动。
 
 > 02:20研究：[真实回执来源、重复请求和真实事务三源](batches/research-20261229-0220-real-command-receipt-origin.md)。三独立真实board同名版本不同身份；move回执无op字段、undo恢复旧head但revision递增；6条已有P0/P1/P2验收增量。407来源/674任务，main不动。

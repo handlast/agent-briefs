@@ -20,3 +20,7 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 
 ## 2026-12-28 20:00｜用户授权的构件关系准备
 [E｜闭合轮廓自动建议可调屋顶（第二条可玩的反应）](../batches/helium-contextual-building-chemistry-20261228-2000.md)：按对应本编号负责边界，复用真实已有工具，不重复领已验范围，不改app等在途UI，缺真实依赖标WAIT，原历史状态不变。当前实际创作基线2e765715a8374dad915da1013450cc52818ac246，玩家确认优先，不强制网格/美学。
+
+
+## 2026-12-29 03:20 真实旋转反例（P3→P2，仅用户手动选择）
+24组真实闭合墙→实际候选三角输出，所有旧verify自称valid但长方转角丢屋脊/坡度、0.4m檐口被忽略，见[24组原件及精准验收](../batches/research-20261229-0320-roof-rotation-local-geometry.md)。原有验收与认领状态不变，E组473/479/480已有返工；不重领、不重写整套工具。按该路径的局部实际输入/独立几何验收补充，缺真实消费者则WAIT_INPUT。

@@ -1,0 +1,806 @@
+[
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 0,
+    "overhang": 0,
+    "closedMaxGap": 4.440892098500626e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "longitudinal_ridge_z",
+    "faces": 6,
+    "ridge": [
+      [
+        0,
+        4.5,
+        -3
+      ],
+      [
+        0,
+        4.5,
+        3
+      ]
+    ],
+    "reportedArea": 72,
+    "verifierArea": 72,
+    "independentArea": 72,
+    "expectedArea": 72,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 0,
+    "overhang": 0.4,
+    "closedMaxGap": 4.440892098500626e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "longitudinal_ridge_z",
+    "faces": 6,
+    "ridge": [
+      [
+        0,
+        4.7,
+        -2.9999999999999996
+      ],
+      [
+        0,
+        4.7,
+        3
+      ]
+    ],
+    "reportedArea": 87.04,
+    "verifierArea": 87.04,
+    "independentArea": 87.04000000000002,
+    "expectedArea": 87.04,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0.3999999999999999,
+      0.40000000000000036,
+      0.40000000000000036,
+      0.40000000000000036
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 0.0001,
+    "overhang": 0,
+    "closedMaxGap": 1.9860273225978185e-15,
+    "status": "OK",
+    "verified": true,
+    "kind": "longitudinal_ridge_z",
+    "faces": 6,
+    "ridge": [
+      [
+        0.00029996999800009996,
+        4.5002999924995,
+        -2.9996999700019997
+      ],
+      [
+        -0.00029996999800010007,
+        4.5002999924995,
+        2.9996999700020006
+      ]
+    ],
+    "reportedArea": 72.018,
+    "verifierArea": 72.018,
+    "independentArea": 72.01799999988003,
+    "expectedArea": 72,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0.001199999992000489,
+      0.001199999992000933,
+      0.0005999999960000224,
+      0.0005999999960009106
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 0.0001,
+    "overhang": 0.4,
+    "closedMaxGap": 1.9860273225978185e-15,
+    "status": "OK",
+    "verified": true,
+    "kind": "longitudinal_ridge_z",
+    "faces": 6,
+    "ridge": [
+      [
+        0.00029996999800009996,
+        4.700299992499501,
+        -2.9996999700019997
+      ],
+      [
+        -0.00029996999800010007,
+        4.700299992499501,
+        2.9996999700020006
+      ]
+    ],
+    "reportedArea": 87.05944,
+    "verifierArea": 87.05944,
+    "independentArea": 87.05943992787763,
+    "expectedArea": 87.04,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0.40123999799193344,
+      0.4012399979919343,
+      0.40063999799593386,
+      0.40063999799593564
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 0.001,
+    "overhang": 0,
+    "closedMaxGap": 2.5121479338940403e-15,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        -8.881779756109524e-16,
+        4.499999999999999,
+        -8.88178271670396e-19
+      ]
+    ],
+    "reportedArea": 72,
+    "verifierArea": 72,
+    "independentArea": 71.99999999999997,
+    "expectedArea": 72,
+    "slopes": [
+      0.25,
+      0.5
+    ],
+    "actualOverhang": [
+      0,
+      -4.440892098500626e-16,
+      0,
+      8.881784197001252e-16
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 0.001,
+    "overhang": 0.4,
+    "closedMaxGap": 2.5121479338940403e-15,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        -8.881779756109524e-16,
+        4.499999999999999,
+        -8.88178271670396e-19
+      ]
+    ],
+    "reportedArea": 72,
+    "verifierArea": 72,
+    "independentArea": 71.99999999999997,
+    "expectedArea": 87.04,
+    "slopes": [
+      0.25,
+      0.5
+    ],
+    "actualOverhang": [
+      0,
+      -4.440892098500626e-16,
+      0,
+      8.881784197001252e-16
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 0.37,
+    "overhang": 0,
+    "closedMaxGap": 1.7763568394002505e-15,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.5,
+        0
+      ]
+    ],
+    "reportedArea": 72,
+    "verifierArea": 72,
+    "independentArea": 72.00000000000004,
+    "expectedArea": 72,
+    "slopes": [
+      0.25,
+      0.5
+    ],
+    "actualOverhang": [
+      8.881784197001252e-16,
+      1.3322676295501878e-15,
+      8.881784197001252e-16,
+      1.7763568394002505e-15
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 0.37,
+    "overhang": 0.4,
+    "closedMaxGap": 1.7763568394002505e-15,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.5,
+        0
+      ]
+    ],
+    "reportedArea": 72,
+    "verifierArea": 72,
+    "independentArea": 72.00000000000004,
+    "expectedArea": 87.04,
+    "slopes": [
+      0.25,
+      0.5
+    ],
+    "actualOverhang": [
+      8.881784197001252e-16,
+      1.3322676295501878e-15,
+      8.881784197001252e-16,
+      1.7763568394002505e-15
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 0.7853981633974483,
+    "overhang": 0,
+    "closedMaxGap": 8.881784197001252e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        -6.280369834735101e-16,
+        4.499999999999999,
+        -6.2803698347351e-16
+      ]
+    ],
+    "reportedArea": 72,
+    "verifierArea": 72,
+    "independentArea": 71.99999999999997,
+    "expectedArea": 72,
+    "slopes": [
+      0.25,
+      0.5
+    ],
+    "actualOverhang": [
+      -4.440892098500626e-16,
+      -4.440892098500626e-16,
+      0,
+      -8.881784197001252e-16
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 0.7853981633974483,
+    "overhang": 0.4,
+    "closedMaxGap": 8.881784197001252e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        -6.280369834735101e-16,
+        4.499999999999999,
+        -6.2803698347351e-16
+      ]
+    ],
+    "reportedArea": 72,
+    "verifierArea": 72,
+    "independentArea": 71.99999999999997,
+    "expectedArea": 87.04,
+    "slopes": [
+      0.25,
+      0.5
+    ],
+    "actualOverhang": [
+      -4.440892098500626e-16,
+      -4.440892098500626e-16,
+      0,
+      -8.881784197001252e-16
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 1.5707963267948966,
+    "overhang": 0,
+    "closedMaxGap": 9.155133597044475e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "longitudinal_ridge_x",
+    "faces": 6,
+    "ridge": [
+      [
+        -1.8369701987210297e-16,
+        4.5,
+        -3
+      ],
+      [
+        1.8369701987210297e-16,
+        4.5,
+        3
+      ]
+    ],
+    "reportedArea": 72,
+    "verifierArea": 72,
+    "independentArea": 72,
+    "expectedArea": 72,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      4.440892098500626e-16,
+      8.881784197001252e-16,
+      0,
+      0
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 12,
+    "yaw": 1.5707963267948966,
+    "overhang": 0.4,
+    "closedMaxGap": 9.155133597044475e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "longitudinal_ridge_x",
+    "faces": 6,
+    "ridge": [
+      [
+        -1.8369701987210297e-16,
+        4.7,
+        -3
+      ],
+      [
+        1.8369701987210297e-16,
+        4.7,
+        3
+      ]
+    ],
+    "reportedArea": 87.04,
+    "verifierArea": 87.04,
+    "independentArea": 87.04000000000002,
+    "expectedArea": 87.04,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0.4000000000000008,
+      0.4000000000000008,
+      0.40000000000000036,
+      0.40000000000000036
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 0,
+    "overhang": 0,
+    "closedMaxGap": 0,
+    "status": "OK",
+    "verified": true,
+    "kind": "pyramid_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.5,
+        0
+      ]
+    ],
+    "reportedArea": 36,
+    "verifierArea": 36,
+    "independentArea": 36,
+    "expectedArea": 36,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 0,
+    "overhang": 0.4,
+    "closedMaxGap": 0,
+    "status": "OK",
+    "verified": true,
+    "kind": "pyramid_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.7,
+        0
+      ]
+    ],
+    "reportedArea": 46.24,
+    "verifierArea": 46.24,
+    "independentArea": 46.24000000000001,
+    "expectedArea": 46.239999999999995,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0.3999999999999999,
+      0.40000000000000036,
+      0.3999999999999999,
+      0.40000000000000036
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 0.0001,
+    "overhang": 0,
+    "closedMaxGap": 2.220446049250313e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "pyramid_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.50014999249975,
+        0
+      ]
+    ],
+    "reportedArea": 36.0072,
+    "verifierArea": 36.0072,
+    "independentArea": 36.00719999995201,
+    "expectedArea": 36,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0.0005999999960000224,
+      0.0005999999960004665,
+      0.0005999999960000224,
+      0.0005999999960004665
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 0.0001,
+    "overhang": 0.4,
+    "closedMaxGap": 2.220446049250313e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "pyramid_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.7001499924997505,
+        0
+      ]
+    ],
+    "reportedArea": 46.24816,
+    "verifierArea": 46.24816,
+    "independentArea": 46.24815995195042,
+    "expectedArea": 46.239999999999995,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0.4006399979959334,
+      0.4006399979959343,
+      0.4006399979959334,
+      0.4006399979959343
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 0.001,
+    "overhang": 0,
+    "closedMaxGap": 8.881784197001252e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        4.44089135835198e-19,
+        4.5,
+        -4.440889878054762e-16
+      ]
+    ],
+    "reportedArea": 36,
+    "verifierArea": 36,
+    "independentArea": 35.99999999999999,
+    "expectedArea": 36,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0,
+      -4.440892098500626e-16,
+      0,
+      -4.440892098500626e-16
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 0.001,
+    "overhang": 0.4,
+    "closedMaxGap": 8.881784197001252e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        4.44089135835198e-19,
+        4.5,
+        -4.440889878054762e-16
+      ]
+    ],
+    "reportedArea": 36,
+    "verifierArea": 36,
+    "independentArea": 35.99999999999999,
+    "expectedArea": 46.239999999999995,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0,
+      -4.440892098500626e-16,
+      0,
+      -4.440892098500626e-16
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 0.37,
+    "overhang": 0,
+    "closedMaxGap": 9.930136612989092e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.5,
+        0
+      ]
+    ],
+    "reportedArea": 36,
+    "verifierArea": 36,
+    "independentArea": 36.00000000000002,
+    "expectedArea": 36,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      8.881784197001252e-16,
+      1.3322676295501878e-15,
+      8.881784197001252e-16,
+      8.881784197001252e-16
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 0.37,
+    "overhang": 0.4,
+    "closedMaxGap": 9.930136612989092e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.5,
+        0
+      ]
+    ],
+    "reportedArea": 36,
+    "verifierArea": 36,
+    "independentArea": 36.00000000000002,
+    "expectedArea": 46.239999999999995,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      8.881784197001252e-16,
+      1.3322676295501878e-15,
+      8.881784197001252e-16,
+      8.881784197001252e-16
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 0.7853981633974483,
+    "overhang": 0,
+    "closedMaxGap": 1.9860273225978185e-15,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.5,
+        0
+      ]
+    ],
+    "reportedArea": 36,
+    "verifierArea": 36,
+    "independentArea": 35.99999999999999,
+    "expectedArea": 36,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      4.440892098500626e-16,
+      4.440892098500626e-16,
+      0,
+      0
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 0.7853981633974483,
+    "overhang": 0.4,
+    "closedMaxGap": 1.9860273225978185e-15,
+    "status": "OK",
+    "verified": true,
+    "kind": "hip_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.5,
+        0
+      ]
+    ],
+    "reportedArea": 36,
+    "verifierArea": 36,
+    "independentArea": 35.99999999999999,
+    "expectedArea": 46.239999999999995,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      4.440892098500626e-16,
+      4.440892098500626e-16,
+      0,
+      0
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 1.5707963267948966,
+    "overhang": 0,
+    "closedMaxGap": 4.440892098500626e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "pyramid_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.5,
+        0
+      ]
+    ],
+    "reportedArea": 36,
+    "verifierArea": 36,
+    "independentArea": 36,
+    "expectedArea": 36,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "unchanged": true
+  },
+  {
+    "w": 6,
+    "d": 6,
+    "yaw": 1.5707963267948966,
+    "overhang": 0.4,
+    "closedMaxGap": 4.440892098500626e-16,
+    "status": "OK",
+    "verified": true,
+    "kind": "pyramid_apex",
+    "faces": 4,
+    "ridge": [
+      [
+        0,
+        4.7,
+        0
+      ]
+    ],
+    "reportedArea": 46.24,
+    "verifierArea": 46.24,
+    "independentArea": 46.24000000000001,
+    "expectedArea": 46.239999999999995,
+    "slopes": [
+      0.5
+    ],
+    "actualOverhang": [
+      0.40000000000000036,
+      0.3999999999999999,
+      0.3999999999999999,
+      0.40000000000000036
+    ],
+    "unchanged": true
+  }
+]
