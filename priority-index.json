@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T20:35:00+08:00",
+  "updated_at": "2026-12-28T21:02:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "bc54b6810e88f5c43932cdf0962ae79068c6af18",
@@ -1347,6 +1347,12 @@
       "kind": "real_elevated_surface_and_user_preview_alignment",
       "condition": "CREATIVE-SURFACE-1 actual 15 desktop/7 touch/18 ghost and exact archive 8/8; new two native increments direct ghost rotation and soft geometric suggestions ongoing",
       "evidence": "batches/creative-surface-1-real-floor-and-smart-placement-feedback-20261228-1945.md"
+    },
+    {
+      "at": "2026-12-28T21:02:00+08:00",
+      "kind": "sol_creative_experience_granular_dispatch",
+      "condition": "7 new feature packages, 21 granular acceptance tasks, 9 immediate, 3 conditional, remaining existing dependencies and joint validation; no duplicate VW IDs",
+      "evidence": "batches/helium-creative-experience-granular-20261228-2102.md"
     }
   ],
   "research_priority_overrides": [
@@ -1457,5 +1463,29 @@
     "next_dispatch": "batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md",
     "previous_review": "batches/helium-gridless-material-independent-review-20261228-1937.md",
     "statistics": "batches/task-statistics-20261228-1937.md"
+  },
+  "creative_experience_dispatch": {
+    "at": "2026-12-28T21:02:00+08:00",
+    "path": "batches/helium-creative-experience-granular-20261228-2102.md",
+    "feature_packs": 7,
+    "detail_tasks": 21,
+    "new_vw_ids": 0,
+    "ready": [
+      "B light 299/306",
+      "C build feel 637/638",
+      "D audio CREATIVE-FEEDBACK-1"
+    ],
+    "conditional": [
+      "A material imperfections 431/434/671"
+    ],
+    "reuse_inflight": [
+      "E relationships",
+      "F copy/save/onboarding"
+    ],
+    "joint_after": [
+      "G practical test"
+    ],
+    "baseline": "920122362fa9f41b30566ab04b8d01d2e365eba9",
+    "note": "用户授权，附既有工作及独立patch，待依赖不重复领；最新回执overlay不变"
   }
 }
