@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T13:30:00+08:00",
+  "updated_at": "2026-12-28T13:50:00+08:00",
   "snapshot": {
     "scope": "672 unique registered VW task files",
-    "briefs_commit": "410a5bd0e752da4254abc309239d72b5ac73ec8c",
+    "briefs_commit": "4f834eac8f6fa3055f381213817cc52db554164d",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1195,6 +1195,15 @@
       "reason": "Real shared ground and street baking, verified root 13 tests and independent 484 triangles; archived",
       "unlock_condition": "Actual full street geometry and lot/entrance attachment, browser, native GPU remain WAIT",
       "evidence": "batches/ground-street-1-packaging-20261228-1330.md"
+    },
+    {
+      "date": "2026-12-28T13:50:00+08:00",
+      "vw": "676/677/643",
+      "from": "existing",
+      "to": "bounded real green consumer prioritized; occupancy/scatter await actual shared land",
+      "reason": "Three primary vegetation sources; actual fixed street tree slots and seed-aware appearance; avoid redundant validators and preserve original streets",
+      "unlock_condition": "676 real seed and shared ground mesh, unchanged neighbors; then actual region-bound 677/643",
+      "evidence": "batches/research-20261228-1350-vegetation-actual-placement.md"
     }
   ],
   "research_priority_overrides": [

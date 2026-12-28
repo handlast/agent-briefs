@@ -23,3 +23,6 @@ Helium可立即准备。复用VW-167植被/街景、132、已有真实树木/围
 
 ## 13:20–26 三封回执根独验
 真实core输入时可拒，但A缺buildingParts默认[]、B coreBounds缺失及未验excludeBuilding都绕过。原REVISE。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 13:50 三源与实源补证（原号）
+待676真实区域，不信任缺失占用或匿名排除，放置须由同源真实地表与已有构件消费。 [三源与真实取数](../batches/research-20261228-1350-vegetation-actual-placement.md)。原优先级/状态保留，不重复领取在途，缺真实区域仍WAIT。

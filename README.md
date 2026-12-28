@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**13:50** [植被分布三源与实际街景实例](batches/research-20261228-1350-vegetation-actual-placement.md)：真实3seed×10/30固定16树、64冠簇、16格栅；350编号/672任务。676优先修真实seed+地表，677、643等待实际共享区域，复用原号不另造工具。13:46 Astra LOOKDEV-1正在接实际视觉预设，互不重复，main不动。
+
 **13:30** [GROUND-STREET-1 真坡街切片已归档](batches/ground-street-1-packaging-20261228-1330.md)：根13/13及文字种子17边界采样零差、484三角、正逆精确。660/673/223限定PARTIAL，完整路网/地块/浏览器仍WAIT。archive 5f6a68ff3cfe52e09761d955864bd01f7787793d 8/8；5h84%周86%，main不动。
 
 **13:26** [聚落双方案及视觉18份根独验](batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)：18/18精确树、250/250原测、各批精确逆回；两套676遗漏root seed，28/29邻楼件数改变，真实地表仍描述；视觉6份无出图，真preset不消费新键、真uniform不兼容。保旧范围，不重复封装。13:19 Astra High Standard GROUND-STREET-1已启动，13:23新来源择优补给同一任务。main不动。

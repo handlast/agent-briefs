@@ -32,3 +32,6 @@ VW-643 PARTIAL：实际街道布局、固定道路宽及树数等提取有用；
 
 ## 13:20–26 三封回执根独验
 构图报告实际源有价值；constructor预设NaN雾仍接受，LOD是每楼假阈值非真block。原PARTIAL。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 13:50 三源与实源补证（原号）
+真实固定16树/64冠簇/16格栅，三seed和两count位置一致，外观随seed变；保持旧路径，新增绿地区域才考虑可选有序/簇状/稀疏规则，同677共享真实源。 [三源与真实取数](../batches/research-20261228-1350-vegetation-actual-placement.md)。原优先级/状态保留，不重复领取在途，缺真实区域仍WAIT。

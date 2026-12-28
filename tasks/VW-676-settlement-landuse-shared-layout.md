@@ -23,3 +23,6 @@ Helium可立即准备。读真实planDistrict(11/23/47)地块、真实archetype�
 
 ## 13:20–26 三封回执根独验
 实际跳过一栋获0件，但只有地表描述、非真实bake；两方案没带root seed，28/29原邻楼件数变；原PARTIAL，须用真正seed及共享地表。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 13:50 三源与实源补证（原号）
+优先强化真seed、实际地表消费者与29邻楼完整不变，避免真绿地仅描述；沿原12:20返工，不做新校验器。 [三源与真实取数](../batches/research-20261228-1350-vegetation-actual-placement.md)。原优先级/状态保留，不重复领取在途，缺真实区域仍WAIT。
