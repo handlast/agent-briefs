@@ -10,3 +10,6 @@
 
 ## 09:57 最新前置与用户明确兼容要求
 Astra已完成两条主链的替代安装、根实际33+65+61复验及83/89两栋、新厚度/材质测试精确撤销；已[归档共同基线](https://github.com/handlast/vector-world/tree/791e8feed1362e254488041f2ea0c1c280cfd455/archives/verified-tools/CONSOLIDATED-MAIN-CHAINS-1)，候选tree926cd4e7fc78a058d4e16bbdd77a4cca14620be9。A现在仅一次应用累计forward.patch，勿再套旧21包。公共research/preview/index.mjs 是Node静态入口，浏览器仍直接复用已有tools/editor_gesture/index.mjs及现有事务/烘焙逻辑；不硬把Node文件系统依赖塞进浏览器。测试只证实有限矩形和特定尺寸输入，A展示任意位置/材质时按真正支持能力，不能夸大。用户明确Demo最终要与其他游戏玩法合并：共享向量构件、材质/尺寸、源与版本标识、可回退编辑命令及所有权；输出可重新加载的真实数据和接口能力表，未接生产仍标WAIT。禁止另写一套只为Demo的状态、转换或渲染引擎；UI是薄消费者，未来联机/真实玩法走同一模型。先交A和B实际HTML和最小复跑，保留构件数据/源归属和后续真实接口，不在本轮接其他玩法或改产品main。Helium现可领A/B（两独立前置），B仍为艺术独立基线；不得强混固定眼睛/艺术源。09:58 5h36%、周90%，白天保30%，不再启动高模。
+
+## 10:17 当前实际浏览器取证
+[两个现有入口独立复跑](../batches/demo-existing-entry-browser-check-20261228-1017.md)：A实际鼠标尺寸/撤销，B单栋/30栋3种seed及A/B/A画面一致。Demo任务只需完成真正缺口，不重复现有入口。四ART包共树不等于已全部消费；Helium仍须交实际新界面、真实调用及版本/回退。
