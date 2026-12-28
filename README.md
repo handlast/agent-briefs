@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**11:42** [聚落生长方向任务批](batches/helium-settlement-growth-20261228-1142.md)：复用673/465/223–227/469/631与原编辑链；674–679六项，三项可前置，三项等待真实依赖。真实双Demo优先，672登记/P0=17 P1=149 P2=292 P3=214。
+
 **11:25** [地形与长种子两批12份补丁根复核](batches/helium-terrain-r2-twelve-intake-20261228-1125.md)：精确树/逆回、186/186原测；673两版高程冲突，660/663/664/465/469/223/224/225/227精准REVISE，226仅实际平地审计PARTIAL，631 WAIT。666任务不变，双Demo待回。
 
 **11:05** [真实地形及非规则道路扩展](batches/research-20261228-1105-terrain-organic-street-source.md)，实际90地块同0.16m、四轴朝向。新673公共高度源P1 READY；223–227/465/469/631升P1但保持原证据和依赖。666任务，P0=17 P1=144 P2=291 P3=214。
@@ -2087,3 +2089,14 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-671 | [12类材料—形态—角色的公共构件目录增量](tasks/VW-671-material-form-role-cross-style-catalog.md) |
 | WAIT_INPUT | VW-672 | [三大风格共用构件组合语法的联合证据包](tasks/VW-672-cross-style-compose-evidence-rule-pack.md) |
 | REVISE | VW-673 | [单一、种子化的可组合地形高程源](tasks/VW-673-seeded-common-terrain-height-source.md) |
+
+## 聚落生长方向（2026-12-28 11:42）
+
+| 状态 | 编号 | 任务 |
+|---|---|---|
+| WAIT_INPUT | VW-674 | [有高差地块的真实建筑落地与基础构件](tasks/VW-674-settlement-terrain-plot-foundation.md) |
+| WAIT_INPUT | VW-675 | [聚落道路至住宅入口的坡路与步行连接](tasks/VW-675-settlement-pedestrian-entrance-network.md) |
+| READY_PREP | VW-676 | [聚落地块用途组合与公共空间分配](tasks/VW-676-settlement-landuse-shared-layout.md) |
+| READY_PREP | VW-677 | [庭院、菜园与街景的共享构件组合规则](tasks/VW-677-settlement-outdoor-space-composition.md) |
+| READY_PREP | VW-678 | [河岸与陆地的共享边界及桥梁接驳准备](tasks/VW-678-settlement-water-land-boundary.md) |
+| WAIT_INPUT | VW-679 | [可编辑聚落的种子生成到玩家改造联合预览](tasks/VW-679-settlement-seed-to-player-demo.md) |
