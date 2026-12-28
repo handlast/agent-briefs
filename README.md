@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**19:50** [Tiny Glade 社区猜测、Gavin复现与OrlaBlocks的AI开发](batches/research-20261228-1950-tiny-glade-community-and-ai-recreation.md)：新增3源，累计389/674；WFC非官方确认，多规则局部组合是更强证据。沿19:37既有任务补实际验收依据，不重复派。
+
 **19:45** [真实顶面建造修复与新反馈](batches/creative-surface-1-real-floor-and-smart-placement-feedback-20261228-1945.md)：用户地板不可建造已修，实际22专项+18虚影，精确归档7cd5610 8/8，单HTML已交。新要求直接转动虚影、可选几何摆放建议，两原生在途，不重复Helium现有8包。
 
 **19:37 更新**：[任务全量统计](batches/task-statistics-20261228-1937.md) 674唯一（P0 17/P1 151/P2 292/P3 214）；[19:32回执独验](batches/helium-gridless-material-independent-review-20261228-1937.md) 5件10编号39/39原测试、SHA+联合树+精确逆向，1有限PREP/1显示PARTIAL/3新增量REVISE；[本轮优先任务](batches/helium-player-building-priority-20261228-1937.md) 8包17个原编号，先返修再依赖准备。原生Sol正修用户实测地板上放置问题，不重复其UI。18:50四件独验34/34、精确逆向，299有限PREP、306 PARTIAL、676新增量REVISE、677 WAIT_SHARED_SURFACE；[独验报告](batches/helium-sun-and-shared-surface-rev2-review-20261228-1943.md)。
