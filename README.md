@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**18:35** [第一人称花枝鼠Demo七件根与原生Sol独验](batches/helium-fp-demo-independent-sol-review-20261228-1835.md)：145/145正逆精确，但正常HTML不能启动（node:fs、/research404）；临时诊断出图全黑，第三视角未移动，已有件选中及存档几何偏移，具体REVISE。真实事务/种子/角色几何部分保留，原生GPU联机WAIT，Astra最小入口仍在途。674任务不变，main不动。
+
 **18:20** [三源：第一人称创作交互](batches/research-20261228-1820-first-person-creative-feedback.md)：两份AI开发者原源码+W3C真实指针锁；旧ART仅OrbitControls和8个机位，无第一人称事件链，新增接口应独占同一相机、真正输入与回退。380来源/674任务，沿18:10六包，材质和实际街景性能强调原号，Astra High Standard 最小联合入口已启动；产品main不动。
 
 **18:10｜Helium可领取** [第一人称花枝鼠可玩建造Demo六包](batches/helium-first-person-creative-demo-20261228-1810.md)：新增P1 680/681；沿真实已有建造、种子、保存和复查链，8正12反、联合6正8反，实际入口可复跑，缺WebGL2交Dot补测。674唯一任务，P0 17/P1 151/P2 292/P3 214。产品main不动。

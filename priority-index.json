@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T18:20:00+08:00",
+  "updated_at": "2026-12-28T18:35:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "16eecffb836073f22f81e32d3277ad866ca78968",
@@ -1279,6 +1279,13 @@
       "vw": "680/681/613/575 621/671/431/434/643",
       "condition": "Three original sources; true pointer lock lifecycle and single-camera ownership; retain old screens, do not duplicate ongoing Helium, true material/runtime and resource evidence; Astra High started minimal integration",
       "evidence": "batches/research-20261228-1820-first-person-creative-feedback.md"
+    },
+    {
+      "at": "2026-12-28T18:35:00+08:00",
+      "kind": "first_person_demo_independent_sol_browser_review",
+      "condition": "7 exact patches Node24 145/145; normal HTML startup blocked, diagnostic app boot black; runtime third person, selection, save geometry, resource and evidence defects; preserve limited actual functions, REVISE no main merge",
+      "evidence": "batches/helium-fp-demo-independent-sol-review-20261228-1835.md",
+      "vw": "680/681/633/636/659/657/624/641/642/612/573/575/425"
     }
   ],
   "research_priority_overrides": [
