@@ -2145,3 +2145,6 @@ Helium 复用642、671/621、651/654：[三包](batches/architectural-proportion
 
 ### 15:20｜真实尺度与漆面、窗口节奏三源
 90+90栋实际统计，stock/terrace相邻层窗口同型约75.6%/76.0%；墙漆0件，已有paint角色主要道路标线。沿642、621/671、651/654补验收。[三源与可复跑取数](batches/research-20261228-1520-proportion-wall-paint-window-variation.md)。
+
+### 16:50｜正上方阴影坐标基退化
+三 seed 原影图正上方 0/65536 非零点、近正上方约2.8万；尺寸与有限数均不能识别。复用299/306，修稳定投影坐标基并保留原细构件阴影任务。[三源及复跑](batches/research-20261228-1650-shadow-direction-degeneracy.md)。
