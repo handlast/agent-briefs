@@ -22,3 +22,7 @@
 ## 2026-12-28 09:44 新版本独验：REVISE
 Node18提交方10/10，支持环境Node24.24.0在测试第74行 neg_duplicate_query_url_blocked_by_loader 失败。真实 import URL?v=dup 与 canonical namespace 对象不同，但 BufferGeometry 和 Vector3 构造器仍相同，assertSameThreeInstance 返回ok:true；旧测试把不同wrapper一定拒绝当默认语义错误。区分已解析规范URL/命名空间与真正核心类身份；不要硬改vendor或生产loader，不把改变测试为跳过当修复。实际不同构造器应拒、同core不同wrapper明确分类，必要时在现有消费入口显式限定canonical URL；原生浏览器仍WAIT。
 [实际复验与精准返工](../batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)。原级别、旧成果可用范围保留，不将本轮新版本当PASS。
+
+## 2026-12-28 10:09 R2双回执独验
+两R2在Node24原20/20、11/11通过；query旧错已改。20/20版 file://wrong-host 同路径被误接受canonical；11/11版完整URL比较拒绝但伪Float32BufferAttribute对象仍认同core。两版对 https://example.invalid/vendor/three/build/three.module.min.js 仅后缀匹配误报本地真实对齐（无外部访问）。真实地址和核心类/包装三层合同已有较好部分，择各自窄修合成既有审计入口；缺合法浏览器结果不能假称通过。不要改vendor、生产loader，不阻塞Demo。
+[实际复核](../batches/four-r2-dual-candidate-reviews-20261228-1009.md)。原号保留，不重复领两个候选，不阻塞双Demo。

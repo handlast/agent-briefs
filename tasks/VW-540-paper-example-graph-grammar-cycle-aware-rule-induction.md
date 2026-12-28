@@ -40,3 +40,7 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 ## 2026-12-28 09:44 新版本独验：REVISE
 9/9原测通过，旧非法预算与proper crossing修复保留；两个不连通三角形分别闭合，6节点却重复遍历一组三角形，返回 ok:true nodeCount:6 area:4；非相邻顶点触边的轮廓也返回 planarValid:true。真实遍历去重并要求单环访问全节点，验证非相邻相切、重复坐标/重叠、面积有限，预算覆盖所有阶段。复用既有轮廓稳健判据。
 [实际复验与精准返工](../batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)。原级别、旧成果可用范围保留，不将本轮新版本当PASS。
+
+## 2026-12-28 10:09 R2双回执独验
+11/11原测、双环/非相邻触边反例修复。真实构造合法矩形、四唯一字符串ID（a\\0b,c,a,b\\0c），两不同边键因NUL拼接冲突被误拒DUPLICATE_EDGE。候选算法保留，边ID用结构化无碰撞对或明确拒不支持ID；实际拓扑与几何分开。P2人工，Demo不等。
+[实际复核](../batches/four-r2-dual-candidate-reviews-20261228-1009.md)。原号保留，不重复领两个候选，不阻塞双Demo。

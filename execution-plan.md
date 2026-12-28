@@ -4,6 +4,8 @@
 
 **09:57** [两主链合装候选](batches/consolidated-main-chains-1-20261228-0957.md) 已根验归档，Demo A解锁真实候选、B独立艺术链并行。用户明确共享构件/材质/身份与后续其他玩法，禁止另造演示数据模型。
 
+**10:09** [两封R2实际复核](batches/four-r2-dual-candidate-reviews-20261228-1009.md)：6原件85/85；537另一版完整边可窄保留，四项仍有剩余精准缺口。**演示A/B优先，返工不挡演示；**两个Demo暂未回。产品main不动。
+
 **09:50 用户新目标：** [自由搭建与批量生成两条可见Demo里程碑](batches/demo-two-lanes-milestone-20261228-0950.md)。A等当前合并可用/先准备实际入口，B现有艺术分支并行准备；仅真实HTML静态交互，不再等26套全归并；[三源返工证据](batches/research-20261228-0950-module-identity-and-validity.md)。
 
 **09:44 当前队列：** [两封回执、多工具合流与精准返工](batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)。Astra唯一任务合并两链，勿重复领。537/570 P1精准返工，539/540 P2仅人工；前置真实反例明确，禁止复制旧单测。

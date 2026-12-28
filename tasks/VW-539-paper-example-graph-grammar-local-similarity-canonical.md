@@ -40,3 +40,7 @@ Paul Merrell (2023), *Example-Based Procedural Modeling Using Graph Grammars*, A
 ## 2026-12-28 09:44 新版本独验：REVISE
 9/9原测通过，delimiter collision旧修复保留，但 {v:Date(0)} 和 {v:{}} 同SHA；稀疏 Array(1) 被接受，两个不同孤立 UTF-16 代理码经UTF8替换而同SHA。明确支持普通无原型/普通记录的精确字段、密实数组、合法字符串或可逆编码；拒绝非支持对象和循环/稀疏。仅候选索引，不作权威身份。
 [实际复验与精准返工](../batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)。原级别、旧成果可用范围保留，不将本轮新版本当PASS。
+
+## 2026-12-28 10:09 R2双回执独验
+10/10原测及上一轮Date、稀疏、孤立代理码问题的相关正反例通过；数组额外自有属性被静默忽略，与普通同数组产生相同签名；可枚举getter执行且同普通记录签名，深度/工作预算未有明确。仅真实普通数据有限候选索引可保留。明确输入模型，拒非支持属性而不悄悄丢，检验有界。P2人工，Demo不等。
+[实际复核](../batches/four-r2-dual-candidate-reviews-20261228-1009.md)。原号保留，不重复领两个候选，不阻塞双Demo。
