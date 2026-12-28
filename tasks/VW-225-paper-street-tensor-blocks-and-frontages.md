@@ -21,3 +21,6 @@
 
 ## 2026-12-28 11:53 rev2 独验：PARTIAL
 16/16原测；真实seed11 nw_01轮廓面积238.8814736187686、凹L面积28通过，旧重复/自触被拒；可保留有限二维轮廓检查内核。100km外方形任意边仍标frontageLen=4，未接真实路边与街坊生成，故PARTIAL，不宜再单独封装或重领；等真实图/地块消费。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。
+
+## 2026-12-28 12:18 独验：PARTIAL
+重复点/null拒，但不同顶点非零面积自交[[0,0],[5,4],[0,4],[2,0]]仍ok area6；此备选比11:53较完整轮廓内核退化，不替换旧PARTIAL，不重新封装。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。

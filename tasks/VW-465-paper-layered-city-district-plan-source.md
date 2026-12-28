@@ -33,3 +33,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 2026-12-28 11:53 rev2 独验：REVISE
 16/16原测；真实11/23/47共90地块平地审计全过，可保只读证据。nw_99+非法zone/archetype/priority及真实nw_01整体平移1000m仍ok，ID正则不等实际真实来源。与469共享实际lot对象/记录版本、道路几何和真实源，改配置仅在合法编辑入口，拒纯自报。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。
+
+## 2026-12-28 12:18 独验：REVISE
+真实地块字段数值校验与基线取数保留；nw_99接受，真实nw_01平移1000m且expectedIds含旧ID仍ok；bindDistrictLots(NaN,100)输出ok/count30，真实输入参数被截断。上一版部分校验更强，后续一份真实记录/路网、同一版源索引。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。

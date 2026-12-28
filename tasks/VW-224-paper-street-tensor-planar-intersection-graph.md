@@ -14,3 +14,6 @@
 
 ## 2026-12-28 11:53 rev2 独验：REVISE
 16/16原测；交点插值、未分T、零长度旧反例修。实际同一两连通分量（其一明确plannedIsland）仅颠倒节点输入顺序，由PASS变UNPLANNED_ISLAND_COMPONENT；两身份同坐标路端且未共享节点仍可标planned通过。需要稳定主分量/明确岛身份和同层共端点拓扑，不假定第一个分量。有限数溢出边仍通过；不再重复出独立校验器。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。
+
+## 2026-12-28 12:18 独验：REVISE
+真实交点参数修复可保；同层共线重叠(0,0)-(4,0)与(2,0)-(6,0)仍ok collinear，独立路对不等完整拓扑；前版也有岛顺序问题，统一图上解决。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。

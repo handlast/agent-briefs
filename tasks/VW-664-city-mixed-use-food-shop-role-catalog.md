@@ -24,3 +24,6 @@ Node24原20/20，5种类型数据可保为待绑定清单；`id:'fake/front/uppe
 
 ## 2026-12-28 11:25 根复核：REVISE
 R2原20/20，旧假roof/constructor/office限制确修；但伪造shopfront三件{role:frame/sign/concrete,id:'fake/gf/front/...'}仍获matchedGroundHostCount3；旧请求snack_breakfast_stall类型消失（非声明的变更）。保留5类数据候选，不能把伪字串/role当真实门窗宿主，复用现有共享目录/角色源和665的房间真实依赖。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)
+
+## 2026-12-28 12:18 独验：REVISE
+早餐摊恢复，但自报nw_99/gf/front/door7+sourceRef grammar.mjs、99m尺寸，仍匹配成功；现有真实shopfront的26个首层正立面构件未提供自报字段，实际匹配0。保目录候选而非真实宿主工具；需要665实际source记录/匹配，不用字符串黑名单冒充来源。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。

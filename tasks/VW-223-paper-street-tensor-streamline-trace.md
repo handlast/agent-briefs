@@ -14,3 +14,6 @@
 
 ## 2026-12-28 11:53 rev2 独验：REVISE
 14/14原测；旧NaN高度/单段溢出已修。实际673 seed11和17的两个回调拼成连续街段仍ATTACHED，二段合计1e308+1e308返回Infinity。优先公共地形源身份/version和交点同高，实际调用使用一份源；不要另写检查器。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。
+
+## 2026-12-28 12:18 独验：REVISE
+旧非有限采样/长度拒；两个不同真673源接于(2,0)，两段均ATTACHED，却端点高程-1.252017356与-1.836571102，约0.585m断层。新候选只是单线检查，缺真实共享sourceId/完整版本及连续路图；前版可保，停独立重写。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。

@@ -14,3 +14,6 @@
 
 ## 2026-12-28 11:53 rev2 独验：PARTIAL
 14/14原测；A↔B重复原例已修，edgeCount=1 duplicateEdgeCount=1 meanDegree=1 deadEndRatio=1；可保留有限无向图指标内核。空ID及极端高差Infinity接纳，按真实坐标范围及224共同图合同收口；未消费实际非格网道路，只PARTIAL、无需再造指标工具。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。
+
+## 2026-12-28 12:18 独验：PARTIAL
+双向重复旧修，但合法不同边(a|b,c)与(a,b|c)同键，实际2边被算1边、重复1；此备选比旧JSON无歧义键退化，不替换旧PARTIAL。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。

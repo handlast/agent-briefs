@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**12:18** [聚落11份补丁两批独验](batches/helium-settlement-eleven-independent-review-20261228-1218.md)：220/220，全部精确应用逆回；4 PARTIAL/7 REVISE，真实公共地块仍生成实体、菜地穿进core、源未绑定。先统一真实坡街及公共地块消费，不再堆独立工具，672号不变。
+
 **11:53** [地形路网7份rev2根独验](batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)：105/105原测、精确共同树及逆回；225/227保留有限PARTIAL，其余5项REVISE集中到统一真实源/路图/地块，不再独立造工具，631及坡地接入WAIT。
 
 **11:50** [聚落用途、公共空间与局部改造三源](batches/research-20261228-1150-settlement-purpose-open-space.md)：真实30模板六zone/五楼型，原算法转写1万seed无备用触发；新增公共空间需共享规划，而非标签。676/677/679原号补证，338编号研究、672任务不变。11:49地形R2新回执待审。
@@ -2100,7 +2102,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 |---|---|---|
 | WAIT_INPUT | VW-674 | [有高差地块的真实建筑落地与基础构件](tasks/VW-674-settlement-terrain-plot-foundation.md) |
 | WAIT_INPUT | VW-675 | [聚落道路至住宅入口的坡路与步行连接](tasks/VW-675-settlement-pedestrian-entrance-network.md) |
-| READY_PREP | VW-676 | [聚落地块用途组合与公共空间分配](tasks/VW-676-settlement-landuse-shared-layout.md) |
-| READY_PREP | VW-677 | [庭院、菜园与街景的共享构件组合规则](tasks/VW-677-settlement-outdoor-space-composition.md) |
-| READY_PREP | VW-678 | [河岸与陆地的共享边界及桥梁接驳准备](tasks/VW-678-settlement-water-land-boundary.md) |
+| PARTIAL | VW-676 | [聚落地块用途组合与公共空间分配](tasks/VW-676-settlement-landuse-shared-layout.md) |
+| REVISE | VW-677 | [庭院、菜园与街景的共享构件组合规则](tasks/VW-677-settlement-outdoor-space-composition.md) |
+| PARTIAL | VW-678 | [河岸与陆地的共享边界及桥梁接驳准备](tasks/VW-678-settlement-water-land-boundary.md) |
 | WAIT_INPUT | VW-679 | [可编辑聚落的种子生成到玩家改造联合预览](tasks/VW-679-settlement-seed-to-player-demo.md) |

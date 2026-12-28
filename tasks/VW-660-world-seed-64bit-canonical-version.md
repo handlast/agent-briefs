@@ -20,3 +20,6 @@ Node24原24/24，64位十进制字符串和显式文字解析内核可保；`des
 
 ## 2026-12-28 11:25 根复核：REVISE
 R2原20/20；旧null/constructor/options NaN/冻结问题确修；但0011自动变文本，未明确文本模式；篡改seed.mode/version/hash被重新规范化不报，imaginary单栋建筑类型可接受，城中村实际styleId urban_village_pingshan却在种子注册表不被支持，额外数组属性静默丢弃。保留int64规范化核心；解析方式、配方字段/校验、共享唯一风格与类型注册表，再真实消费；不重启另一套解析器。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)
+
+## 2026-12-28 12:18 独验：REVISE
+leading-zero、多种错 seed 元数据与未知类型修；真实mansion楼型被拒，未知styleVersion v999被接纳；options.a=[NaN,undefined]静默存成[null,null]，嵌套对象可修改冻结后配方，用户文字seed交673直接报错。仅保有用64位配方内核，实际生成器与六风格注册待统一。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。
