@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T10:20:00+08:00",
+  "updated_at": "2026-12-28T10:45:00+08:00",
   "snapshot": {
-    "scope": "660 unique registered VW task files",
-    "briefs_commit": "9b0fcd8e1d2f56cf8096f3bb8dcefe9b7f67eece",
+    "scope": "665 unique registered VW task files",
+    "briefs_commit": "e3132aae5184384a43c0f111b474ba01d6f9ec71",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -20,7 +20,7 @@
       "额度成本及回归风险",
       "同分优先可逆小切片和已有编号"
     ],
-    "dispatch_policy": "Priority is not acceptance or readiness. Dot does not automatically dispatch or start implementation. On 2026-12-26 owner separately authorized another agent to automatically pick eligible existing P0/P1 tasks; that designated agent must check latest index, status, dependencies and claims; skip already claimed, completed/released, blocked or unverified legacy tasks. No automatic P2/P3 work or unnumbered drafts. No renumbering, relocation, or product/main push. Owner update 2026-12-26 10:20 Beijing: Astra, Neon, Sol and Opus are scarce high-tier models; do not launch without a well-defined high-confidence batch backed by sufficient related patches/tasks, actual input and independent acceptance criteria. Priority/claim is preparation, not permission to auto-launch a high-tier model. Accumulate and organize; await explicit batch launch approval or applicable owner instruction, no Fast/Ultra. 2026-12-26 22:13 owner authorized three research sources per half-hour and auto-publication of selected high-value task batches; this is not automatic high-tier execution or production merge permission. Current 22:21 selected 449/450/451/452/454/455/456 are explicitly directed Helium work only. 22:50 explicitly directed Helium 561–569 and 180/503/543; no automatic high-tier launch or production merge. Skip any already claimed by another executor. 23:05 owner requires Helium to prepare actual inputs, prerequisites, basic modules and handoff before each planned high-tier model launch. 570–575 and 404/565 directed Helium only; do not duplicate or launch senior models prematurely. 23:20 owner-directed Helium 576–585 plus 174/177 as bounded preparation; do not start work already claimed. P3 proposed triage does not delete or change priority/acceptance. 2026-12-26 23:44 owner requires Helium mandatory pre-submission positive and adversarial negative self-check per HELIUM-SELF-CHECK.md; at least three relevant independent negatives, historic repro regressions, actual source and joint entry where possible. SELF_CHECK_PASS is not independent acceptance or permission to merge. No automatic rework of prior archived items. 2026-12-27 10:03: owner requests fresh P0/P1/P2; VW586 reserved exclusively to Dot's authorized Astra scheduling, VW587/592 WAIT_INPUT, no automatic claim; VW588-590 eligible authorized P1 with no existing claimant; VW591 P2 manual owner dispatch only. Existing task status and dependency rules remain. 2026-12-27 10:24: 586 delivered candidate/PARTIAL, 587 RESERVED_REVIEW, actual private inputs kept by Dot; no duplicate claim. New P1 593–599 eligible existing authorized executor, P2 600–604 manual. Prior stock tests not independent acceptance; new targeted rework per original task, no duplicate new IDs. User asks to retain patches in packaging pool, send status only unless requested; optimize existing tools only with concrete evidence.",
+    "dispatch_policy": "Priority is not acceptance or readiness. Dot does not automatically dispatch or start implementation. On 2026-12-26 owner separately authorized another agent to automatically pick eligible existing P0/P1 tasks; that designated agent must check latest index, status, dependencies and claims; skip already claimed, completed/released, blocked or unverified legacy tasks. No automatic P2/P3 work or unnumbered drafts. No renumbering, relocation, or product/main push. Owner update 2026-12-26 10:20 Beijing: Astra, Neon, Sol and Opus are scarce high-tier models; do not launch without a well-defined high-confidence batch backed by sufficient related patches/tasks, actual input and independent acceptance criteria. Priority/claim is preparation, not permission to auto-launch a high-tier model. Accumulate and organize; await explicit batch launch approval or applicable owner instruction, no Fast/Ultra. 2026-12-26 22:13 owner authorized three research sources per half-hour and auto-publication of selected high-value task batches; this is not automatic high-tier execution or production merge permission. Current 22:21 selected 449/450/451/452/454/455/456 are explicitly directed Helium work only. 22:50 explicitly directed Helium 561–569 and 180/503/543; no automatic high-tier launch or production merge. Skip any already claimed by another executor. 23:05 owner requires Helium to prepare actual inputs, prerequisites, basic modules and handoff before each planned high-tier model launch. 570–575 and 404/565 directed Helium only; do not duplicate or launch senior models prematurely. 23:20 owner-directed Helium 576–585 plus 174/177 as bounded preparation; do not start work already claimed. P3 proposed triage does not delete or change priority/acceptance. 2026-12-26 23:44 owner requires Helium mandatory pre-submission positive and adversarial negative self-check per HELIUM-SELF-CHECK.md; at least three relevant independent negatives, historic repro regressions, actual source and joint entry where possible. SELF_CHECK_PASS is not independent acceptance or permission to merge. No automatic rework of prior archived items. 2026-12-27 10:03: owner requests fresh P0/P1/P2; VW586 reserved exclusively to Dot's authorized Astra scheduling, VW587/592 WAIT_INPUT, no automatic claim; VW588-590 eligible authorized P1 with no existing claimant; VW591 P2 manual owner dispatch only. Existing task status and dependency rules remain. 2026-12-27 10:24: 586 delivered candidate/PARTIAL, 587 RESERVED_REVIEW, actual private inputs kept by Dot; no duplicate claim. New P1 593–599 eligible existing authorized executor, P2 600–604 manual. Prior stock tests not independent acceptance; new targeted rework per original task, no duplicate new IDs. User asks to retain patches in packaging pool, send status only unless requested; optimize existing tools only with concrete evidence. 2026-12-28 10:45 所有者明确派Helium三大风格构件研究：668–671 P1 READY，672 WAIT；629/630 P2本次人工指定（仅云南和日本增量），627 P1 PARTIAL定向只读增量。原状态不擅升，已有认领不重复，不另写风格生成器。",
     "update_triggers": [
       "独立回执验收",
       "真实main与体验入口证据变化",
@@ -33,13 +33,13 @@
   },
   "counts": {
     "P0": 17,
-    "P1": 130,
+    "P1": 135,
     "P2": 292,
     "P3": 221
   },
   "tier_ranges": {
     "P0": "100 108 130 149 151 155-156 424-425 464 472 488 504 512 586-587 605",
-    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 258 348 353 355 403 419 421-423 449-452 454-456 460-463 481 486-487 494 509 511 537-538 563-565 570-571 573-575 582-584 588-590 593-599 606-613 615-621 624-628 633-638 641-659 660-665 667",
+    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 258 348 353 355 403 419 421-423 449-452 454-456 460-463 481 486-487 494 509 511 537-538 563-565 570-571 573-575 582-584 588-590 593-599 606-613 615-621 624-628 633-638 641-659 660-665 667 668-672",
     "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 339 349-352 354 356-363 388-402 404-411 420 426-441 453 457-459 482-485 505-508 510 513-520 529-530 539-544 561-562 566-569 572 576-581 585 591-592 600-604 614 622-623 629-632 639-640 666",
     "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-227 236-251 276-306 315-338 340-347 364-387 412-418 442-448 465-471 473-480 489-493 495-503 521-528 531-536 545-560"
   },
@@ -1078,6 +1078,17 @@
       "reason": "Owner requests long seeds, urban villages, speciality food shops with real interiors; actual safe-integer fallback, 32-bit seed state, solid core verified; current demos first",
       "unlock_condition": "660/663/664 READY for authorized scoped preparation; 661/662/665/667 WAIT; 666 P2 manual and WAIT.",
       "evidence": "batches/research-20261228-1020-wide-seed-village-and-complete-shops.md"
+    },
+    {
+      "date": "2026-12-28T10:45:00+08:00",
+      "vw": "668-672",
+      "from": "new",
+      "to": {
+        "P1": "668-672"
+      },
+      "reason": "Owner limits style implementation to Europe/Japan/Chinese rural and asks Helium to investigate shared material geometry and traditional architecture evidence",
+      "unlock_condition": "668-671 READY research only, 672 WAIT for incoming evidence; scoped 627/629/630 existing tasks, no priority/status promotion",
+      "evidence": "batches/helium-vernacular-three-families-prep-20261228-1045.md"
     }
   ],
   "research_priority_overrides": [
