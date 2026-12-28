@@ -27,3 +27,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 2026-12-28 11:05 地形和道路新要求（原号增量）
 先定向修真实当前30地块源字段cx/cz/frontageW/lotDepth/worldW/worldD/x0,x1,z0,z1/baseY与旧平地不变；同一图/地形版本、有限值，禁止663式不存在w/d及伪造道路source，旧反例保留。只读源核对可先做，非平地实际依赖673。 [实际取证和三源调研](../batches/research-20261228-1105-terrain-organic-street-source.md)
+
+## 2026-12-28 11:25 根复核：REVISE
+原14/14，实际30地块审计可保；ghost、非法block、NaN seed/cornerYaw、frontageW=-1全通过validateLotRecord。要真实ID/位置/朝向/尺度/来源派生合同；保留19字段检查和边界校正，旧历史错源反例不通过不得声称真源绑定。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)

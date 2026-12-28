@@ -21,3 +21,6 @@
 
 ## 2026-12-28 11:03 独立复核：REVISE
 Node24原20/20，5种类型数据可保为待绑定清单；`id:'fake/front/upper', role:'roof'`假来源被接纳成noodle_rice_shop，未知style接受，buildingType='constructor'抛错；对真实首10地块全部包括办公/幕墙均匹配，host筛选不是实际门口。必须现有真实角色/层/宿主及材质构件目录绑定，不通过字符串contains/私有假ID；真实可消费部件与房间实现分开，665室内保持WAIT，暂不造样板。 [核查报告](../batches/helium-vernacular-seed-intake-20261228-1103.md)
+
+## 2026-12-28 11:25 根复核：REVISE
+R2原20/20，旧假roof/constructor/office限制确修；但伪造shopfront三件{role:frame/sign/concrete,id:'fake/gf/front/...'}仍获matchedGroundHostCount3；旧请求snack_breakfast_stall类型消失（非声明的变更）。保留5类数据候选，不能把伪字串/role当真实门窗宿主，复用现有共享目录/角色源和665的房间真实依赖。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)

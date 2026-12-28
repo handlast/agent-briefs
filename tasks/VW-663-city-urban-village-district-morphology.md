@@ -24,3 +24,6 @@ Node24原20/20却真源反例：真实lot字段是frontageW/lotDepth、cx/cz、w
 
 ## 2026-12-28 11:05 地形和道路新要求（原号增量）
 11:05用户新增地形与路网要求；此候选已REVISE，后一阶段依赖真正共同地形和非网格路图，不再用缩小固定东京格子冒充有机街区，不阻挡三系和已有双Demo。 [实际取证和三源调研](../batches/research-20261228-1105-terrain-organic-street-source.md)
+
+## 2026-12-28 11:25 根复核：REVISE
+R2原20/20，修正确真实lot字段，30/30有限、count60拒；但都市和城中村同seed所有lots完全相同、首栋真实generateBuilding.parts字节相同；新增两条streetSegments y=0、z=0/15均横线，仅kind写organic/branch，不是真实路网。不要再反复修标签，等673+223/224实际源，接同一真实地块生成及道路显示；旧格网兼容。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)

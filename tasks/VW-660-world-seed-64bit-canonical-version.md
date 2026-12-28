@@ -17,3 +17,6 @@
 
 ## 2026-12-28 11:03 独立复核：REVISE
 Node24原24/24，64位十进制字符串和显式文字解析内核可保；`deserializeRecipe('null')`抛TypeError，styleId='constructor'抛TypeError，options:{n:NaN,f:函数}接受但JSON回读丢失/改值；导出SUPPORTED_STYLES.urban可push任意版本再通过。应复用626真实风格注册表，输入/配方校验严谨且可序列化、版本深不可变、未知拒绝；历史合法v1及新长seed A/B/A保持。不要声称实际PRNG/UI已贯通，不新造并列生成器。 [核查报告](../batches/helium-vernacular-seed-intake-20261228-1103.md)
+
+## 2026-12-28 11:25 根复核：REVISE
+R2原20/20；旧null/constructor/options NaN/冻结问题确修；但0011自动变文本，未明确文本模式；篡改seed.mode/version/hash被重新规范化不报，imaginary单栋建筑类型可接受，城中村实际styleId urban_village_pingshan却在种子注册表不被支持，额外数组属性静默丢弃。保留int64规范化核心；解析方式、配方字段/校验、共享唯一风格与类型注册表，再真实消费；不重启另一套解析器。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)

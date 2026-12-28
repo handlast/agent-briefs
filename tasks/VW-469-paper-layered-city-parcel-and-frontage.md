@@ -24,3 +24,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 2026-12-28 11:05 地形和道路新要求（原号增量）
 实际道路和地块源可用后，入口/frontYaw、相邻路边、地表高差同一源，临街店面与真实地面相接；不可独立随机baseY，历史yaw/假可达反例必须保留。 [实际取证和三源调研](../batches/research-20261228-1105-terrain-organic-street-source.md)
+
+## 2026-12-28 11:25 根复核：REVISE
+原13/13；真实frontYaw+π被当合法前向，纯伪造{baseY:.16,frontYaw:1,frontageW:2,lotDepth:2,id:'fake'}也ok。正确sin/cos方向向量可保，需真实路边/入口锚点和实际高程source+revision，不能只验单位向量/常高。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)

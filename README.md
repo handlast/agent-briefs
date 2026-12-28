@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**11:25** [地形与长种子两批12份补丁根复核](batches/helium-terrain-r2-twelve-intake-20261228-1125.md)：精确树/逆回、186/186原测；673两版高程冲突，660/663/664/465/469/223/224/225/227精准REVISE，226仅实际平地审计PARTIAL，631 WAIT。666任务不变，双Demo待回。
+
 **11:05** [真实地形及非规则道路扩展](batches/research-20261228-1105-terrain-organic-street-source.md)，实际90地块同0.16m、四轴朝向。新673公共高度源P1 READY；223–227/465/469/631升P1但保持原证据和依赖。666任务，P0=17 P1=144 P2=291 P3=214。
 
 **11:03** [两封回件独立核查](batches/helium-vernacular-seed-intake-20261228-1103.md)：3patch精确树/逆回、64/64原测，660/663/664独立反例REVISE；七资料PARTIAL、672 WAIT，保留真实可核的研究。665登记不变，双Demo优先。
@@ -686,11 +688,11 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PARTIAL | VW-220 | [论文拆解：真实都市道路与街区生成链路审查](tasks/VW-220-paper-street-tensor-city-network-authority-audit.md) |
 | PREP_REVIEWED | VW-221 | [论文拆解：街道方向场的基本数学表示](tasks/VW-221-paper-street-tensor-tensor-direction-field.md) |
 | PARTIAL | VW-222 | [论文拆解：方向场约束、边界引导与局部编辑](tasks/VW-222-paper-street-tensor-field-edit-constraints.md) |
-| PARTIAL | VW-223 | [论文拆解：沿方向场追踪干路支路的最小算法](tasks/VW-223-paper-street-tensor-streamline-trace.md) |
-| PARTIAL | VW-224 | [论文拆解：道路中心线相交后的图拓扑整理](tasks/VW-224-paper-street-tensor-planar-intersection-graph.md) |
-| PARTIAL | VW-225 | [论文拆解：闭环道路提取街坊地块及临街边](tasks/VW-225-paper-street-tensor-blocks-and-frontages.md) |
+| REVISE | VW-223 | [论文拆解：沿方向场追踪干路支路的最小算法](tasks/VW-223-paper-street-tensor-streamline-trace.md) |
+| REVISE | VW-224 | [论文拆解：道路中心线相交后的图拓扑整理](tasks/VW-224-paper-street-tensor-planar-intersection-graph.md) |
+| REVISE | VW-225 | [论文拆解：闭环道路提取街坊地块及临街边](tasks/VW-225-paper-street-tensor-blocks-and-frontages.md) |
 | PARTIAL | VW-226 | [论文拆解：道路图到可解释接缝的表面草稿](tasks/VW-226-paper-street-tensor-street-surface-continuity.md) |
-| PARTIAL | VW-227 | [论文拆解：城市道路生成的独立质量与性能验收](tasks/VW-227-paper-street-tensor-street-network-independent-gate.md) |
+| REVISE | VW-227 | [论文拆解：城市道路生成的独立质量与性能验收](tasks/VW-227-paper-street-tensor-street-network-independent-gate.md) |
 
 ## 论文研究第07批（Garland & Heckbert, 1997）
 
@@ -2084,4 +2086,4 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-670 | [中国田园乡村空间与材料调查](tasks/VW-670-china-rural-field-component-evidence.md) |
 | PARTIAL | VW-671 | [12类材料—形态—角色的公共构件目录增量](tasks/VW-671-material-form-role-cross-style-catalog.md) |
 | WAIT_INPUT | VW-672 | [三大风格共用构件组合语法的联合证据包](tasks/VW-672-cross-style-compose-evidence-rule-pack.md) |
-| READY | VW-673 | [单一、种子化的可组合地形高程源](tasks/VW-673-seeded-common-terrain-height-source.md) |
+| REVISE | VW-673 | [单一、种子化的可组合地形高程源](tasks/VW-673-seeded-common-terrain-height-source.md) |

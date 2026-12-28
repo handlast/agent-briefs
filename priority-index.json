@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T11:05:00+08:00",
+  "updated_at": "2026-12-28T11:25:00+08:00",
   "snapshot": {
     "scope": "666 unique registered VW task files",
     "briefs_commit": "e3132aae5184384a43c0f111b474ba01d6f9ec71",
@@ -1111,6 +1111,15 @@
       "reason": "Owner requests actual elevation and non-grid street patterns, existing fixed 30 lots same baseY and four yaw values; extend existing tools",
       "unlock_condition": "673 READY scoped static terrain, 465 targeted real source rework; 223-227/469/631 wait verified dependencies and retain prior status; no new duplicate tool",
       "evidence": "batches/research-20261228-1105-terrain-organic-street-source.md"
+    },
+    {
+      "date": "2026-12-28T11:25:00+08:00",
+      "vw": "223-227 465 469 631 660 663 664 673",
+      "from": "READY/PARTIAL/REVISE/WAIT",
+      "to": "223/224/225/227/465/469/660/663/664/673 REVISE; 226 PARTIAL; 631 WAIT; priorities unchanged",
+      "reason": "12 exact candidates and 186 original tests passed but cross-source terrain discrepancy and adversarial probes",
+      "evidence": "batches/helium-terrain-r2-twelve-intake-20261228-1125.md",
+      "unlock_condition": "Unify 673 height source with explicit seed/profile/version, use actual consumers; avoid duplicate tools and preserve Demo priority."
     }
   ],
   "research_priority_overrides": [

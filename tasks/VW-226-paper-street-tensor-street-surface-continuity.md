@@ -8,3 +8,6 @@
 
 ## 2026-12-28 11:05 地形和道路新要求（原号增量）
 街面、步道、路缘、标线和静态街景位置均用同一可追溯边及高程值，非零高度真实网格，拒单个恒定ROAD_Y；不做现实道路工程，缺真实地表/图WAIT。 [实际取证和三源调研](../batches/research-20261228-1105-terrain-organic-street-source.md)
+
+## 2026-12-28 11:25 根复核：PARTIAL
+原13/13；真实seed23、30地块、buildStreetscape 137 parts、asphalt top0、sidewalk top0.16、20路灯y0.16均重现。可作为旧平地来源审计保留，不是地形生成/非平铺面/真实调用入口成功，连接建议仍WAIT，暂不独立封装。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)

@@ -2,6 +2,8 @@
 **2026-12-28 09:14 最新优先队列：** [26套工具降重与P0–P2接单队列](batches/tool-consolidation-priority-refill-20261228-0914.md)。五个共用调用域＋一个既有共同验收入口，按已有原号先做真实前置、补当前缺口，不新增同义工具；独立证据/旧归档保留，P2人工。此队列覆盖旧的领取次序，不能把WAIT冒充READY。产品main不改。
 **09:16 独立真实补丁路径审计：** [重合路径及累计入口](batches/tool-consolidation-path-audit-20261228-0916.md)。26包279路径出现/189唯一、55重合；EDITOR累计覆盖五旧包，不再重复套。Helium优先核真实 `tools/edit_input/index.mjs` 与659增量、两条累计链与眼睛固定源冲突，按前置报告实际接口差异，不另外发明验收器；通过才启Astra。
 
+**11:25 两批已回、定向复核：** [12份独立patch](batches/helium-terrain-r2-twelve-intake-20261228-1125.md)，186/186原测；真实源仍存在10项精准REVISE（673两版不得混），226平地PARTIAL、631 WAIT。先共用一套高度、实际道路/地块消费，勿反复改标签/启动高模；双Demo待回。
+
 **11:20 研究补证：** [三源道路和地表共用](batches/research-20261228-1120-road-terrain-shared-source.md)，原9项补共同交汇ID、实际曲线/高度和已派生地表的消费合同，不增加任务编号，旧样例不重做；等待本轮回执。
 
 **11:08 所有者明确派Helium：** [地形/非规则道路9项工作包](batches/helium-terrain-organic-network-prep-20261228-1108.md)，8项按实际输入可并行准备，631 WAIT联合，原号和已有验证状态不变。只做高价值增量，不扩大双Demo。
