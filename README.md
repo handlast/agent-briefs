@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**2026-12-28 10:20** [用户新需求：长种子、城中村、真餐饮店内外](batches/research-20261228-1020-wide-seed-village-and-complete-shops.md)。660–667共8个新实际差异原号，现660登记/P0=17 P1=130 P2=292 P3=221。660/663/664 READY前置，其他WAIT；双Demo仍优先。真实源长seed边界与实心core已核。
+
 **2026-12-28 09:44** [两封回执和四项新版本精准返工](batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)：26套两链实际合成树e87b694e，65+61原测试通过（尚非跨消费者联合），唯一Astra High Standard进行合并。537/539/540原10+9+9过但独立反例失败，570支持Node24原反例失败；4项REVISE，原成果保留，产品main不动。
 
 这里是 Vector World 的公开任务交接仓，不是产品代码仓。
@@ -69,7 +71,7 @@
 **00:10** [另一组619/620/538独验](batches/alternative-host-shell-anchor-review-20261228-0010.md)：3/3原测、独立三树/逆向、真实三seed新反例。较弱版本不覆盖23:45较强前置，留Dot夜间605后同源联合，现状态不变。652/269，main不动。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。652 个登记编号已完整映射：P0 17、P1 123、P2 291、P3 221（12-27 19:32新增独立选材/厚度消费，待输入）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。660 个登记编号已完整映射：P0 17、P1 130、P2 292、P3 221（12-28 10:20 新增长种子、城中村及餐饮室内）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -2056,3 +2058,15 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-657 | [手动墙片与开口的真实坐标及锚定联合消费](tasks/VW-657-manual-wall-opening-anchor-consumer.md) |
 | PARTIAL | VW-658 | [真实墙体矩形洞口与内外材质层联合消费者](tasks/VW-658-wall-opening-finish-joint-consumer.md) |
 | PARTIAL | VW-659 | [玩家选材与真实厚度独立编辑消费](tasks/VW-659-manual-material-independent-thickness-consumer.md) |
+
+
+| 状态 | 编号 | 任务 |
+|---|---|---|
+| READY | VW-660 | [世界长种子/文字种子的规范输入与兼容版本](tasks/VW-660-world-seed-64bit-canonical-version.md) |
+| WAIT_INPUT | VW-661 | [64/128位随机底座与局部种子分域真实消费](tasks/VW-661-world-seedwide-domain-stream-consumer.md) |
+| WAIT_INPUT | VW-662 | [长种子在网页选择、存档和再生成入口贯通](tasks/VW-662-world-seedwide-url-recipe-browser.md) |
+| READY | VW-663 | [城中村街区语法与真实地块/道路生成](tasks/VW-663-city-urban-village-district-morphology.md) |
+| READY | VW-664 | [混合用途楼体与特色餐饮/小吃商铺的类型目录](tasks/VW-664-city-mixed-use-food-shop-role-catalog.md) |
+| WAIT_INPUT | VW-665 | [真实餐饮店室内壳、房间分区与门窗宿主](tasks/VW-665-city-food-shop-real-room-host.md) |
+| WAIT_INPUT | VW-666 | [餐饮家具与小吃摆件的通用组合模板](tasks/VW-666-city-food-shop-furnishing-catalog-consumer.md) |
+| WAIT_INPUT | VW-667 | [城中村及真实餐饮商铺的跨层种子联合预览](tasks/VW-667-city-village-foodshop-seed-demo-joint.md) |
