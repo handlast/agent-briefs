@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**17:27** [三位AI游戏开发者真实案例与源码](batches/ai-game-developer-workflows-20261228-1727.md)：Vault80全程序化、GameForge程序构件+许可纹理、reference-to-game视觉一致与实测；复用现有任务，优先真实材质消费和小街段对照、可玩编辑保存。374来源/672任务。另[四件阴影/地表根验](batches/helium-four-sun-ground-revision-independent-review-20261228-1727.md)：29/29与10/10原回归，正上方实际修、昼暮原图不变；有限极大方向、绿地仍描述/NaN、庭院54306个位置无正例待修。不推产品main。
+
 **17:20** [材料坐标与木材方向质感三源](batches/research-20261228-1720-material-coordinate-and-wood-response.md)：7组角色共享shader，三seed 643个木件；移动一件6.25cm使原纹理因子改变（实际CPU UV+原公式，非实拍）。沿671/621、187/393、430/431、434既有号真正消费材质，保持自由组合，不新增工具。371来源/672任务，main不动。
 
 **16:20** [绿地真实地表与邻楼色键三源](batches/research-20261228-1620-ground-ownership-and-adjacent-color.md)：真实3seed地块与原平台100%同高重叠，移除sw_01色键将改变6邻楼54–58k顶点中绝大多数aCol；原678等不新增，补676/677真实消费要求。365来源/672任务，main不动。

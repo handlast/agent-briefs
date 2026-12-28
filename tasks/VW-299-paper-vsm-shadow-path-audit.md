@@ -30,3 +30,7 @@
 
 ## 17:16｜五件独立回执复核
 另一路只读审计件未知role错误接受、世界texel固定；不替代实际影图来源，沿17:06 REVISE。 [精确复跑报告](../batches/helium-five-visual-prep-independent-review-20261228-1716.md)。不重复派发、新开编号或改产品main。
+
+
+## 17:27｜实际增量补证
+四件main回执共享正上方投影CPU有限修复真三seed 0→27819/27753/27997，正常昼暮六图逐字相同；极大有限向量仍退化，另路线显隐投影待修。 [复核](../batches/helium-four-sun-ground-revision-independent-review-20261228-1727.md)。 原优先级、旧通过范围与既有在途保持，不重复认领，不改main。

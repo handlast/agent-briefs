@@ -39,3 +39,7 @@ PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；share
 
 ## 17:20｜三源与真实材质坐标反例补证
 同一墙内外实际面材质区分，描述符不算消费。新质感共同材质源、实际响应、原厚度/道路标线和几何不变。 [三源及真实取数](../batches/research-20261228-1720-material-coordinate-and-wood-response.md)。原任务号/优先级/已验范围保留，已有在途不重复、无屏幕证据仍WAIT，不改main。
+
+
+## 17:27｜实际增量补证
+外部开发者用表面分层描述、实际PBR通道；同墙真实面绑定且原厚度/几何不变。先用有限合法参考材检测光学，不把色卡当物理albedo。 [外部案例](../batches/ai-game-developer-workflows-20261228-1727.md)。 原优先级、旧通过范围与既有在途保持，不重复认领，不改main。

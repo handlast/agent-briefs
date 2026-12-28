@@ -32,3 +32,7 @@ Helium可立即准备。复用VW-167植被/街景、132、已有真实树木/围
 
 ## 16:20 三源与真实地表/邻楼显示增量
 [真实三seed同高重叠100%、实际邻楼aCol与色键证据](../batches/research-20261228-1620-ground-ownership-and-adjacent-color.md)。复用GROUND-STREET-1与现有渲染域，真实地表分配/共用身份，不用叠面或假区域；保留真实邻楼记录和色键。若实际地表角色/接口未支持，诚实WAIT。原编号、状态、优先级及已指派范围不变。
+
+
+## 17:27｜实际增量补证
+旧excludeBuilding绕过已拒；实际90地块54306个合法尺寸候选全无正例，doorClearBox非真实门口方向，真正用地/共享地表缺。 [复核](../batches/helium-four-sun-ground-revision-independent-review-20261228-1727.md)。 原优先级、旧通过范围与既有在途保持，不重复认领，不改main。

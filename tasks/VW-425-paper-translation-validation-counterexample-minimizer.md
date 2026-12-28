@@ -29,3 +29,7 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 - 两套候选均固定9b03fe4，14/14原件字节/SHA/tree精确；实际随附单测A 48/48、B 13/13。A=02:48较早大包，B=02:49较晚小包，不因邮寄先后自动覆盖。
 - A七类公共CX资料可保，伪hash/nonce/PID/raw_token及覆盖1仍PASS；B空C置A2之后且篡改A2 position hash仍ACCEPTED。先作为前置反例包，不将自报元数据当独立采集。P0 PARTIAL，未启动高等模型。
 - 保留原优先级；只积累前置材料，GPU/实战/联机WAIT_INPUT，不自动启动高等模型或合并，不改产品。
+
+
+## 17:27｜实际增量补证
+复用真实预览/观察来源与现有脚本，附基线、构建号、真实机位/像素、操作流；勿新增报告平台。 [外部案例](../batches/ai-game-developer-workflows-20261228-1727.md)。 原优先级、旧通过范围与既有在途保持，不重复认领，不改main。

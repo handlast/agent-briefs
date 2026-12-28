@@ -1237,6 +1237,15 @@
       "vw": "671/621 187/393 430/431 434",
       "condition": "Same material ID requires real consumer and local texture anchoring for free movable parts; three real seed probes, world-continuous tiling explicit; preserve priorities and existing tools",
       "evidence": "batches/research-20261228-1720-material-coordinate-and-wood-response.md"
+    },
+    {
+      "at": "2026-12-28T17:27:00+08:00",
+      "kind": "four_shadow_ground_revisions_and_developer_cases",
+      "condition": "299/306 finite scope normal directions retained; 676 actual ground WAIT, 677 54306 no positive; user asks external AI developer workflows; prioritize actual material rendering and existing playable chain, no new task IDs",
+      "evidence": [
+        "batches/helium-four-sun-ground-revision-independent-review-20261228-1727.md",
+        "batches/ai-game-developer-workflows-20261228-1727.md"
+      ]
     }
   ],
   "research_priority_overrides": [

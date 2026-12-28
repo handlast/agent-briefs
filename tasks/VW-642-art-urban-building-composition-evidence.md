@@ -36,3 +36,7 @@ VW-642 PARTIAL：实际3种seed×5种真实原型代表共15楼的参数、真�
 
 ## 17:16｜五件独立回执复核
 180栋真实玻璃数复现；需把世界轴与局部开间深度区分，室内UNKNOWN；只读PARTIAL。 [精确复跑报告](../batches/helium-five-visual-prep-independent-review-20261228-1716.md)。不重复派发、新开编号或改产品main。
+
+
+## 17:27｜实际增量补证
+用真实住宅街道小样分别评估几何、材质、照明；尺寸世界/局部独立标记；不看纯截图作玩法结论。 [外部案例](../batches/ai-game-developer-workflows-20261228-1727.md)。 原优先级、旧通过范围与既有在途保持，不重复认领，不改main。

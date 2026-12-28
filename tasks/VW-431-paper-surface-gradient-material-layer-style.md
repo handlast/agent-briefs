@@ -20,3 +20,7 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 
 ## 17:20｜三源与真实材质坐标反例补证
 七组角色共享着色图样；真实643木件及涂层分别可见，别用硬编码砖缝当裸漆；真实同材多构件验证。 [三源及真实取数](../batches/research-20261228-1720-material-coordinate-and-wood-response.md)。原任务号/优先级/已验范围保留，已有在途不重复、无屏幕证据仍WAIT，不改main。
+
+
+## 17:27｜实际增量补证
+材质先看可见效果；程序化与有限许可纹理同几何/相机对照，先选木、漆、石、金属/玻璃可表达面。 [外部案例](../batches/ai-game-developer-workflows-20261228-1727.md)。 原优先级、旧通过范围与既有在途保持，不重复认领，不改main。

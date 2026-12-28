@@ -32,3 +32,7 @@ Helium可立即准备。读真实planDistrict(11/23/47)地块、真实archetype�
 
 ## 16:20 三源与真实地表/邻楼显示增量
 [真实三seed同高重叠100%、实际邻楼aCol与色键证据](../batches/research-20261228-1620-ground-ownership-and-adjacent-color.md)。复用GROUND-STREET-1与现有渲染域，真实地表分配/共用身份，不用叠面或假区域；保留真实邻楼记录和色键。若实际地表角色/接口未支持，诚实WAIT。原编号、状态、优先级及已指派范围不变。
+
+
+## 17:27｜实际增量补证
+四矩形面积证据复现，但仍描述且NaN高程通过，沿 GROUND-STREET-1 实际地表消费；不新增校验工具。 [复核](../batches/helium-four-sun-ground-revision-independent-review-20261228-1727.md)。 原优先级、旧通过范围与既有在途保持，不重复认领，不改main。
