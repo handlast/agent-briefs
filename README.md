@@ -1,3 +1,5 @@
+> 00:50：[建造声音三源与真实五材质同声反例](batches/research-20261229-0050-construction-sound-real-consumer.md)。实测五次真实提交均同一140→42Hz三角波，120ms；六条沿既有C/D及P0联合验收，不重领。398来源/674任务，main不动。
+
 > 20:37：[五种真实材质可玩编辑器及真机待验边界](batches/creative-material-editor-1-actual-20261228-2037.md)；归档30/30无产品main变更，旧回件独立隔离。
 
 > 20:35：Sol 实测五份返修 116/116，A/C 有限保留、B/D/E 三包6编号明确返工。[最新任务批次](batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。不增加编号；所有者已授权。
