@@ -27,3 +27,8 @@ Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012
 
 ## 08:33 SEAM-PLAN-1已领取
 实际5h82%周97%，唯一云Astra High Standard 580原件和08:20三seed真边及真实反例已核。基于ORNAMENT树a5fce973，实际当前两件/边、三维方向/深度、合法规划及锁点，非权威焊接或写回。0.02深差不能算真共边，真正同平面反向边仅几何候选。其他537/541暂不领，原优先级/产品main不改。
+
+
+## 08:46 工作区回退与恢复
+08:42 child报候选已完成b636c68dfae332e889c43d84bde83a1f0163923c（9正23反、9联合正20反、原8/12、12视图），但环境重连到旧快照，指定交付和临时基线均不存在，未根独验/未归档第26套。前25套GitHub归档e699afa8e8c0b9f9f14ed4fbe61e8b0e7e807995安全。根已重新克隆main c24d267、归档分支，A2累计及六增量七树逐个核验，精确恢复前置 a5fce9734d0dcbfbe28141cf295e5a861d74c38d。E原六件从授权真实原件重新提取，SHA匹配并恢复E共同树a52c3dfa1a7163814270286746a5d35be5eabc16，580原8正12反再次通过。08:45实际额度69%周95%，同原任务单个Astra启动恢复，不另领；要求私有文件备份及真实新/旧tree区别，产品main不动。
+[恢复记录](../batches/seam-plan-1-workspace-recovery-20261228-0846.md)
