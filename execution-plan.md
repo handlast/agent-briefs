@@ -2,6 +2,8 @@
 **2026-12-28 09:14 最新优先队列：** [26套工具降重与P0–P2接单队列](batches/tool-consolidation-priority-refill-20261228-0914.md)。五个共用调用域＋一个既有共同验收入口，按已有原号先做真实前置、补当前缺口，不新增同义工具；独立证据/旧归档保留，P2人工。此队列覆盖旧的领取次序，不能把WAIT冒充READY。产品main不改。
 **09:16 独立真实补丁路径审计：** [重合路径及累计入口](batches/tool-consolidation-path-audit-20261228-0916.md)。26包279路径出现/189唯一、55重合；EDITOR累计覆盖五旧包，不再重复套。Helium优先核真实 `tools/edit_input/index.mjs` 与659增量、两条累计链与眼睛固定源冲突，按前置报告实际接口差异，不另外发明验收器；通过才启Astra。
 
+**11:08 所有者明确派Helium：** [地形/非规则道路9项工作包](batches/helium-terrain-organic-network-prep-20261228-1108.md)，8项按实际输入可并行准备，631 WAIT联合，原号和已有验证状态不变。只做高价值增量，不扩大双Demo。
+
 **11:05 街区新硬约束：** [三维地形与非网格路网研究](batches/research-20261228-1105-terrain-organic-street-source.md)。673公共高度源READY；465源精修可先准备。223–227/469/631升P1，保持原验收及依赖，不因升优先级虚假解锁。地形/路网形态独立于建筑文化和seed；真实路面、人行道、地块、房入口共享源；双Demo不阻塞。
 
 **11:03 回执复核：** [3独立patch和7项三系资料](batches/helium-vernacular-seed-intake-20261228-1103.md)，660/663/664原64/64但精准REVISE；七研究资料PARTIAL保留，672不解锁。663真实lot字段错误不造小盒子，671还需真实消费者。双Demo与三系公共组件优先，不重复发已收7项。
