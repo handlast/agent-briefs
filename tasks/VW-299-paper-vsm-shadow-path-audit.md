@@ -34,3 +34,7 @@
 
 ## 17:27｜实际增量补证
 四件main回执共享正上方投影CPU有限修复真三seed 0→27819/27753/27997，正常昼暮六图逐字相同；极大有限向量仍退化，另路线显隐投影待修。 [复核](../batches/helium-four-sun-ground-revision-independent-review-20261228-1727.md)。 原优先级、旧通过范围与既有在途保持，不重复认领，不改main。
+
+
+## 19:43｜旧四件返修独验
+[原测试34/34与真实反例 ](../batches/helium-sun-and-shared-surface-rev2-review-20261228-1943.md)。独立精确树/回退，原已验范围不擦除，尚未实证范围保持；不重新派现有整合任务。

@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T19:37:00+08:00",
+  "updated_at": "2026-12-28T19:43:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "afe1fc530917fe80e6992c5ae4c35ad4cee108fc",
+    "briefs_commit": "b1f9f8dfde788d36214b3e17697d87545b653889",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1335,6 +1335,12 @@
       "kind": "returned_helium_five_and_player_build_priority",
       "condition": "5 exact patches 39/39 original, 1 limited prep/1 software visual partial/3 revise with explicit counterexamples; 674 tasks unchanged, 17 existing IDs in 8 packages; floor actual UI Sol in progress, no duplicate",
       "evidence": "batches/task-statistics-20261228-1937.md"
+    },
+    {
+      "at": "2026-12-28T19:43:00+08:00",
+      "kind": "older_sun_and_surface_revision_actual_review",
+      "condition": "Four exact patches 34/34, limited CPU 299, 306 partial, 676 finite extreme area overflow REVISE, 677 no actual legal shared surface WAIT; no new IDs; no product main",
+      "evidence": "batches/helium-sun-and-shared-surface-rev2-review-20261228-1943.md"
     }
   ],
   "research_priority_overrides": [
@@ -1441,13 +1447,9 @@
         "status": "REVISE"
       }
     ],
-    "pending": [
-      299,
-      306,
-      676,
-      677
-    ],
+    "pending": [],
     "next_dispatch": "batches/helium-player-building-priority-20261228-1937.md",
-    "statistics": "batches/task-statistics-20261228-1937.md"
+    "statistics": "batches/task-statistics-20261228-1937.md",
+    "previous_review": "batches/helium-sun-and-shared-surface-rev2-review-20261228-1943.md"
   }
 }
