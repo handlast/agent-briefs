@@ -50,3 +50,7 @@ D/E/F实际复跑见[独立报告](../batches/helium-def-independent-review-2026
 
 ## 18:35｜根与原生Sol首次真实Demo复核
 [具体反例和正常浏览器阻塞](../batches/helium-fp-demo-independent-sol-review-20261228-1835.md)。新回件7份145/145通过但整体REVISE，已有真实有限函数/原验收范围及原依赖保持，不将临时诊断冒充正式可玩。按本编号相关缺口最小返工；Astra联合入口在途、不重做同路径，不推main。
+
+
+## 19:08｜三源：预览反馈、实际声音和真操作
+[开发者一手源码及开发日志](../batches/research-20261228-1908-creative-preview-feedback.md)。沿本编号和19:00方案，真实提交、可见预览、动画及声音验证区分；Sol在途不重复，保持原状态/范围，不改main。
