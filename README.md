@@ -1,3 +1,5 @@
+> 20:27：[Tiny Glade 穿模、接缝与公开证据逐任务挂靠](batches/tiny-glade-intersection-acceptance-20261228-2027.md)。扩充现有关系/开口/屋顶实际验收，无重复编号。
+
 > 2026-12-28 20:20：系统材质-构件研究 #390–392 与移动端交互、几何实证进展：[本批记录](batches/research-20261228-2020-material-geometry.md)。累计392来源、674任务；复用已有编号，未改产品 main。
 
 # Agent 任务草稿区
