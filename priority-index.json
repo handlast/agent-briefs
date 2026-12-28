@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T19:00:00+08:00",
+  "updated_at": "2026-12-28T19:04:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "16eecffb836073f22f81e32d3277ad866ca78968",
@@ -1305,6 +1305,12 @@
       "vw": "431/434 187/393/430 621/671 659 633/636 673/676/677/643 613/657",
       "condition": "Seven independent work packages using existing IDs and exact DIRECT base; no duplicate active ghost or shader-binding UI, actual material consumer and continuous placement, preserve prior scope/priority",
       "evidence": "batches/helium-gridless-and-material-quality-20261228-1900.md"
+    },
+    {
+      "at": "2026-12-28T19:04:00+08:00",
+      "kind": "ghost_and_actual_shader_joint_and_playtest",
+      "condition": "Third ghost delivered, Sol17+2, root actual joint 17/17 and real shader changes; owner says invisible, wants animation and audio; next distinct revision in progress",
+      "evidence": "batches/creative-ghost-material-1-actual-review-20261228-1904.md"
     }
   ],
   "research_priority_overrides": [
