@@ -35,3 +35,6 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 ## 2026-12-28 14:20 镜面三源真实窗数（不重复领取）
 真3seed每城2189–2323玻璃/店窗，222–245外面平面键，单局部探针或单实际平面验证；当前 MIRROR-1 已由 Astra 接入 LOOKDEV-1，先看真实近景 A/B/A、保留旧材质与资源释放。 [研究及实测计数](../batches/research-20261228-1420-real-reflection-cost.md)。原范围与优先级保持；实际原生GPU/生产WAIT。
+
+## 14:30 MIRROR-1 有限静态真像素已验；需通用选择前置
+[归档与实拍](../batches/mirror-1-packaging-street-probe-20261228-1430.md)。现成真实玻璃平面反射、根30/30、冷启动/开关实像素，且三低机位真实反射；但 app 机位名称 gate 和五根视线不足，四个原机位 no-pane。Helium 继续此原号，不重新造镜面工具：用通用真实可见语义与几何、距离、预算选平面，拒硬编码相机名/楼ID/楼型，先限制一平面，验证三个seed跨楼型/机位真实截图A/B/A、无可见窗/遮挡/远距/无支持/释放等代表反例。GPU/生产WAIT。已有镜面半成品不改生产，真实回执按旧合同。
