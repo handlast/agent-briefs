@@ -1,0 +1,491 @@
+[
+  {
+    "yaw": 0,
+    "baseY": 0,
+    "x": -1,
+    "raw": [
+      -1.4,
+      -0.6,
+      0.4,
+      1.8
+    ],
+    "corrected": [
+      0.6000000000000001,
+      1.4,
+      0.4,
+      1.8
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0,
+    "baseY": 0,
+    "x": 0,
+    "raw": [
+      -0.4,
+      0.4,
+      0.4,
+      1.8
+    ],
+    "corrected": [
+      1.6,
+      2.4,
+      0.4,
+      1.8
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0,
+    "baseY": 0,
+    "x": 1,
+    "raw": [
+      0.6,
+      1.4,
+      0.4,
+      1.8
+    ],
+    "corrected": [
+      2.6,
+      3.4,
+      0.4,
+      1.8
+    ],
+    "baseline": 6,
+    "wrong": {
+      "intended": 6,
+      "other": 0
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0,
+    "baseY": 2,
+    "x": -1,
+    "raw": [
+      -1.4,
+      -0.6,
+      2.4,
+      3.8
+    ],
+    "corrected": [
+      0.6000000000000001,
+      1.4,
+      0.3999999999999999,
+      1.7999999999999998
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0,
+    "baseY": 2,
+    "x": 0,
+    "raw": [
+      -0.4,
+      0.4,
+      2.4,
+      3.8
+    ],
+    "corrected": [
+      1.6,
+      2.4,
+      0.3999999999999999,
+      1.7999999999999998
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0,
+    "baseY": 2,
+    "x": 1,
+    "raw": [
+      0.6,
+      1.4,
+      2.4,
+      3.8
+    ],
+    "corrected": [
+      2.6,
+      3.4,
+      0.3999999999999999,
+      1.7999999999999998
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0.37,
+    "baseY": 0,
+    "x": -1,
+    "raw": [
+      -1.4,
+      -0.6,
+      0.4,
+      1.8
+    ],
+    "corrected": [
+      0.6000000000000001,
+      1.4,
+      0.4,
+      1.8
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0.37,
+    "baseY": 0,
+    "x": 0,
+    "raw": [
+      -0.4,
+      0.4,
+      0.4,
+      1.8
+    ],
+    "corrected": [
+      1.6,
+      2.4,
+      0.4,
+      1.8
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0.37,
+    "baseY": 0,
+    "x": 1,
+    "raw": [
+      0.6,
+      1.4,
+      0.4,
+      1.8
+    ],
+    "corrected": [
+      2.6,
+      3.4,
+      0.4,
+      1.8
+    ],
+    "baseline": 6,
+    "wrong": {
+      "intended": 6,
+      "other": 0
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0.37,
+    "baseY": 2,
+    "x": -1,
+    "raw": [
+      -1.4,
+      -0.6,
+      2.4,
+      3.8
+    ],
+    "corrected": [
+      0.6000000000000001,
+      1.4,
+      0.3999999999999999,
+      1.7999999999999998
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0.37,
+    "baseY": 2,
+    "x": 0,
+    "raw": [
+      -0.4,
+      0.4,
+      2.4,
+      3.8
+    ],
+    "corrected": [
+      1.6,
+      2.4,
+      0.3999999999999999,
+      1.7999999999999998
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 0.37,
+    "baseY": 2,
+    "x": 1,
+    "raw": [
+      0.6,
+      1.4,
+      2.4,
+      3.8
+    ],
+    "corrected": [
+      2.6,
+      3.4,
+      0.3999999999999999,
+      1.7999999999999998
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 1.5707963267948966,
+    "baseY": 0,
+    "x": -1,
+    "raw": [
+      -1.4,
+      -0.6,
+      0.4,
+      1.8
+    ],
+    "corrected": [
+      0.6000000000000001,
+      1.4,
+      0.4,
+      1.8
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 1.5707963267948966,
+    "baseY": 0,
+    "x": 0,
+    "raw": [
+      -0.4,
+      0.4,
+      0.4,
+      1.8
+    ],
+    "corrected": [
+      1.6,
+      2.4,
+      0.4,
+      1.8
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 1.5707963267948966,
+    "baseY": 0,
+    "x": 1,
+    "raw": [
+      0.6,
+      1.4,
+      0.4,
+      1.8
+    ],
+    "corrected": [
+      2.6,
+      3.4,
+      0.4,
+      1.8
+    ],
+    "baseline": 6,
+    "wrong": {
+      "intended": 6,
+      "other": 0
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 1.5707963267948966,
+    "baseY": 2,
+    "x": -1,
+    "raw": [
+      -1.4,
+      -0.6,
+      2.4,
+      3.8
+    ],
+    "corrected": [
+      0.6000000000000001,
+      1.4,
+      0.3999999999999999,
+      1.7999999999999998
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 1.5707963267948966,
+    "baseY": 2,
+    "x": 0,
+    "raw": [
+      -0.4,
+      0.4,
+      2.4,
+      3.8
+    ],
+    "corrected": [
+      1.6,
+      2.4,
+      0.3999999999999999,
+      1.7999999999999998
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  },
+  {
+    "yaw": 1.5707963267948966,
+    "baseY": 2,
+    "x": 1,
+    "raw": [
+      0.6,
+      1.4,
+      2.4,
+      3.8
+    ],
+    "corrected": [
+      2.6,
+      3.4,
+      0.3999999999999999,
+      1.7999999999999998
+    ],
+    "baseline": 6,
+    "wrong": {
+      "error": "WALL-OPENING-1: opening out of bounds"
+    },
+    "correct": {
+      "intended": 0,
+      "solid": 6,
+      "lintel": 6
+    },
+    "unchanged": true
+  }
+]
