@@ -1,0 +1,462 @@
+{
+  "samples": [
+    {
+      "mode": "original",
+      "eye": [
+        5.2,
+        4.15,
+        6.45
+      ],
+      "control": false,
+      "w": 640,
+      "h": 400,
+      "groups": {
+        "platform": {
+          "n": 2684,
+          "changed": 7,
+          "max": 76
+        },
+        "manual": {
+          "n": 598,
+          "changed": 0,
+          "max": 0
+        },
+        "manualLitBlocked": {
+          "n": 198,
+          "changed": 0,
+          "max": 0
+        }
+      },
+      "pixelDiff": 449,
+      "aba": true,
+      "hashA": "2d9bb82b",
+      "hashB": "6b5009be",
+      "hashA2": "2d9bb82b",
+      "manualCast": true,
+      "manualReceive": true,
+      "shaderLights": false,
+      "usesCustomDepth": true,
+      "nativeShadowSampler": false,
+      "lightDir": [
+        0.45267873021259264,
+        0.8148217143826668,
+        0.3621429841700741
+      ],
+      "citySun": [
+        0.5198960311896037,
+        0.719856043185605,
+        0.4599080275908033
+      ],
+      "shadowMapSize": [
+        1024,
+        1024
+      ],
+      "gl": 0
+    },
+    {
+      "mode": "original",
+      "eye": [
+        2.6,
+        1.68,
+        5.5
+      ],
+      "control": false,
+      "w": 640,
+      "h": 400,
+      "groups": {
+        "platform": {
+          "n": 2646,
+          "changed": 15,
+          "max": 76
+        },
+        "manual": {
+          "n": 1303,
+          "changed": 0,
+          "max": 0
+        },
+        "manualLitBlocked": {
+          "n": 586,
+          "changed": 0,
+          "max": 0
+        }
+      },
+      "pixelDiff": 677,
+      "aba": true,
+      "hashA": "64039fb5",
+      "hashB": "73528866",
+      "hashA2": "64039fb5",
+      "manualCast": true,
+      "manualReceive": true,
+      "shaderLights": false,
+      "usesCustomDepth": true,
+      "nativeShadowSampler": false,
+      "lightDir": [
+        0.45267873021259264,
+        0.8148217143826668,
+        0.3621429841700741
+      ],
+      "citySun": [
+        0.5198960311896037,
+        0.719856043185605,
+        0.4599080275908033
+      ],
+      "shadowMapSize": [
+        1024,
+        1024
+      ],
+      "gl": 0
+    },
+    {
+      "mode": "neutral_clear_day",
+      "eye": [
+        5.2,
+        4.15,
+        6.45
+      ],
+      "control": false,
+      "w": 640,
+      "h": 400,
+      "groups": {
+        "platform": {
+          "n": 2684,
+          "changed": 9,
+          "max": 109
+        },
+        "manual": {
+          "n": 598,
+          "changed": 0,
+          "max": 0
+        },
+        "manualLitBlocked": {
+          "n": 143,
+          "changed": 0,
+          "max": 0
+        }
+      },
+      "pixelDiff": 607,
+      "aba": true,
+      "hashA": "af3c1f22",
+      "hashB": "48ff51a6",
+      "hashA2": "af3c1f22",
+      "manualCast": true,
+      "manualReceive": true,
+      "shaderLights": false,
+      "usesCustomDepth": true,
+      "nativeShadowSampler": false,
+      "lightDir": [
+        0.5607856502510358,
+        0.7009820628137946,
+        0.44061729662581384
+      ],
+      "citySun": [
+        0.5607856502510358,
+        0.7009820628137946,
+        0.4406172966258138
+      ],
+      "shadowMapSize": [
+        1024,
+        1024
+      ],
+      "gl": 0
+    },
+    {
+      "mode": "neutral_clear_day",
+      "eye": [
+        2.6,
+        1.68,
+        5.5
+      ],
+      "control": false,
+      "w": 640,
+      "h": 400,
+      "groups": {
+        "platform": {
+          "n": 2646,
+          "changed": 19,
+          "max": 109
+        },
+        "manual": {
+          "n": 1303,
+          "changed": 0,
+          "max": 0
+        },
+        "manualLitBlocked": {
+          "n": 506,
+          "changed": 0,
+          "max": 0
+        }
+      },
+      "pixelDiff": 894,
+      "aba": true,
+      "hashA": "4732a47c",
+      "hashB": "593e6a3a",
+      "hashA2": "4732a47c",
+      "manualCast": true,
+      "manualReceive": true,
+      "shaderLights": false,
+      "usesCustomDepth": true,
+      "nativeShadowSampler": false,
+      "lightDir": [
+        0.5607856502510358,
+        0.7009820628137946,
+        0.44061729662581384
+      ],
+      "citySun": [
+        0.5607856502510358,
+        0.7009820628137946,
+        0.4406172966258138
+      ],
+      "shadowMapSize": [
+        1024,
+        1024
+      ],
+      "gl": 0
+    },
+    {
+      "mode": "warm_oblique_dusk",
+      "eye": [
+        5.2,
+        4.15,
+        6.45
+      ],
+      "control": false,
+      "w": 640,
+      "h": 400,
+      "groups": {
+        "platform": {
+          "n": 2684,
+          "changed": 18,
+          "max": 77
+        },
+        "manual": {
+          "n": 598,
+          "changed": 0,
+          "max": 0
+        },
+        "manualLitBlocked": {
+          "n": 30,
+          "changed": 0,
+          "max": 0
+        }
+      },
+      "pixelDiff": 1190,
+      "aba": true,
+      "hashA": "991041cd",
+      "hashB": "56e605ec",
+      "hashA2": "991041cd",
+      "manualCast": true,
+      "manualReceive": true,
+      "shaderLights": false,
+      "usesCustomDepth": true,
+      "nativeShadowSampler": false,
+      "lightDir": [
+        0.8196721966688918,
+        0.2798880671552314,
+        0.49980011992005596
+      ],
+      "citySun": [
+        0.8196721966688918,
+        0.2798880671552314,
+        0.49980011992005596
+      ],
+      "shadowMapSize": [
+        1024,
+        1024
+      ],
+      "gl": 0
+    },
+    {
+      "mode": "warm_oblique_dusk",
+      "eye": [
+        2.6,
+        1.68,
+        5.5
+      ],
+      "control": false,
+      "w": 640,
+      "h": 400,
+      "groups": {
+        "platform": {
+          "n": 2646,
+          "changed": 25,
+          "max": 78
+        },
+        "manual": {
+          "n": 1303,
+          "changed": 0,
+          "max": 0
+        },
+        "manualLitBlocked": {
+          "n": 236,
+          "changed": 0,
+          "max": 0
+        }
+      },
+      "pixelDiff": 1201,
+      "aba": true,
+      "hashA": "3a6a4955",
+      "hashB": "69ee8c71",
+      "hashA2": "3a6a4955",
+      "manualCast": true,
+      "manualReceive": true,
+      "shaderLights": false,
+      "usesCustomDepth": true,
+      "nativeShadowSampler": false,
+      "lightDir": [
+        0.8196721966688918,
+        0.2798880671552314,
+        0.49980011992005596
+      ],
+      "citySun": [
+        0.8196721966688918,
+        0.2798880671552314,
+        0.49980011992005596
+      ],
+      "shadowMapSize": [
+        1024,
+        1024
+      ],
+      "gl": 0
+    },
+    {
+      "mode": "neutral_clear_day_positive_control",
+      "eye": [
+        2.6,
+        1.68,
+        5.5
+      ],
+      "control": true,
+      "w": 640,
+      "h": 400,
+      "groups": {
+        "platform": {
+          "n": 2646,
+          "changed": 19,
+          "max": 109
+        },
+        "manual": {
+          "n": 1303,
+          "changed": 557,
+          "max": 75
+        },
+        "manualLitBlocked": {
+          "n": 506,
+          "changed": 506,
+          "max": 75
+        }
+      },
+      "pixelDiff": 21555,
+      "aba": true,
+      "hashA": "7ca8db6f",
+      "hashB": "a89ffc2b",
+      "hashA2": "7ca8db6f",
+      "manualCast": true,
+      "manualReceive": true,
+      "shaderLights": false,
+      "usesCustomDepth": true,
+      "nativeShadowSampler": false,
+      "lightDir": [
+        0.5607856502510358,
+        0.7009820628137946,
+        0.44061729662581384
+      ],
+      "citySun": [
+        0.5607856502510358,
+        0.7009820628137946,
+        0.4406172966258138
+      ],
+      "shadowMapSize": [
+        1024,
+        1024
+      ],
+      "gl": 0
+    },
+    {
+      "mode": "neutral_clear_day_after_actual_wall",
+      "eye": [
+        5.2,
+        4.15,
+        6.45
+      ],
+      "control": false,
+      "w": 640,
+      "h": 400,
+      "groups": {
+        "platform": {
+          "n": 2507,
+          "changed": 25,
+          "max": 109
+        },
+        "manual": {
+          "n": 834,
+          "changed": 0,
+          "max": 0
+        },
+        "manualLitBlocked": {
+          "n": 148,
+          "changed": 0,
+          "max": 0
+        }
+      },
+      "pixelDiff": 1273,
+      "aba": true,
+      "hashA": "997b549e",
+      "hashB": "e8747ae8",
+      "hashA2": "997b549e",
+      "manualCast": true,
+      "manualReceive": true,
+      "shaderLights": false,
+      "usesCustomDepth": true,
+      "nativeShadowSampler": false,
+      "lightDir": [
+        0.5607856502510358,
+        0.7009820628137946,
+        0.44061729662581384
+      ],
+      "citySun": [
+        0.5607856502510358,
+        0.7009820628137946,
+        0.4406172966258138
+      ],
+      "shadowMapSize": [
+        1024,
+        1024
+      ],
+      "gl": 0
+    }
+  ],
+  "actualPlacement": {
+    "before": {
+      "seed": 11,
+      "count": 7,
+      "revision": 7,
+      "shadow": "42156a20",
+      "ao": "5baf22cd",
+      "shadowTex": "24c1d89f-fa03-4b15-b172-07e8871550d5",
+      "aoTex": "e748b2fe-83e9-465e-accd-482b95bb5c8a",
+      "geo": "f24924e1"
+    },
+    "after": {
+      "seed": 11,
+      "count": 8,
+      "revision": 8,
+      "shadow": "42156a20",
+      "ao": "5baf22cd",
+      "shadowTex": "24c1d89f-fa03-4b15-b172-07e8871550d5",
+      "aoTex": "e748b2fe-83e9-465e-accd-482b95bb5c8a",
+      "geo": "28fceb09"
+    },
+    "undo": {
+      "seed": 11,
+      "count": 7,
+      "revision": 9,
+      "shadow": "42156a20",
+      "ao": "5baf22cd",
+      "shadowTex": "24c1d89f-fa03-4b15-b172-07e8871550d5",
+      "aoTex": "e748b2fe-83e9-465e-accd-482b95bb5c8a",
+      "geo": "f24924e1"
+    }
+  },
+  "errors": [],
+  "external": []
+}
