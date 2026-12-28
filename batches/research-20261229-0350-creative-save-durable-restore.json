@@ -1,0 +1,117 @@
+{
+  "real_quota_failure": {
+    "before": {
+      "n": 2,
+      "ids": [
+        "corner/墙板 15",
+        "corner/墙板 16"
+      ],
+      "seed": 17,
+      "seedInput": "17",
+      "cityAttached": true,
+      "renderCanonical": true,
+      "matBound": true,
+      "displayVerts": 1728,
+      "bakedVerts": 1728,
+      "footer": "",
+      "level": "info",
+      "gl": 0
+    },
+    "fill": {
+      "fillerLength": 5241939,
+      "realError": "QuotaExceededError"
+    },
+    "A_bytes": 910,
+    "B_bytes": 1657,
+    "error": [
+      "QuotaExceededError"
+    ],
+    "saved_label": "已保存真实场景存档（2 件构件）",
+    "durable_A_unchanged": true,
+    "textarea_B": true
+  },
+  "reopen_restore_from_durable": {
+    "n": 1,
+    "ids": [
+      "corner/墙板 15"
+    ],
+    "seed": 11,
+    "seedInput": "11",
+    "cityAttached": true,
+    "renderCanonical": true,
+    "matBound": true,
+    "displayVerts": 864,
+    "bakedVerts": 864,
+    "footer": "已从真实存档恢复 1 件构件（校验 2adb3262）",
+    "level": "info",
+    "gl": 0
+  },
+  "normal_cross_seed_restore": {
+    "n": 2,
+    "ids": [
+      "corner/墙板 15",
+      "corner/墙板 16"
+    ],
+    "seed": 17,
+    "seedInput": "11",
+    "cityAttached": true,
+    "renderCanonical": true,
+    "matBound": true,
+    "displayVerts": 1728,
+    "bakedVerts": 1728,
+    "footer": "已从真实存档恢复 2 件构件（校验 e2b4f59f）",
+    "level": "info",
+    "gl": 0
+  },
+  "cross_seed_restore_disposal_failure": {
+    "n": 1,
+    "ids": [
+      "corner/墙板 15"
+    ],
+    "seed": 17,
+    "seedInput": "11",
+    "cityAttached": false,
+    "renderCanonical": true,
+    "matBound": true,
+    "displayVerts": 864,
+    "bakedVerts": 864,
+    "footer": "已从真实存档恢复 1 件构件（校验 2adb3262）",
+    "level": "info",
+    "gl": 0
+  },
+  "before_manual_refresh_failure": {
+    "n": 1,
+    "ids": [
+      "corner/墙板 15"
+    ],
+    "seed": 11,
+    "seedInput": "11",
+    "cityAttached": true,
+    "renderCanonical": true,
+    "matBound": true,
+    "displayVerts": 864,
+    "bakedVerts": 864,
+    "footer": "",
+    "level": "info",
+    "gl": 0
+  },
+  "manual_refresh_disposal_failure": {
+    "n": 2,
+    "ids": [
+      "corner/墙板 15",
+      "corner/墙板 16"
+    ],
+    "seed": 17,
+    "seedInput": "11",
+    "cityAttached": true,
+    "renderCanonical": false,
+    "matBound": true,
+    "displayVerts": 864,
+    "bakedVerts": 1728,
+    "footer": "恢复失败，原场景未受影响：PROBE_MANUAL_DISPOSE",
+    "level": "error",
+    "gl": 0
+  },
+  "page_errors": [],
+  "external_requests": []
+}
