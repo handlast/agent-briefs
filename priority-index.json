@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T06:50:00+08:00",
+  "updated_at": "2026-12-29T07:10:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "5f30c26ce32382309eb07d7c4c45abf209fa1e9b",
+    "briefs_commit": "10731353108468ed1adb1523eadd64938a746fb3",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1704,9 +1704,12 @@
     "tree": "6a241a44098229e0b546a842241acb8c036bd89b",
     "report": "batches/creative-touch-commit-1-independent-20261229-0650.md",
     "archive": "c3a7bf8f5e5228b3622bc704f310db04a2da14c2",
-    "remaining": [
-      "Adjacent cancel edge release",
-      "Enter repeat toggles camera"
-    ]
+    "remaining": [],
+    "r2_at": "2026-12-29T07:10:00+08:00",
+    "r2_status": "LIMITED_PREVIEW_PASS",
+    "r2_tree": "d33cdacae8309b52054dc778c1ea2c7d741a9c29",
+    "r2_report": "batches/creative-touch-commit-1-r2-independent-20261229-0710.md",
+    "r2_archive": "7c59daecc71edea6a0e4274d9a32476af9116310",
+    "scope": "Five specific discrete buttons; not all UI; native devices and production WAIT"
   }
 }
