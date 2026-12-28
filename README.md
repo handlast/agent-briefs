@@ -2135,3 +2135,6 @@ Helium 复用 VW-299/VW-306（源修复与独立实拍验收）、只读依赖 V
 
 ### 15:00｜米制比例、墙漆饰面、开窗节奏
 Helium 复用642、671/621、651/654：[三包](batches/architectural-proportion-paint-window-prep-20261228-1500.md)。既有已验模块不重做；真实生成与玩家自由编辑分开，浏览器由Dot接力，不改main。
+
+### 15:06｜九份增量根独验
+八件rev2 97/97，VW-439通用镜面56/56，真实5机位回退；新遮挡反例REVISE、旧聚落root seed修复但真实ground仍缺；[证据与精准缺口](batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。

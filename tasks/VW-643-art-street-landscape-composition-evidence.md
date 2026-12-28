@@ -35,3 +35,6 @@ VW-643 PARTIAL：实际街道布局、固定道路宽及树数等提取有用；
 
 ## 13:50 三源与实源补证（原号）
 真实固定16树/64冠簇/16格栅，三seed和两count位置一致，外观随seed变；保持旧路径，新增绿地区域才考虑可选有序/簇状/稀疏规则，同677共享真实源。 [三源与真实取数](../batches/research-20261228-1350-vegetation-actual-placement.md)。原优先级/状态保留，不重复领取在途，缺真实区域仍WAIT。
+
+## 2026-12-28 15:06 根独验新回执
+修原型键，新增反例FIXED_CAMERAS.pedestrian.pos[1]=100接受、LOD从18/12变0/30；仍65m按楼估算非真实blockBatches，REVISE此新报告，646旧归档不动。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

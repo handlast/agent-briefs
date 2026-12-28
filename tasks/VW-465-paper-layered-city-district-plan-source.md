@@ -42,3 +42,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 13:20–26 三封回执根独验
 A可改Map让1000m假平移通过；B自报getLot返回伪记录同过。实际绑定源仍REVISE。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 2026-12-28 15:06 根独验新回执
+WeakMap真实绑定已复验可拒伪getLot与错seed；有限静态地块来源可留，不等于共享地形/入口消费；PARTIAL。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

@@ -36,3 +36,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 13:20–26 三封回执根独验
 B错lotSeed仍ok；真实路边与入口绑定待共享源，A Map可变。保持REVISE。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 2026-12-28 15:06 根独验新回执
+同465真绑定改善；实际坡地路边与门入口尚未真实接入，WAIT_INPUT相关范围。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

@@ -26,3 +26,6 @@ Helium可立即准备。复用VW-167植被/街景、132、已有真实树木/围
 
 ## 13:50 三源与实源补证（原号）
 待676真实区域，不信任缺失占用或匿名排除，放置须由同源真实地表与已有构件消费。 [三源与真实取数](../batches/research-20261228-1350-vegetation-actual-placement.md)。原优先级/状态保留，不重复领取在途，缺真实区域仍WAIT。
+
+## 2026-12-28 15:06 根独验新回执
+已拒伪造占用记录；真实seed23 nw_01 core中心普通记录拒，但通过getRealLotOccupancy(...,{excludeBuilding:true})仍错误放行，必须读取676真实共享地表及用途源，保REVISE。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

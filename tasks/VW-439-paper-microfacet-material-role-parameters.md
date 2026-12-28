@@ -41,3 +41,6 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 ## 2026-12-28 14:50｜浏览器环境阻塞处理
 所有者允许先交真实可执行离线增量，实际屏幕留WAIT_INPUT；Dot已有独立软件WebGL2，接手实际截图。随件固定真实入口、依赖、seed、相机、尺寸、A/B/A命令、预期画面。原自测合同和真实消费者不变，禁止假截图或自报GPU。[三源和交接](../batches/research-20261228-1450-webgl2-capability-handoff.md)。
+
+## 2026-12-28 15:06 根独验新回执
+14:19数值rev2已补非法角域，未进真实角色shader。15:00通用镜面增量实际56/56、五原机位真实开关恢复；但新反例小玻璃→实墙→大玻璃错误选墙后大平面，REVISE此遮挡路径。逐沿已验内核最小修复，不重写候选；现有单面预算及真实屏幕保留。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

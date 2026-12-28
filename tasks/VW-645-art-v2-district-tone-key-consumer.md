@@ -45,3 +45,6 @@ selectDisplayPreset('constructor')无意义返回，stock_day.sunDir别名污染
 
 ## 2026-12-28 14:07 LOOKDEV-1 独立归档
 新预设冻结深拷贝、拒原型键、真实显示已验证；STYLE-SOURCE-1独立色板兼容，不宣称所有楼型联合显示通过，原PARTIAL保留。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。
+
+## 2026-12-28 15:06 根独验新回执
+改深冻结/拒原型键，但真实旧入口未消费，LOOKDEV-1已真用新两档，不能重复封新的选择器。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

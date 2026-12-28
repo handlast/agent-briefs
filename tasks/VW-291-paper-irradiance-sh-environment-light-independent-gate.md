@@ -14,3 +14,6 @@
 
 ## 2026-12-28 14:07 LOOKDEV-1 独立归档
 已有共享解析天空渐变的真实预览证据，非九系数SH/真实GI；有限PARTIAL，不重做已验证显示。九系数比较仍为独立研究等待明确收益。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。
+
+## 2026-12-28 15:06 根独验新回执
+旧数值修复有用，真实setPreset仍不消费新工具；LOOKDEV-1保留，非新封装。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

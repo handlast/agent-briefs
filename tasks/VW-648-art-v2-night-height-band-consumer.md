@@ -42,3 +42,6 @@ R3原假短mask拒、切换部分正常；多seed恢复4/6，合法真源无lot/
 
 ## 2026-12-28 14:07 LOOKDEV-1 独立归档
 新两档真实图及旧夜窗状态保持，亮窗仍用原状态；没有新增按户/高度分配的真实像素归属，原PARTIAL保留。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。
+
+## 2026-12-28 15:06 根独验新回执
+新选择器只备料，无真实夜窗/预设消费者；STYLE-SOURCE与LOOKDEV旧验收保持。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

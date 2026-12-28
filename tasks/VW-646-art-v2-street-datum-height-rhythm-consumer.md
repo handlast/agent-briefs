@@ -32,3 +32,6 @@ R3三seed90栋474压扁归零，保留。真实变高后464实例、197光源、
 
 ## 13:20–26 三封回执根独验
 旧归档保持，新的每楼65m报告不是真显示LOD，不重新做静态基准线。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 2026-12-28 15:06 根独验新回执
+固定机位数组可变、65m按楼估LOD非真实入口；保留DISTRICT-DATUM-1，不封该报告。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

@@ -33,3 +33,6 @@ R2原20/20，旧假roof/constructor/office限制确修；但伪造shopfront三�
 
 ## 13:20–26 三封回执根独验
 候选实际调用没传root seed，真实seed11 nw_03首层26件，新方案仅19。保目录和来源核查方向，真实角色映射REVISE、665 WAIT。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 2026-12-28 15:06 根独验新回执
+真实seed11 nw_03=26件，匹配三个真实宿主，旧seed错误已修，PARTIAL仅有限角色索取；665室内与实际店面消费者WAIT。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

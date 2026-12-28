@@ -26,3 +26,6 @@ Helium可立即准备。读真实planDistrict(11/23/47)地块、真实archetype�
 
 ## 13:50 三源与实源补证（原号）
 优先强化真seed、实际地表消费者与29邻楼完整不变，避免真绿地仅描述；沿原12:20返工，不做新校验器。 [三源与真实取数](../batches/research-20261228-1350-vegetation-actual-placement.md)。原优先级/状态保留，不重复领取在途，缺真实区域仍WAIT。
+
+## 2026-12-28 15:06 根独验新回执
+真实seed11 sw_01 334→0，29/29邻楼完整构件记录一致，根seed错误修复；实际ground仍descriptor无真实渲染/烘焙消费，PARTIAL，下一步复用GROUND-STREET-1真实地表。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。

@@ -47,3 +47,6 @@ PREP_REVIEWED（有限离线能力表）真实city.setPreset及4块54852三角�
 
 ## 2026-12-28 14:07 LOOKDEV-1 独立归档
 两可选真实昼光预设、旧三档像素不变及A/B/A实际通过，保留原有限PREP_REVIEWED，不宣称风格/天气全接入。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。
+
+## 2026-12-28 15:06 根独验新回执
+13/13原数值修复；实际旧createCity.setPreset('warm_oblique_dusk')仍曝光1.08而候选1.02，未消费；LOOKDEV-1已验真实路径保留，不重复封。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。
