@@ -26,3 +26,7 @@ Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012
 ## 07:20 研究补证，保留原状态/优先级
 实际旧输入四点位移1e-8、tol1e-9，返回4个超限却maxResidual=0与全零residuals（四舍五入掩盖）。原始双精度比较、报告有效数字足够；分别记录约束几何残差和移动量，同步source/plan版本/真实成员，未取屏幕像素只作数据层；非法/超限/预算拒绝不能当可显示通过。
 [三源及真实旧反例](../batches/research-20261228-0720-projection-fit-and-residuals.md)。仅为下一次封装备料，不重复派发。
+
+
+## 08:17 ORNAMENT-PLAN-1已领取
+实际5h和周均100%（连续两次核实），唯一云Astra High Standard领取578/579/581。真实旧反例与研究07:20明细已核，基于最新LAYOUT树e0772e7d，真实当前构件的平面/规则轮廓及残差候选同源，固定锁点、退化、精度，七缓冲不动，生成器写回/屏幕/GPU/生产WAIT。580单独真实相邻边后续，不重领，不改原优先级与产品main。
