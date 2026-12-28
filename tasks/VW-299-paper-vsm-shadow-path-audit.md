@@ -14,3 +14,6 @@
 
 ## 2026-12-28 14:07 LOOKDEV-1 独立归档
 原深度图实际正逆切换和屏幕确认，仍为体块阴影，未实现VSM/原生GPU计时；原阴影细节研究保留，非全完成。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。
+
+## 2026-12-28 14:44 用户指定阴影主线（Helium 增量）
+复用现有深度图、LOOKDEV-1 和 VW-609；按[两项真实街道阴影前置与验收合同](../batches/shadow-street-1-prep-20261228-1444.md)处理本号，原在途优先，不重复开工具；无浏览器/GPU证据保持WAIT。当前不改生产，不靠楼名/种子/相机名做特例。

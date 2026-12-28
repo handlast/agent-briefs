@@ -2126,3 +2126,6 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | REVISE | VW-677 | [庭院、菜园与街景的共享构件组合规则](tasks/VW-677-settlement-outdoor-space-composition.md) |
 | PARTIAL | VW-678 | [河岸与陆地的共享边界及桥梁接驳准备](tasks/VW-678-settlement-water-land-boundary.md) |
 | WAIT_INPUT | VW-679 | [可编辑聚落的种子生成到玩家改造联合预览](tasks/VW-679-settlement-seed-to-player-demo.md) |
+
+### 2026-12-28 14:44｜SHADOW-STREET-1 阴影实拍前置
+Helium 复用 VW-299/VW-306（源修复与独立实拍验收）、只读依赖 VW-609/LOOKDEV-1：[任务包](batches/shadow-street-1-prep-20261228-1444.md)。原编号、状态及优先级不变；已有在途合并，不重复领。
