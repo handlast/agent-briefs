@@ -24,3 +24,6 @@ PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；share
 
 ## 2026-12-28 15:00 所有者增量要求
 按[共同尺寸/漆面/开窗三包](../batches/architectural-proportion-paint-window-prep-20261228-1500.md)执行该编号相关范围，复用现有已验核心，不重领初版，保留原状态与优先级。缺真实浏览器按14:50交接由Dot复拍。
+
+## 2026-12-28 15:20 三源与实际数据
+[真实180栋比例、墙漆、窗节奏](../batches/research-20261228-1520-proportion-wall-paint-window-variation.md)。原编号增量；现有已验工具和默认保留，真实消费者/WAIТ分开（缺实际入口时WAIT_INPUT）。

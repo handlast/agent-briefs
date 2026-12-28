@@ -2138,3 +2138,6 @@ Helium 复用642、671/621、651/654：[三包](batches/architectural-proportion
 
 ### 15:06｜九份增量根独验
 八件rev2 97/97，VW-439通用镜面56/56，真实5机位回退；新遮挡反例REVISE、旧聚落root seed修复但真实ground仍缺；[证据与精准缺口](batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。
+
+### 15:20｜真实尺度与漆面、窗口节奏三源
+90+90栋实际统计，stock/terrace相邻层窗口同型约75.6%/76.0%；墙漆0件，已有paint角色主要道路标线。沿642、621/671、651/654补验收。[三源与可复跑取数](batches/research-20261228-1520-proportion-wall-paint-window-variation.md)。
