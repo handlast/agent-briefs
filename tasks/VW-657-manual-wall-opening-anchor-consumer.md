@@ -21,3 +21,7 @@ WALL-OPENING-1 已有限封装；15组真实烘焙不同yaw及厚度，直接复
 
 ## 21:40 静态联合封装通过
 实际同一636事务对象、墙真实局部开口锚定，跨邻件撤销拒绝且合法恢复通过28/28+6/6。只正交矩形；UI/GPU/生产仍WAIT，不重复领。 [归档](https://github.com/handlast/vector-world/tree/660be414e52e067118c1e5d4a2a4b236d60b7ce1/archives/verified-tools/FREE-BUILD-CLOSURE-1)。
+
+
+## 18:10｜所有者定向发布第一人称可玩建造Demo
+按[六包具体分工](../batches/helium-first-person-creative-demo-20261228-1810.md)复用原有接口，严格真实消费/8正12反及联合6正8反；原状态、已验范围及认领不变，缺依赖或实际浏览器标WAIT，不重复领，不改main。

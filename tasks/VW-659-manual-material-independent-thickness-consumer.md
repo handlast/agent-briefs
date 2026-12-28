@@ -27,3 +27,7 @@ MANUAL-PART-1真实包已归档。659不另造账本，不与636同时修改其�
 
 ## 22:15 R2独立复验通过
 34/34+12/12，旧两混合字段真实拒绝，固定累计前置+659独立正反tree无误。已[归档](https://github.com/handlast/vector-world/tree/2b033c3809fef844bdaa68750c45b27c94e3d8f9/archives/verified-tools/MANUAL-MATERIAL-1)，勿重复领该静态工具。完整玩家输入/生产未测。
+
+
+## 18:10｜所有者定向发布第一人称可玩建造Demo
+按[六包具体分工](../batches/helium-first-person-creative-demo-20261228-1810.md)复用原有接口，严格真实消费/8正12反及联合6正8反；原状态、已验范围及认领不变，缺依赖或实际浏览器标WAIT，不重复领，不改main。

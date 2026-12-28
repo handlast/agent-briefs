@@ -44,3 +44,8 @@ VW-642 PARTIAL：实际3种seed×5种真实原型代表共15楼的参数、真�
 
 ## 17:41｜所有者定向发Helium真实开发者解析
 按[六包任务清单](../batches/helium-external-ai-game-developer-decomposition-20261228-1741.md)工作包 D 执行原范围增量。保留原任务优先级/状态/原已验范围，已在途不重复领；无真实前置不擅自解除。既有工具复用、仅取证/有限候选，真显示待独验、不推产品main。
+
+
+## 18:10｜所有者定向发布第一人称可玩建造Demo
+按[六包具体分工](../batches/helium-first-person-creative-demo-20261228-1810.md)复用原有接口，严格真实消费/8正12反及联合6正8反；原状态、已验范围及认领不变，缺依赖或实际浏览器标WAIT，不重复领，不改main。
+D/E/F实际复跑见[独立报告](../batches/helium-def-independent-review-20261228-1810.md)；新回件不等于原任务全过关。

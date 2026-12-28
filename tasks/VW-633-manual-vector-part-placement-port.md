@@ -32,3 +32,7 @@ VW-633：过去height1e100拒、局部baseY精度检查有用，新增正常范�
 
 ## 2026-12-27 19:32 主人明确材质与厚度分离
 实际同一厚度wood/concrete position相等，真实独立0.02/0.6；不新增几何内核。 [用户要求与4组真实复验](../batches/user-thickness-independent-material-20261227-1932.md)。原状态不变。
+
+
+## 18:10｜所有者定向发布第一人称可玩建造Demo
+按[六包具体分工](../batches/helium-first-person-creative-demo-20261228-1810.md)复用原有接口，严格真实消费/8正12反及联合6正8反；原状态、已验范围及认领不变，缺依赖或实际浏览器标WAIT，不重复领，不改main。

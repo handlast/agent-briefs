@@ -28,3 +28,7 @@
 
 ## 17:50｜外部开发者工作流及实证入口
 真实GL2四阶段；未知materialVariant/camera/target未消费且同哈希，命名机位真改；新捕获入口须核实际值。 [三位开发者及真WebGL2复跑](../batches/research-20261228-1750-developer-feedback-and-real-consumer.md)。沿17:41六包，原任务状态与优先级保留，不重派、不新增工具或推main。
+
+
+## 18:10｜所有者定向发布第一人称可玩建造Demo
+按[六包具体分工](../batches/helium-first-person-creative-demo-20261228-1810.md)复用原有接口，严格真实消费/8正12反及联合6正8反；原状态、已验范围及认领不变，缺依赖或实际浏览器标WAIT，不重复领，不改main。

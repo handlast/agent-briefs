@@ -40,3 +40,7 @@ MANUAL-PART-1现已公开归档；原create/copy/resize/remove/undo不改，新�
 
 ## 21:40 联合封装通过
 FREE-BUILD-CLOSURE-1已验28/28原/新增与6/6独立交错；实际重入拒绝、旧版本保护和撤销归属通过。共享事务供659真实消费，不重复领。 [归档](https://github.com/handlast/vector-world/tree/660be414e52e067118c1e5d4a2a4b236d60b7ce1/archives/verified-tools/FREE-BUILD-CLOSURE-1)。
+
+
+## 18:10｜所有者定向发布第一人称可玩建造Demo
+按[六包具体分工](../batches/helium-first-person-creative-demo-20261228-1810.md)复用原有接口，严格真实消费/8正12反及联合6正8反；原状态、已验范围及认领不变，缺依赖或实际浏览器标WAIT，不重复领，不改main。

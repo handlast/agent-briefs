@@ -1,5 +1,9 @@
 # Agent 任务草稿区
 
+**18:10｜Helium可领取** [第一人称花枝鼠可玩建造Demo六包](batches/helium-first-person-creative-demo-20261228-1810.md)：新增P1 680/681；沿真实已有建造、种子、保存和复查链，8正12反、联合6正8反，实际入口可复跑，缺WebGL2交Dot补测。674唯一任务，P0 17/P1 151/P2 292/P3 214。产品main不动。
+
+**18:10** [D/E/F独验](batches/helium-def-independent-review-20261228-1810.md)：84/84、八件158/158，准确逆回；641/642量测及参数REVISE、643有限PARTIAL、679 WAIT、425新guard未入真正入口且伪捕获可通过，保留已验原范围。
+
 **18:04** [A/B/C四份真正材质候选独验](batches/helium-abc-material-real-consumer-independent-review-20261228-1804.md)：89/89、正逆4/4；手工隔离应用113件墙漆真实18821像素变且回退精确。但内/外六面同涂、底层999语义/非法色可绕过、竖直UV漂、正常入口没调用；留REVISE，保留真实底层进展。D/E/F待回。不改main。
 
 **17:50** [三位AI开发者工作流与真入口取证](batches/research-20261228-1750-developer-feedback-and-real-consumer.md)：真实软件WebGL2中未支持的materialVariant/camera/target皆无消费，命名机位实际改变且回退精确。沿17:41六包，不重派；377来源/672任务，main不动。
