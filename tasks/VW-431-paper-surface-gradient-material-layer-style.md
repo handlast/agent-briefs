@@ -28,3 +28,7 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 
 ## 17:41｜所有者定向发Helium真实开发者解析
 按[六包任务清单](../batches/helium-external-ai-game-developer-decomposition-20261228-1741.md)工作包 C 执行原范围增量。保留原任务优先级/状态/原已验范围，已在途不重复领；无真实前置不擅自解除。既有工具复用、仅取证/有限候选，真显示待独验、不推产品main。
+
+
+## 18:04｜A/B/C三包四件真实独验
+墙漆真实shader可见，需接入正常真实面消费；参照尺寸2/1.4m已核，目标分辨率/预算勿冒充资源实测。 [89/89与真实隔离出图](../batches/helium-abc-material-real-consumer-independent-review-20261228-1804.md)。原范围与优先级保留，新增REVISE不冒充生产接入，不重复新增工具。

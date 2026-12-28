@@ -40,3 +40,7 @@
 
 ## 17:50｜外部开发者工作流及实证入口
 先按实际入口确认参数是否有消费者，禁止静默忽略参数并自报成功；同材多件/同件换材是真目标。 [三位开发者及真WebGL2复跑](../batches/research-20261228-1750-developer-feedback-and-real-consumer.md)。沿17:41六包，原任务状态与优先级保留，不重派、不新增工具或推main。
+
+
+## 18:04｜A/B/C三包四件真实独验
+真实bake/shader底层新增已证但无正常入口、内外同涂和非法道路语义绕过需返修。真实PBR参照不等于已加载。 [89/89与真实隔离出图](../batches/helium-abc-material-real-consumer-independent-review-20261228-1804.md)。原范围与优先级保留，新增REVISE不冒充生产接入，不重复新增工具。

@@ -24,3 +24,7 @@ GPU Gems真实三投影参考，限石/水泥等非定向面，木/拉丝保局�
 
 ## 17:41｜所有者定向发Helium真实开发者解析
 按[六包任务清单](../batches/helium-external-ai-game-developer-decomposition-20261228-1741.md)工作包 B 执行原范围增量。保留原任务优先级/状态/原已验范围，已在途不重复领；无真实前置不擅自解除。既有工具复用、仅取证/有限候选，真显示待独验、不推产品main。
+
+
+## 18:04｜A/B/C三包四件真实独验
+复用原真实UV/显示路径，补竖直物料原点、默认兼容与真实斜面；C消隐已实拍有限。 [89/89与真实隔离出图](../batches/helium-abc-material-real-consumer-independent-review-20261228-1804.md)。原范围与优先级保留，新增REVISE不冒充生产接入，不重复新增工具。

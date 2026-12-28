@@ -51,3 +51,7 @@ PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；share
 
 ## 17:50｜外部开发者工作流及实证入口
 墙面材质变体真实存在/被消费/可见，而不是添加未支持字段；A/B/A几何与ID不变。 [三位开发者及真WebGL2复跑](../batches/research-20261228-1750-developer-feedback-and-real-consumer.md)。沿17:41六包，原任务状态与优先级保留，不重派、不新增工具或推main。
+
+
+## 18:04｜A/B/C三包四件真实独验
+真实面域反例三seed内外全部24顶点sem16且五缓冲相同；旧原验范围保留，新面域需修。 [89/89与真实隔离出图](../batches/helium-abc-material-real-consumer-independent-review-20261228-1804.md)。原范围与优先级保留，新增REVISE不冒充生产接入，不重复新增工具。

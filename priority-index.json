@@ -1259,6 +1259,12 @@
       "kind": "external_developer_workflow_and_actual_entry_probe",
       "condition": "Three first-hand developer logs; unsupported fields accepted but unchanged state/pixel, genuine supported camera changes and restores; reuse existing task IDs and preview, no new validators",
       "evidence": "batches/research-20261228-1750-developer-feedback-and-real-consumer.md"
+    },
+    {
+      "at": "2026-12-28T18:04:00+08:00",
+      "kind": "abc_real_material_independent_review",
+      "condition": "89/89; actual manual shader consumer, but face domain and semantic bypass / UV vertical and no runtime input remain REVISE; preserve old scopes",
+      "evidence": "batches/helium-abc-material-real-consumer-independent-review-20261228-1804.md"
     }
   ],
   "research_priority_overrides": [
