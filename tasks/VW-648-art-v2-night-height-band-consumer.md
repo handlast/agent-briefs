@@ -39,3 +39,6 @@ R3原假短mask拒、切换部分正常；多seed恢复4/6，合法真源无lot/
 
 ## 13:20–26 三封回执根独验
 同上；真实day→warm_oblique_dusk落night，曝光1.08；仅数学数据，与645共同实际消费，原PARTIAL。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 2026-12-28 14:07 LOOKDEV-1 独立归档
+新两档真实图及旧夜窗状态保持，亮窗仍用原状态；没有新增按户/高度分配的真实像素归属，原PARTIAL保留。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。

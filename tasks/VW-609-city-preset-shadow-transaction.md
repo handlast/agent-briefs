@@ -28,3 +28,6 @@ VW-609 PREP_REVIEWED（限实际静态Three原子切换）：6/6原测含实际�
 
 ## 13:20–26 三封回执根独验
 旧已验原子事务保留；此新替代版向真实uniform抛不可迭代，不封。必须复用旧资源生命周期。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 2026-12-28 14:07 LOOKDEV-1 独立归档
+实际静态预览原子切换获根68/68与软件WebGL2 A/B/A；旧6/6及资源事务保留；新候选不重做错误数组版本。原生GPU/生产未验。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。

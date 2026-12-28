@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**14:07** [LOOKDEV-1 已验归档](batches/lookdev-1-packaging-20261228-1407.md)：根68/68，真实软件WebGL2街面A/B/A，18原档与6组往返图哈希；两套可选光照显示、共用天空反射，几何不改，原生GPU/生产WAIT。归档1955841e 9/9读回，不改main；优先真实地块和绿色公共空间。
+
 **13:50** [植被分布三源与实际街景实例](batches/research-20261228-1350-vegetation-actual-placement.md)：真实3seed×10/30固定16树、64冠簇、16格栅；350编号/672任务。676优先修真实seed+地表，677、643等待实际共享区域，复用原号不另造工具。13:46 Astra LOOKDEV-1正在接实际视觉预设，互不重复，main不动。
 
 **13:30** [GROUND-STREET-1 真坡街切片已归档](batches/ground-street-1-packaging-20261228-1330.md)：根13/13及文字种子17边界采样零差、484三角、正逆精确。660/673/223限定PARTIAL，完整路网/地块/浏览器仍WAIT。archive 5f6a68ff3cfe52e09761d955864bd01f7787793d 8/8；5h84%周86%，main不动。

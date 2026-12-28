@@ -11,3 +11,6 @@
 
 ## 13:20–26 三封回执根独验
 新数组事务不兼容真uniform；三seed90楼实际阴影盒及18次CPU烘焙研究见同轮三源。当前证据明确非像素。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 2026-12-28 14:07 LOOKDEV-1 独立归档
+原深度图实际正逆切换和屏幕确认，仍为体块阴影，未实现VSM/原生GPU计时；原阴影细节研究保留，非全完成。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。

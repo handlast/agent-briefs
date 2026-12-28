@@ -29,3 +29,6 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 ## 13:20–26 三封回执根独验
 非法方向2及dot2输出3.08e10级RGB，未实际读取角色shader；留粗糙度思路，不封新离线工具，候选REVISE。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 2026-12-28 14:07 LOOKDEV-1 独立归档
+新共享解析环境反射实际近景有色阶提升，原rough/spec/metal不变；并非GGX、真实透射或邻楼镜像，原角色映射范围仍待验。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。

@@ -44,3 +44,6 @@ PREP_REVIEWED（有限离线能力表）真实city.setPreset及4块54852三角�
 
 ## 13:20–26 三封回执根独验
 新候选零曝光和缺向量可过，现有createCity选择warm_oblique_dusk落night。原旧PREP_REVIEWED保留，新视觉接入待修。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 2026-12-28 14:07 LOOKDEV-1 独立归档
+两可选真实昼光预设、旧三档像素不变及A/B/A实际通过，保留原有限PREP_REVIEWED，不宣称风格/天气全接入。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。
