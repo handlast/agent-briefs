@@ -21,3 +21,7 @@ Umut A. Acar, Guy E. Blelloch, Matthias Blume, Robert Harper, Kanat Tangwongsan 
 ## 2026-12-25 独立复验：REVISE
 原测硬依赖其他机器Three.js路径且硬断言Node18；使用现有仓库loader独立复验，所谓subcall实际还是整楼重算，真实ne_01 1081件cx+3/baseY+1 guard不变但position/UV/member变化；NaN、负加速比仍过。须使用仓库自带加载器、真正细粒度调用计数、逐轮校验、实际完整输出与开销，不能把整楼重算当subcall或宣称已有实战提速。
 仅离线原型，不改生产，按原编号补独立文本补丁和实际复跑证明。
+
+
+## 2026-12-29 05:20 真实手建端口追加（P2，仅所有者人工择优）
+[六组真实重算取证](../batches/research-20261229-0520-creative-local-bake-cost.md)。原REVISE与回归仍有效；现有G已有认领跳过。真实12面砖墙重算540子片855360B CPU缓冲、单件71280B；按实际源、独立全量、20轮冷/热、UI真实延迟和变长/取消边界逐项核验，不能将CPU缓冲字节当真实上传或帧率。不动已验证部分、不新增工具、无原生GPU/真人触屏仍WAIT。

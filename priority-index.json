@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T04:50:00+08:00",
+  "updated_at": "2026-12-29T05:20:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "bc54b6810e88f5c43932cdf0962ae79068c6af18",
@@ -34,14 +34,14 @@
   "counts": {
     "P0": 17,
     "P1": 157,
-    "P2": 298,
-    "P3": 202
+    "P2": 299,
+    "P3": 201
   },
   "tier_ranges": {
     "P0": "100 108 130 149 151 155-156 424-425 464 472 488 504 512 586-587 605",
     "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 223-227 258 299 306 348 353 355 403 419 421-423 449-452 454-456 460-463 465 469 473 479-481 486-487 494 509 511 537-538 563-565 569-571 573-575 582-584 588-590 593-599 606-613 615-621 624-628 631 633-638 641-665 667-677 679-681",
-    "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 328-329 339-341 347 349-352 354 356-363 388-402 404-411 420 426-441 453 457-459 474 477 482-485 505-508 510 513-520 529-530 539-544 561-562 566-568 572 576-581 585 591-592 600-604 614 622-623 629-630 632 639-640 666 678",
-    "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-222 236-251 276-298 300-305 315-327 330-338 342-346 364-387 412-418 442-448 466-468 470-471 475-476 478 489-493 495-503 521-528 531-536 545-560"
+    "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 328-329 339-341 347 349-352 354 356-363 388-402 404-411 420 426-441 453 457-459 474 477 482-485 503 505-508 510 513-520 529-530 539-544 561-562 566-568 572 576-581 585 591-592 600-604 614 622-623 629-630 632 639-640 666 678",
+    "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-222 236-251 276-298 300-305 315-327 330-338 342-346 364-387 412-418 442-448 466-468 470-471 475-476 478 489-493 495-502 521-528 531-536 545-560"
   },
   "blocked_status_overlay": {
     "current_readme": "39 88 148-149 151-156 592 605 618 622-623",
@@ -1428,6 +1428,15 @@
       "to": "P2",
       "condition": "10 real actual consumer cases; geometry multiset equal; 5 order-sensitive; bounded nonintersecting per-object display 10/10 order invariant. Manual only, existing statuses unchanged.",
       "evidence": "batches/research-20261229-0450-creative-glass-order.md"
+    },
+    {
+      "at": "2026-12-29T05:20:00+08:00",
+      "kind": "actual_creative_local_bake_cpu_cost",
+      "vw": "503",
+      "from": "P3",
+      "to": "P2",
+      "condition": "Actual 6 board cases; 12 brick walls 855360B new CPU buffers vs single71280B; independent A/B/A2 and real CPU timing. Existing G, manual only, status unchanged.",
+      "evidence": "batches/research-20261229-0520-creative-local-bake-cost.md"
     }
   ],
   "research_priority_overrides": [
@@ -1603,24 +1612,30 @@
     "status": "OWNER_MANUAL_DISPATCH; no acceptance or priority change"
   },
   "latest_research_dispatch": {
-    "at": "2026-12-29T04:50:00+08:00",
-    "path": "batches/research-20261229-0450-creative-glass-order.md",
+    "at": "2026-12-29T05:20:00+08:00",
+    "path": "batches/research-20261229-0520-creative-local-bake-cost.md",
     "source_range": [
-      420,
-      422
+      423,
+      425
     ],
-    "source_total": 422,
+    "source_total": 425,
     "reused_vw": [
-      340,
-      341,
-      347,
-      671,
-      621,
-      659,
-      439,
+      503,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
       636,
+      671,
+      563,
+      564,
       565,
       582,
+      606,
+      613,
+      656,
       424,
       425,
       464,
@@ -1631,7 +1646,7 @@
     ],
     "new_vw_ids": 0,
     "detail_slices": 6,
-    "status": "ACCEPTANCE_SUPPLEMENT / P2 340 341 347 manual with existing scope preserved; no duplicate claim"
+    "status": "ACCEPTANCE_SUPPLEMENT / P2 503 manual only existing G no repeat"
   },
   "abc_closure_receipt": {
     "at": "2026-12-29T00:30:00+08:00",
