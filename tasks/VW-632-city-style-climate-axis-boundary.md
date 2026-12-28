@@ -38,3 +38,6 @@ PREP_REVIEWED（有限离线能力表）真实city.setPreset及4块54852三角�
 
 ## 12:44 所有者派发画面表现学习批（复用原号）
 现有真实day/dusk预设上试验太阳、天空/地面填充、空气透视和曝光，不新天气系统，不重做有限能力表。 [六包与公开资料](../batches/helium-visual-lookdev-learning-20261228-1244.md)。原优先级/验收状态不变，已有在途跳过，未证真屏幕保持WAIT，不碰生产。
+
+## 12:50 三份一手材料与原公式实数对照
+[研究补证](../batches/research-20261228-1250-lighting-reflection-tone-coherence.md)；继续12:44同一视觉批，不新增工作包或重写已验模块。实际渲染前不得宣称视觉质感通过，数学转写非GPU像素。

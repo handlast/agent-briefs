@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T12:44:00+08:00",
+  "updated_at": "2026-12-28T12:50:00+08:00",
   "snapshot": {
     "scope": "672 unique registered VW task files",
-    "briefs_commit": "8b60fca9ef82705e9d33c9c3451e738cc36a3fc2",
+    "briefs_commit": "ea102f5e911a85fb4f71aa8dbcfb6808d95a99ed",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1168,6 +1168,15 @@
       "reason": "Learn real rendering from source examples, avoid redundant validators; user explicitly asks to dispatch",
       "unlock_condition": "Use approved static preview with fixed seed/camera and separate visual layers; final joint preset awaits evidence",
       "evidence": "batches/helium-visual-lookdev-learning-20261228-1244.md"
+    },
+    {
+      "date": "2026-12-28T12:50:00+08:00",
+      "vw": "632/291 439 645/648",
+      "from": "existing",
+      "to": "12:44 visual groups receive source-based implementation evidence, statuses unchanged",
+      "reason": "Three primary sources and exact existing shader/preset math identify limited visual hypotheses",
+      "unlock_condition": "Actual fixed-camera preview and real material/source evidence; do not create further isolated tools",
+      "evidence": "batches/research-20261228-1250-lighting-reflection-tone-coherence.md"
     }
   ],
   "research_priority_overrides": [
