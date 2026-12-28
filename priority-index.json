@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T00:20:00+08:00",
+  "updated_at": "2026-12-29T00:30:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "bc54b6810e88f5c43932cdf0962ae79068c6af18",
@@ -33,15 +33,15 @@
   },
   "counts": {
     "P0": 17,
-    "P1": 151,
+    "P1": 154,
     "P2": 292,
-    "P3": 214
+    "P3": 211
   },
   "tier_ranges": {
     "P0": "100 108 130 149 151 155-156 424-425 464 472 488 504 512 586-587 605",
-    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 223-227 258 348 353 355 403 419 421-423 449-452 454-456 460-463 465 469 481 486-487 494 509 511 537-538 563-565 570-571 573-575 582-584 588-590 593-599 606-613 615-621 624-628 631 633-638 641-665 667-677 679 680-681",
+    "P1": "12 18-19 25-26 34 39-40 46 48 51-54 59 83-84 88 101 103 113-114 146 148 152-154 170 178 223-227 258 348 353 355 403 419 421-423 449-452 454-456 460-463 465 469 473 479-481 486-487 494 509 511 537-538 563-565 570-571 573-575 582-584 588-590 593-599 606-613 615-621 624-628 631 633-638 641-665 667-677 679-681",
     "P2": "1-4 7-9 14-15 17 20-21 23 28-29 31 33 37 41 55-58 60-63 65-66 70-80 85-87 90-99 102 104-107 109-112 115-129 131-145 147 150 157-169 171-177 179-195 212-219 228-235 252-257 259-275 307-314 339 349-352 354 356-363 388-402 404-411 420 426-441 453 457-459 482-485 505-508 510 513-520 529-530 539-544 561-562 566-569 572 576-581 585 591-592 600-604 614 622-623 629-630 632 639-640 666 678",
-    "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-222 236-251 276-306 315-338 340-347 364-387 412-418 442-448 466-468 470-471 473-480 489-493 495-503 521-528 531-536 545-560"
+    "P3": "5-6 10-11 13 16 22 24 27 30 32 35-36 38 42-45 47 49-50 196-211 220-222 236-251 276-306 315-338 340-347 364-387 412-418 442-448 466-468 470-471 474-478 489-493 495-503 521-528 531-536 545-560"
   },
   "blocked_status_overlay": {
     "current_readme": "39 88 148-149 151-156 592 605 618 622-623",
@@ -1365,6 +1365,12 @@
       "kind": "material_craft_research_393_395",
       "condition": "Three verified source records; eight existing P0/P1/P2 acceptance slices only, no duplicate or product main",
       "evidence": "batches/research-20261229-0020-material-craft-variants.md"
+    },
+    {
+      "at": "2026-12-29T00:30:00+08:00",
+      "kind": "neon_abc_independent_review_and_p1_roof_promotion",
+      "condition": "REVISE candidate, 8 real issues + joint acceptance; 473/479/480 P3→P1 due actual 21cm gap false loop and L roof no-op; no status upgrade or new IDs",
+      "evidence": "batches/helium-creative-abc-closure-rework-20261229-0030.md"
     }
   ],
   "research_priority_overrides": [
@@ -1547,5 +1553,53 @@
     "new_vw_ids": 0,
     "detail_slices": 8,
     "status": "ACCEPTANCE_SUPPLEMENT / eligible unclaimed only"
+  },
+  "abc_closure_receipt": {
+    "at": "2026-12-29T00:30:00+08:00",
+    "source": "review/creative-abc-closure-1@a0f48e31fb5c84320e33ef7245248b0691fb2915",
+    "candidate_tree": "f426a5b6bff7ce5bf567aca2e9d1a4bba565b058",
+    "status": "REVISE / LIMITED_PLAYABLE_PREVIEW",
+    "archive": "818e20e449ef095e242f50f7af6413fd1ac6a578",
+    "review_and_dispatch": "batches/helium-creative-abc-closure-rework-20261229-0030.md",
+    "independent": "11/11 raw, exact forward/reverse/-R, Node145/145, real root desktop/touch and independent genuine UI; new counterexamples",
+    "groups": [
+      {
+        "ids": [
+          633,
+          636
+        ],
+        "status": "REVISE_AB_CANDIDATE"
+      },
+      {
+        "ids": [
+          617,
+          657
+        ],
+        "status": "REVISE_AB_CANDIDATE"
+      },
+      {
+        "ids": [
+          473,
+          479,
+          480
+        ],
+        "status": "REVISE_AB_CANDIDATE"
+      },
+      {
+        "ids": [
+          575,
+          634,
+          636,
+          569
+        ],
+        "status": "REVISE_AB_CANDIDATE"
+      }
+    ],
+    "priority_promote": [
+      473,
+      479,
+      480
+    ],
+    "note": "candidate-specific counterexamples; old verified PREP limits and task statuses preserved; no new VW ID, no duplicate claim"
   }
 }
