@@ -20,3 +20,7 @@ Bruno Lévy、Sylvain Petitjean、Nicolas Ray、Jérôme Maillot (2002), *Least 
 
 ## 17:20｜三源与真实材质坐标反例补证
 真实木件aSem/aCol不变而UV改相位；按局部定向材质与世界连续表面分别核米制周期并保持自由尺寸。 [三源及真实取数](../batches/research-20261228-1720-material-coordinate-and-wood-response.md)。原任务号/优先级/已验范围保留，已有在途不重复、无屏幕证据仍WAIT，不改main。
+
+
+## 17:41｜所有者定向发Helium真实开发者解析
+按[六包任务清单](../batches/helium-external-ai-game-developer-decomposition-20261228-1741.md)工作包 B 执行原范围增量。保留原任务优先级/状态/原已验范围，已在途不重复领；无真实前置不擅自解除。既有工具复用、仅取证/有限候选，真显示待独验、不推产品main。

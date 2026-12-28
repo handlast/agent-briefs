@@ -24,3 +24,7 @@ VW-641 PARTIAL：来件明确外部候选未取得，真正重放的是stock；v
 
 ## 17:27｜实际增量补证
 Reference-to-game真实style.json区分图像色样和物理albedo；小范围真实对照先锁美术，后增种子。 [外部案例](../batches/ai-game-developer-workflows-20261228-1727.md)。 原优先级、旧通过范围与既有在途保持，不重复认领，不改main。
+
+
+## 17:41｜所有者定向发Helium真实开发者解析
+按[六包任务清单](../batches/helium-external-ai-game-developer-decomposition-20261228-1741.md)工作包 D 执行原范围增量。保留原任务优先级/状态/原已验范围，已在途不重复领；无真实前置不擅自解除。既有工具复用、仅取证/有限候选，真显示待独验、不推产品main。

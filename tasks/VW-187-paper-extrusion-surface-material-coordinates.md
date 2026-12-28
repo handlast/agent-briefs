@@ -8,3 +8,7 @@
 
 ## 17:20｜三源与真实材质坐标反例补证
 实际真木件平移世界X 6.25cm导致8点U变0.0625m；区分物料局部锚/连续世界锚，固定尺寸不改材质相位。 [三源及真实取数](../batches/research-20261228-1720-material-coordinate-and-wood-response.md)。原任务号/优先级/已验范围保留，已有在途不重复、无屏幕证据仍WAIT，不改main。
+
+
+## 17:41｜所有者定向发Helium真实开发者解析
+按[六包任务清单](../batches/helium-external-ai-game-developer-decomposition-20261228-1741.md)工作包 B 执行原范围增量。保留原任务优先级/状态/原已验范围，已在途不重复领；无真实前置不擅自解除。既有工具复用、仅取证/有限候选，真显示待独验、不推产品main。

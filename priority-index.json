@@ -1246,6 +1246,13 @@
         "batches/helium-four-sun-ground-revision-independent-review-20261228-1727.md",
         "batches/ai-game-developer-workflows-20261228-1727.md"
       ]
+    },
+    {
+      "at": "2026-12-28T17:41:00+08:00",
+      "kind": "owner_directed_helium_external_game_developer_decomposition",
+      "vw": "671/621 187/393/430 431/434 641/642 643/679 425",
+      "condition": "Six existing packages, Helium only. Material A/B/C first; 679 and 425 read-only existing dependencies; keep existing statuses, priorities, and claims. No new tools or product main push.",
+      "evidence": "batches/helium-external-ai-game-developer-decomposition-20261228-1741.md"
     }
   ],
   "research_priority_overrides": [
