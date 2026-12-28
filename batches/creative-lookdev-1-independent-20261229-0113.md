@@ -1,0 +1,7 @@
+# CREATIVE-LOOKDEV-1｜夜间实物联合验收
+北京时间 01:13，产品 main c24d267 不动。[仓库独立纯文本归档](https://github.com/handlast/vector-world/tree/7908fc68d0804534302db394116681950f7cedca/archives/verified-tools/CREATIVE-LOOKDEV-1) commit 7908fc68d0804534302db394116681950f7cedca tree 6291264842e9cfd0ac20cb1525e4029aa47674f8，24/24 blob 回读精确。
+## 有限显示通过
+材料基树 920122362fa9f41b30566ab04b8d01d2e365eba9 → 0c3258dc727c1f79c6e97f7f3dff9bdc7b9bbce4，根冷重放正逆再正及HTML逐字节准确，原光照68/68、联合城市63/63、原材料15/15、原编辑26/26，三种子30栋七缓冲及源完全相同。根真实软件 WebGL2，原版两机位像素准确还原、晴日斜阳真实变化且独立 A1/B/A2 精确返回，真实拒绝非法选档和光事务失败不改画面；Sol 桌面及模拟触屏真实新增木墙、跨光切换与撤销原图精确。原生GPU、真手机、长时性能、Neon ABC合装及互投影仍 WAIT。
+## VW-606 P1 既有资源异常路径精准返工（565/582/609 复用，已领则只附证据）
+[Sol实际旧版与候选对照](https://github.com/handlast/vector-world/blob/7908fc68d0804534302db394116681950f7cedca/archives/verified-tools/CREATIVE-LOOKDEV-1/sol-seed-fault.log)：在旧 city.sun.tex 的 dispose 监听器受控抛错，真实界面 seed11→17；旧材料及候选斜阳均从 attached=true/ready=true 变成 false/false，账本7件和seed11保留但旧街区已脱离，手建材质指向不一致，界面声称不能生成。正常换种子已过，非本次新光照回归。复用 RESOURCE-CLOSE-1 / DISPLAY-RESOURCE-1 和旧光照 applyPresetAtomic 合同，将真实 loadDistrict 的候选构建/场景发布/旧资源退役按阶段处理，注入失败时不能把已提交变成假失败，提交前失败保留旧场景/选择/历史/材质，提交后旧资源异常明确警告且保持新场景。不要重写 Three、改变几何或重复领取已过的静态测试。实际三种子换入/换回、五材质及晴暖切换、正常和受控失败、重复提交/释放，至少8真实正例/12代表反例，联合6正8反，正逆树精确。已认领依赖以原状态为准，不将 P1 当验收，原编号仍 PARTIAL/WAIT 边界。
+美术仍欠现有任务：材料手工瑕疵、真实互投影/接触影、道路远景与环境、建造手感声音；不造假建筑或限定样板，避免和 D/E/F in-flight 重复。674登记、398来源不变。
