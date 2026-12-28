@@ -2,6 +2,8 @@
 **2026-12-28 09:14 最新优先队列：** [26套工具降重与P0–P2接单队列](batches/tool-consolidation-priority-refill-20261228-0914.md)。五个共用调用域＋一个既有共同验收入口，按已有原号先做真实前置、补当前缺口，不新增同义工具；独立证据/旧归档保留，P2人工。此队列覆盖旧的领取次序，不能把WAIT冒充READY。产品main不改。
 **09:16 独立真实补丁路径审计：** [重合路径及累计入口](batches/tool-consolidation-path-audit-20261228-0916.md)。26包279路径出现/189唯一、55重合；EDITOR累计覆盖五旧包，不再重复套。Helium优先核真实 `tools/edit_input/index.mjs` 与659增量、两条累计链与眼睛固定源冲突，按前置报告实际接口差异，不另外发明验收器；通过才启Astra。
 
+**10:50 研究补证：** [材料、房间组织和风格可替换的三份一手资料327–329](batches/research-20261228-1050-vernacular-case-composition-evidence.md)，补现有任务，无新增编号、无提前解锁，待A/B及Helium回执。
+
 **10:45 明确派Helium：** [三系及公共构件8项准备队列](batches/helium-vernacular-three-families-prep-20261228-1045.md)，668–671四项P1 READY，629/630人工P2增量、627 P1定向只读增量，672 WAIT。已有待接/在途不重复，保持A/B正常。现登记665，P1=135；不是新增八套工具。
 
 **10:41 首批风格收敛：** [世界材料与建筑组合三系调研](batches/research-20261228-1041-vernacular-material-composition.md)。欧洲（欧/法/意）、日本、中国乡村（田园/云南）为三系六入口；先共用材料—几何—角色—组合，后扩配置，其他地区仅比较，现有都市/餐饮与A/B Demo不重启。Helium先做案例证据及公共构件能力矩阵，不新造同义工具。
