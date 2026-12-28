@@ -1,0 +1,6 @@
+# CREATIVE-SOUND-1｜实际离线创作声音有限通过（北京02:20）
+[31/31精确归档](https://github.com/handlast/vector-world/tree/4d7f7a8dfa3654615b1caece1f17a13962503b6d/archives/verified-tools/CREATIVE-SOUND-1)；产品main c24d267 不变、独立音效候选，不合未验STYLE、ABC。根/Sol独立正逆精确0c3258dc→e9d931ef2ff372e4e31962b8e93dd3af870d41ff；102原件校验、重包HTML 1488623 B SHA256 6e85bc6623a4f79e8f0553c64d447147a09ad98178477c257dfe79dd1a19bc08。107/107旧回归与声测试；根seed17真实5次放置分别159.51/342.56/117.68/859.96/1534.43Hz，mode关前后源/历史/几何与画面完全同，撤销不发声。5真PCM互异且32音峰.24≤.25；Sol桌面实际木、陶砖、水泥、金属、玻璃5/5；原版声默认保留，模拟触屏与真鼠标两次实际提交复验，快速重复回执只一次声。
+## 原CREATIVE-FEEDBACK-1 D1/D2/D3及P1 637/638增量验收
+实际外部AudioContext关闭，下一真实玻璃建造修订16成功、无声、无上下文重建；总声音实际关→开后再建修订18成功有声。旧基线亦保留closed对象，旧开关不能恢复，不是新正常UI退化。当前可手动恢复；后续小修真实下次可信手势自动清理closed对象并新建，只为未来新提交响，不重播积压，不和既有606风格及动画清理任务重复改相同文件。
+真实board.move回执可在公共helper手工错误调用afterPlacement时发声，原app仅commitPlacement调用，未见真实UI错误。多消费者接入前绑定实际create op身份而非仅最新版本/对象，负例move/resize/setRole/undo/假回执不得播放；当前UI正常有限通过，不重做5套音色、不另造工具。硬件扬声器/手机/原生GPU/生产WAIT。
+详[根独审](https://github.com/handlast/vector-world/blob/4d7f7a8dfa3654615b1caece1f17a13962503b6d/archives/verified-tools/CREATIVE-SOUND-1/ROOT-REVIEW.md)、[Sol独审](https://github.com/handlast/vector-world/blob/4d7f7a8dfa3654615b1caece1f17a13962503b6d/archives/verified-tools/CREATIVE-SOUND-1/SOL-REVIEW.md)。不晋升其他任务状态，不追加编号。
