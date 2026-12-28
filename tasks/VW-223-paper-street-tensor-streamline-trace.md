@@ -20,3 +20,6 @@
 
 ## 12:20 所有者明确继续派发（原号接入前置）
 只做同源路段实际接头与端点连续，使用已返673；保持真实路图依赖。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。
+
+## 13:20–26 三封回执根独验
+A伪source+零长段仍ok；B forged source与自报回调仍ok。真实坡地WAIT，由当前同源街段包处理。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。

@@ -20,3 +20,6 @@
 
 ## 12:20 所有者明确继续派发（原号接入前置）
 与223同图验证相交/共端/共线，保留实际道路身份，禁止只做另一对线检查器。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。
+
+## 13:20–26 三封回执根独验
+两变体各自真测试通过但无实际坡地街图消费；保已过拓扑辅助，不以独立校验器升级。原REVISE。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。

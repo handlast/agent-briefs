@@ -26,3 +26,6 @@ leading-zero、多种错 seed 元数据与未知类型修；真实mansion楼型�
 
 ## 12:20 所有者明确继续派发（原号接入前置）
 与673共用原配方，不另造独立注册表；文本模式、版本、完整参数身份及嵌套配方。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。
+
+## 13:20–26 三封回执根独验
+两新候选：A伪seed64保持原hash导致同sourceId不同高程；B自报recipe改baseY0→5仍同sourceId。保持REVISE，由正在运行的Astra单包择优修真实消费者。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。

@@ -29,3 +29,6 @@ VW-643 PARTIAL：实际街道布局、固定道路宽及树数等提取有用；
 
 ## 12:44 所有者派发画面表现学习批（复用原号）
 在已有效的虚构场景上学习视距/植被/前中后景层次，构图实验不改变共享街区数据。 [六包与公开资料](../batches/helium-visual-lookdev-learning-20261228-1244.md)。原优先级/验收状态不变，已有在途跳过，未证真屏幕保持WAIT，不碰生产。
+
+## 13:20–26 三封回执根独验
+构图报告实际源有价值；constructor预设NaN雾仍接受，LOD是每楼假阈值非真block。原PARTIAL。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。

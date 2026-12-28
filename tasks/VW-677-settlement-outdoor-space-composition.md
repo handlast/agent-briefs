@@ -20,3 +20,6 @@ Helium可立即准备。复用VW-167植被/街景、132、已有真实树木/围
 
 ## 12:20 所有者明确继续派发（原号接入前置）
 真实core中心/整件几何/垂向接触，由现有公共接口判；若无空地等676。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。
+
+## 13:20–26 三封回执根独验
+真实core输入时可拒，但A缺buildingParts默认[]、B coreBounds缺失及未验excludeBuilding都绕过。原REVISE。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。

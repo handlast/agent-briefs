@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T12:50:00+08:00",
+  "updated_at": "2026-12-28T13:26:00+08:00",
   "snapshot": {
     "scope": "672 unique registered VW task files",
-    "briefs_commit": "ea102f5e911a85fb4f71aa8dbcfb6808d95a99ed",
+    "briefs_commit": "b336a0e595a554398cf765c15c6094b3722aa2fd",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1177,6 +1177,15 @@
       "reason": "Three primary sources and exact existing shader/preset math identify limited visual hypotheses",
       "unlock_condition": "Actual fixed-camera preview and real material/source evidence; do not create further isolated tools",
       "evidence": "batches/research-20261228-1250-lighting-reflection-tone-coherence.md"
+    },
+    {
+      "date": "2026-12-28T13:26:00+08:00",
+      "vw": "660/673 223/224 465/469 676 677 664; 644 632/291 439 299/609 643/646 645/648",
+      "from": "existing",
+      "to": "18 candidates independently apply/test/reverse; preserve existing accepted scopes; new real-consumer errors need revision",
+      "reason": "250 original tests but genuine source forgery, changed neighbor geometry, display presets not consumed; visual six return no images",
+      "unlock_condition": "Current Astra common ground street; real flat green consumer and real seed; visual actual preview and source-bound preset; no new validators",
+      "evidence": "batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md"
     }
   ],
   "research_priority_overrides": [

@@ -36,3 +36,6 @@ R3原假短mask拒、切换部分正常；多seed恢复4/6，合法真源无lot/
 
 ## 12:50 三份一手材料与原公式实数对照
 [研究补证](../batches/research-20261228-1250-lighting-reflection-tone-coherence.md)；继续12:44同一视觉批，不新增工作包或重写已验模块。实际渲染前不得宣称视觉质感通过，数学转写非GPU像素。
+
+## 13:20–26 三封回执根独验
+同上；真实day→warm_oblique_dusk落night，曝光1.08；仅数学数据，与645共同实际消费，原PARTIAL。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。

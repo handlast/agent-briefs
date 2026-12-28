@@ -1,5 +1,9 @@
 # Agent 任务草稿区
 
+**13:26** [聚落双方案及视觉18份根独验](batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)：18/18精确树、250/250原测、各批精确逆回；两套676遗漏root seed，28/29邻楼件数改变，真实地表仍描述；视觉6份无出图，真preset不消费新键、真uniform不兼容。保旧范围，不重复封装。13:19 Astra High Standard GROUND-STREET-1已启动，13:23新来源择优补给同一任务。main不动。
+
+**13:20** [阴影几何、分辨率和偏差三源](batches/research-20261228-1320-shadow-caster-footprint.md)：#345–347，根实际三seed90楼、18次CPU影图烘焙；当前1024影图0.133–0.135m/texel，真实遮挡只有69–73盒，GPU/屏幕未证。沿12:44视觉包，不新编号。347来源、672任务。
+
 **12:50** [天光/反射/色调三源及真实源码数值对照](batches/research-20261228-1250-lighting-reflection-tone-coherence.md)：已有映射和雾、两套天空梯度、粗糙度反射只衰减等现有路径，#342–344，补12:44六包，不新编号。344来源编号/672任务；21页无新回执，main不动。
 
 **12:44** [Helium画面表现学习六包](batches/helium-visual-lookdev-learning-20261228-1244.md)：公开Three.js开发示例、Mini Worlds等，复用10原号，现有真实材质、日光/雾/阴影与构图，最后联合可选预设；各包独立A/B/A。与12:20聚落前置并行，不再独立造工具、不推产品main。672登记与优先级不变。

@@ -14,3 +14,6 @@
 
 ## 12:20 所有者明确继续派发（原号接入前置）
 与660共一个源，baseY/边界/版本完整，区块独立取证，不再写第三种算法。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。
+
+## 13:20–26 三封回执根独验
+A真实两源伪y999等值仍接缝通过；B已证同sourceId可改高程，不重复领第三套。真实重采/唯一源，Astra在途。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
