@@ -15,3 +15,7 @@ REVISE：重复实际42饰件已去重；先加背面饰件，再654 solid_all�
 
 ## 22:00 已完成共同工具封装（PARTIAL静态范围，覆盖旧REVISE/PREP状态）
 FACADE-TRIM-JOINT-1已根8/8+10/10独验、正反tree精确；真实窗源与衍生饰件一致，原同类功能不重复领。现可从[固定公开独立归档](https://github.com/handlast/vector-world/tree/0816378b38fd1982c896dd0f431938d77adc18c8/archives/verified-tools/FACADE-TRIM-JOINT-1)调用工具；产品/真实GPU/实际画面仍WAIT。 [说明](../batches/facade-trim-joint-1-packaging-20261227-2200.md)。
+
+
+## 2026-12-29 06:15｜实际 stock 侧背近景显示 R1 联合验收 REVISE
+[根/Sol独立结果及精确返工](../batches/creative-facade-detail-1-r1-independent-20261229-0615.md)。原655离线归档与已验范围保持；新R1真实生成56 seeds×6栋，8/44/47出现16处实际角柱交叠。原窗净宽不是有效净空；依据真实邻接体积裁剪或跳过成对饰件，默认旧源及画面不变。普通编辑视角收益很弱。**同一云任务正在精准修复，不重复领**。产品与硬件WAIT。
