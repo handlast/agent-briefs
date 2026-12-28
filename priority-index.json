@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T05:50:00+08:00",
+  "updated_at": "2026-12-29T06:20:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "bc54b6810e88f5c43932cdf0962ae79068c6af18",
@@ -1612,27 +1612,25 @@
     "status": "OWNER_MANUAL_DISPATCH; no acceptance or priority change"
   },
   "latest_research_dispatch": {
-    "at": "2026-12-29T05:50:00+08:00",
-    "path": "batches/research-20261229-0550-creative-double-pattern.md",
+    "at": "2026-12-29T06:20:00+08:00",
+    "path": "batches/research-20261229-0620-creative-touch-release.md",
     "source_range": [
-      426,
-      428
+      429,
+      431
     ],
-    "source_total": 428,
+    "source_total": 431,
     "reused_vw": [
-      671,
-      659,
-      431,
-      434,
-      187,
-      393,
-      430,
-      621,
-      617,
-      657,
-      565,
-      582,
+      597,
+      599,
       613,
+      636,
+      598,
+      656,
+      637,
+      638,
+      600,
+      601,
+      604,
       424,
       425,
       464,
@@ -1643,7 +1641,7 @@
     ],
     "new_vw_ids": 0,
     "detail_slices": 6,
-    "status": "ACCEPTANCE_SUPPLEMENT / existing material A scope no duplicate claim"
+    "status": "ACCEPTANCE_SUPPLEMENT / actual touch button edge release commits, existing C/D/G"
   },
   "abc_closure_receipt": {
     "at": "2026-12-29T00:30:00+08:00",

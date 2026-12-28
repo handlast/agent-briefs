@@ -18,3 +18,7 @@ REVISE：旧NaN/缺rev起点及终点已拒；但真实控制回调onRelease重�
 
 ## 2026-12-27 11:54 独立复验
 PREP_REVIEWED：onRelease重入pointerUp旧例仅一次提交；真实浏览器顺序仍WAIT。。证据与原件见[14项复验](../batches/profile-opening-rework-20261227-1154.md)。原生GPU/UI/实战 WAIT_INPUT。
+
+
+## 2026-12-29 06:20｜真实模拟触屏按钮释放命中
+[16组真实CDP触点及当前P1精准返工](../batches/research-20261229-0620-creative-touch-release.md)。确认按钮内2px按下、外2px释放（4px位移），两视口四边8/8仍实际建造/音次+1；正常tap和长拖/cancel对照有效。capture的原事件target并非实际释放区域。沿原C/D/G范围补真pointer命中/事务/声动效单次，旧通过范围、认领、优先级不变，不重领。真手机仍WAIT。
