@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**18:40｜用户试玩后调整** [街角工坊真实入口与反馈](batches/creative-browser-1-real-playable-20261228-1839.md)：限定观察建造PASS，归档128a70be 8/8；根离线启动、原生Sol实际选中放置及厚0.72、长seed均通过，HTML已给用户。但用户明确不接受工程调参界面，要求Tiny Glade式场景直拖/简洁工具；原生Sol独立增量在途。第一人称/角色/存档等仍WAIT，674任务不变，main不动。
+
 **18:35** [第一人称花枝鼠Demo七件根与原生Sol独验](batches/helium-fp-demo-independent-sol-review-20261228-1835.md)：145/145正逆精确，但正常HTML不能启动（node:fs、/research404）；临时诊断出图全黑，第三视角未移动，已有件选中及存档几何偏移，具体REVISE。真实事务/种子/角色几何部分保留，原生GPU联机WAIT，Astra最小入口仍在途。674任务不变，main不动。
 
 **18:20** [三源：第一人称创作交互](batches/research-20261228-1820-first-person-creative-feedback.md)：两份AI开发者原源码+W3C真实指针锁；旧ART仅OrbitControls和8个机位，无第一人称事件链，新增接口应独占同一相机、真正输入与回退。380来源/674任务，沿18:10六包，材质和实际街景性能强调原号，Astra High Standard 最小联合入口已启动；产品main不动。
