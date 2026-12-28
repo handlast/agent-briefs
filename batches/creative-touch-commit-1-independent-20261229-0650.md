@@ -1,0 +1,5 @@
+# 2026-12-29 06:50｜CREATIVE-TOUCH-COMMIT-1 四按钮实际独验有限通过
+SOUND e9d931ef2ff372e4e31962b8e93dd3af870d41ff → 6a241a44098229e0b546a842241acb8c036bd89b。根原件51/51，精确正逆再正、两次重包逐字节；候选HTML 1500275 B SHA256 9e9c912a2752cb223491b2d21dd184d9d8f59f5d27afeb421df15a430e505e00。正7727 B SHA14032e7fa4149e0baffa3f29d865c4c544d94c4186a3bbb0910f9ca478fddc79，逆7731 B SHA45efc6b417ad06d62b76668d9dd0567887590f0841f39f1e60f1358f153d2c7c。
+根112/112旧回归（63/15/26/3/5），独立两视口四边8真实误放→0，额外2正常真建造各一次音/历史，6拖离/cancel/外起0提交；源外起事件非全部CANVAS。Sol独立414×896实际触鼠键盘，1px内起4px外释放0（旧+1音/+1件）；短返回同控件1次，长拖cancel0、切材/多指/外起0，正常真实像素/六缓冲/源/相机精确同。双方无GL错误/页面异常/外联。候选方11正24反、15联合倾斜尺寸；真实设备/原生GPU/扬声器仍WAIT。
+状态 LIMITED_PREVIEW_PASS：仅确认建造、应用旋转、取消旋转、转视角的具体指针门禁；不改变全部按钮。原版及候选仍有两个真实缺口：取消放置内2px起外2px抬误清同一有效虚影（无提交、音效）；长按Enter反复切换相机（真实repeat键）。沿597/598/613/637/638既有工作补两项验收，不返工已通过四按钮、不另领号、不用全局时间防重复。
+纯文本归档41/41：[独立验收](https://github.com/handlast/vector-world/blob/c3a7bf8f5e5228b3622bc704f310db04a2da14c2/archives/verified-tools/CREATIVE-TOUCH-COMMIT-1/INDEPENDENT.md)，archive/verified-tools c3a7bf8f5e5228b3622bc704f310db04a2da14c2 tree60392e65f2d8e3f60b3371770e2f3d58a5855a62，源/补丁/重包/复跑/验收在仓，不合ABC、STYLE、FACADE或产品 main。原任务状态不擅升。
