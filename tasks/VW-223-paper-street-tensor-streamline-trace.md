@@ -17,3 +17,6 @@
 
 ## 2026-12-28 12:18 独验：REVISE
 旧非有限采样/长度拒；两个不同真673源接于(2,0)，两段均ATTACHED，却端点高程-1.252017356与-1.836571102，约0.585m断层。新候选只是单线检查，缺真实共享sourceId/完整版本及连续路图；前版可保，停独立重写。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。
+
+## 12:20 所有者明确继续派发（原号接入前置）
+只做同源路段实际接头与端点连续，使用已返673；保持真实路图依赖。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。

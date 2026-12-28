@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T12:18:00+08:00",
+  "updated_at": "2026-12-28T12:20:00+08:00",
   "snapshot": {
     "scope": "672 unique registered VW task files",
-    "briefs_commit": "172576570a26db432a73dff99253f3ca5cc6ca7b",
+    "briefs_commit": "e50afa870bb7ee7d1b0e4d31c8a7d35f6d869a46",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1150,6 +1150,15 @@
       "reason": "11 exact patches and 220 original tests; actual common source, landuse-to-geometry and outdoor occupancy gaps",
       "unlock_condition": "Use shared recipe/terrain/graph/lot into actual slope street and non-building public land; no new isolated validation tools; preserve older better helpers and actual source data",
       "evidence": "batches/helium-settlement-eleven-independent-review-20261228-1218.md"
+    },
+    {
+      "date": "2026-12-28T12:20:00+08:00",
+      "vw": "660/673 223/224 465/469 676 677 664",
+      "from": "existing",
+      "to": "owner authorized six real consumer preparatory groups, statuses/priorities unchanged",
+      "reason": "Owner asks continue Helium tasks before next Astra quota; real failures prove source labels not consumed",
+      "unlock_condition": "Complete one true flat public lot and shared source/graph/lot prep; no duplicate READY or further standalone validators; 631/674/675/679 remain WAIT",
+      "evidence": "batches/helium-real-settlement-consumer-prep-20261228-1220.md"
     }
   ],
   "research_priority_overrides": [

@@ -11,3 +11,6 @@
 
 ## 2026-12-28 12:18 独验：REVISE
 新64位实际比旧好：11/4294967307及旧碰撞37868/45357四seed在(0,0)都不同。不同baseY0和5却同sourceId，两个flat跨world、同一对象、伪造NaN单点均被seam判ok；输入配方文字种子不兼容660。需要统一真实source/配方版本，包括高度参数和区块身份，不再造第三种高度。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。
+
+## 12:20 所有者明确继续派发（原号接入前置）
+与660共一个源，baseY/边界/版本完整，区块独立取证，不再写第三种算法。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。

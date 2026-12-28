@@ -23,3 +23,6 @@ R2原20/20；旧null/constructor/options NaN/冻结问题确修；但0011自动�
 
 ## 2026-12-28 12:18 独验：REVISE
 leading-zero、多种错 seed 元数据与未知类型修；真实mansion楼型被拒，未知styleVersion v999被接纳；options.a=[NaN,undefined]静默存成[null,null]，嵌套对象可修改冻结后配方，用户文字seed交673直接报错。仅保有用64位配方内核，实际生成器与六风格注册待统一。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。
+
+## 12:20 所有者明确继续派发（原号接入前置）
+与673共用原配方，不另造独立注册表；文本模式、版本、完整参数身份及嵌套配方。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。

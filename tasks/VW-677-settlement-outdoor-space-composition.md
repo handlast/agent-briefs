@@ -17,3 +17,6 @@ Helium可立即准备。复用VW-167植被/街景、132、已有真实树木/围
 
 ## 2026-12-28 12:18 独验：REVISE
 有共享构件候选清单，真实seed23 lot0菜园正位于已生成nw_01实心core中心(-19.6540779568,-17.2)，却ok；1000m宽深且y50的悬空样本也ok。须通过真实占用/地表/尺寸与跨源身份读现有构件，不能只验证中心点或信布尔标记。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。
+
+## 12:20 所有者明确继续派发（原号接入前置）
+真实core中心/整件几何/垂向接触，由现有公共接口判；若无空地等676。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。

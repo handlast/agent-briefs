@@ -36,3 +36,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 2026-12-28 12:18 独验：REVISE
 真实地块字段数值校验与基线取数保留；nw_99接受，真实nw_01平移1000m且expectedIds含旧ID仍ok；bindDistrictLots(NaN,100)输出ok/count30，真实输入参数被截断。上一版部分校验更强，后续一份真实记录/路网、同一版源索引。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。
+
+## 12:20 所有者明确继续派发（原号接入前置）
+与469真实lot输入共享，拒源漂移，给实际源绑定。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。

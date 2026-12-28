@@ -20,3 +20,6 @@
 
 ## 2026-12-28 11:25 根复核：WAIT_INPUT
 两组候选虽可共存于tree，均无实际非平地几何/街道与建筑入口共同高度消费；不能把两个673同时装入，不解锁联合；先选一套公共高度语义并验证真实采样后再消费。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)
+
+## 12:20 所有者明确继续派发（原号接入前置）
+仅收真实前置不领代码，不解除WAIT；后续高模做真实共享坡街。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。

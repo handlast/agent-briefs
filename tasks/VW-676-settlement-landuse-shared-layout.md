@@ -17,3 +17,6 @@ Helium可立即准备。读真实planDistrict(11/23/47)地块、真实archetype�
 
 ## 2026-12-28 12:18 独验：PARTIAL
 真实11/23/47×30用途数据可保，分别公共绿地2/4/2、市场3/1/2；但11与4294967307用途逐项相同，假地块/任意sourceRef可过；seed11标public_green的sw_01实际generateBuilding仍334件含core。仅离线用途数据PARTIAL；实地表/非建造地块和同源规划消费者待631。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。
+
+## 12:20 所有者明确继续派发（原号接入前置）
+最优先：sw_01绿地须真实不生成334楼件且有地表，邻楼道路不变；真实消费者最小切片。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。

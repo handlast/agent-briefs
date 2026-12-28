@@ -17,3 +17,6 @@
 
 ## 2026-12-28 12:18 独验：REVISE
 真实交点参数修复可保；同层共线重叠(0,0)-(4,0)与(2,0)-(6,0)仍ok collinear，独立路对不等完整拓扑；前版也有岛顺序问题，统一图上解决。 [两批11项对照](../batches/helium-settlement-eleven-independent-review-20261228-1218.md)。
+
+## 12:20 所有者明确继续派发（原号接入前置）
+与223同图验证相交/共端/共线，保留实际道路身份，禁止只做另一对线检查器。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。

@@ -30,3 +30,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 2026-12-28 11:53 rev2 独验：REVISE
 13/13原测；90真实平地无失败，坡地明确WAIT。nw_01平移1000m仍ok（distToBlockEdge999.6），frontYaw π/4错误斜向仍ok，当前仅象限投影而非路边/入口。保留正确sin/cos，等真实路图、统一地表源及真实地块/入口关系。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。
+
+## 12:20 所有者明确继续派发（原号接入前置）
+与465共用真实对象/路边及入口方向证据；非平地保持WAIT依赖。 [本批六包](../batches/helium-real-settlement-consumer-prep-20261228-1220.md)；[三源研究](../batches/research-20261228-1220-semantic-ground-geometry-consumption.md)。状态保持，不重复领在途任务。
