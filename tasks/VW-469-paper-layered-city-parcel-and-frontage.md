@@ -27,3 +27,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 2026-12-28 11:25 根复核：REVISE
 原13/13；真实frontYaw+π被当合法前向，纯伪造{baseY:.16,frontYaw:1,frontageW:2,lotDepth:2,id:'fake'}也ok。正确sin/cos方向向量可保，需真实路边/入口锚点和实际高程source+revision，不能只验单位向量/常高。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)
+
+## 2026-12-28 11:53 rev2 独验：REVISE
+13/13原测；90真实平地无失败，坡地明确WAIT。nw_01平移1000m仍ok（distToBlockEdge999.6），frontYaw π/4错误斜向仍ok，当前仅象限投影而非路边/入口。保留正确sin/cos，等真实路图、统一地表源及真实地块/入口关系。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。

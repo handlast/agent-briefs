@@ -11,3 +11,6 @@
 
 ## 2026-12-28 11:25 根复核：REVISE
 原13/13。仅2个端节点加双向重复同一边被计为2条，使平均度2、断头比例0（实际独立无向一边平均度1、断头比例1）；保留非重复边的方位熵及高差诊断，重复边和源拓扑验证复用224，不能以合成有机小样当真实地图指标。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)
+
+## 2026-12-28 11:53 rev2 独验：PARTIAL
+14/14原测；A↔B重复原例已修，edgeCount=1 duplicateEdgeCount=1 meanDegree=1 deadEndRatio=1；可保留有限无向图指标内核。空ID及极端高差Infinity接纳，按真实坐标范围及224共同图合同收口；未消费实际非格网道路，只PARTIAL、无需再造指标工具。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。

@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**11:53** [地形路网7份rev2根独验](batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)：105/105原测、精确共同树及逆回；225/227保留有限PARTIAL，其余5项REVISE集中到统一真实源/路图/地块，不再独立造工具，631及坡地接入WAIT。
+
 **11:50** [聚落用途、公共空间与局部改造三源](batches/research-20261228-1150-settlement-purpose-open-space.md)：真实30模板六zone/五楼型，原算法转写1万seed无备用触发；新增公共空间需共享规划，而非标签。676/677/679原号补证，338编号研究、672任务不变。11:49地形R2新回执待审。
 
 **11:42** [聚落生长方向任务批](batches/helium-settlement-growth-20261228-1142.md)：复用673/465/223–227/469/631与原编辑链；674–679六项，三项可前置，三项等待真实依赖。真实双Demo优先，672登记/P0=17 P1=149 P2=292 P3=214。
@@ -694,9 +696,9 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PARTIAL | VW-222 | [论文拆解：方向场约束、边界引导与局部编辑](tasks/VW-222-paper-street-tensor-field-edit-constraints.md) |
 | REVISE | VW-223 | [论文拆解：沿方向场追踪干路支路的最小算法](tasks/VW-223-paper-street-tensor-streamline-trace.md) |
 | REVISE | VW-224 | [论文拆解：道路中心线相交后的图拓扑整理](tasks/VW-224-paper-street-tensor-planar-intersection-graph.md) |
-| REVISE | VW-225 | [论文拆解：闭环道路提取街坊地块及临街边](tasks/VW-225-paper-street-tensor-blocks-and-frontages.md) |
+| PARTIAL | VW-225 | [论文拆解：闭环道路提取街坊地块及临街边](tasks/VW-225-paper-street-tensor-blocks-and-frontages.md) |
 | PARTIAL | VW-226 | [论文拆解：道路图到可解释接缝的表面草稿](tasks/VW-226-paper-street-tensor-street-surface-continuity.md) |
-| REVISE | VW-227 | [论文拆解：城市道路生成的独立质量与性能验收](tasks/VW-227-paper-street-tensor-street-network-independent-gate.md) |
+| PARTIAL | VW-227 | [论文拆解：城市道路生成的独立质量与性能验收](tasks/VW-227-paper-street-tensor-street-network-independent-gate.md) |
 
 ## 论文研究第07批（Garland & Heckbert, 1997）
 

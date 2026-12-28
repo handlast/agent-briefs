@@ -30,3 +30,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 2026-12-28 11:25 根复核：REVISE
 原14/14，实际30地块审计可保；ghost、非法block、NaN seed/cornerYaw、frontageW=-1全通过validateLotRecord。要真实ID/位置/朝向/尺度/来源派生合同；保留19字段检查和边界校正，旧历史错源反例不通过不得声称真源绑定。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)
+
+## 2026-12-28 11:53 rev2 独验：REVISE
+16/16原测；真实11/23/47共90地块平地审计全过，可保只读证据。nw_99+非法zone/archetype/priority及真实nw_01整体平移1000m仍ok，ID正则不等实际真实来源。与469共享实际lot对象/记录版本、道路几何和真实源，改配置仅在合法编辑入口，拒纯自报。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。

@@ -5,3 +5,6 @@
 
 ## 2026-12-28 11:25 根复核：REVISE
 两份候选原14+20/20，真实不同seed丘陵有变化；B独立相邻chunk边界同seed同坐标精确一致可保。A提供Gaussian特征，B提供flat/hills/valley周期函数；同seed11同(0,0) A=0.7924749124、B=-2.114，接口units/schema/profile冲突，不能并存为事实。A flat伪source baseY NaN直接返回NaN，seam对同一函数两次调用是自比；B seed11与4294967307样本逐项相同（|0 32位截断），与长seed目标不一致。先复用一套版本化源接口，独立两侧分区样本、完整seed保留、不冒充非平地显示；在真实消费者前只可用受限采样内核/研究备选。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)
+
+## 2026-12-28 11:53 rev2 独验：REVISE
+16/16原测；旧seed11/4294967307的(0,0)高程现2.324686423/7.447329769，NaN拒。源码仍readUInt32BE(0)→mulberry32，实际seed37868/45357具有逐字节相同features和(0,0)=8.796825819；跨world11/17 flat seam返回ok，伪hills features=[]返回0；0011被规范为11且不支持用户文字种子。不要另写第三套工具，先一份权威配方、完整seed规范接口及真实共享消费者，使用独立chunk记录，不凭两个JS对象判来源。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。

@@ -11,3 +11,6 @@
 
 ## 2026-12-28 11:25 根复核：REVISE
 原13/13。传入heightSource:()=>NaN仍ATTACHED（未调用/核真实source）；有限坐标[-1e308,0]→[1e308,0]得Infinity长度仍ok。保留类别和有限常规折线度量，只对真实有版本高程消费者取样；无依赖WAIT，有限结果/重复ID/方向测试修实。 [两批原件审查](../batches/helium-terrain-r2-twelve-intake-20261228-1125.md)
+
+## 2026-12-28 11:53 rev2 独验：REVISE
+14/14原测；旧NaN高度/单段溢出已修。实际673 seed11和17的两个回调拼成连续街段仍ATTACHED，二段合计1e308+1e308返回Infinity。优先公共地形源身份/version和交点同高，实际调用使用一份源；不要另写检查器。 [共同复核](../batches/helium-terrain-seven-rev2-independent-review-20261228-1153.md)。
