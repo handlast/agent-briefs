@@ -32,3 +32,6 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 ## 2026-12-28 14:07 LOOKDEV-1 独立归档
 新共享解析环境反射实际近景有色阶提升，原rough/spec/metal不变；并非GGX、真实透射或邻楼镜像，原角色映射范围仍待验。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。
+
+## 2026-12-28 14:20 镜面三源真实窗数（不重复领取）
+真3seed每城2189–2323玻璃/店窗，222–245外面平面键，单局部探针或单实际平面验证；当前 MIRROR-1 已由 Astra 接入 LOOKDEV-1，先看真实近景 A/B/A、保留旧材质与资源释放。 [研究及实测计数](../batches/research-20261228-1420-real-reflection-cost.md)。原范围与优先级保持；实际原生GPU/生产WAIT。
