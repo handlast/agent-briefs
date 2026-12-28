@@ -21,3 +21,6 @@
 
 ## 2026-12-28 01:50 共同封装（WAIT_INPUT，申请已可用）
 仅真静态缓冲捕获请求，实际图/独立像素证据未得，伪PNG与错机位拒绝。 [第14套可用归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/PREVIEW-CONSUMER-SAVE-1)，详[结案](../batches/preview-consumer-save-1-packaging-20261228-0150.md)；已验部分不重领，旧固定源/GPU/生产WAIT。
+
+## 2026-12-28 14:50｜浏览器环境阻塞处理
+所有者允许先交真实可执行离线增量，实际屏幕留WAIT_INPUT；Dot已有独立软件WebGL2，接手实际截图。随件固定真实入口、依赖、seed、相机、尺寸、A/B/A命令、预期画面。原自测合同和真实消费者不变，禁止假截图或自报GPU。[三源和交接](../batches/research-20261228-1450-webgl2-capability-handoff.md)。

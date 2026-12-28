@@ -2129,3 +2129,6 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 ### 2026-12-28 14:44｜SHADOW-STREET-1 阴影实拍前置
 Helium 复用 VW-299/VW-306（源修复与独立实拍验收）、只读依赖 VW-609/LOOKDEV-1：[任务包](batches/shadow-street-1-prep-20261228-1444.md)。原编号、状态及优先级不变；已有在途合并，不重复领。
+
+### 2026-12-28 14:50｜Helium 缺 WebGL2 时的统一出图交接
+439/299 先真实源码增量和CPU自测，屏幕 WAIT_INPUT；Dot 独立软件WebGL2复验；[三份官方资料、实际像素探测与交接](batches/research-20261228-1450-webgl2-capability-handoff.md)。已有编号/优先级不变，不假造结果、不改产品main。

@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T14:30:00+08:00",
+  "updated_at": "2026-12-28T14:52:00+08:00",
   "snapshot": {
     "scope": "672 unique registered VW task files",
-    "briefs_commit": "814fb5b62adb685cb8b71ad178bb9fd7f35a1227",
+    "briefs_commit": "f83b3f2a3fe0f121d76e58289f2c33ad8b7df7bd",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1204,6 +1204,12 @@
       "reason": "Three primary vegetation sources; actual fixed street tree slots and seed-aware appearance; avoid redundant validators and preserve original streets",
       "unlock_condition": "676 real seed and shared ground mesh, unchanged neighbors; then actual region-bound 677/643",
       "evidence": "batches/research-20261228-1350-vegetation-actual-placement.md"
+    },
+    {
+      "at": "2026-12-28T14:52:00+08:00",
+      "kind": "visual_environment_handoff",
+      "condition": "439/299 actual-code and CPU tests before Dot software WebGL2; native GPU WAIT",
+      "evidence": "batches/research-20261228-1450-webgl2-capability-handoff.md"
     }
   ],
   "research_priority_overrides": [
