@@ -21,3 +21,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 ## 22:50 独立验收：REVISE
 实际两seed60楼，坐标yaw sin/cos与候选cos/sin不一致，正确沿街45/60被拒；10km远路、相切与负宽仍connected。用实际入口/人行道关系、引擎yaw，拒绝无效距离/宽度，独立复核。
 独立候选树精确匹配，原样测试通过；未修改生产，GPU/实战 WAIT_INPUT。保留有用内核，以上差距未解决前不要宣称整项通过。
+
+## 2026-12-28 11:05 地形和道路新要求（原号增量）
+实际道路和地块源可用后，入口/frontYaw、相邻路边、地表高差同一源，临街店面与真实地面相接；不可独立随机baseY，历史yaw/假可达反例必须保留。 [实际取证和三源调研](../batches/research-20261228-1105-terrain-organic-street-source.md)

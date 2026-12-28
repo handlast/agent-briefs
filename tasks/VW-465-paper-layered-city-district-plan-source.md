@@ -24,3 +24,6 @@ Markus Lipp, Daniel Scherzer, Peter Wonka, Michael Wimmer (2011), *Interactive M
 
 ## 2026-12-28 01:50 C组实际独验（REVISE）
 真实另一seed地块列表换入旧seed外壳仍3/3被接受。绑定实际源，区分合法编辑与未经验证的重签。 保留原7/7测试，见[三源与真反例](../batches/research-20261228-0150-city-identity-transform-topology.md)。既有编号等待共同封装，不重复领取，不改main。
+
+## 2026-12-28 11:05 地形和道路新要求（原号增量）
+先定向修真实当前30地块源字段cx/cz/frontageW/lotDepth/worldW/worldD/x0,x1,z0,z1/baseY与旧平地不变；同一图/地形版本、有限值，禁止663式不存在w/d及伪造道路source，旧反例保留。只读源核对可先做，非平地实际依赖673。 [实际取证和三源调研](../batches/research-20261228-1105-terrain-organic-street-source.md)

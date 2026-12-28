@@ -21,3 +21,6 @@
 
 ## 2026-12-28 11:03 独立复核：REVISE
 Node24原20/20却真源反例：真实lot字段是frontageW/lotDepth、cx/cz、worldW/worldD、x0/x1/z0/z1；候选用不存在w/d/x/y，seed11 30/30 w/d非有限，实际地块尺寸/坐标/朝向/原类型全部相同，第一栋generateBuilding.parts完全相同。checkLotNonOverlap错误接受同址真实字段两块和NaN，count60实际30；街道宽度仅标签，没有真实道路。先把组合作为数据规则接既有真实planner，有限数/真实lot字段、实际道路和间距的几何证据，城市旧基线不变；城中村本阶段暂后置，不挡三系Demo。 [核查报告](../batches/helium-vernacular-seed-intake-20261228-1103.md)
+
+## 2026-12-28 11:05 地形和道路新要求（原号增量）
+11:05用户新增地形与路网要求；此候选已REVISE，后一阶段依赖真正共同地形和非网格路图，不再用缩小固定东京格子冒充有机街区，不阻挡三系和已有双Demo。 [实际取证和三源调研](../batches/research-20261228-1105-terrain-organic-street-source.md)

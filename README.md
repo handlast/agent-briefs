@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**11:05** [真实地形及非规则道路扩展](batches/research-20261228-1105-terrain-organic-street-source.md)，实际90地块同0.16m、四轴朝向。新673公共高度源P1 READY；223–227/465/469/631升P1但保持原证据和依赖。666任务，P0=17 P1=144 P2=291 P3=214。
+
 **11:03** [两封回件独立核查](batches/helium-vernacular-seed-intake-20261228-1103.md)：3patch精确树/逆回、64/64原测，660/663/664独立反例REVISE；七资料PARTIAL、672 WAIT，保留真实可核的研究。665登记不变，双Demo优先。
 
 **2026-12-28 10:45** [Helium 三系风格及公共构件调研队列](batches/helium-vernacular-three-families-prep-20261228-1045.md)：668–672为5个明确新差异任务，复用629/630/627原号，七项可按状态认领、一项WAIT。共665登记，17/135/292/221，双Demo优先。
@@ -75,7 +77,7 @@
 **00:10** [另一组619/620/538独验](batches/alternative-host-shell-anchor-review-20261228-0010.md)：3/3原测、独立三树/逆向、真实三seed新反例。较弱版本不覆盖23:45较强前置，留Dot夜间605后同源联合，现状态不变。652/269，main不动。
 
 ## 当前任务优先级（2026-12-26 01:05）
-统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。665 个登记编号已完整映射：P0 17、P1 135、P2 292、P3 221（12-28 10:45 新增三系构件调研）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
+统一入口：[priority-index.json](priority-index.json)。 当前执行与依赖分组：[execution-plan.md](execution-plan.md)，既有编号，无重复派发。666 个登记编号已完整映射：P0 17、P1 144、P2 291、P3 214（12-28 11:05 地形和路网优先级）。原任务文件与验收状态不迁移。优先级和 READY/PARTIAL/REVISE/BLOCKED 分开；下方历史优先级仅作历史证据，本索引是当前分级来源。
 
 所有者已将第50篇 [QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs](https://research.chalmers.se/en/publication/?id=237427)（DOI 10.1145/351240.351266）对应的公共联合验收整组提升为P0：VW-424、425、464、472、488、504、512。单测绿不是联合可用，要求真实同源、独立A/B/A、有效覆盖、不虚构成功。
 
@@ -2082,3 +2084,4 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-670 | [中国田园乡村空间与材料调查](tasks/VW-670-china-rural-field-component-evidence.md) |
 | PARTIAL | VW-671 | [12类材料—形态—角色的公共构件目录增量](tasks/VW-671-material-form-role-cross-style-catalog.md) |
 | WAIT_INPUT | VW-672 | [三大风格共用构件组合语法的联合证据包](tasks/VW-672-cross-style-compose-evidence-rule-pack.md) |
+| READY | VW-673 | [单一、种子化的可组合地形高程源](tasks/VW-673-seeded-common-terrain-height-source.md) |
