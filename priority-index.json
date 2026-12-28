@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T19:43:00+08:00",
+  "updated_at": "2026-12-28T19:45:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "b1f9f8dfde788d36214b3e17697d87545b653889",
+    "briefs_commit": "bc54b6810e88f5c43932cdf0962ae79068c6af18",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1341,6 +1341,12 @@
       "kind": "older_sun_and_surface_revision_actual_review",
       "condition": "Four exact patches 34/34, limited CPU 299, 306 partial, 676 finite extreme area overflow REVISE, 677 no actual legal shared surface WAIT; no new IDs; no product main",
       "evidence": "batches/helium-sun-and-shared-surface-rev2-review-20261228-1943.md"
+    },
+    {
+      "at": "2026-12-28T19:45:00+08:00",
+      "kind": "real_elevated_surface_and_user_preview_alignment",
+      "condition": "CREATIVE-SURFACE-1 actual 15 desktop/7 touch/18 ghost and exact archive 8/8; new two native increments direct ghost rotation and soft geometric suggestions ongoing",
+      "evidence": "batches/creative-surface-1-real-floor-and-smart-placement-feedback-20261228-1945.md"
     }
   ],
   "research_priority_overrides": [
