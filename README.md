@@ -2092,7 +2092,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PREP_REVIEWED | VW-651 | [真实立面开间的受约束变体](tasks/VW-651-facade-constrained-bay-variation-consumer.md) |
 | PREP_REVIEWED | VW-652 | [真实立面格栅与遮阳语义挂接](tasks/VW-652-facade-anchored-detail-variation-consumer.md) |
 | PARTIAL | VW-653 | [弧形饰边剖面真实凸片消费](tasks/VW-653-curved-trim-convex-piece-consumer.md) |
-| PARTIAL | VW-654 | [真实后立面槽位角色及受约束布局消费](tasks/VW-654-back-facade-bay-pattern-consumer.md) |
+| REVISE | VW-654 | [真实后立面槽位角色及受约束布局消费](tasks/VW-654-back-facade-bay-pattern-consumer.md) |
 | PARTIAL | VW-655 | [非主立面真实窗边与阴影层次消费者](tasks/VW-655-secondary-facade-window-trim-consumer.md) |
 | WAIT_INPUT | VW-656 | [自由建造临时对齐辅助线与可见建议消费者](tasks/VW-656-preview-snap-guide-real-consumer.md) |
 | PARTIAL | VW-657 | [手动墙片与开口的真实坐标及锚定联合消费](tasks/VW-657-manual-wall-opening-anchor-consumer.md) |
@@ -2116,7 +2116,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-668 | [法国民居材料与构造案例增量](tasks/VW-668-france-vernacular-component-evidence.md) |
 | PARTIAL | VW-669 | [意大利民居材料与构造案例增量](tasks/VW-669-italy-vernacular-component-evidence.md) |
 | PARTIAL | VW-670 | [中国田园乡村空间与材料调查](tasks/VW-670-china-rural-field-component-evidence.md) |
-| PARTIAL | VW-671 | [12类材料—形态—角色的公共构件目录增量](tasks/VW-671-material-form-role-cross-style-catalog.md) |
+| REVISE | VW-671 | [12类材料—形态—角色的公共构件目录增量](tasks/VW-671-material-form-role-cross-style-catalog.md) |
 | WAIT_INPUT | VW-672 | [三大风格共用构件组合语法的联合证据包](tasks/VW-672-cross-style-compose-evidence-rule-pack.md) |
 | PARTIAL | VW-673 | [单一、种子化的可组合地形高程源](tasks/VW-673-seeded-common-terrain-height-source.md) |
 
@@ -2151,3 +2151,6 @@ Helium 复用642、671/621、651/654：[三包](batches/architectural-proportion
 
 ### 17:06｜VW-299 实际阴影候选独验
 49/49，3组实际软件WebGL2复原，新增真实来源的600盒。关闭设施/细节仍留旧影、正上方退化，候选REVISE；旧通过范围不变。 [报告与返工](batches/vw299-shadow-real-consumer-independent-review-20261228-1706.md)。
+
+### 17:16｜五份外观准备件根独验
+47/47，5/5正逆精确；工具报告未进生成/渲染消费者。现成窗边真ray从玻璃变到core，墙漆五缓冲不变、角色Set可改。643/642有限PARTIAL，671/654增量返工，299沿实际影图路线。439缺失的基线已有公开可恢复正向patch。 [原号复核与交接](batches/helium-five-visual-prep-independent-review-20261228-1716.md)。

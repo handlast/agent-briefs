@@ -45,3 +45,7 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 ## 2026-12-28 15:06 根独验新回执
 14:19数值rev2已补非法角域，未进真实角色shader。15:00通用镜面增量实际56/56、五原机位真实开关恢复；但新反例小玻璃→实墙→大玻璃错误选墙后大平面，REVISE此遮挡路径。逐沿已验内核最小修复，不重写候选；现有单面预算及真实屏幕保留。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。
 15:09追加三个seed共11真实A/B/A全部恢复、正逆精确；新遮挡反例不降门，待修。
+
+
+## 17:16｜五件独立回执复核
+对端缺80d98df基线；公开LOOKDEV-1/MIRROR-1正向patch可在ART精确还原，完整SHA/步骤见报告，原遮挡反例保持REVISE。 [精确复跑报告](../batches/helium-five-visual-prep-independent-review-20261228-1716.md)。不重复派发、新开编号或改产品main。

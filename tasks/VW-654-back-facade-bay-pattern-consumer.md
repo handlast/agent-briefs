@@ -21,3 +21,7 @@ FACADE-TRIM-JOINT-1已根8/8+10/10独验、正反tree精确；真实窗源与衍
 
 ## 2026-12-28 15:20 三源与实际数据
 [真实180栋比例、墙漆、窗节奏](../batches/research-20261228-1520-proportion-wall-paint-window-variation.md)。原编号增量；现有已验工具和默认保留，真实消费者/WAIТ分开（缺实际入口时WAIT_INPUT）。
+
+
+## 17:16｜五件独立回执复核
+真实相邻层统计复现，单玻璃变窄未更新窗框和墙面宿主，真ray证实，REVISE新组。 [精确复跑报告](../batches/helium-five-visual-prep-independent-review-20261228-1716.md)。不重复派发、新开编号或改产品main。

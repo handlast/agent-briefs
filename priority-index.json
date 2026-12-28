@@ -1223,6 +1223,13 @@
       "vw": "299/306",
       "condition": "299 REVISE: hidden props/geo keep identical shadow maps, overhead degenerate, bounded budget; 306 3 software WebGL2 groups restored, native GPU WAIT; priorities unchanged",
       "evidence": "batches/vw299-shadow-real-consumer-independent-review-20261228-1706.md"
+    },
+    {
+      "at": "2026-12-28T17:16:00+08:00",
+      "kind": "five_visual_preps_independent_review",
+      "vw": "643/642/671/621/651/654/299/439",
+      "condition": "47/47; 643/642 PARTIAL, new 671/621 and 651/654 REVISE real consumer; 299 audit not duplicated; 439 exact archive reconstruction available; original accepted scopes preserved",
+      "evidence": "batches/helium-five-visual-prep-independent-review-20261228-1716.md"
     }
   ],
   "research_priority_overrides": [

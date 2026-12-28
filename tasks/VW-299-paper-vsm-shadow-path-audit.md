@@ -26,3 +26,7 @@
 
 ## 17:06｜真实返回的独立复核：候选 REVISE
 49/49，三组软件WebGL2同机位A/B/A恢复，真实新增600盒；但关闭 props/geo 后真实新投影图逐字节不变（即使同预设重烘焙），正上方退化未修，且部分细部完全在旧盒内虚占预算。按原任务修有效来源、稳定投影基、真实树冠轮廓和预算去冗余；不重复发新编号、不改产品main。 [复跑与反例](../batches/vw299-shadow-real-consumer-independent-review-20261228-1706.md)。
+
+
+## 17:16｜五件独立回执复核
+另一路只读审计件未知role错误接受、世界texel固定；不替代实际影图来源，沿17:06 REVISE。 [精确复跑报告](../batches/helium-five-visual-prep-independent-review-20261228-1716.md)。不重复派发、新开编号或改产品main。

@@ -31,3 +31,7 @@ PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；share
 
 ## 2026-12-28 15:50 真实饰面与感知明度增量
 [三源、原11墙色数值和真实bake/shader路径](../batches/research-20261228-1550-finish-variants-perceptual-palette.md)；不把现行paint函数/道路paint role当新漆层，使用真实可表达的饰面参数和原身份、原几何、先验A/B/A。原任务与状态不变，不重复认领或新增工具。
+
+
+## 17:16｜五件独立回执复核
+新饰面描述真实bake五缓冲零变化且引用可变，旧通过范围保留；新增实际面域消费待修。 [精确复跑报告](../batches/helium-five-visual-prep-independent-review-20261228-1716.md)。不重复派发、新开编号或改产品main。

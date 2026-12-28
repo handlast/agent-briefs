@@ -38,3 +38,6 @@ VW-643 PARTIAL：实际街道布局、固定道路宽及树数等提取有用；
 
 ## 2026-12-28 15:06 根独验新回执
 修原型键，新增反例FIXED_CAMERAS.pedestrian.pos[1]=100接受、LOD从18/12变0/30；仍65m按楼估算非真实blockBatches，REVISE此新报告，646旧归档不动。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。
+
+## 17:16｜五件独立回执复核
+深冻结原反例确实修复，明确65m均为启发式非真实街区LOD；有限PARTIAL。 [精确复跑报告](../batches/helium-five-visual-prep-independent-review-20261228-1716.md)。不重复派发、新开编号或改产品main。
