@@ -1216,6 +1216,13 @@
       "kind": "three_sources_actual_metric",
       "condition": "642/621/671/651/654: 90+90 real building windows, preserve current road paint, group windows",
       "evidence": "batches/research-20261228-1520-proportion-wall-paint-window-variation.md"
+    },
+    {
+      "at": "2026-12-28T17:06:00+08:00",
+      "kind": "actual_shadow_candidate_independent_review",
+      "vw": "299/306",
+      "condition": "299 REVISE: hidden props/geo keep identical shadow maps, overhead degenerate, bounded budget; 306 3 software WebGL2 groups restored, native GPU WAIT; priorities unchanged",
+      "evidence": "batches/vw299-shadow-real-consumer-independent-review-20261228-1706.md"
     }
   ],
   "research_priority_overrides": [

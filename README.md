@@ -866,7 +866,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 
 | 状态 | 编号 | 任务 |
 | --- | --- | --- |
-| PARTIAL | VW-299 | [论文拆解：实际街景投影阴影链路与锯齿来源审计](tasks/VW-299-paper-vsm-shadow-path-audit.md) |
+| REVISE | VW-299 | [论文拆解：实际街景投影阴影链路与锯齿来源审计](tasks/VW-299-paper-vsm-shadow-path-audit.md) |
 | PREP_REVIEWED | VW-300 | [论文拆解：阴影深度一阶二阶矩与加权分布真值](tasks/VW-300-paper-vsm-depth-moments-reference.md) |
 | PREP_REVIEWED | VW-301 | [论文拆解：单侧概率上界及逐样本遮蔽真值](tasks/VW-301-paper-vsm-visibility-bound-oracle.md) |
 | PREP_REVIEWED | VW-302 | [论文拆解：可过滤深度矩纹理与多尺度采样原型](tasks/VW-302-paper-vsm-moment-filtering.md) |
@@ -2148,3 +2148,6 @@ Helium 复用642、671/621、651/654：[三包](batches/architectural-proportion
 
 ### 16:50｜正上方阴影坐标基退化
 三 seed 原影图正上方 0/65536 非零点、近正上方约2.8万；尺寸与有限数均不能识别。复用299/306，修稳定投影坐标基并保留原细构件阴影任务。[三源及复跑](batches/research-20261228-1650-shadow-direction-degeneracy.md)。
+
+### 17:06｜VW-299 实际阴影候选独验
+49/49，3组实际软件WebGL2复原，新增真实来源的600盒。关闭设施/细节仍留旧影、正上方退化，候选REVISE；旧通过范围不变。 [报告与返工](batches/vw299-shadow-real-consumer-independent-review-20261228-1706.md)。
