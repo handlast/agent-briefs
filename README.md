@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**16:20** [绿地真实地表与邻楼色键三源](batches/research-20261228-1620-ground-ownership-and-adjacent-color.md)：真实3seed地块与原平台100%同高重叠，移除sw_01色键将改变6邻楼54–58k顶点中绝大多数aCol；原678等不新增，补676/677真实消费要求。365来源/672任务，main不动。
+
 **15:50** [饰面变体、实际色彩明度与三源](batches/research-20261228-1550-finish-variants-perceptual-palette.md)：原ART 11墙色色值独算，办公两色L差0.0222、住宅0.0558；现paint名称仅修改pal且路面共享8号，真实饰面需独立面域。补621/671，不重领或新工具；362来源/672任务，main不动。
 
 **14:30** [MIRROR-1及街景实拍](batches/mirror-1-packaging-street-probe-20261228-1430.md)：根30/30、冷启动/真实像素开关与纹理7→8→7；单面非全街。根临时取消机位gate，四原机位no-pane，三低机位实际反射，已发图。归档6d02fe09 8/8，复用439派后续前置，避免特例，不改main。5h31%周78%，白天留50%，暂停新高模。

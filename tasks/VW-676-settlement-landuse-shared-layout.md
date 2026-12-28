@@ -29,3 +29,6 @@ Helium可立即准备。读真实planDistrict(11/23/47)地块、真实archetype�
 
 ## 2026-12-28 15:06 根独验新回执
 真实seed11 sw_01 334→0，29/29邻楼完整构件记录一致，根seed错误修复；实际ground仍descriptor无真实渲染/烘焙消费，PARTIAL，下一步复用GROUND-STREET-1真实地表。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。
+
+## 16:20 三源与真实地表/邻楼显示增量
+[真实三seed同高重叠100%、实际邻楼aCol与色键证据](../batches/research-20261228-1620-ground-ownership-and-adjacent-color.md)。复用GROUND-STREET-1与现有渲染域，真实地表分配/共用身份，不用叠面或假区域；保留真实邻楼记录和色键。若实际地表角色/接口未支持，诚实WAIT。原编号、状态、优先级及已指派范围不变。
