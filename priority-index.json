@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T19:08:00+08:00",
+  "updated_at": "2026-12-28T19:13:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "16eecffb836073f22f81e32d3277ad866ca78968",
@@ -1317,6 +1317,12 @@
       "kind": "three_developer_primary_sources_preview_and_feedback",
       "condition": "Tiny Glade development update, Brickadia devlog, Draum actual code; distinguish preview object and state, real user/audio feedback; current Sol in progress, 19:00 existing tasks only",
       "evidence": "batches/research-20261228-1908-creative-preview-feedback.md"
+    },
+    {
+      "at": "2026-12-28T19:13:00+08:00",
+      "kind": "creative_feedback_touch_animation_and_next_user_request",
+      "condition": "Actual exact HTML Sol 18+16, mobile emulator not real hardware, root exact roundtrip. User feedback rotate and more intuitive multi-type catalog, two independent native increments in progress. No product merge",
+      "evidence": "batches/creative-feedback-1-real-touch-animation-audio-20261228-1913.md"
     }
   ],
   "research_priority_overrides": [
