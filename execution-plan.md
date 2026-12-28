@@ -2,6 +2,8 @@
 **2026-12-28 09:14 最新优先队列：** [26套工具降重与P0–P2接单队列](batches/tool-consolidation-priority-refill-20261228-0914.md)。五个共用调用域＋一个既有共同验收入口，按已有原号先做真实前置、补当前缺口，不新增同义工具；独立证据/旧归档保留，P2人工。此队列覆盖旧的领取次序，不能把WAIT冒充READY。产品main不改。
 **09:16 独立真实补丁路径审计：** [重合路径及累计入口](batches/tool-consolidation-path-audit-20261228-0916.md)。26包279路径出现/189唯一、55重合；EDITOR累计覆盖五旧包，不再重复套。Helium优先核真实 `tools/edit_input/index.mjs` 与659增量、两条累计链与眼睛固定源冲突，按前置报告实际接口差异，不另外发明验收器；通过才启Astra。
 
+**09:57** [两主链合装候选](batches/consolidated-main-chains-1-20261228-0957.md) 已根验归档，Demo A解锁真实候选、B独立艺术链并行。用户明确共享构件/材质/身份与后续其他玩法，禁止另造演示数据模型。
+
 **09:50 用户新目标：** [自由搭建与批量生成两条可见Demo里程碑](batches/demo-two-lanes-milestone-20261228-0950.md)。A等当前合并可用/先准备实际入口，B现有艺术分支并行准备；仅真实HTML静态交互，不再等26套全归并；[三源返工证据](batches/research-20261228-0950-module-identity-and-validity.md)。
 
 **09:44 当前队列：** [两封回执、多工具合流与精准返工](batches/helium-consolidation-prep-and-four-rework-20261228-0944.md)。Astra唯一任务合并两链，勿重复领。537/570 P1精准返工，539/540 P2仅人工；前置真实反例明确，禁止复制旧单测。
@@ -91,3 +93,7 @@ Astra、Neon、Sol、Opus 都是稀缺高等模型，**没有把握前不启动*
 
 ## 14:20 新回执与Astra真实材料
 [九项复验](batches/art-prep-nine-review-20261227-1420.md)：641–644四PARTIAL，根已独立准确重放旧shader候选到base，17/17真测；原视觉材料可用作后续Astra参考。633/634/635/626/632五精准返工且保留真实正常输入核心。[212源/90楼与街景证据](batches/research-20261227-1420-visual-composition-evidence.md)；400候选72/243/85，637登记。用户授权下一阶段Astra优先ART-GRAMMAR-1，明确可复用风格参数/街道构图，不用硬编码单例。等实际额度才启动，不改main。
+
+
+## 09:57 最新前置与用户明确兼容要求
+Astra已完成两条主链的替代安装、根实际33+65+61复验及83/89两栋、新厚度/材质测试精确撤销；已[归档共同基线](https://github.com/handlast/vector-world/tree/791e8feed1362e254488041f2ea0c1c280cfd455/archives/verified-tools/CONSOLIDATED-MAIN-CHAINS-1)，候选tree926cd4e7fc78a058d4e16bbdd77a4cca14620be9。A现在仅一次应用累计forward.patch，勿再套旧21包。公共research/preview/index.mjs 是Node静态入口，浏览器仍直接复用已有tools/editor_gesture/index.mjs及现有事务/烘焙逻辑；不硬把Node文件系统依赖塞进浏览器。测试只证实有限矩形和特定尺寸输入，A展示任意位置/材质时按真正支持能力，不能夸大。用户明确Demo最终要与其他游戏玩法合并：共享向量构件、材质/尺寸、源与版本标识、可回退编辑命令及所有权；输出可重新加载的真实数据和接口能力表，未接生产仍标WAIT。禁止另写一套只为Demo的状态、转换或渲染引擎；UI是薄消费者，未来联机/真实玩法走同一模型。先交A和B实际HTML和最小复跑，保留构件数据/源归属和后续真实接口，不在本轮接其他玩法或改产品main。Helium现可领A/B（两独立前置），B仍为艺术独立基线；不得强混固定眼睛/艺术源。09:58 5h36%、周90%，白天保30%，不再启动高模。
