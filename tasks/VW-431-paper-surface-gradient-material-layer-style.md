@@ -36,3 +36,7 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 
 ## 18:20｜三源与可玩Demo真实入口补证
 [源码/真实输入与验收](../batches/research-20261228-1820-first-person-creative-feedback.md)，沿18:10原工作包，只增可区分的实际消费验收，不重领或重写原工具；原状态、依赖、优先级不变。缺实际浏览器时WAIT，Dot补测，不推产品main。
+
+
+## 19:00｜用户试玩实际反馈任务
+[Helium 无网格与真实材质七包](../batches/helium-gridless-and-material-quality-20261228-1900.md)。按本编号对应原范围，真实消费者、8正12反/联合6正8反；原优先级、已验范围、依赖保留，重复已领跳过。Sol当前虚影/无网格与另一显示绑定在途，不写现有品级app，不推main。

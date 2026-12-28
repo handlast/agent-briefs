@@ -28,3 +28,7 @@ GPU Gems真实三投影参考，限石/水泥等非定向面，木/拉丝保局�
 
 ## 18:04｜A/B/C三包四件真实独验
 复用原真实UV/显示路径，补竖直物料原点、默认兼容与真实斜面；C消隐已实拍有限。 [89/89与真实隔离出图](../batches/helium-abc-material-real-consumer-independent-review-20261228-1804.md)。原范围与优先级保留，新增REVISE不冒充生产接入，不重复新增工具。
+
+
+## 19:00｜用户试玩实际反馈任务
+[Helium 无网格与真实材质七包](../batches/helium-gridless-and-material-quality-20261228-1900.md)。按本编号对应原范围，真实消费者、8正12反/联合6正8反；原优先级、已验范围、依赖保留，重复已领跳过。Sol当前虚影/无网格与另一显示绑定在途，不写现有品级app，不推main。
