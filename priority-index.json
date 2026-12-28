@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T07:20:00+08:00",
+  "updated_at": "2026-12-29T07:50:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "f0b3c7b82780e8808cd627046b465c324d1adc93",
+    "briefs_commit": "86317bd2bdbba5cbec723b7eb4d0f3818653eecf",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1621,24 +1621,29 @@
     "status": "OWNER_MANUAL_DISPATCH; no acceptance or priority change"
   },
   "latest_research_dispatch": {
-    "at": "2026-12-29T07:20:00+08:00",
-    "path": "batches/research-20261229-0720-material-end-envelope.md",
+    "at": "2026-12-29T07:50:00+08:00",
+    "path": "batches/research-20261229-0750-creative-move-access.md",
     "source_range": [
-      435,
-      437
+      438,
+      440
     ],
-    "source_total": 437,
+    "source_total": 440,
     "reused_vw": [
-      635,
       613,
-      671,
+      596,
+      636,
+      597,
+      598,
+      599,
+      633,
+      635,
       659,
-      656,
       637,
       638,
+      656,
+      634,
+      639,
       640,
-      657,
-      658,
       424,
       425,
       464,
@@ -1649,7 +1654,7 @@
     ],
     "new_vw_ids": 0,
     "detail_slices": 6,
-    "status": "ACCEPTANCE_SUPPLEMENT / actual logical vs occupied terminal envelope; no change to priorities and claims"
+    "status": "ACCEPTANCE_SUPPLEMENT / actual selected-part move is not yet wired; verified isolated core; existing priorities and claims respected"
   },
   "abc_closure_receipt": {
     "at": "2026-12-29T00:30:00+08:00",
