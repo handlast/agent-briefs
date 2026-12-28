@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**13:30** [GROUND-STREET-1 真坡街切片已归档](batches/ground-street-1-packaging-20261228-1330.md)：根13/13及文字种子17边界采样零差、484三角、正逆精确。660/673/223限定PARTIAL，完整路网/地块/浏览器仍WAIT。archive 5f6a68ff3cfe52e09761d955864bd01f7787793d 8/8；5h84%周86%，main不动。
+
 **13:26** [聚落双方案及视觉18份根独验](batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)：18/18精确树、250/250原测、各批精确逆回；两套676遗漏root seed，28/29邻楼件数改变，真实地表仍描述；视觉6份无出图，真preset不消费新键、真uniform不兼容。保旧范围，不重复封装。13:19 Astra High Standard GROUND-STREET-1已启动，13:23新来源择优补给同一任务。main不动。
 
 **13:20** [阴影几何、分辨率和偏差三源](batches/research-20261228-1320-shadow-caster-footprint.md)：#345–347，根实际三seed90楼、18次CPU影图烘焙；当前1024影图0.133–0.135m/texel，真实遮挡只有69–73盒，GPU/屏幕未证。沿12:44视觉包，不新编号。347来源、672任务。
@@ -706,7 +708,7 @@ Helium 可按 READY 队列持续领取多个互不冲突的小任务，先在独
 | PARTIAL | VW-220 | [论文拆解：真实都市道路与街区生成链路审查](tasks/VW-220-paper-street-tensor-city-network-authority-audit.md) |
 | PREP_REVIEWED | VW-221 | [论文拆解：街道方向场的基本数学表示](tasks/VW-221-paper-street-tensor-tensor-direction-field.md) |
 | PARTIAL | VW-222 | [论文拆解：方向场约束、边界引导与局部编辑](tasks/VW-222-paper-street-tensor-field-edit-constraints.md) |
-| REVISE | VW-223 | [论文拆解：沿方向场追踪干路支路的最小算法](tasks/VW-223-paper-street-tensor-streamline-trace.md) |
+| PARTIAL | VW-223 | [论文拆解：沿方向场追踪干路支路的最小算法](tasks/VW-223-paper-street-tensor-streamline-trace.md) |
 | REVISE | VW-224 | [论文拆解：道路中心线相交后的图拓扑整理](tasks/VW-224-paper-street-tensor-planar-intersection-graph.md) |
 | PARTIAL | VW-225 | [论文拆解：闭环道路提取街坊地块及临街边](tasks/VW-225-paper-street-tensor-blocks-and-frontages.md) |
 | PARTIAL | VW-226 | [论文拆解：道路图到可解释接缝的表面草稿](tasks/VW-226-paper-street-tensor-street-surface-continuity.md) |
@@ -2088,7 +2090,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 
 | 状态 | 编号 | 任务 |
 |---|---|---|
-| REVISE | VW-660 | [世界长种子/文字种子的规范输入与兼容版本](tasks/VW-660-world-seed-64bit-canonical-version.md) |
+| PARTIAL | VW-660 | [世界长种子/文字种子的规范输入与兼容版本](tasks/VW-660-world-seed-64bit-canonical-version.md) |
 | WAIT_INPUT | VW-661 | [64/128位随机底座与局部种子分域真实消费](tasks/VW-661-world-seedwide-domain-stream-consumer.md) |
 | WAIT_INPUT | VW-662 | [长种子在网页选择、存档和再生成入口贯通](tasks/VW-662-world-seedwide-url-recipe-browser.md) |
 | REVISE | VW-663 | [城中村街区语法与真实地块/道路生成](tasks/VW-663-city-urban-village-district-morphology.md) |
@@ -2104,7 +2106,7 @@ Jonathan Shade、Steven J. Gortler、Li-wei He、Richard Szeliski（1998），*L
 | PARTIAL | VW-670 | [中国田园乡村空间与材料调查](tasks/VW-670-china-rural-field-component-evidence.md) |
 | PARTIAL | VW-671 | [12类材料—形态—角色的公共构件目录增量](tasks/VW-671-material-form-role-cross-style-catalog.md) |
 | WAIT_INPUT | VW-672 | [三大风格共用构件组合语法的联合证据包](tasks/VW-672-cross-style-compose-evidence-rule-pack.md) |
-| REVISE | VW-673 | [单一、种子化的可组合地形高程源](tasks/VW-673-seeded-common-terrain-height-source.md) |
+| PARTIAL | VW-673 | [单一、种子化的可组合地形高程源](tasks/VW-673-seeded-common-terrain-height-source.md) |
 
 ## 聚落生长方向（2026-12-28 11:42）
 

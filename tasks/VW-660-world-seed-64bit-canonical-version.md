@@ -29,3 +29,6 @@ leading-zero、多种错 seed 元数据与未知类型修；真实mansion楼型�
 
 ## 13:20–26 三封回执根独验
 两新候选：A伪seed64保持原hash导致同sourceId不同高程；B自报recipe改baseY0→5仍同sourceId。保持REVISE，由正在运行的Astra单包择优修真实消费者。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 13:30 GROUND-STREET-1 有限PARTIAL（已入仓）
+原真实直段接入共享地表并通过13测试、独立文字seed17点/484三角；[根验收](../batches/ground-street-1-packaging-20261228-1330.md)。不重复领取已验切片；完整世界风格/街区路网/路边地块和UI、GPU待验，原优先级不变。

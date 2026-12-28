@@ -17,3 +17,6 @@
 
 ## 13:20–26 三封回执根独验
 A真实两源伪y999等值仍接缝通过；B已证同sourceId可改高程，不重复领第三套。真实重采/唯一源，Astra在途。 [18份独立复验](../batches/helium-terrain-twin-and-visual-eighteen-review-20261228-1320.md)，原编号/旧有效结果/优先级保留。新候选未通过的不可视为已封装；无真实浏览器/GPU/生产证据保持WAIT，不重复首版。
+
+## 13:30 GROUND-STREET-1 有限PARTIAL（已入仓）
+原真实直段接入共享地表并通过13测试、独立文字seed17点/484三角；[根验收](../batches/ground-street-1-packaging-20261228-1330.md)。不重复领取已验切片；完整世界风格/街区路网/路边地块和UI、GPU待验，原优先级不变。
