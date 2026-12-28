@@ -23,3 +23,7 @@ Sofien Bouaziz, Mario Deuss, Yuliy Schwartzburg, Thibaut Weise, Mark Pauly (2012
 ## 08:20 研究补证（维持原状态/优先级）
 根复跑580原8正12反通过，旧NaN校验已修。新真实反例：有限±1e308位移溢出inf仍ok；方形锁0、3，把1移到0，两个点对塌缩仍ok；锁target索引0微移1e-10虽0保持，别的点被非法移动。必须明确精确锁/容许误差且全输出有限、闭合正面积、拓扑不塌缩；真正接缝需要当前两件真实边及端点对应。三seed真实front平面投影边完全吻合但lintel/spB前缘深度差0.02，不能宣称三维接缝。相对的spT/spB同深反向对应才可作几何边候选，而非权威连接。现有ORNAMENT-PLAN-1在途，580下一片待实际接口验收，不重复派。
 [三源与根实测](../batches/research-20261228-0820-actual-edge-alignment-and-local-repair.md)。仅现有任务备料。
+
+
+## 08:33 SEAM-PLAN-1已领取
+实际5h82%周97%，唯一云Astra High Standard 580原件和08:20三seed真边及真实反例已核。基于ORNAMENT树a5fce973，实际当前两件/边、三维方向/深度、合法规划及锁点，非权威焊接或写回。0.02深差不能算真共边，真正同平面反向边仅几何候选。其他537/541暂不领，原优先级/产品main不改。
