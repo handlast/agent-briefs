@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T23:42:00+08:00",
+  "updated_at": "2026-12-29T00:20:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "bc54b6810e88f5c43932cdf0962ae79068c6af18",
@@ -1359,6 +1359,12 @@
       "kind": "paper_closure_owner_manual_dispatch",
       "condition": "8 paper clusters, 20 slices; explicit owner request; reuse existing IDs/claims, strict tests and Neon manual integration prompt; no production merge",
       "evidence": "batches/helium-paper-closure-20261228-2342.md"
+    },
+    {
+      "at": "2026-12-29T00:20:00+08:00",
+      "kind": "material_craft_research_393_395",
+      "condition": "Three verified source records; eight existing P0/P1/P2 acceptance slices only, no duplicate or product main",
+      "evidence": "batches/research-20261229-0020-material-craft-variants.md"
     }
   ],
   "research_priority_overrides": [
@@ -1517,5 +1523,29 @@
     "helium": "eligible existing claimant only; no repeat; code 8+/12-, joint 6+/8-, legacy regressions + actual consumer",
     "neon": "owner manual prompt: independent candidate for A/B/C; use verified inputs only; no product main",
     "status": "OWNER_MANUAL_DISPATCH; no acceptance or priority change"
+  },
+  "latest_research_dispatch": {
+    "at": "2026-12-29T00:20:00+08:00",
+    "path": "batches/research-20261229-0020-material-craft-variants.md",
+    "source_range": [
+      393,
+      395
+    ],
+    "source_total": 395,
+    "reused_vw": [
+      621,
+      671,
+      431,
+      434,
+      430,
+      187,
+      393,
+      425,
+      504,
+      424
+    ],
+    "new_vw_ids": 0,
+    "detail_slices": 8,
+    "status": "ACCEPTANCE_SUPPLEMENT / eligible unclaimed only"
   }
 }
