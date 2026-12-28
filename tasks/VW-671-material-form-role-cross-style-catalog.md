@@ -16,3 +16,7 @@
 
 ## 2026-12-28 15:20 三源与实际数据
 [真实180栋比例、墙漆、窗节奏](../batches/research-20261228-1520-proportion-wall-paint-window-variation.md)。原编号增量；现有已验工具和默认保留，真实消费者/WAIТ分开（缺实际入口时WAIT_INPUT）。
+
+
+## 2026-12-28 15:50 真实饰面与感知明度增量
+[三源、原11墙色数值和真实bake/shader路径](../batches/research-20261228-1550-finish-variants-perceptual-palette.md)；不把现行paint函数/道路paint role当新漆层，使用真实可表达的饰面参数和原身份、原几何、先验A/B/A。原任务与状态不变，不重复认领或新增工具。
