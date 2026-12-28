@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T10:45:00+08:00",
+  "updated_at": "2026-12-28T11:03:00+08:00",
   "snapshot": {
     "scope": "665 unique registered VW task files",
     "briefs_commit": "e3132aae5184384a43c0f111b474ba01d6f9ec71",
@@ -1089,6 +1089,15 @@
       "reason": "Owner limits style implementation to Europe/Japan/Chinese rural and asks Helium to investigate shared material geometry and traditional architecture evidence",
       "unlock_condition": "668-671 READY research only, 672 WAIT for incoming evidence; scoped 627/629/630 existing tasks, no priority/status promotion",
       "evidence": "batches/helium-vernacular-three-families-prep-20261228-1045.md"
+    },
+    {
+      "date": "2026-12-28T11:03:00+08:00",
+      "vw": "660/663/664,627/629/630/668-672",
+      "from": "READY/PARTIAL/WAIT",
+      "to": "660/663/664 REVISE; 7 surveys PARTIAL; 672 WAIT; priority unchanged",
+      "reason": "Actual clean tree/64 original tests and independent counterexamples; 30 cases and material-role dataset incomplete evidence",
+      "evidence": "batches/helium-vernacular-seed-intake-20261228-1103.md",
+      "unlock_condition": "Targeted rework existing IDs; no automatic high model or product main; 672 waits actual evidence."
     }
   ],
   "research_priority_overrides": [
