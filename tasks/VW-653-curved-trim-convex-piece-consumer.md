@@ -16,3 +16,7 @@ REVISE：已修正常6片重复；实际下半圆minY=-1.25m、已有重复宿�
 
 ## 22:00 已完成共同工具封装（PARTIAL静态范围，覆盖旧REVISE/PREP状态）
 FACADE-TRIM-JOINT-1已根8/8+10/10独验、正反tree精确；真实窗源与衍生饰件一致，原同类功能不重复领。现可从[固定公开独立归档](https://github.com/handlast/vector-world/tree/0816378b38fd1982c896dd0f431938d77adc18c8/archives/verified-tools/FACADE-TRIM-JOINT-1)调用工具；产品/真实GPU/实际画面仍WAIT。 [说明](../batches/facade-trim-joint-1-packaging-20261227-2200.md)。
+
+
+## 2026-12-28 20:00｜用户授权的构件关系准备
+[D｜路径与墙相交 → 开口/拱建议的上游触发](../batches/helium-contextual-building-chemistry-20261228-2000.md)：按对应本编号负责边界，复用真实已有工具，不重复领已验范围，不改app等在途UI，缺真实依赖标WAIT，原历史状态不变。当前实际创作基线2e765715a8374dad915da1013450cc52818ac246，玩家确认优先，不强制网格/美学。

@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**20:00** [Tiny Glade 关系规则和建筑反应任务](batches/helium-contextual-building-chemistry-20261228-2000.md)：用户授权6包18原编号，墙接墙/闭合轮廓屋顶优先，真实几何与可逆建议不强制玩家；此前17项继续，原生正在补虚影尺寸与真实垂直倾斜，不重复其UI。累计674。
+
 **19:57** [虚影手柄与可选几何建议真实验收](batches/creative-preview-handle-1-contextual-suggestions-20261228-1957.md)：实际12桌面/9触屏/9模块，另采纳后明确建造精确一次，根正逆，归档1cef920e 7/7，单HTML已交用户。原任务统计674不变、先等真人继续试玩，不重复领既有工作。
 
 **19:50** [Tiny Glade 社区猜测、Gavin复现与OrlaBlocks的AI开发](batches/research-20261228-1950-tiny-glade-community-and-ai-recreation.md)：新增3源，累计389/674；WFC非官方确认，多规则局部组合是更强证据。沿19:37既有任务补实际验收依据，不重复派。

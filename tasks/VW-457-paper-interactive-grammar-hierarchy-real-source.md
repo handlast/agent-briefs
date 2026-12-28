@@ -32,3 +32,7 @@ PARTIAL不变。605真实generateTaggedBuilding同次证据优先，父级/材�
 
 ## 2026-12-28 06:04 SEMANTIC-SOURCE-1 独验归档（PARTIAL）
 同源真实源统计与活动索引，原生父路径缺失诚实UNKNOWN_MISSING；旧错源已拒。 限实际静态工具共同域，58项与22前置脚本根复跑通过，seed29额外真源验证。 [根复验报告](../batches/semantic-source-1-packaging-20261228-0604.md)。不重复领旧补丁，旧固定源、生产、GPU等WAIT；不改main。
+
+
+## 2026-12-28 20:00｜用户授权的构件关系准备
+[A｜局部关系规则的统一真数据入口](../batches/helium-contextual-building-chemistry-20261228-2000.md)：按对应本编号负责边界，复用真实已有工具，不重复领已验范围，不改app等在途UI，缺真实依赖标WAIT，原历史状态不变。当前实际创作基线2e765715a8374dad915da1013450cc52818ac246，玩家确认优先，不强制网格/美学。
