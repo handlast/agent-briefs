@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**19:37 更新**：[任务全量统计](batches/task-statistics-20261228-1937.md) 674唯一（P0 17/P1 151/P2 292/P3 214）；[19:32回执独验](batches/helium-gridless-material-independent-review-20261228-1937.md) 5件10编号39/39原测试、SHA+联合树+精确逆向，1有限PREP/1显示PARTIAL/3新增量REVISE；[本轮优先任务](batches/helium-player-building-priority-20261228-1937.md) 8包17个原编号，先返修再依赖准备。原生Sol正修用户实测地板上放置问题，不重复其UI。18:50四件尚待独验。
+
 **19:27** [玩家易懂工具与五类旋转真实验收](batches/research-20261228-1920-readable-building-tool-feedback.md)：研究新增#384–386，合装20旋转+10目录实际通过、正逆精确，归档7fa68ba4读回7/7；独立HTML已交实际用户试玩。原任务保留、无重复领取，真实手机仍WAIT。
 
 **19:13** [高对比虚影/触屏/动效音效](batches/creative-feedback-1-real-touch-animation-audio-20261228-1913.md)：Sol最终18+16真实桌面/模拟触屏均过，根正逆，归档9d25033b 7/7；HTML已发，实际Android及 speaker音色WAIT。用户要求旋转与多构件易懂工具，两独立增量在途。674登记不变，main不动。

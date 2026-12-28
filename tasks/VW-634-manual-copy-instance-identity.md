@@ -34,3 +34,7 @@ PREP_REVIEWED（有限离线）；delete→copy同ID真实拒RETIRED_INSTANCE_ID
 
 ## 2026-12-27 18:21 更新
 共享创建复制、代际ID、取消/撤销；单会话历史，无跨会话持久。 已私有封装为有限 PREP_REVIEWED，勿重复领取独立旧范围。[实际验收](../batches/manual-part-1-packaging-20261227-1821.md)。
+
+
+## 2026-12-28 19:37｜有依赖的玩家体验准备包
+仅在原真实接口依赖及无重复认领明确时执行；保留现有成果和WAIT范围。 [19:37 定向工作包](../batches/helium-player-building-priority-20261228-1937.md)。不改变旧有限验收范围和产品main，不修改现有UI，与Sol地板修复不重复。

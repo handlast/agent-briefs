@@ -68,3 +68,7 @@ VW-633：过去height1e100拒、局部baseY精度检查有用，新增正常范�
 
 ## 19:27｜五类可读构件与自由旋转真实合装
 [真实结果和三源补证](../batches/research-20261228-1920-readable-building-tool-feedback.md)。已实现有限矩形地面放置、连续整数角度真实几何、独立转视角和五工具目录；软件浏览器合装20+10已过。真人理解、原生设备、组选择、高处连接与门窗等原缺口保留 WAIT/REVISE；只补对应未完边界，不领已交范围，不推产品 main。
+
+
+## 2026-12-28 19:37｜新回执独验及精准调度
+**最新增量 REVISE**：有限数输入rayOrigin.y=1e308/host.y=-1e308产生hit:true及NaN横纵坐标/Infinity距离；实际水平面适配只接外传AABB常量，没有真宿主身份/版本/旋转后有限边界验证。Sol正在基于真实可玩入口修地板顶面，Helium仅修独立通用适配边界并等待合装，不碰app。 [验收记录](../batches/helium-gridless-material-independent-review-20261228-1937.md)。 [19:37 定向工作包](../batches/helium-player-building-priority-20261228-1937.md)。不改变旧有限验收范围和产品main，不修改现有UI，与Sol地板修复不重复。

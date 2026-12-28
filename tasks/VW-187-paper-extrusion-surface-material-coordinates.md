@@ -20,3 +20,7 @@
 
 ## 19:00｜用户试玩实际反馈任务
 [Helium 无网格与真实材质七包](../batches/helium-gridless-and-material-quality-20261228-1900.md)。按本编号对应原范围，真实消费者、8正12反/联合6正8反；原优先级、已验范围、依赖保留，重复已领跳过。Sol当前虚影/无网格与另一显示绑定在途，不写现有品级app，不推main。
+
+
+## 2026-12-28 19:37｜新回执独验及精准调度
+**最新增量 LIMITED_PREP**：独立可应用树3be4d65453546f1fb5d46a9e8fe01193b7aae9ae/回退精准；6/6，真实局部木纹横移、竖移、旋转综合最大aUv差6.67e-16。现有创作事务CREATE_FIELDS不接uvAnchor，未接实际玩家操作，因此仅有限准备、不重复内核。 [验收记录](../batches/helium-gridless-material-independent-review-20261228-1937.md)。 [19:37 定向工作包](../batches/helium-player-building-priority-20261228-1937.md)。不改变旧有限验收范围和产品main，不修改现有UI，与Sol地板修复不重复。

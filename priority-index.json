@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-28T19:27:00+08:00",
+  "updated_at": "2026-12-28T19:37:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "5dd1a55ab957b9bfe7ea8e886ddac561a1d2764e",
+    "briefs_commit": "afe1fc530917fe80e6992c5ae4c35ad4cee108fc",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1329,6 +1329,12 @@
       "kind": "three_sources_and_real_creative_catalog_rotation",
       "condition": "386 sources, 674 tasks; combined real software browser 20 rotation + 10 catalog and exact rollback; existing tasks only, real Android and novice UX WAIT; no product main",
       "evidence": "batches/research-20261228-1920-readable-building-tool-feedback.md"
+    },
+    {
+      "at": "2026-12-28T19:37:00+08:00",
+      "kind": "returned_helium_five_and_player_build_priority",
+      "condition": "5 exact patches 39/39 original, 1 limited prep/1 software visual partial/3 revise with explicit counterexamples; 674 tasks unchanged, 17 existing IDs in 8 packages; floor actual UI Sol in progress, no duplicate",
+      "evidence": "batches/task-statistics-20261228-1937.md"
     }
   ],
   "research_priority_overrides": [
@@ -1404,5 +1410,44 @@
       ],
       "execution": "Unnumbered drafts remain planning only. Existing eligible numbered P0/P1 work may be picked by the owner's separately authorized agent, not automatically dispatched by Dot. Acceptance status and prerequisites remain binding."
     }
-  ]
+  ],
+  "latest_receipt_overlay": {
+    "received": "2026-12-28T19:32:37+08:00",
+    "review": "batches/helium-gridless-material-independent-review-20261228-1937.md",
+    "status_groups": [
+      {
+        "ids": [
+          187,
+          393,
+          430
+        ],
+        "status": "LIMITED_PREP"
+      },
+      {
+        "ids": [
+          431,
+          434
+        ],
+        "status": "PARTIAL"
+      },
+      {
+        "ids": [
+          621,
+          671,
+          659,
+          633,
+          636
+        ],
+        "status": "REVISE"
+      }
+    ],
+    "pending": [
+      299,
+      306,
+      676,
+      677
+    ],
+    "next_dispatch": "batches/helium-player-building-priority-20261228-1937.md",
+    "statistics": "batches/task-statistics-20261228-1937.md"
+  }
 }

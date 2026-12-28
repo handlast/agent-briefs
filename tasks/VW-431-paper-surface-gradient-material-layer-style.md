@@ -44,3 +44,7 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 
 ## 19:04｜虚影与真实渲染消费，继续玩家反馈
 [精确联合与反例](../batches/creative-ghost-material-1-actual-review-20261228-1904.md)，限定真实材质/虚影试跑范围；用户需要更醒目、触屏、放置反馈。原已过范围及WAIT保留，Sol UI在途不重复，按19:00自身原号独立修质感，不推main。
+
+
+## 2026-12-28 19:37｜新回执独验及精准调度
+**最新增量 PARTIAL_VISUAL / 434原REVISE**：独立实际软件Chromium WebGL2同机位A/B/A，8程序、18 draw、37476城市三角均相同，GL 0，无网络/页面错误，A1/A2像素完全一致，B变化限街景顶部区域。场景旧手建仍平涂，未有四材料同反照率的实际消费者像素证据；新增反序smoothstep(.05,.018,...)在GLSL中边界顺序不合法，需改定义明确形式和真实近远比较。不能宣称改善效果或真GPU。 [验收记录](../batches/helium-gridless-material-independent-review-20261228-1937.md)。 [19:37 定向工作包](../batches/helium-player-building-priority-20261228-1937.md)。不改变旧有限验收范围和产品main，不修改现有UI，与Sol地板修复不重复。

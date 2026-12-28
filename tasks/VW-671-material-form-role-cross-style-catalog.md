@@ -56,3 +56,7 @@
 
 ## 19:04｜虚影与真实渲染消费，继续玩家反馈
 [精确联合与反例](../batches/creative-ghost-material-1-actual-review-20261228-1904.md)，限定真实材质/虚影试跑范围；用户需要更醒目、触屏、放置反馈。原已过范围及WAIT保留，Sol UI在途不重复，按19:00自身原号独立修质感，不推main。
+
+
+## 2026-12-28 19:37｜新回执独验及精准调度
+**最新增量 REVISE**：同一真实棱柱木材与全域wood语义覆盖的aUv不一致：faceBasis仍用旧sem；道路paint仅限制semOverride，albedoOverride=[1,0,0]实际改变aCol。必须明确材质基材与显示域，完整保护禁止覆盖的两种属性及内外套件，不让饰面覆盖真实洞。 [验收记录](../batches/helium-gridless-material-independent-review-20261228-1937.md)。 [19:37 定向工作包](../batches/helium-player-building-priority-20261228-1937.md)。不改变旧有限验收范围和产品main，不修改现有UI，与Sol地板修复不重复。
