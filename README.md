@@ -1,3 +1,5 @@
+> 01:20：[远景断边与活动范围三源](batches/research-20261229-0120-creative-horizon-scope.md)。真实3seed×6/18/30栋，137街道构件、260m平地边缘不变，真实楼体/字节开销分列，6条沿现有P0/P1/P2验收。401来源/674任务，main不动。
+
 > 01:13：[创作晴日/斜阳联合独验](batches/creative-lookdev-1-independent-20261229-0113.md)。Astra 独立24/24归档；根68/63/15/26、Sol实际桌面及模拟触屏，限定DISPLAY_ONLY。另发现旧606资源换seed故障，沿原号精准返工，不重领。产品main不动。
 
 > 00:50：[建造声音三源与真实五材质同声反例](batches/research-20261229-0050-construction-sound-real-consumer.md)。实测五次真实提交均同一140→42Hz三角波，120ms；六条沿既有C/D及P0联合验收，不重领。398来源/674任务，main不动。
