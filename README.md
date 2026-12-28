@@ -2248,3 +2248,7 @@ Helium 复用642、671/621、651/654：[三包](batches/architectural-proportion
 
 ### 2026-12-29 06:20｜真实触屏建造按钮边缘误提交（研究#429–431）
 两模拟手机，8/8实际在按钮外2px释放仍建造/音次+1，正常点击2/2正确，长拖和cancel正确保持。[3技术来源、真实CDP事件与六项P0/P1/P2验收](batches/research-20261229-0620-creative-touch-release.md)。沿597/613和已有C/D/G工作包精准返工，不重领。431来源/674任务，main未动。
+
+
+### 2026-12-29 06:30｜侧背窗饰边R2有限通过
+[独立复跑与归档](batches/creative-facade-detail-1-r2-independent-20261229-0630.md)：R1 16处全修，根另48seed/288栋零重叠、Sol11seed真Float32约759万对零交叠，实际软件WebGL2原/回退精确。仅可选近景显示，普通工坊全景收益很弱，不默认、不推main。29/29归档。原编号不重复。
