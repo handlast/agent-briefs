@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**17:50** [三位AI开发者工作流与真入口取证](batches/research-20261228-1750-developer-feedback-and-real-consumer.md)：真实软件WebGL2中未支持的materialVariant/camera/target皆无消费，命名机位实际改变且回退精确。沿17:41六包，不重派；377来源/672任务，main不动。
+
 **17:41｜Helium 定向任务可领** [六包开发者真实源码解析与迁移前置](batches/helium-external-ai-game-developer-decomposition-20261228-1741.md)：A材质组合621/671，B纹理坐标187/393/430，C质感标杆431/434，D美术身份641/642，E聚落643/679（679只读WAIT），F工作流425只读复用。原12编号、672任务、优先级不变，Material A/B/C先做。已认领跳过或补原缺口，不另建验收工具、未批准不导外部资源、不改main。
 
 **17:27** [三位AI游戏开发者真实案例与源码](batches/ai-game-developer-workflows-20261228-1727.md)：Vault80全程序化、GameForge程序构件+许可纹理、reference-to-game视觉一致与实测；复用现有任务，优先真实材质消费和小街段对照、可玩编辑保存。374来源/672任务。另[四件阴影/地表根验](batches/helium-four-sun-ground-revision-independent-review-20261228-1727.md)：29/29与10/10原回归，正上方实际修、昼暮原图不变；有限极大方向、绿地仍描述/NaN、庭院54306个位置无正例待修。不推产品main。

@@ -24,3 +24,7 @@
 
 ## 2026-12-28 14:50｜浏览器环境阻塞处理
 所有者允许先交真实可执行离线增量，实际屏幕留WAIT_INPUT；Dot已有独立软件WebGL2，接手实际截图。随件固定真实入口、依赖、seed、相机、尺寸、A/B/A命令、预期画面。原自测合同和真实消费者不变，禁止假截图或自报GPU。[三源和交接](../batches/research-20261228-1450-webgl2-capability-handoff.md)。
+
+
+## 17:50｜外部开发者工作流及实证入口
+真实GL2四阶段；未知materialVariant/camera/target未消费且同哈希，命名机位真改；新捕获入口须核实际值。 [三位开发者及真WebGL2复跑](../batches/research-20261228-1750-developer-feedback-and-real-consumer.md)。沿17:41六包，原任务状态与优先级保留，不重派、不新增工具或推main。

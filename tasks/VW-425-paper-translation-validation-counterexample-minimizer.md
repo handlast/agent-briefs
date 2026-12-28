@@ -37,3 +37,7 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 
 ## 17:41｜所有者定向发Helium真实开发者解析
 按[六包任务清单](../batches/helium-external-ai-game-developer-decomposition-20261228-1741.md)工作包 F（原工具只读复用） 执行原范围增量。保留原任务优先级/状态/原已验范围，已在途不重复领；无真实前置不擅自解除。既有工具复用、仅取证/有限候选，真显示待独验、不推产品main。
+
+
+## 17:50｜外部开发者工作流及实证入口
+仅只读复用原pixel/来源取证合同；新未知参数实测无消费，不能仅调用成功即判PASS。 [三位开发者及真WebGL2复跑](../batches/research-20261228-1750-developer-feedback-and-real-consumer.md)。沿17:41六包，原任务状态与优先级保留，不重派、不新增工具或推main。

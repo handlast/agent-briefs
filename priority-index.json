@@ -1253,6 +1253,12 @@
       "vw": "671/621 187/393/430 431/434 641/642 643/679 425",
       "condition": "Six existing packages, Helium only. Material A/B/C first; 679 and 425 read-only existing dependencies; keep existing statuses, priorities, and claims. No new tools or product main push.",
       "evidence": "batches/helium-external-ai-game-developer-decomposition-20261228-1741.md"
+    },
+    {
+      "at": "2026-12-28T17:50:00+08:00",
+      "kind": "external_developer_workflow_and_actual_entry_probe",
+      "condition": "Three first-hand developer logs; unsupported fields accepted but unchanged state/pixel, genuine supported camera changes and restores; reuse existing task IDs and preview, no new validators",
+      "evidence": "batches/research-20261228-1750-developer-feedback-and-real-consumer.md"
     }
   ],
   "research_priority_overrides": [
