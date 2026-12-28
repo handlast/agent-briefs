@@ -1,6 +1,6 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T01:50:00+08:00",
+  "updated_at": "2026-12-29T02:01:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
     "briefs_commit": "bc54b6810e88f5c43932cdf0962ae79068c6af18",
@@ -1380,6 +1380,12 @@
       "to": "P2",
       "condition": "6 real scene samples, actual software WebGL time readback, visible candidate uses existing shared props. Prior PARTIAL and history retained; only owner-specific eligible and unclaimed; no new tasks or auto execution.",
       "evidence": "batches/research-20261229-0150-vegetation-life-and-shape.md"
+    },
+    {
+      "at": "2026-12-29T02:01:00+08:00",
+      "kind": "helium_seventeen_night_independent_review",
+      "condition": "17 patches, 22 technical originals, 3 exact reverse trees, 368 original test scenarios incl. 14 old siblings. Independent counterexamples retained; original five PCM profiles chosen for narrowly scoped Astra sound integration. No rank or new ID changes.",
+      "evidence": "batches/helium-night-seventeen-independent-review-20261229-0201.md"
     }
   ],
   "research_priority_overrides": [
@@ -1489,7 +1495,22 @@
     "pending": [],
     "next_dispatch": "batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md",
     "previous_review": "batches/helium-gridless-material-independent-review-20261228-1937.md",
-    "statistics": "batches/task-statistics-20261228-1937.md"
+    "statistics": "batches/task-statistics-20261228-1937.md",
+    "night_0201": {
+      "batch": "batches/helium-night-seventeen-independent-review-20261229-0201.md",
+      "archive": "895a0ea48977129ee62a409f16d2a2ab2766c9e5",
+      "patches": 17,
+      "original_test_scenarios": 368,
+      "qualified_limited": [
+        "canonical UV move/undo and stale rejection",
+        "rectangular OBB empty corner",
+        "normal positive shadow basis and finite guard",
+        "rectangular partition overflow guard",
+        "five original PCM waveforms"
+      ],
+      "status": "LIMITED/PARTIAL or REVISE; no product acceptance promotion",
+      "new_ids": 0
+    }
   },
   "creative_experience_dispatch": {
     "at": "2026-12-28T21:02:00+08:00",
