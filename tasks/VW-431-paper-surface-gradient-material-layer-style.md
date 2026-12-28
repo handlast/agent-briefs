@@ -51,3 +51,7 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 
 ## 2026-12-28 20:35｜Sol 独验返修调度
 **最新增量 LIMITED_PREP**：A：此次反序smoothstep修复在软件WebGL2同机位A/B/A像素相同，GL0，有限正确性通过；不证明视觉优化，另一个反序line149留独立欠账。 [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。
+
+
+## 2026-12-29 05:50｜真实构法与重复纹理接缝
+[八组真实软件WebGL2及实际子件ray取证](../batches/research-20261229-0550-creative-double-pattern.md)。原实际35片错缝砖和7木杆仍套整板假缝，真实内部色差可见；按真实构法选择整板纹理或真子件微材质，不覆盖实际开口、不改权威几何。保留原已验范围与旧返工，沿A既有认领，非新增领单；硬件/真机WAIT。

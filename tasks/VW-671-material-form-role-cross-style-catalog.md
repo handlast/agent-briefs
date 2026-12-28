@@ -63,3 +63,7 @@
 
 ## 2026-12-28 20:35｜Sol 独验返修调度
 **最新增量 PREP_REVIEWED**：C：六种world/local×all/inner/outer真实UV逐值差0；三类road override全拒；真旋转墙洞孔中心0 hit、实体2 hit，仅离线显示验收，不推main。 [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。
+
+
+## 2026-12-29 05:50｜真实构法与重复纹理接缝
+[八组真实软件WebGL2及实际子件ray取证](../batches/research-20261229-0550-creative-double-pattern.md)。原实际35片错缝砖和7木杆仍套整板假缝，真实内部色差可见；按真实构法选择整板纹理或真子件微材质，不覆盖实际开口、不改权威几何。保留原已验范围与旧返工，沿A既有认领，非新增领单；硬件/真机WAIT。
