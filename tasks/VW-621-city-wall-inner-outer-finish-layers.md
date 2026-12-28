@@ -21,3 +21,6 @@ PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；share
 
 ## 2026-12-27 19:20 真联合取证
 621独立分层有界可用；整面层直接加入有洞墙会变12交点，658针对共享实际剩余域而非重写原材质。 [详细报告](../batches/research-20261227-1920-tiny-glade-building-chemistry.md)。原状态不变。
+
+## 2026-12-28 15:00 所有者增量要求
+按[共同尺寸/漆面/开窗三包](../batches/architectural-proportion-paint-window-prep-20261228-1500.md)执行该编号相关范围，复用现有已验核心，不重领初版，保留原状态与优先级。缺真实浏览器按14:50交接由Dot复拍。

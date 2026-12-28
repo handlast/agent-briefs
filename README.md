@@ -2132,3 +2132,6 @@ Helium 复用 VW-299/VW-306（源修复与独立实拍验收）、只读依赖 V
 
 ### 2026-12-28 14:50｜Helium 缺 WebGL2 时的统一出图交接
 439/299 先真实源码增量和CPU自测，屏幕 WAIT_INPUT；Dot 独立软件WebGL2复验；[三份官方资料、实际像素探测与交接](batches/research-20261228-1450-webgl2-capability-handoff.md)。已有编号/优先级不变，不假造结果、不改产品main。
+
+### 15:00｜米制比例、墙漆饰面、开窗节奏
+Helium 复用642、671/621、651/654：[三包](batches/architectural-proportion-paint-window-prep-20261228-1500.md)。既有已验模块不重做；真实生成与玩家自由编辑分开，浏览器由Dot接力，不改main。

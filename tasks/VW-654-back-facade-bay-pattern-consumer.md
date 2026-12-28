@@ -15,3 +15,6 @@ PREP_REVIEWED：真实旧重复构件拒绝、columns→checker aSem恢复；有
 
 ## 22:00 已完成共同工具封装（PARTIAL静态范围，覆盖旧REVISE/PREP状态）
 FACADE-TRIM-JOINT-1已根8/8+10/10独验、正反tree精确；真实窗源与衍生饰件一致，原同类功能不重复领。现可从[固定公开独立归档](https://github.com/handlast/vector-world/tree/0816378b38fd1982c896dd0f431938d77adc18c8/archives/verified-tools/FACADE-TRIM-JOINT-1)调用工具；产品/真实GPU/实际画面仍WAIT。 [说明](../batches/facade-trim-joint-1-packaging-20261227-2200.md)。
+
+## 2026-12-28 15:00 所有者增量要求
+按[共同尺寸/漆面/开窗三包](../batches/architectural-proportion-paint-window-prep-20261228-1500.md)执行该编号相关范围，复用现有已验核心，不重领初版，保留原状态与优先级。缺真实浏览器按14:50交接由Dot复拍。

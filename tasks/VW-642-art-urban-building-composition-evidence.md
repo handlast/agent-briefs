@@ -26,3 +26,6 @@ VW-642 PARTIAL：实际3种seed×5种真实原型代表共15楼的参数、真�
 
 ## 2026-12-27 16:50 住宅回执与研究补充
 16:50 住宅HTML实收：13/13真实候选模块与Three r180，根独立VM八栋记录、六缓冲和10612三角memberAt逐一一致。真实界面/GPU截图仍WAIT，PARTIAL；新屋面/住宅入口参见649/650。 详[真实验收及三来源](../batches/research-20261227-1650-house-viewer-roof-variants.md)。原优先级及验收状态不改。
+
+## 2026-12-28 15:00 所有者增量要求
+按[共同尺寸/漆面/开窗三包](../batches/architectural-proportion-paint-window-prep-20261228-1500.md)执行该编号相关范围，复用现有已验核心，不重领初版，保留原状态与优先级。缺真实浏览器按14:50交接由Dot复拍。
