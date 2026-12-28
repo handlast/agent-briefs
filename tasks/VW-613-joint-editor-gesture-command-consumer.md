@@ -20,3 +20,7 @@
 
 ## 22:36 真实鼠标工具封装
 76/76根独验、软件WebGL实际A/B/A，DPR2额外三项（真宽2.3→2.76747、隐藏取消、外部栈顶保护）；正反树精确。 [归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/EDITOR-GESTURE-1) / [验收报告](../batches/editor-gesture-1-packaging-20261227-2236.md)。只单网格独立静态矩形编辑，不假证完整游戏。
+
+
+## 2026-12-28 09:20 降重前置：三源与真实补丁
+[三源和真实diff核对](../batches/research-20261228-0920-module-boundaries-and-single-loader.md)：318 Sangal2005依赖矩阵、319 Node24明确入口、320 WHATWG模块映射。EDITOR累计与659独立两个文件新增正文189/247行完全相同；EDIT-INPUT index仅185→188行，新增共享视图检查导出，旧行保留，仍须共同调用。直接复用现有入口，不因路径重合重写原工具。586/587既有11件首阶段与新26件区分，Helium仅公开前置、禁止认领私有保留或已验范围；613/570只补真实跨消费者和模块身份证据。无新任务编号，原P级和验收状态不变，缺实际输入WAIT；不改产品main或生产。
