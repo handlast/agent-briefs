@@ -1,5 +1,7 @@
 # Agent 任务草稿区
 
+**17:20** [材料坐标与木材方向质感三源](batches/research-20261228-1720-material-coordinate-and-wood-response.md)：7组角色共享shader，三seed 643个木件；移动一件6.25cm使原纹理因子改变（实际CPU UV+原公式，非实拍）。沿671/621、187/393、430/431、434既有号真正消费材质，保持自由组合，不新增工具。371来源/672任务，main不动。
+
 **16:20** [绿地真实地表与邻楼色键三源](batches/research-20261228-1620-ground-ownership-and-adjacent-color.md)：真实3seed地块与原平台100%同高重叠，移除sw_01色键将改变6邻楼54–58k顶点中绝大多数aCol；原678等不新增，补676/677真实消费要求。365来源/672任务，main不动。
 
 **15:50** [饰面变体、实际色彩明度与三源](batches/research-20261228-1550-finish-variants-perceptual-palette.md)：原ART 11墙色色值独算，办公两色L差0.0222、住宅0.0558；现paint名称仅修改pal且路面共享8号，真实饰面需独立面域。补621/671，不重领或新工具；362来源/672任务，main不动。

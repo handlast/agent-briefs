@@ -24,3 +24,7 @@
 
 ## 17:16｜五件独立回执复核
 实际饰面仍是描述、bake五缓冲不变，墙角色可被外部Set修改；真实统一材质消费者REVISE，旧调研保留。 [精确复跑报告](../batches/helium-five-visual-prep-independent-review-20261228-1716.md)。不重复派发、新开编号或改产品main。
+
+
+## 17:20｜三源与真实材质坐标反例补证
+三源与真实643木件，材料身份、功能角色、物料坐标分开；先沿原真消费者返工、可选色彩和材质特征、局部锚与自由组合。 [三源及真实取数](../batches/research-20261228-1720-material-coordinate-and-wood-response.md)。原任务号/优先级/已验范围保留，已有在途不重复、无屏幕证据仍WAIT，不改main。

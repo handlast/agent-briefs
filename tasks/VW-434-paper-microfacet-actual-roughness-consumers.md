@@ -24,3 +24,7 @@ Eric Heitz (2014), *Understanding the Masking-Shadowing Function in Microfacet-B
 
 ## 2026-12-25 17:31 最新返工独立复核：REVISE
 原固定基线10a9fb36；候选原件、字节、SHA与tree匹配。5/5。真实源码4套幂函数与bake读取改善，但请求5栋只烘首栋387件8sem代表，7/8具体role被semantic冒充，regex串函数把concrete/cladding metal0读.62、其他多材质读.35；伪source/ID/role/sem/tier/NaN UV/空aCol/缺aSem过。须按真实函数边界、所有被请求楼体与实际属性role/id/LOD绑定，源hash独立验，缺字段拒。 仅按上述具体失败条件继续返工，不重写已验证核心，不新增生产实现；GPU/实战WAIT_INPUT。提交独立纯文本patch与真实复现报告。
+
+
+## 17:20｜三源与真实材质坐标反例补证
+真实城市woodAccent固定rough/spec，cladding/tile/stone共享rough/spec；统一材质响应按实际面读取，仍只读查证和真实消费者合同，非新BRDF平台。 [三源及真实取数](../batches/research-20261228-1720-material-coordinate-and-wood-response.md)。原任务号/优先级/已验范围保留，已有在途不重复、无屏幕证据仍WAIT，不改main。

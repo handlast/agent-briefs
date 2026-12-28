@@ -35,3 +35,7 @@ PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；share
 
 ## 17:16｜五件独立回执复核
 新饰面描述真实bake五缓冲零变化且引用可变，旧通过范围保留；新增实际面域消费待修。 [精确复跑报告](../batches/helium-five-visual-prep-independent-review-20261228-1716.md)。不重复派发、新开编号或改产品main。
+
+
+## 17:20｜三源与真实材质坐标反例补证
+同一墙内外实际面材质区分，描述符不算消费。新质感共同材质源、实际响应、原厚度/道路标线和几何不变。 [三源及真实取数](../batches/research-20261228-1720-material-coordinate-and-wood-response.md)。原任务号/优先级/已验范围保留，已有在途不重复、无屏幕证据仍WAIT，不改main。

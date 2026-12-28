@@ -16,3 +16,7 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 - 只新增 `tools/vw_surface_gradient_431/`、`tests/test_vw_surface_gradient_431.*`、`docs/research/VW-431-SURFACE-GRADIENT.md` 必要独立文件；不改原工具/生产、不推产品、不自行派代理，不依赖未回候选。
 - 精确基线及候选tree、实际源路径/输入输出SHA及字节、独立可复现正反例、适用域/失败回退与实际CPU成本；硬件GPU/屏幕像素/真实实战无输入必须WAIT_INPUT，不把理论或合成示例称实测。
 - 独立纯文本 `VW-431.patch` 附SHA256及字节、报告，4–10项合并一次人工确认回执，不打ZIP、不合并、不包含个人日志/配置。
+
+
+## 17:20｜三源与真实材质坐标反例补证
+七组角色共享着色图样；真实643木件及涂层分别可见，别用硬编码砖缝当裸漆；真实同材多构件验证。 [三源及真实取数](../batches/research-20261228-1720-material-coordinate-and-wood-response.md)。原任务号/优先级/已验范围保留，已有在途不重复、无屏幕证据仍WAIT，不改main。

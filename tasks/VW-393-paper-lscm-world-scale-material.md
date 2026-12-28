@@ -16,3 +16,7 @@ Bruno Lévy、Sylvain Petitjean、Nicolas Ray、Jérôme Maillot (2002), *Least 
 - 仅新增 `tools/vw_lscm_393/`、`tests/test_vw_lscm_393.*`、`docs/research/VW-393-LSCM.md` 中必要文件；不依赖同批未回执候选，不自行派代理、不推送。
 - 精确基线及候选tree、真实来源路径及SHA/字节、独立正反例、适用范围及回退、复跑命令、CPU耗时和空间成本。实际GPU、浏览器像素或实战缺输入标WAIT_INPUT；合成测试不是实测。
 - 独立纯文本 `VW-393.patch` 附SHA256/字节和报告，4–10项合并一次用户人工确认回执，不含ZIP、合并补丁、私人配置或日志。
+
+
+## 17:20｜三源与真实材质坐标反例补证
+真实木件aSem/aCol不变而UV改相位；按局部定向材质与世界连续表面分别核米制周期并保持自由尺寸。 [三源及真实取数](../batches/research-20261228-1720-material-coordinate-and-wood-response.md)。原任务号/优先级/已验范围保留，已有在途不重复、无屏幕证据仍WAIT，不改main。

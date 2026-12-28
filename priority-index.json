@@ -1230,6 +1230,13 @@
       "vw": "643/642/671/621/651/654/299/439",
       "condition": "47/47; 643/642 PARTIAL, new 671/621 and 651/654 REVISE real consumer; 299 audit not duplicated; 439 exact archive reconstruction available; original accepted scopes preserved",
       "evidence": "batches/helium-five-visual-prep-independent-review-20261228-1716.md"
+    },
+    {
+      "at": "2026-12-28T17:20:00+08:00",
+      "kind": "material_local_anchors_and_response",
+      "vw": "671/621 187/393 430/431 434",
+      "condition": "Same material ID requires real consumer and local texture anchoring for free movable parts; three real seed probes, world-continuous tiling explicit; preserve priorities and existing tools",
+      "evidence": "batches/research-20261228-1720-material-coordinate-and-wood-response.md"
     }
   ],
   "research_priority_overrides": [
