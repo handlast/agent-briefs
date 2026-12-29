@@ -18,4 +18,8 @@
 请始终在精确累计候选树5dd4c1943d799a302a314c49ae98295d1d745831上做接入口验证或可复建增量；若无法实际WebGL2先提交实际接线的源码+CPU验证，保留GPU/手机WAIT。按原8正12反与联合6正8反、历史反例、真实六属性、独立A1/B/A2、精确可逆及SHA门禁。第二波按16:03依赖准备，不在W1无真图时增加审美特例。
 
 ## 17:10回件复核（17:00收到）
-[独验与8个原件、探针](https://github.com/handlast/vector-world/blob/c0db85b2c1ec0afa339cebf8584710dcff520aa1/reviewed-receipts/helium-20261229-1710-cel-gesture-rework/INDEPENDENT.md)。160/160 原测、9/9 SHA字节与正逆树一致；A1/A2/B4/B5仅有限前置；B1/B2B3/R1/R2仍REVISE。R1同8m真实175/240/800/980子件（2/9/81/161采样），估算仍176附近，且可伪造childrenPerMeter=0。保留16:33可用简化方法，按真实编译预算，不重复发号。R2实际3535目录但0/35原样入真实builder：yawRad/role/id/origin二维，去comboKey。A1不得用字符串正则冒充编译；B1必须从实际创建/轴元数据出发，B2B3不能以AABB最小邻距假装实际面，B5覆盖合法符号导数。此批无实际app/render/shader改动与真图，仍待38切片. 
+[独验与8个原件、探针](https://github.com/handlast/vector-world/blob/c0db85b2c1ec0afa339cebf8584710dcff520aa1/reviewed-receipts/helium-20261229-1710-cel-gesture-rework/INDEPENDENT.md)。160/160 原测、9/9 SHA字节与正逆树一致；A1/A2/B4/B5仅有限前置；B1/B2B3/R1/R2仍REVISE。R1同8m真实175/240/800/980子件（2/9/81/161采样），估算仍176附近，且可伪造childrenPerMeter=0。保留16:33可用简化方法，按真实编译预算，不重复发号。R2实际35/35目录但0/35原样入真实builder：yawRad/role/id/origin二维，去comboKey。A1不得用字符串正则冒充编译；B1必须从实际创建/轴元数据出发，B2B3不能以AABB最小邻距假装实际面，B5覆盖合法符号导数。此批无实际app/render/shader改动与真图，仍待38切片. 
+
+
+## 17:20细化执行（原任务继续，不重领）
+[16项真实消费者修复与消融门禁](helium-cel-gesture-real-consumer-rework-20261229-1720.md)。先恢复已验R1路径规范，再真实预算和35/35构件接口、事件与事务。M1–8真实着色/材料，不另造研究helper。所有者要求每次实证失败自动检索成熟资料、沿原任务修复并先让Helium完成消融，再Sol独验，最后才交Astra。
