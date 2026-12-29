@@ -1,3 +1,5 @@
+> **23:08［15项可玩Demo验收总表］**：[Helium 前置 (H1–H15)](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。8项体积感已挂，新增7项原编号协调覆盖几何组合、自动门窗、屋顶、手感和独立小屋闭环。已有领取复用；Astra只封装实际通过的增量；不直接改main。
+
 > **22:59 Helium 前置任务**：[8个体积感细切片](batches/helium-volume-craft-prep-20261229-2259.md)；仅新几何/接触/稳定差异与参考验收，复用原号，无重复领取。当前 Astra 只做已返回B21/B22的封装与实际独验。
 
 > **22:44 新材料回件 B21/B22：**8 patch 10原件归档；366/366、362/366独立回归，四个旧合同需修，玻璃重叠。已实际启动 Astra High Standard 合装 CREATIVE-MATERIAL-CRAFT-2，从R2真实79bb基线，用户要求稳定每子件随机差异、真实厚边与暖光有色阴影。https://github.com/handlast/vector-world/blob/191153a940c64af8d50291b7f97fd3e26d68e6f9/reviewed-receipts/helium-20261229-2240-material-followups/INDEPENDENT.md。非完成，main不动。
