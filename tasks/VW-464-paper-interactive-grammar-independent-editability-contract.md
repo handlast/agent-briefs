@@ -53,3 +53,7 @@ REVISE不变。不能用复制A2/新token/自报摘要证明重跑；由当前�
 
 ## 2026-12-29 10:20｜真实同色材质光照和独立饰面
 [三源、六件真实软件WebGL2测量与接口反例](../batches/research-20261229-1020-creative-finish-response.md)。沿本号当前边界追加真实材质差异及饰面/基材/构法分离验收，旧范围和反例保持，未支持仍WAIT；Helium仅独立准备，Neon联合范围保留。无新VW号、无重复认领或状态升级，不改产品main。
+
+
+## 2026-12-29 11:03｜Neon 材质联合独验精准返修
+[独立实证及前置分工](../batches/creative-material-realism-1-independent-20261229-1103.md)：真实批量恢复入unknownRecipe且烘焙失败、异常undo仍推进版本及退役ID；原子验证实际材料消费者与回退。保留旧有限通过、状态/优先级/认领；按本号对应边界，缺依赖WAIT，不重复启动整个Neon联合包，产品main不动。

@@ -65,3 +65,7 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 
 ## 2026-12-29 10:28｜新回执 REVISE（05:50实际材质组合/真实分片种子与非有限UV）
 [七批实际根复验与精准返工](../batches/helium-seven-batches-20261229-1028-material-first-review.md)。本编号当前范围受新候选失败影响；原已验范围与门禁保留，无擅升旧状态/P级，不重领、不重造通用工具。优先补本批真实反例及实际消费；Neon联合材质范围只保留，不重复。缺实际输入仍WAIT，不推产品main。
+
+
+## 2026-12-29 11:03｜Neon 材质联合独验精准返修
+[独立实证及前置分工](../batches/creative-material-realism-1-independent-20261229-1103.md)：35真实合法组合通过保留；独立漆面恢复raw仍覆盖基色，保住单一真实基材源和可选饰层、真实工艺光感及层分离。保留旧有限通过、状态/优先级/认领；按本号对应边界，缺依赖WAIT，不重复启动整个Neon联合包，产品main不动。

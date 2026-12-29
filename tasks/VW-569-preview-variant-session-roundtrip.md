@@ -34,3 +34,7 @@ PREP_REVIEWED：超安全整数rev序列化/加载均拒，旧反例过；保留
 
 ## 2026-12-29 03:50 优先P1（原P2；此前限定验收及认领不变）
 原ABC实际浏览器QuotaExceeded后仍提示保存成功，B只在当前textarea，重开恢复旧A；正常跨种子控件不同步、真实存档恢复异常导致源与画面不一致。[独立真实复跑及7项验收](../batches/research-20261229-0350-creative-save-durable-restore.md)。沿同一ABC存档返工者、612/606既有依赖补实际写入、回读及导出/重开保护，不重复派初版。原限定离线PREP范围不升，真实新消费者验收待返工。
+
+
+## 2026-12-29 11:03｜Neon 材质联合独验精准返修
+[独立实证及前置分工](../batches/creative-material-realism-1-independent-20261229-1103.md)：真实批量恢复入unknownRecipe且烘焙失败、异常undo仍推进版本及退役ID；原子验证实际材料消费者与回退。保留旧有限通过、状态/优先级/认领；按本号对应边界，缺依赖WAIT，不重复启动整个Neon联合包，产品main不动。
