@@ -2274,3 +2274,5 @@ Helium 复用642、671/621、651/654：[三包](batches/architectural-proportion
 
 > 08:20 [真实单件移动独验](batches/creative-selected-move-1-independent-20261229-0820.md)：限定水平移动，Astra 13正27反与112回归，根/Sol真实触屏快释独验，精确归档，实际main不动。
 > 08:20 [真实单件删除入口三源](batches/research-20261229-0820-creative-remove-access.md)：四实际桌面/触屏界面无删除入口，旧636真实remove/undo正控4/4，当前已有P0/P1/P2六条精准验收增补；443来源/674任务，原级别/状态及已领不动。
+
+> 08:50 [真实已放件材质锚与尺寸跳轴三源](batches/research-20261229-0850-creative-material-anchor.md)：5实际移动构件相对同机位，原图/去光照材质均有变化、常色对照0差、A2全精确；木/金属高仅2cm换UV轴90°，砖控制不变。沿原B/C组和P0/P1/P2六切片，446来源/674任务，不重领不改main。

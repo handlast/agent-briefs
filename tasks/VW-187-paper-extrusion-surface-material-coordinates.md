@@ -27,3 +27,6 @@
 
 ## 2026-12-28 20:35｜Sol 独验返修调度
 **最新增量 REVISE**：B：真实board move后adapter.undo错删锚点，旧预览在锚点更新后仍可提交；显式world移动后撤销变local，UV差0.397312。合法bark copy先写后抛且revision变化。必须真实同一原子事务、版本和恢复。 [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。
+
+## 2026-12-29 08:50｜真实移动材质相位与2cm跳轴实证
+[三源与独立实拍、真实缓冲](../batches/research-20261229-0850-creative-material-anchor.md)：已验Selected Move真实隔离板5组平移不改源/子身份，原着色及只材质输出像素变化，常色控制0差，A2精确；木/金属宽2m高2.09→2.11m发生90°纹理轴翻转，陶砖控制保持。沿原B组REVISE实际消费者验收追加，明确局部物料、显式世界/环境两种语义，不重领、不新建工具、不改状态优先级、不推main。

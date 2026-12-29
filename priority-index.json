@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T08:20:00+08:00",
+  "updated_at": "2026-12-29T08:50:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "6d24f9d9c1de214f7cc753802a72fe56918e8d5d",
+    "briefs_commit": "d2cd612c13c667d2591cf56cda5b592fe1bc7c69",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1621,38 +1621,32 @@
     "status": "OWNER_MANUAL_DISPATCH; no acceptance or priority change"
   },
   "latest_research_dispatch": {
-    "at": "2026-12-29T08:20:00+08:00",
-    "path": "batches/research-20261229-0820-creative-remove-access.md",
+    "at": "2026-12-29T08:50:00+08:00",
+    "path": "batches/research-20261229-0850-creative-material-anchor.md",
     "source_range": [
-      441,
-      443
+      444,
+      446
     ],
-    "source_total": 443,
+    "source_total": 446,
     "reused_vw": [
-      636,
-      634,
-      597,
-      599,
-      613,
-      633,
+      187,
+      393,
+      430,
+      671,
       635,
       659,
+      636,
       637,
       638,
-      180,
-      639,
-      640,
+      431,
+      434,
       424,
       425,
-      464,
-      472,
-      488,
-      504,
-      512
+      464
     ],
     "new_vw_ids": 0,
     "detail_slices": 6,
-    "status": "ACCEPTANCE_SUPPLEMENT / actual selected-part remove not wired, verified isolated core; priority/claims unchanged; bounded Helium prep only if unclaimed"
+    "status": "ACCEPTANCE_SUPPLEMENT / actual selected-move material phase and 2cm UV axis jump; existing B/C and P0/P1/P2 claims/status unchanged"
   },
   "abc_closure_receipt": {
     "at": "2026-12-29T00:30:00+08:00",
