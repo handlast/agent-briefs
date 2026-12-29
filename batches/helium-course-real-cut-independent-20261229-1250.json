@@ -1,0 +1,149 @@
+[
+  {
+    "yaw": 0,
+    "sourceId": "wall/a",
+    "courseCount": 10,
+    "bodyTop": 2.29,
+    "candidateChildren": 92,
+    "candidateTriangles": 1104,
+    "referenceTriangles": 1296,
+    "declaredExceedsHost": false,
+    "declaredMicroSliver": false,
+    "samples": [
+      {
+        "tag": "below-opening",
+        "x": 1.5,
+        "y": 0.24,
+        "referenceHits": 2,
+        "candidateHits": 0
+      },
+      {
+        "tag": "inside-opening",
+        "x": 1.5,
+        "y": 0.35,
+        "referenceHits": 0,
+        "candidateHits": 0
+      },
+      {
+        "tag": "above-opening",
+        "x": 1.5,
+        "y": 0.6,
+        "referenceHits": 2,
+        "candidateHits": 0
+      },
+      {
+        "tag": "beside-opening",
+        "x": 0.8,
+        "y": 0.35,
+        "referenceHits": 2,
+        "candidateHits": 2
+      },
+      {
+        "tag": "top-remainder",
+        "x": 1.5,
+        "y": 2.35,
+        "referenceHits": 2,
+        "candidateHits": 0
+      }
+    ],
+    "actualBoardStill": true
+  },
+  {
+    "yaw": 0.37,
+    "sourceId": "wall/a",
+    "courseCount": 10,
+    "bodyTop": 2.29,
+    "candidateChildren": 92,
+    "candidateTriangles": 1104,
+    "referenceTriangles": 1296,
+    "declaredExceedsHost": false,
+    "declaredMicroSliver": false,
+    "samples": [
+      {
+        "tag": "below-opening",
+        "x": 1.5,
+        "y": 0.24,
+        "referenceHits": 2,
+        "candidateHits": 0
+      },
+      {
+        "tag": "inside-opening",
+        "x": 1.5,
+        "y": 0.35,
+        "referenceHits": 0,
+        "candidateHits": 0
+      },
+      {
+        "tag": "above-opening",
+        "x": 1.5,
+        "y": 0.6,
+        "referenceHits": 2,
+        "candidateHits": 0
+      },
+      {
+        "tag": "beside-opening",
+        "x": 0.8,
+        "y": 0.35,
+        "referenceHits": 2,
+        "candidateHits": 2
+      },
+      {
+        "tag": "top-remainder",
+        "x": 1.5,
+        "y": 2.35,
+        "referenceHits": 2,
+        "candidateHits": 0
+      }
+    ],
+    "actualBoardStill": true
+  },
+  {
+    "yaw": 1.5707963267948966,
+    "sourceId": "wall/a",
+    "courseCount": 10,
+    "bodyTop": 2.29,
+    "candidateChildren": 92,
+    "candidateTriangles": 1104,
+    "referenceTriangles": 1296,
+    "declaredExceedsHost": false,
+    "declaredMicroSliver": false,
+    "samples": [
+      {
+        "tag": "below-opening",
+        "x": 1.5,
+        "y": 0.24,
+        "referenceHits": 2,
+        "candidateHits": 0
+      },
+      {
+        "tag": "inside-opening",
+        "x": 1.5,
+        "y": 0.35,
+        "referenceHits": 0,
+        "candidateHits": 0
+      },
+      {
+        "tag": "above-opening",
+        "x": 1.5,
+        "y": 0.6,
+        "referenceHits": 2,
+        "candidateHits": 0
+      },
+      {
+        "tag": "beside-opening",
+        "x": 0.8,
+        "y": 0.35,
+        "referenceHits": 2,
+        "candidateHits": 2
+      },
+      {
+        "tag": "top-remainder",
+        "x": 1.5,
+        "y": 2.35,
+        "referenceHits": 2,
+        "candidateHits": 0
+      }
+    ],
+    "actualBoardStill": true
+  }
+]

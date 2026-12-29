@@ -81,3 +81,6 @@ PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；share
 
 ## 2026-12-29 11:20｜回执真实消费返工与材料采样实证
 [两批真实复验](../batches/helium-material-craft-opening-independent-20261229-1120.md)：真实锁定砖6/8视觉尺寸缩短、非有限template仍接受；真实自定义基色被目录色覆盖。沿原号现有负责范围及依赖，保持旧优先级/状态/认领；无重复领取，不把原型当已接入，不推产品main。
+
+## 2026-12-29 12:50｜工艺s2独立实证 REVISE
+[真实定位与射线.](../batches/helium-course-real-cut-independent-20261229-1250.md) 三方向实际开洞内0命中正确，但洞上/洞下/顶端9处应实体却空；按真实二维剪裁及顶部余量回归本号原范围，不重新认领、不升状态、不推产品main。

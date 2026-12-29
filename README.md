@@ -1,3 +1,5 @@
+> 12:50 [工艺s2真实砌筑开洞独验](batches/helium-course-real-cut-independent-20261229-1250.md)：三墙旋转实际15射线9个误空，整行裁洞与顶部.11m余量漏失，s2 REVISE，附原任务，不计新回件；原main不动。
+
 > 12:20 [真实拖绘多段预算](batches/research-20261229-1220-gesture-budget-real.md)：70单段/50四边实际烘焙检查，3个单段均合法但联合超限反例；复用G包与原子预检，不放宽限额、不冒充已实现拖绘。main不动。
 
 > 11:50 [真实木柱端面与工艺研究](batches/research-20261229-1150-wood-volume-faces.md)：显式纵轴修复真实两侧方向，顶面仍规则纹，实体柱被当作粘合板；三面A2精确、0GL错误。补M包原号，未宣称修好；G仍等待真实拖绘回件。main不动。
