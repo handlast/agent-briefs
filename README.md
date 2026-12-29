@@ -1,3 +1,5 @@
+> **04:20 H11屋顶前置**：旧真实矩形屋顶spec当前账本拒roof字段；0.4m/0.84m矮墙对应真实屋墙间隙，明确自愿附着和自由留隙。[独验](https://github.com/handlast/vector-world/blob/3d60c3a4452b216cad9989ae2f5b62aae6217efe/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/independent/h11-roof-0420/INDEPENDENT.md)，沿原号完善验收，不另领。
+
 > **03:50 晨间合装索引**：核对并修正[分支入口与7段精确重建顺序](BRANCH_POLICY.md)；[现有15关卡→6段验收及Astra准入顺序](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。不新领、不盲合、产品main不动。
 
 > **03:20 H15坡地迁移**：平地5/5真实墙底贴合，±10%地面测试夹具末点差±.399m；当前水平拖绘边界，非现有坡地bug。[独验](https://github.com/handlast/vector-world/blob/a2e36ed0fb04ad333ee2cb37c19e32f2da2cef02/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/independent/h15-slope-0320/INDEPENDENT.md)。区分地形附着路径与玩家自由水平建造，沿原任务补验，不另领。
