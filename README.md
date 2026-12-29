@@ -1,3 +1,5 @@
+> **开发入口：先读 [BRANCH_POLICY.md](BRANCH_POLICY.md)**，固定实际源码 commit/tree；归档、review、旧 exp/pilot 不是默认工作分支。已记录28条远端引用和清理候选。
+
 > 17:20 [17:20 16项真实修复与消融门禁](batches/helium-cel-gesture-real-consumer-rework-20261229-1720.md)：G7、M8、J1；根据17:10真失败调研CGAL/PBRT/W3C/Khronos，指定实际消费者、旧反例与修法。Helium逐组消融、Sol独验后才择优Astra。原号、不重复领、不增工具，不动产品main。
 
 > 17:10 [8份三渲二与拖绘返修独验](https://github.com/handlast/vector-world/blob/c0db85b2c1ec0afa339cebf8584710dcff520aa1/reviewed-receipts/helium-20261229-1710-cel-gesture-rework/INDEPENDENT.md)：160/160自测；4有限前置，4归返修。真实8m墙随采样175/240/800/980子件、R2仍0/35直接入引擎。未接实际界面/渲染，严禁封装成可玩。沿原号纠偏，产品main不动。
