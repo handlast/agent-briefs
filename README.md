@@ -1,3 +1,5 @@
+> **01:20 B29**：30/30前置回、独立合装1252/1252，真实错误仍有无效编辑清空接头、总预算超限与接触ID冲突。[实证](https://github.com/handlast/vector-world/blob/663c39cccb76d216ce41c5aafd1bc341b1e6b3d4/reviewed-receipts/helium-20261230-0120-b29/INDEPENDENT.md)，精准补原任务三技术参考，不勾完成。
+
 > **00:55 B27/B28**：30切片23回、余7 P2。实际墙角3/3有效，独验发现楼层高度与真实材质继承仍错；[真实独验](https://github.com/handlast/vector-world/blob/61a94df41548c20e9ca0efd5de4208ddc7a3df81/reviewed-receipts/helium-20261230-0050-b27-b28/INDEPENDENT.md)，沿原号精准返修。
 
 > **00:48 场景内UI H13/H14**：[UI-01–09细化](batches/helium-ui-contextual-controls-20261230-0048.md)，用户截图参考：紧凑手绘底栏、真实几何控制柄、按需显示、避让、多选与原交互不回归，按原VW与owner执行，不新编号。
