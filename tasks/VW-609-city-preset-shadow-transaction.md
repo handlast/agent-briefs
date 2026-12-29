@@ -31,3 +31,7 @@ VW-609 PREP_REVIEWED（限实际静态Three原子切换）：6/6原测含实际�
 
 ## 2026-12-28 14:07 LOOKDEV-1 独立归档
 实际静态预览原子切换获根68/68与软件WebGL2 A/B/A；旧6/6及资源事务保留；新候选不重做错误数组版本。原生GPU/生产未验。 [已验归档](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/LOOKDEV-1)，[根验收报告](../batches/lookdev-1-packaging-20261228-1407.md)。只虚构静态显示，保留原编号，不重复派发已验范围，不改产品main。
+
+
+## 2026-12-29 16:00｜美术目标改为三渲二
+[六项原号增量/真实验收](../batches/creative-cel-shading-direction-20261229-1600.md)；原M/F/美术负责人继续，本号范围按新手绘动画风格约束，不再把照片级光泽/密集微观纹理当默认目标。真实几何、材质身份、旧有限成果保留，G不依赖新视觉预设，不开新号或改main。

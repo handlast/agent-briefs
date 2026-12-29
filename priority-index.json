@@ -1873,5 +1873,25 @@
     "new_ids": 0,
     "priority": "M/G existing first; common composition and materials, no duplicate claim",
     "review": "Limited 2D cutting and fixed budget only; other real integration gaps remain."
+  },
+  "cel_shading_direction": {
+    "at": "2026-12-29T16:00:00+08:00",
+    "batch": "batches/creative-cel-shading-direction-20261229-1600.md",
+    "todo": "TODO.md",
+    "style": "3D true vector geometry; stylized two-dimensional cel shading and soft painted surfaces, not photorealism",
+    "scopes": [
+      431,
+      434,
+      609,
+      641,
+      644,
+      645,
+      648,
+      671,
+      299,
+      306
+    ],
+    "new_ids": 0,
+    "claim_policy": "Existing M/F/art scopes only; no duplicate claim; real same-camera A/B/A; G remains independent."
   }
 }

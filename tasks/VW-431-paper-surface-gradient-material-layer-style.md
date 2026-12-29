@@ -84,3 +84,7 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 
 ## 2026-12-29 15:55｜构件联动与天然材质专项
 按[用户方向、12项切片及真实补丁筛选](../batches/helium-contextual-composition-natural-material-20261229-1555.md)在本原号对应范围推进；[长期待办](../TODO.md)持续追踪。既有M/G/ABC/F负责人继续，不重复领取；已有有限验收保留、失败精准返工、优先级不变。不改产品main。
+
+
+## 2026-12-29 16:00｜美术目标改为三渲二
+[六项原号增量/真实验收](../batches/creative-cel-shading-direction-20261229-1600.md)；原M/F/美术负责人继续，本号范围按新手绘动画风格约束，不再把照片级光泽/密集微观纹理当默认目标。真实几何、材质身份、旧有限成果保留，G不依赖新视觉预设，不开新号或改main。

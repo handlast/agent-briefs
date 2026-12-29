@@ -48,3 +48,6 @@ selectDisplayPreset('constructor')无意义返回，stock_day.sunDir别名污染
 
 ## 2026-12-28 15:06 根独验新回执
 改深冻结/拒原型键，但真实旧入口未消费，LOOKDEV-1已真用新两档，不能重复封新的选择器。 [独验报告](../batches/helium-rev2-eight-and-mirror-selection-review-20261228-1506.md)。保持可证范围，原工具/主线不改，不重复任务。
+
+## 2026-12-29 16:00｜美术目标改为三渲二
+[六项原号增量/真实验收](../batches/creative-cel-shading-direction-20261229-1600.md)；原M/F/美术负责人继续，本号范围按新手绘动画风格约束，不再把照片级光泽/密集微观纹理当默认目标。真实几何、材质身份、旧有限成果保留，G不依赖新视觉预设，不开新号或改main。
