@@ -55,3 +55,7 @@ Morten S. Mikkelsen (2020), *Surface Gradient–Based Bump Mapping Framework*, J
 
 ## 2026-12-29 05:50｜真实构法与重复纹理接缝
 [八组真实软件WebGL2及实际子件ray取证](../batches/research-20261229-0550-creative-double-pattern.md)。原实际35片错缝砖和7木杆仍套整板假缝，真实内部色差可见；按真实构法选择整板纹理或真子件微材质，不覆盖实际开口、不改权威几何。保留原已验范围与旧返工，沿A既有认领，非新增领单；硬件/真机WAIT。
+
+
+## 2026-12-29 10:00｜所有者指定材质主线优先
+[实际材质专项12条验收与分工](../batches/helium-material-first-20261229-1000.md)。沿本编号尚未解决的真实范围，保留已证原件、旧反例、已领取与WAIT；Helium仅做前置定向返修/证据，Neon联合消费范围已给用户提示词，待真实启动确认，避免重复整合。无新VW号，不改产品main。

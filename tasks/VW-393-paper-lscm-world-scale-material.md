@@ -42,3 +42,7 @@ Bruno Lévy、Sylvain Petitjean、Nicolas Ray、Jérôme Maillot (2002), *Least 
 
 ## 2026-12-29 08:50｜真实移动材质相位与2cm跳轴实证
 [三源与独立实拍、真实缓冲](../batches/research-20261229-0850-creative-material-anchor.md)：已验Selected Move真实隔离板5组平移不改源/子身份，原着色及只材质输出像素变化，常色控制0差，A2精确；木/金属宽2m高2.09→2.11m发生90°纹理轴翻转，陶砖控制保持。沿原B组REVISE实际消费者验收追加，明确局部物料、显式世界/环境两种语义，不重领、不新建工具、不改状态优先级、不推main。
+
+
+## 2026-12-29 10:00｜所有者指定材质主线优先
+[实际材质专项12条验收与分工](../batches/helium-material-first-20261229-1000.md)。沿本编号尚未解决的真实范围，保留已证原件、旧反例、已领取与WAIT；Helium仅做前置定向返修/证据，Neon联合消费范围已给用户提示词，待真实启动确认，避免重复整合。无新VW号，不改产品main。

@@ -59,3 +59,7 @@ shader真可见但方向sheen仍是UV标量近似，半物理光照不声称完�
 
 ## 2026-12-28 20:35｜Sol 独验返修调度
 **最新增量 LIMITED_PREP**：A：此次反序smoothstep修复在软件WebGL2同机位A/B/A像素相同，GL0，有限正确性通过；不证明视觉优化，另一个反序line149留独立欠账。 [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。
+
+
+## 2026-12-29 10:00｜所有者指定材质主线优先
+[实际材质专项12条验收与分工](../batches/helium-material-first-20261229-1000.md)。沿本编号尚未解决的真实范围，保留已证原件、旧反例、已领取与WAIT；Helium仅做前置定向返修/证据，Neon联合消费范围已给用户提示词，待真实启动确认，避免重复整合。无新VW号，不改产品main。
