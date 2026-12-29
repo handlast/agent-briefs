@@ -1,3 +1,5 @@
+> 17:10 [8份三渲二与拖绘返修独验](https://github.com/handlast/vector-world/blob/c0db85b2c1ec0afa339cebf8584710dcff520aa1/reviewed-receipts/helium-20261229-1710-cel-gesture-rework/INDEPENDENT.md)：160/160自测；4有限前置，4归返修。真实8m墙随采样175/240/800/980子件、R2仍0/35直接入引擎。未接实际界面/渲染，严禁封装成可玩。沿原号纠偏，产品main不动。
+
 > 16:48 [成熟三渲二技术依据与玩家监督](batches/helium-cel-shading-art-production-20261229-1642.md)：宏观几何法线和材质微纹解耦、真实彩影与远景配色，沿原号完善验收，无新工具。
 
 > 16:42 [三渲二38项真实接入切片](batches/helium-cel-shading-art-production-20261229-1642.md)：6光照/12材质/5轮廓/6环境/5阴影/4验收；首轮11项，优先实接画面，原20项下钻、不新号、不重复领。
