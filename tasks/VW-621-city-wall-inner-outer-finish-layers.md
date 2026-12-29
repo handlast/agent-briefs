@@ -74,3 +74,6 @@ PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；share
 
 ## 2026-12-28 20:35｜Sol 独验返修调度
 **最新增量 PREP_REVIEWED**：C：六种world/local×all/inner/outer真实UV逐值差0；三类road override全拒；真旋转墙洞孔中心0 hit、实体2 hit，仅离线显示验收，不推main。 [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。
+
+## 2026-12-29 10:20｜真实同色材质光照和独立饰面
+[三源、六件真实软件WebGL2测量与接口反例](../batches/research-20261229-1020-creative-finish-response.md)。沿本号当前边界追加真实材质差异及饰面/基材/构法分离验收，旧范围和反例保持，未支持仍WAIT；Helium仅独立准备，Neon联合范围保留。无新VW号、无重复认领或状态升级，不改产品main。

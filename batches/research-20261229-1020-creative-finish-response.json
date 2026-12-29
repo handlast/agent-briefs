@@ -1,0 +1,525 @@
+{
+  "uFa": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "uFb": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "rows": [
+    {
+      "role": "wood",
+      "sem": 13,
+      "baseRGB": [
+        0.2006721943616867,
+        0.2006721943616867,
+        0.2006721943616867
+      ],
+      "sameGeometry": true,
+      "actualLighting": {
+        "samples": 28000,
+        "changedGt2": 5260,
+        "meanMaxDelta": 1.8531428571428572,
+        "aRGB": [
+          28.120607142857143,
+          35.87332142857143,
+          47.906571428571425
+        ],
+        "bRGB": [
+          26.336392857142858,
+          34.35625,
+          46.7565
+        ]
+      },
+      "actualABA": true,
+      "equalAlbedoOpaqueDiagnostic": {
+        "samples": 28000,
+        "changedGt2": 3094,
+        "meanMaxDelta": 1.9629642857142857,
+        "aRGB": [
+          37.73957142857143,
+          49.424,
+          67.46610714285714
+        ],
+        "bRGB": [
+          35.83582142857143,
+          47.82928571428572,
+          66.32671428571429
+        ]
+      },
+      "diagnosticABA": true,
+      "shaderParamRGB": [
+        163,
+        14,
+        0
+      ],
+      "propertyABA": true,
+      "actualGlassUsesSeparateMaterial": false,
+      "gl": 0
+    },
+    {
+      "role": "tile",
+      "sem": 1,
+      "baseRGB": [
+        0.2006721943616867,
+        0.2006721943616867,
+        0.2006721943616867
+      ],
+      "sameGeometry": true,
+      "actualLighting": {
+        "samples": 28000,
+        "changedGt2": 17098,
+        "meanMaxDelta": 2.465,
+        "aRGB": [
+          31.926928571428572,
+          40.434,
+          53.42392857142857
+        ],
+        "bRGB": [
+          29.524785714285713,
+          38.39575,
+          51.89282142857143
+        ]
+      },
+      "actualABA": true,
+      "equalAlbedoOpaqueDiagnostic": {
+        "samples": 28000,
+        "changedGt2": 20093,
+        "meanMaxDelta": 2.8747142857142856,
+        "aRGB": [
+          41.0445,
+          52.86703571428571,
+          70.78039285714286
+        ],
+        "bRGB": [
+          38.19842857142857,
+          50.5,
+          69.07192857142857
+        ]
+      },
+      "diagnosticABA": true,
+      "shaderParamRGB": [
+        158,
+        20,
+        0
+      ],
+      "propertyABA": true,
+      "actualGlassUsesSeparateMaterial": false,
+      "gl": 0
+    },
+    {
+      "role": "concrete",
+      "sem": 0,
+      "baseRGB": [
+        0.19063858687877655,
+        0.19063858687877655,
+        0.19063858687877655
+      ],
+      "sameGeometry": true,
+      "actualLighting": {
+        "samples": 28000,
+        "changedGt2": 0,
+        "meanMaxDelta": 0.81175,
+        "aRGB": [
+          23.482857142857142,
+          31.029285714285713,
+          43.20871428571429
+        ],
+        "bRGB": [
+          22.916857142857143,
+          30.534285714285716,
+          42.85717857142857
+        ]
+      },
+      "actualABA": true,
+      "equalAlbedoOpaqueDiagnostic": {
+        "samples": 28000,
+        "changedGt2": 0,
+        "meanMaxDelta": 0.8426785714285714,
+        "aRGB": [
+          33.156285714285715,
+          44.65953571428572,
+          62.87528571428572
+        ],
+        "bRGB": [
+          32.591928571428575,
+          44.17857142857143,
+          62.55714285714286
+        ]
+      },
+      "diagnosticABA": true,
+      "shaderParamRGB": [
+        219,
+        10,
+        0
+      ],
+      "propertyABA": true,
+      "actualGlassUsesSeparateMaterial": false,
+      "gl": 0
+    },
+    {
+      "role": "metal",
+      "sem": 2,
+      "baseRGB": [
+        0.18562176823616028,
+        0.18562176823616028,
+        0.18562176823616028
+      ],
+      "sameGeometry": true,
+      "actualLighting": {
+        "samples": 28000,
+        "changedGt2": 28000,
+        "meanMaxDelta": 10.737714285714286,
+        "aRGB": [
+          55.16125,
+          62.842642857142856,
+          71.57003571428571
+        ],
+        "bRGB": [
+          44.42357142857143,
+          53.63175,
+          64.50646428571429
+        ]
+      },
+      "actualABA": true,
+      "equalAlbedoOpaqueDiagnostic": {
+        "samples": 28000,
+        "changedGt2": 28000,
+        "meanMaxDelta": 12.212071428571429,
+        "aRGB": [
+          66.00278571428571,
+          75.67239285714285,
+          87.01746428571428
+        ],
+        "bRGB": [
+          53.79071428571429,
+          65.39928571428571,
+          79.3815
+        ]
+      },
+      "diagnosticABA": true,
+      "shaderParamRGB": [
+        92,
+        87,
+        158
+      ],
+      "propertyABA": true,
+      "actualGlassUsesSeparateMaterial": false,
+      "gl": 0
+    },
+    {
+      "role": "paint",
+      "sem": 8,
+      "baseRGB": [
+        0.22073940932750702,
+        0.22073940932750702,
+        0.22073940932750702
+      ],
+      "sameGeometry": true,
+      "actualLighting": {
+        "samples": 28000,
+        "changedGt2": 1590,
+        "meanMaxDelta": 1.8544285714285715,
+        "aRGB": [
+          31.414142857142856,
+          40.71192857142857,
+          55.2515
+        ],
+        "bRGB": [
+          29.62857142857143,
+          39.218785714285715,
+          54.15
+        ]
+      },
+      "actualABA": true,
+      "equalAlbedoOpaqueDiagnostic": {
+        "samples": 28000,
+        "changedGt2": 682,
+        "meanMaxDelta": 1.7572142857142856,
+        "aRGB": [
+          37.00960714285714,
+          48.65846428571429,
+          66.72960714285715
+        ],
+        "bRGB": [
+          35.3295,
+          47.2515,
+          65.7145
+        ]
+      },
+      "diagnosticABA": true,
+      "shaderParamRGB": [
+        166,
+        13,
+        0
+      ],
+      "propertyABA": true,
+      "actualGlassUsesSeparateMaterial": false,
+      "gl": 0
+    },
+    {
+      "role": "glass",
+      "sem": 3,
+      "baseRGB": [
+        0.1806049644947052,
+        0.1806049644947052,
+        0.1806049644947052
+      ],
+      "sameGeometry": true,
+      "actualLighting": {
+        "samples": 28000,
+        "changedGt2": 28000,
+        "meanMaxDelta": 69,
+        "aRGB": [
+          115,
+          115,
+          115
+        ],
+        "bRGB": [
+          46,
+          46,
+          46
+        ]
+      },
+      "actualABA": true,
+      "equalAlbedoOpaqueDiagnostic": {
+        "samples": 28000,
+        "changedGt2": 28000,
+        "meanMaxDelta": 14.389714285714286,
+        "aRGB": [
+          86.36442857142858,
+          99.27242857142858,
+          114.54325
+        ],
+        "bRGB": [
+          71.97471428571428,
+          87.68885714285715,
+          106.44528571428572
+        ]
+      },
+      "diagnosticABA": true,
+      "shaderParamRGB": [
+        23,
+        61,
+        15
+      ],
+      "propertyABA": true,
+      "actualGlassUsesSeparateMaterial": true,
+      "gl": 0
+    }
+  ],
+  "different": [
+    {
+      "roles": [
+        "wood",
+        "tile"
+      ],
+      "samples": 28000,
+      "changedGt2": 26795,
+      "meanMaxDelta": 3.5967857142857143,
+      "aRGB": [
+        37.73957142857143,
+        49.424,
+        67.46610714285714
+      ],
+      "bRGB": [
+        41.0445,
+        52.86703571428571,
+        70.78039285714286
+      ]
+    },
+    {
+      "roles": [
+        "wood",
+        "concrete"
+      ],
+      "samples": 28000,
+      "changedGt2": 28000,
+      "meanMaxDelta": 4.926642857142857,
+      "aRGB": [
+        37.73957142857143,
+        49.424,
+        67.46610714285714
+      ],
+      "bRGB": [
+        33.156285714285715,
+        44.65953571428572,
+        62.87528571428572
+      ]
+    },
+    {
+      "roles": [
+        "wood",
+        "metal"
+      ],
+      "samples": 28000,
+      "changedGt2": 28000,
+      "meanMaxDelta": 28.263214285714287,
+      "aRGB": [
+        37.73957142857143,
+        49.424,
+        67.46610714285714
+      ],
+      "bRGB": [
+        66.00278571428571,
+        75.67239285714285,
+        87.01746428571428
+      ]
+    },
+    {
+      "roles": [
+        "wood",
+        "paint"
+      ],
+      "samples": 28000,
+      "changedGt2": 0,
+      "meanMaxDelta": 0.9824285714285714,
+      "aRGB": [
+        37.73957142857143,
+        49.424,
+        67.46610714285714
+      ],
+      "bRGB": [
+        37.00960714285714,
+        48.65846428571429,
+        66.72960714285715
+      ]
+    },
+    {
+      "roles": [
+        "tile",
+        "concrete"
+      ],
+      "samples": 28000,
+      "changedGt2": 28000,
+      "meanMaxDelta": 8.321392857142857,
+      "aRGB": [
+        41.0445,
+        52.86703571428571,
+        70.78039285714286
+      ],
+      "bRGB": [
+        33.156285714285715,
+        44.65953571428572,
+        62.87528571428572
+      ]
+    },
+    {
+      "roles": [
+        "tile",
+        "metal"
+      ],
+      "samples": 28000,
+      "changedGt2": 28000,
+      "meanMaxDelta": 24.958285714285715,
+      "aRGB": [
+        41.0445,
+        52.86703571428571,
+        70.78039285714286
+      ],
+      "bRGB": [
+        66.00278571428571,
+        75.67239285714285,
+        87.01746428571428
+      ]
+    },
+    {
+      "roles": [
+        "tile",
+        "paint"
+      ],
+      "samples": 28000,
+      "changedGt2": 27964,
+      "meanMaxDelta": 4.351178571428571,
+      "aRGB": [
+        41.0445,
+        52.86703571428571,
+        70.78039285714286
+      ],
+      "bRGB": [
+        37.00960714285714,
+        48.65846428571429,
+        66.72960714285715
+      ]
+    },
+    {
+      "roles": [
+        "concrete",
+        "metal"
+      ],
+      "samples": 28000,
+      "changedGt2": 28000,
+      "meanMaxDelta": 32.8465,
+      "aRGB": [
+        33.156285714285715,
+        44.65953571428572,
+        62.87528571428572
+      ],
+      "bRGB": [
+        66.00278571428571,
+        75.67239285714285,
+        87.01746428571428
+      ]
+    },
+    {
+      "roles": [
+        "concrete",
+        "paint"
+      ],
+      "samples": 28000,
+      "changedGt2": 28000,
+      "meanMaxDelta": 4.188178571428572,
+      "aRGB": [
+        33.156285714285715,
+        44.65953571428572,
+        62.87528571428572
+      ],
+      "bRGB": [
+        37.00960714285714,
+        48.65846428571429,
+        66.72960714285715
+      ]
+    },
+    {
+      "roles": [
+        "metal",
+        "paint"
+      ],
+      "samples": 28000,
+      "changedGt2": 28000,
+      "meanMaxDelta": 28.993178571428572,
+      "aRGB": [
+        66.00278571428571,
+        75.67239285714285,
+        87.01746428571428
+      ],
+      "bRGB": [
+        37.00960714285714,
+        48.65846428571429,
+        66.72960714285715
+      ]
+    }
+  ],
+  "fields": {
+    "finishId": "UNKNOWN_FIELD:finishId",
+    "roughness": "UNKNOWN_FIELD:roughness",
+    "metalness": "UNKNOWN_FIELD:metalness",
+    "coat": "UNKNOWN_FIELD:coat"
+  },
+  "noMutation": true,
+  "appUnchanged": true,
+  "materialButtons": [
+    "wood",
+    "tile",
+    "metal",
+    "concrete",
+    "glass"
+  ],
+  "errors": [],
+  "external": []
+}

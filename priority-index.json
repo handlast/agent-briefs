@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T10:05:00+08:00",
+  "updated_at": "2026-12-29T10:20:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "6fc8b535d33307194de96623c161db1d190d2704",
+    "briefs_commit": "0f9a5fa32fc5deba6a6b98e20552cee9b9557a3a",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1621,24 +1621,27 @@
     "status": "OWNER_MANUAL_DISPATCH; no acceptance or priority change"
   },
   "latest_research_dispatch": {
-    "at": "2026-12-29T09:50:00+08:00",
-    "path": "batches/research-20261229-0950-creative-linked-move.md",
+    "at": "2026-12-29T10:20:00+08:00",
+    "path": "batches/research-20261229-1020-creative-finish-response.md",
     "source_range": [
-      450,
-      452
+      453,
+      455
     ],
-    "source_total": 452,
+    "source_total": 455,
     "reused_vw": [
-      637,
-      638,
-      636,
-      639,
+      431,
+      434,
+      621,
+      671,
+      659,
       464,
-      425
+      424,
+      425,
+      504
     ],
     "new_vw_ids": 0,
     "detail_slices": 6,
-    "status": "ACCEPTANCE_SUPPLEMENT / actual desktop and simulated-touch stacked board then independent move; deliberate connection vs free single-item edit; no duplicate claims or status promotion"
+    "status": "ACCEPTANCE_SUPPLEMENT / real same-color six panels WebGL2 light sweep and separate finish source rejection; no duplicate claims or status promotion"
   },
   "abc_closure_receipt": {
     "at": "2026-12-29T00:30:00+08:00",
