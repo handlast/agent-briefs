@@ -2373,3 +2373,5 @@ Helium 复用642、671/621、651/654：[三包](batches/architectural-proportion
 > 10:28 [七批28补丁独立接收与材质优先返工](batches/helium-seven-batches-20261229-1028-material-first-review.md)：35原件/28哈希/7树正逆/561原单测过；真实35组合拒22、实际4分片seed全不匹配、非有限UV/透明、真实烘焙长度错与资源误复用。组3/4相关REVISE，其余原型待独验，不升正式状态。原件在独立archive reviewed-receipts，产品main不动。
 
 > 02:20 [H10/H12旧开洞消费者兼容诊断](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)：同一实际board普通墙门洞2→0，但旧整sector使五构法各退化为12tri、992空隙全部填实，玻璃材质组13→0。当前UI未连接旧适配器，不声称玩家已触发。原号附真实子件/属性/组/账本门禁，不增编号。[证据](https://github.com/handlast/vector-world/blob/33cd5f5c559fd10a3b385d21ec6e05a9d4bd07c7/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/independent/h10-opening-consumer-0220/INDEPENDENT.md)。
+
+> 02:50 [H14/H15真实存档边界](https://github.com/handlast/vector-world/blob/44cebab899ea229c1d0287be304c0f402fb4634e/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/independent/h14-persistence-0250/INDEPENDENT.md)：实际画墙7→8件、seed11→17保持新墙；刷新回初始七件/seed11。当前无保存入口，不将旧候选当已集成。原号补实际文件导出/导入及原子恢复验收，不改main。
