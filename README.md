@@ -2287,3 +2287,5 @@ Helium 复用642、671/621、651/654：[三包](batches/architectural-proportion
 > 10:05 [所有者明确实时画墙/墙路交互的建造规则](batches/creative-gesture-grammar-20261229-1005.md)：第一点固定、后续轨迹实时生成真实构件；闭合墙带、路径相交动态开洞、不同材料/构建自动响应，非单件固定盒。原6条联合验收增补、不重领；材质专项不被打断。
 
 > 10:20研究：[同色真实材料光照与饰面](batches/research-20261229-1020-creative-finish-response.md)。6真件同几何同源色、28,000面内像素；metal vs concrete 等底色诊断平均差32.85，实际玻璃单列；原5按钮无paint，源可用paint role但四饰面字段真实拒绝不写源。6现有验收切片沿431/434/621/671/659/464及共用门禁；455来源/674任务，不重领、不改main。
+
+> 10:28 [七批28补丁独立接收与材质优先返工](batches/helium-seven-batches-20261229-1028-material-first-review.md)：35原件/28哈希/7树正逆/561原单测过；真实35组合拒22、实际4分片seed全不匹配、非有限UV/透明、真实烘焙长度错与资源误复用。组3/4相关REVISE，其余原型待独验，不升正式状态。原件在独立archive reviewed-receipts，产品main不动。

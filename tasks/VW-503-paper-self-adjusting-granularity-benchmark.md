@@ -25,3 +25,6 @@ Umut A. Acar, Guy E. Blelloch, Matthias Blume, Robert Harper, Kanat Tangwongsan 
 
 ## 2026-12-29 05:20 真实手建端口追加（P2，仅所有者人工择优）
 [六组真实重算取证](../batches/research-20261229-0520-creative-local-bake-cost.md)。原REVISE与回归仍有效；现有G已有认领跳过。真实12面砖墙重算540子片855360B CPU缓冲、单件71280B；按实际源、独立全量、20轮冷/热、UI真实延迟和变长/取消边界逐项核验，不能将CPU缓冲字节当真实上传或帧率。不动已验证部分、不新增工具、无原生GPU/真人触屏仍WAIT。
+
+## 2026-12-29 10:28｜新回执 REVISE（05:20真实缓冲绝对长度/重复ID/同名不同真实数组漏上传）
+[七批实际根复验与精准返工](../batches/helium-seven-batches-20261229-1028-material-first-review.md)。本编号当前范围受新候选失败影响；原已验范围与门禁保留，无擅升旧状态/P级，不重领、不重造通用工具。优先补本批真实反例及实际消费；Neon联合材质范围只保留，不重复。缺实际输入仍WAIT，不推产品main。

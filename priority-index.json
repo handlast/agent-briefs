@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T10:20:00+08:00",
+  "updated_at": "2026-12-29T10:28:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "0f9a5fa32fc5deba6a6b98e20552cee9b9557a3a",
+    "briefs_commit": "2304d29e92251730827daf1e1617d213f42ac345",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1569,6 +1569,24 @@
         "five original PCM waveforms"
       ],
       "status": "LIMITED/PARTIAL or REVISE; no product acceptance promotion",
+      "new_ids": 0
+    },
+    "morning_1028": {
+      "batch": "batches/helium-seven-batches-20261229-1028-material-first-review.md",
+      "archive": "0ff8a0c3ff3fc0c1da6a5c6c6d719d10eac6f2e7",
+      "received_groups": 7,
+      "patches": 28,
+      "reports": 7,
+      "original_test_scenarios": 561,
+      "actual_counterexamples": [
+        "22/35 valid material-construction recipes rejected",
+        "4/4 actual cut brick seeds change",
+        "3 nonfinite UV inputs accepted",
+        "NaN glass alpha/depth accepted",
+        "fake buffer lengths and duplicated range",
+        "different buffer same ID noop"
+      ],
+      "status": "REVISE material related; remaining offline original tests passed but pending independent actual consumers",
       "new_ids": 0
     }
   },

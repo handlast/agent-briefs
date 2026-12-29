@@ -29,3 +29,6 @@ VW-606 REVISE：未知preset已拒，真city.publish({on:{geo:true}})仍ok=true�
 
 ## 2026-12-28 02:34 第17套归档
 已独立复现及修复第15套真实移除后异常。移除前抛错保留记录及资源，移除后清空并释放一次，显式错误，重复关闭及重新发布正确。根3/3、旧20/20、资源37/37，seed17额外复验，正逆精确。[增量工具](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/RESOURCE-CLOSE-1)；[结案](../batches/resource-close-1-packaging-20261228-0234.md)。不重复派；回收自身异常/外部重挂、GPU/UI/生产未验。
+
+## 2026-12-29 10:28｜新回执 REVISE（05:20真实缓冲绝对长度/重复ID/同名不同真实数组漏上传）
+[七批实际根复验与精准返工](../batches/helium-seven-batches-20261229-1028-material-first-review.md)。本编号当前范围受新候选失败影响；原已验范围与门禁保留，无擅升旧状态/P级，不重领、不重造通用工具。优先补本批真实反例及实际消费；Neon联合材质范围只保留，不重复。缺实际输入仍WAIT，不推产品main。

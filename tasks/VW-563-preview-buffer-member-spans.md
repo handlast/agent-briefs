@@ -20,3 +20,6 @@ Three.js 官方 BufferAttribute 文档（技术文档，未标单篇出版日期
 
 ## 2026-12-28 02:24 共同接口结案（PARTIAL）
 已验归档 [ENGINE-CONTRACT-1](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/ENGINE-CONTRACT-1)，三真实seed错写24→0、真实目标24、逐字节恢复，同一activeBuffers和共用颜色写。只可信独占静态副本，外部post-open几何改动不作连续来源证明，GPU/生产WAIT。见[结案](../batches/engine-contract-1-packaging-20261228-0224.md)，勿重领通过部分。
+
+## 2026-12-29 10:28｜新回执 REVISE（05:20真实缓冲绝对长度/重复ID/同名不同真实数组漏上传）
+[七批实际根复验与精准返工](../batches/helium-seven-batches-20261229-1028-material-first-review.md)。本编号当前范围受新候选失败影响；原已验范围与门禁保留，无擅升旧状态/P级，不重领、不重造通用工具。优先补本批真实反例及实际消费；Neon联合材质范围只保留，不重复。缺实际输入仍WAIT，不推产品main。

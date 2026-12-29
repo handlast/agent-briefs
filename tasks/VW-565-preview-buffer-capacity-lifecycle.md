@@ -20,3 +20,6 @@ Three.js 官方 BufferAttribute 文档（技术文档，未标单篇出版日期
 
 ## 2026-12-28 02:08 第15套归档（PARTIAL）
 真实三seed借阅释放漏事件已通过共同工具消除；只支持真实同步单模块受限资源，生产/GPU WAIT。 [工具与独立复跑](https://github.com/handlast/vector-world/tree/archive/verified-tools/archives/verified-tools/DISPLAY-RESOURCE-1)，详[结案](../batches/display-resource-1-packaging-20261228-0208.md)。已过部分不重领，main不动。
+
+## 2026-12-29 10:28｜新回执 REVISE（05:20真实缓冲绝对长度/重复ID/同名不同真实数组漏上传）
+[七批实际根复验与精准返工](../batches/helium-seven-batches-20261229-1028-material-first-review.md)。本编号当前范围受新候选失败影响；原已验范围与门禁保留，无擅升旧状态/P级，不重领、不重造通用工具。优先补本批真实反例及实际消费；Neon联合材质范围只保留，不重复。缺实际输入仍WAIT，不推产品main。
