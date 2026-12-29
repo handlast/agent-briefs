@@ -1,0 +1,1981 @@
+{
+  "MAX_PARENT_CHILDREN": 256,
+  "MAX_BOARD_CHILDREN": 1024,
+  "rows": [
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 1.8,
+      "height": 2.4,
+      "children": 6,
+      "tri": 72,
+      "vertices": 144,
+      "bytes": 9504,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 1.8,
+      "height": 3.2,
+      "children": 6,
+      "tri": 72,
+      "vertices": 144,
+      "bytes": 9504,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 4,
+      "height": 2.4,
+      "children": 14,
+      "tri": 168,
+      "vertices": 336,
+      "bytes": 22176,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 4,
+      "height": 3.2,
+      "children": 14,
+      "tri": 168,
+      "vertices": 336,
+      "bytes": 22176,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 8,
+      "height": 2.4,
+      "children": 27,
+      "tri": 324,
+      "vertices": 648,
+      "bytes": 42768,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 8,
+      "height": 3.2,
+      "children": 27,
+      "tri": 324,
+      "vertices": 648,
+      "bytes": 42768,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 10,
+      "height": 2.4,
+      "children": 34,
+      "tri": 408,
+      "vertices": 816,
+      "bytes": 53856,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 10,
+      "height": 3.2,
+      "children": 34,
+      "tri": 408,
+      "vertices": 816,
+      "bytes": 53856,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 12,
+      "height": 2.4,
+      "children": 40,
+      "tri": 480,
+      "vertices": 960,
+      "bytes": 63360,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 12,
+      "height": 3.2,
+      "children": 40,
+      "tri": 480,
+      "vertices": 960,
+      "bytes": 63360,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 16,
+      "height": 2.4,
+      "children": 54,
+      "tri": 648,
+      "vertices": 1296,
+      "bytes": 85536,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 16,
+      "height": 3.2,
+      "children": 54,
+      "tri": 648,
+      "vertices": 1296,
+      "bytes": 85536,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 24,
+      "height": 2.4,
+      "children": 80,
+      "tri": 960,
+      "vertices": 1920,
+      "bytes": 126720,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 24,
+      "height": 3.2,
+      "children": 80,
+      "tri": 960,
+      "vertices": 1920,
+      "bytes": 126720,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 1.8,
+      "height": 2.4,
+      "children": 45,
+      "tri": 540,
+      "vertices": 1080,
+      "bytes": 71280,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 1.8,
+      "height": 3.2,
+      "children": 63,
+      "tri": 756,
+      "vertices": 1512,
+      "bytes": 99792,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 4,
+      "height": 2.4,
+      "children": 90,
+      "tri": 1080,
+      "vertices": 2160,
+      "bytes": 142560,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 4,
+      "height": 3.2,
+      "children": 126,
+      "tri": 1512,
+      "vertices": 3024,
+      "bytes": 199584,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 8,
+      "height": 2.4,
+      "children": 175,
+      "tri": 2100,
+      "vertices": 4200,
+      "bytes": 277200,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 8,
+      "height": 3.2,
+      "children": 245,
+      "tri": 2940,
+      "vertices": 5880,
+      "bytes": 388080,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 10,
+      "height": 2.4,
+      "children": 220,
+      "tri": 2640,
+      "vertices": 5280,
+      "bytes": 348480,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 10,
+      "height": 3.2,
+      "status": "rejected",
+      "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 12,
+      "height": 2.4,
+      "status": "rejected",
+      "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 12,
+      "height": 3.2,
+      "status": "rejected",
+      "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 16,
+      "height": 2.4,
+      "status": "rejected",
+      "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 16,
+      "height": 3.2,
+      "status": "rejected",
+      "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 24,
+      "height": 2.4,
+      "status": "rejected",
+      "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 24,
+      "height": 3.2,
+      "status": "rejected",
+      "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 1.8,
+      "height": 2.4,
+      "children": 6,
+      "tri": 72,
+      "vertices": 144,
+      "bytes": 9504,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 1.8,
+      "height": 3.2,
+      "children": 8,
+      "tri": 96,
+      "vertices": 192,
+      "bytes": 12672,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 4,
+      "height": 2.4,
+      "children": 12,
+      "tri": 144,
+      "vertices": 288,
+      "bytes": 19008,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 4,
+      "height": 3.2,
+      "children": 16,
+      "tri": 192,
+      "vertices": 384,
+      "bytes": 25344,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 8,
+      "height": 2.4,
+      "children": 24,
+      "tri": 288,
+      "vertices": 576,
+      "bytes": 38016,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 8,
+      "height": 3.2,
+      "children": 32,
+      "tri": 384,
+      "vertices": 768,
+      "bytes": 50688,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 10,
+      "height": 2.4,
+      "children": 27,
+      "tri": 324,
+      "vertices": 648,
+      "bytes": 42768,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 10,
+      "height": 3.2,
+      "children": 36,
+      "tri": 432,
+      "vertices": 864,
+      "bytes": 57024,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 12,
+      "height": 2.4,
+      "children": 33,
+      "tri": 396,
+      "vertices": 792,
+      "bytes": 52272,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 12,
+      "height": 3.2,
+      "children": 44,
+      "tri": 528,
+      "vertices": 1056,
+      "bytes": 69696,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 16,
+      "height": 2.4,
+      "children": 45,
+      "tri": 540,
+      "vertices": 1080,
+      "bytes": 71280,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 16,
+      "height": 3.2,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 24,
+      "height": 2.4,
+      "children": 66,
+      "tri": 792,
+      "vertices": 1584,
+      "bytes": 104544,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 24,
+      "height": 3.2,
+      "children": 88,
+      "tri": 1056,
+      "vertices": 2112,
+      "bytes": 139392,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 1.8,
+      "height": 2.4,
+      "children": 36,
+      "tri": 432,
+      "vertices": 864,
+      "bytes": 57024,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 1.8,
+      "height": 3.2,
+      "children": 36,
+      "tri": 432,
+      "vertices": 864,
+      "bytes": 57024,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 4,
+      "height": 2.4,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 4,
+      "height": 3.2,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 8,
+      "height": 2.4,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 8,
+      "height": 3.2,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 10,
+      "height": 2.4,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 10,
+      "height": 3.2,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 12,
+      "height": 2.4,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 12,
+      "height": 3.2,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 16,
+      "height": 2.4,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 16,
+      "height": 3.2,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 24,
+      "height": 2.4,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 24,
+      "height": 3.2,
+      "children": 48,
+      "tri": 576,
+      "vertices": 1152,
+      "bytes": 76032,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 1.8,
+      "height": 2.4,
+      "children": 45,
+      "tri": 540,
+      "vertices": 1080,
+      "bytes": 71280,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 1.8,
+      "height": 3.2,
+      "children": 45,
+      "tri": 540,
+      "vertices": 1080,
+      "bytes": 71280,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 4,
+      "height": 2.4,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 4,
+      "height": 3.2,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 8,
+      "height": 2.4,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 8,
+      "height": 3.2,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 10,
+      "height": 2.4,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 10,
+      "height": 3.2,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 12,
+      "height": 2.4,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 12,
+      "height": 3.2,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 16,
+      "height": 2.4,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 16,
+      "height": 3.2,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 24,
+      "height": 2.4,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 24,
+      "height": 3.2,
+      "children": 60,
+      "tri": 720,
+      "vertices": 1440,
+      "bytes": 95040,
+      "colorAlias": true,
+      "status": "ok"
+    }
+  ],
+  "loops": [
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 4,
+      "height": 2.4,
+      "individuallyValid": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "sumIfAllValid": 56,
+      "joined": {
+        "status": "ok",
+        "children": 56,
+        "tri": 672,
+        "vertices": 1344,
+        "bytes": 88704,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 4,
+      "height": 3.2,
+      "individuallyValid": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "sumIfAllValid": 56,
+      "joined": {
+        "status": "ok",
+        "children": 56,
+        "tri": 672,
+        "vertices": 1344,
+        "bytes": 88704,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 8,
+      "height": 2.4,
+      "individuallyValid": [
+        27,
+        27,
+        27,
+        27
+      ],
+      "sumIfAllValid": 108,
+      "joined": {
+        "status": "ok",
+        "children": 108,
+        "tri": 1296,
+        "vertices": 2592,
+        "bytes": 171072,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 8,
+      "height": 3.2,
+      "individuallyValid": [
+        27,
+        27,
+        27,
+        27
+      ],
+      "sumIfAllValid": 108,
+      "joined": {
+        "status": "ok",
+        "children": 108,
+        "tri": 1296,
+        "vertices": 2592,
+        "bytes": 171072,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 10,
+      "height": 2.4,
+      "individuallyValid": [
+        34,
+        34,
+        34,
+        34
+      ],
+      "sumIfAllValid": 136,
+      "joined": {
+        "status": "ok",
+        "children": 136,
+        "tri": 1632,
+        "vertices": 3264,
+        "bytes": 215424,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 10,
+      "height": 3.2,
+      "individuallyValid": [
+        34,
+        34,
+        34,
+        34
+      ],
+      "sumIfAllValid": 136,
+      "joined": {
+        "status": "ok",
+        "children": 136,
+        "tri": 1632,
+        "vertices": 3264,
+        "bytes": 215424,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 12,
+      "height": 2.4,
+      "individuallyValid": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "sumIfAllValid": 160,
+      "joined": {
+        "status": "ok",
+        "children": 160,
+        "tri": 1920,
+        "vertices": 3840,
+        "bytes": 253440,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 12,
+      "height": 3.2,
+      "individuallyValid": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "sumIfAllValid": 160,
+      "joined": {
+        "status": "ok",
+        "children": 160,
+        "tri": 1920,
+        "vertices": 3840,
+        "bytes": 253440,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 16,
+      "height": 2.4,
+      "individuallyValid": [
+        54,
+        54,
+        54,
+        54
+      ],
+      "sumIfAllValid": 216,
+      "joined": {
+        "status": "ok",
+        "children": 216,
+        "tri": 2592,
+        "vertices": 5184,
+        "bytes": 342144,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "wood",
+      "construction": "slats",
+      "width": 16,
+      "height": 3.2,
+      "individuallyValid": [
+        54,
+        54,
+        54,
+        54
+      ],
+      "sumIfAllValid": 216,
+      "joined": {
+        "status": "ok",
+        "children": 216,
+        "tri": 2592,
+        "vertices": 5184,
+        "bytes": 342144,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 4,
+      "height": 2.4,
+      "individuallyValid": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "sumIfAllValid": 360,
+      "joined": {
+        "status": "ok",
+        "children": 360,
+        "tri": 4320,
+        "vertices": 8640,
+        "bytes": 570240,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 4,
+      "height": 3.2,
+      "individuallyValid": [
+        126,
+        126,
+        126,
+        126
+      ],
+      "sumIfAllValid": 504,
+      "joined": {
+        "status": "ok",
+        "children": 504,
+        "tri": 6048,
+        "vertices": 12096,
+        "bytes": 798336,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 8,
+      "height": 2.4,
+      "individuallyValid": [
+        175,
+        175,
+        175,
+        175
+      ],
+      "sumIfAllValid": 700,
+      "joined": {
+        "status": "ok",
+        "children": 700,
+        "tri": 8400,
+        "vertices": 16800,
+        "bytes": 1108800,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 8,
+      "height": 3.2,
+      "individuallyValid": [
+        245,
+        245,
+        245,
+        245
+      ],
+      "sumIfAllValid": 980,
+      "joined": {
+        "status": "ok",
+        "children": 980,
+        "tri": 11760,
+        "vertices": 23520,
+        "bytes": 1552320,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 10,
+      "height": 2.4,
+      "individuallyValid": [
+        220,
+        220,
+        220,
+        220
+      ],
+      "sumIfAllValid": 880,
+      "joined": {
+        "status": "ok",
+        "children": 880,
+        "tri": 10560,
+        "vertices": 21120,
+        "bytes": 1393920,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 10,
+      "height": 3.2,
+      "individuallyValid": [
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED"
+      ],
+      "sumIfAllValid": null,
+      "joined": {
+        "status": "rejected",
+        "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 12,
+      "height": 2.4,
+      "individuallyValid": [
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED"
+      ],
+      "sumIfAllValid": null,
+      "joined": {
+        "status": "rejected",
+        "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 12,
+      "height": 3.2,
+      "individuallyValid": [
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED"
+      ],
+      "sumIfAllValid": null,
+      "joined": {
+        "status": "rejected",
+        "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 16,
+      "height": 2.4,
+      "individuallyValid": [
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED"
+      ],
+      "sumIfAllValid": null,
+      "joined": {
+        "status": "rejected",
+        "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "tile",
+      "construction": "runningBond",
+      "width": 16,
+      "height": 3.2,
+      "individuallyValid": [
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED",
+        "PANEL_CHILD_BUDGET_EXCEEDED"
+      ],
+      "sumIfAllValid": null,
+      "joined": {
+        "status": "rejected",
+        "error": "PANEL_CHILD_BUDGET_EXCEEDED"
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 4,
+      "height": 2.4,
+      "individuallyValid": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "sumIfAllValid": 48,
+      "joined": {
+        "status": "ok",
+        "children": 48,
+        "tri": 576,
+        "vertices": 1152,
+        "bytes": 76032,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 4,
+      "height": 3.2,
+      "individuallyValid": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "sumIfAllValid": 64,
+      "joined": {
+        "status": "ok",
+        "children": 64,
+        "tri": 768,
+        "vertices": 1536,
+        "bytes": 101376,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 8,
+      "height": 2.4,
+      "individuallyValid": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "sumIfAllValid": 96,
+      "joined": {
+        "status": "ok",
+        "children": 96,
+        "tri": 1152,
+        "vertices": 2304,
+        "bytes": 152064,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 8,
+      "height": 3.2,
+      "individuallyValid": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "sumIfAllValid": 128,
+      "joined": {
+        "status": "ok",
+        "children": 128,
+        "tri": 1536,
+        "vertices": 3072,
+        "bytes": 202752,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 10,
+      "height": 2.4,
+      "individuallyValid": [
+        27,
+        27,
+        27,
+        27
+      ],
+      "sumIfAllValid": 108,
+      "joined": {
+        "status": "ok",
+        "children": 108,
+        "tri": 1296,
+        "vertices": 2592,
+        "bytes": 171072,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 10,
+      "height": 3.2,
+      "individuallyValid": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "sumIfAllValid": 144,
+      "joined": {
+        "status": "ok",
+        "children": 144,
+        "tri": 1728,
+        "vertices": 3456,
+        "bytes": 228096,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 12,
+      "height": 2.4,
+      "individuallyValid": [
+        33,
+        33,
+        33,
+        33
+      ],
+      "sumIfAllValid": 132,
+      "joined": {
+        "status": "ok",
+        "children": 132,
+        "tri": 1584,
+        "vertices": 3168,
+        "bytes": 209088,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 12,
+      "height": 3.2,
+      "individuallyValid": [
+        44,
+        44,
+        44,
+        44
+      ],
+      "sumIfAllValid": 176,
+      "joined": {
+        "status": "ok",
+        "children": 176,
+        "tri": 2112,
+        "vertices": 4224,
+        "bytes": 278784,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 16,
+      "height": 2.4,
+      "individuallyValid": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "sumIfAllValid": 180,
+      "joined": {
+        "status": "ok",
+        "children": 180,
+        "tri": 2160,
+        "vertices": 4320,
+        "bytes": 285120,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "concrete",
+      "construction": "precast",
+      "width": 16,
+      "height": 3.2,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 4,
+      "height": 2.4,
+      "individuallyValid": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sumIfAllValid": 192,
+      "joined": {
+        "status": "ok",
+        "children": 192,
+        "tri": 2304,
+        "vertices": 4608,
+        "bytes": 304128,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 4,
+      "height": 3.2,
+      "individuallyValid": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sumIfAllValid": 192,
+      "joined": {
+        "status": "ok",
+        "children": 192,
+        "tri": 2304,
+        "vertices": 4608,
+        "bytes": 304128,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 8,
+      "height": 2.4,
+      "individuallyValid": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sumIfAllValid": 192,
+      "joined": {
+        "status": "ok",
+        "children": 192,
+        "tri": 2304,
+        "vertices": 4608,
+        "bytes": 304128,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 8,
+      "height": 3.2,
+      "individuallyValid": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sumIfAllValid": 192,
+      "joined": {
+        "status": "ok",
+        "children": 192,
+        "tri": 2304,
+        "vertices": 4608,
+        "bytes": 304128,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 10,
+      "height": 2.4,
+      "individuallyValid": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sumIfAllValid": 192,
+      "joined": {
+        "status": "ok",
+        "children": 192,
+        "tri": 2304,
+        "vertices": 4608,
+        "bytes": 304128,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 10,
+      "height": 3.2,
+      "individuallyValid": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sumIfAllValid": 192,
+      "joined": {
+        "status": "ok",
+        "children": 192,
+        "tri": 2304,
+        "vertices": 4608,
+        "bytes": 304128,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 12,
+      "height": 2.4,
+      "individuallyValid": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sumIfAllValid": 192,
+      "joined": {
+        "status": "ok",
+        "children": 192,
+        "tri": 2304,
+        "vertices": 4608,
+        "bytes": 304128,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 12,
+      "height": 3.2,
+      "individuallyValid": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sumIfAllValid": 192,
+      "joined": {
+        "status": "ok",
+        "children": 192,
+        "tri": 2304,
+        "vertices": 4608,
+        "bytes": 304128,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 16,
+      "height": 2.4,
+      "individuallyValid": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sumIfAllValid": 192,
+      "joined": {
+        "status": "ok",
+        "children": 192,
+        "tri": 2304,
+        "vertices": 4608,
+        "bytes": 304128,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "metal",
+      "construction": "openFrame",
+      "width": 16,
+      "height": 3.2,
+      "individuallyValid": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sumIfAllValid": 192,
+      "joined": {
+        "status": "ok",
+        "children": 192,
+        "tri": 2304,
+        "vertices": 4608,
+        "bytes": 304128,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 4,
+      "height": 2.4,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 4,
+      "height": 3.2,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 8,
+      "height": 2.4,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 8,
+      "height": 3.2,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 10,
+      "height": 2.4,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 10,
+      "height": 3.2,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 12,
+      "height": 2.4,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 12,
+      "height": 3.2,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 16,
+      "height": 2.4,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    },
+    {
+      "role": "glass",
+      "construction": "glazedFrame",
+      "width": 16,
+      "height": 3.2,
+      "individuallyValid": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sumIfAllValid": 240,
+      "joined": {
+        "status": "ok",
+        "children": 240,
+        "tri": 2880,
+        "vertices": 5760,
+        "bytes": 380160,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    }
+  ],
+  "extra": [
+    {
+      "n": 6,
+      "w": 8,
+      "h": 2.4,
+      "baseChildren": 0,
+      "individual": [
+        175,
+        175,
+        175,
+        175,
+        175,
+        175
+      ],
+      "combinedChildrenIfNoLimit": 1050,
+      "combined": {
+        "status": "rejected",
+        "error": "CREATIVE_BOARD_CHILD_BUDGET"
+      },
+      "boardUnchanged": true
+    },
+    {
+      "n": 5,
+      "w": 8,
+      "h": 3.2,
+      "baseChildren": 0,
+      "individual": [
+        245,
+        245,
+        245,
+        245,
+        245
+      ],
+      "combinedChildrenIfNoLimit": 1225,
+      "combined": {
+        "status": "rejected",
+        "error": "CREATIVE_BOARD_CHILD_BUDGET"
+      },
+      "boardUnchanged": true
+    },
+    {
+      "n": 4,
+      "w": 8,
+      "h": 3.2,
+      "baseChildren": 90,
+      "individual": [
+        245,
+        245,
+        245,
+        245
+      ],
+      "combinedChildrenIfNoLimit": 1070,
+      "combined": {
+        "status": "rejected",
+        "error": "CREATIVE_BOARD_CHILD_BUDGET"
+      },
+      "boardUnchanged": true
+    },
+    {
+      "n": 4,
+      "w": 8,
+      "h": 2.4,
+      "baseChildren": 90,
+      "individual": [
+        175,
+        175,
+        175,
+        175
+      ],
+      "combinedChildrenIfNoLimit": 790,
+      "combined": {
+        "status": "ok",
+        "children": 790,
+        "tri": 9480,
+        "vertices": 18960,
+        "bytes": 1251360,
+        "colorAlias": true
+      },
+      "boardUnchanged": true
+    }
+  ]
+}

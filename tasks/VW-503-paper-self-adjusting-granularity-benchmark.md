@@ -28,3 +28,6 @@ Umut A. Acar, Guy E. Blelloch, Matthias Blume, Robert Harper, Kanat Tangwongsan 
 
 ## 2026-12-29 10:28｜新回执 REVISE（05:20真实缓冲绝对长度/重复ID/同名不同真实数组漏上传）
 [七批实际根复验与精准返工](../batches/helium-seven-batches-20261229-1028-material-first-review.md)。本编号当前范围受新候选失败影响；原已验范围与门禁保留，无擅升旧状态/P级，不重领、不重造通用工具。优先补本批真实反例及实际消费；Neon联合材质范围只保留，不重复。缺实际输入仍WAIT，不推产品main。
+
+## 2026-12-29 12:20｜G包真实多段预算
+[真实端口矩阵与联合反例](../batches/research-20261229-1220-gesture-budget-real.md)。实际单段合法而六段8m砖1050子、五段1225子、已有90加980均超1024；须整组真实预算、单次原子确认/撤销，不能部分提交、删真件或放宽限额。沿原编号边界与已领G包，保留旧P级、状态和认领，不新增工具，不推产品main。
