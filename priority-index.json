@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T09:20:00+08:00",
+  "updated_at": "2026-12-29T09:50:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "fa9f1cbd4602f0448038272840fb4c7114d3e885",
+    "briefs_commit": "8c1ad5a3e4c04ba14bce163884f60037f84e434e",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1621,32 +1621,24 @@
     "status": "OWNER_MANUAL_DISPATCH; no acceptance or priority change"
   },
   "latest_research_dispatch": {
-    "at": "2026-12-29T09:20:00+08:00",
-    "path": "batches/research-20261229-0920-creative-ghost-depth.md",
+    "at": "2026-12-29T09:50:00+08:00",
+    "path": "batches/research-20261229-0950-creative-linked-move.md",
     "source_range": [
-      447,
-      449
+      450,
+      452
     ],
-    "source_total": 449,
+    "source_total": 452,
     "reused_vw": [
-      613,
-      345,
-      350,
-      604,
-      601,
-      593,
-      594,
-      656,
-      633,
+      637,
+      638,
       636,
-      635,
-      424,
-      425,
-      464
+      639,
+      464,
+      425
     ],
     "new_vw_ids": 0,
     "detail_slices": 6,
-    "status": "ACCEPTANCE_SUPPLEMENT / actual placement ghost depth display versus real legal anchor and commit; no duplicate claims or status promotion"
+    "status": "ACCEPTANCE_SUPPLEMENT / actual desktop and simulated-touch stacked board then independent move; deliberate connection vs free single-item edit; no duplicate claims or status promotion"
   },
   "abc_closure_receipt": {
     "at": "2026-12-29T00:30:00+08:00",

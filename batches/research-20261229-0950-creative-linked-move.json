@@ -1,0 +1,552 @@
+[
+  {
+    "mobile": false,
+    "placementSupport": {
+      "kind": "member",
+      "id": "corner/地／顶板 8",
+      "childId": "corner/地／顶板 8",
+      "version": 8,
+      "generation": 8,
+      "topY": 0.36
+    },
+    "exactChildPreview": true,
+    "before": {
+      "hostOrigin": [
+        3.3000000686983157,
+        -1.4000004536965687
+      ],
+      "childOrigin": [
+        3.300000138113024,
+        -1.400000364549813
+      ],
+      "hostTop": 0.36,
+      "childBottom": 0.36,
+      "hostWidth": 2.4,
+      "hostDepth": 2.4,
+      "childWidth": 0.28,
+      "childDepth": 0.28,
+      "footprintSeparation": 0,
+      "childRecord": {
+        "id": "corner/立柱 9",
+        "sourceId": "corner/立柱 9",
+        "part": {
+          "id": "corner/立柱 9",
+          "role": "wood",
+          "color": 13797961,
+          "poly": [
+            [
+              -0.14,
+              0.36
+            ],
+            [
+              0.14,
+              0.36
+            ],
+            [
+              0.14,
+              2.76
+            ],
+            [
+              -0.14,
+              2.76
+            ]
+          ],
+          "z": [
+            -0.14,
+            0.14
+          ],
+          "origin": [
+            3.300000138113024,
+            -1.400000364549813
+          ],
+          "yaw": 0,
+          "lod": "detail",
+          "seedVal": 0.1,
+          "meta": {
+            "yawRad": 0,
+            "widthM": 0.28,
+            "depthM": 0.28,
+            "height": 2.4,
+            "baseY": 0.36,
+            "origin": [
+              3.300000138113024,
+              -1.400000364549813
+            ]
+          }
+        },
+        "generation": 9,
+        "version": 9
+      },
+      "hostRecord": {
+        "id": "corner/地／顶板 8",
+        "sourceId": "corner/地／顶板 8",
+        "part": {
+          "id": "corner/地／顶板 8",
+          "role": "concrete",
+          "color": 14736850,
+          "poly": [
+            [
+              -1.2,
+              0.18
+            ],
+            [
+              1.2,
+              0.18
+            ],
+            [
+              1.2,
+              0.36
+            ],
+            [
+              -1.2,
+              0.36
+            ]
+          ],
+          "z": [
+            -1.2,
+            1.2
+          ],
+          "origin": [
+            3.3000000686983157,
+            -1.4000004536965687
+          ],
+          "yaw": 0,
+          "lod": "detail",
+          "seedVal": 0.1,
+          "meta": {
+            "yawRad": 0,
+            "widthM": 2.4,
+            "depthM": 2.4,
+            "height": 0.18,
+            "baseY": 0.18,
+            "origin": [
+              3.3000000686983157,
+              -1.4000004536965687
+            ]
+          }
+        },
+        "generation": 8,
+        "version": 8
+      }
+    },
+    "after": {
+      "hostOrigin": [
+        3.300000216269506,
+        1.0999998210611377
+      ],
+      "childOrigin": [
+        3.300000138113024,
+        -1.400000364549813
+      ],
+      "hostTop": 0.36,
+      "childBottom": 0.36,
+      "hostWidth": 2.4,
+      "hostDepth": 2.4,
+      "childWidth": 0.28,
+      "childDepth": 0.28,
+      "footprintSeparation": 1.1600001856109508,
+      "childRecord": {
+        "id": "corner/立柱 9",
+        "sourceId": "corner/立柱 9",
+        "part": {
+          "id": "corner/立柱 9",
+          "role": "wood",
+          "color": 13797961,
+          "poly": [
+            [
+              -0.14,
+              0.36
+            ],
+            [
+              0.14,
+              0.36
+            ],
+            [
+              0.14,
+              2.76
+            ],
+            [
+              -0.14,
+              2.76
+            ]
+          ],
+          "z": [
+            -0.14,
+            0.14
+          ],
+          "origin": [
+            3.300000138113024,
+            -1.400000364549813
+          ],
+          "yaw": 0,
+          "lod": "detail",
+          "seedVal": 0.1,
+          "meta": {
+            "yawRad": 0,
+            "widthM": 0.28,
+            "depthM": 0.28,
+            "height": 2.4,
+            "baseY": 0.36,
+            "origin": [
+              3.300000138113024,
+              -1.400000364549813
+            ]
+          }
+        },
+        "generation": 9,
+        "version": 9
+      },
+      "hostRecord": {
+        "id": "corner/地／顶板 8",
+        "sourceId": "corner/地／顶板 8",
+        "part": {
+          "id": "corner/地／顶板 8",
+          "role": "concrete",
+          "color": 14736850,
+          "poly": [
+            [
+              -1.2,
+              0.18
+            ],
+            [
+              1.2,
+              0.18
+            ],
+            [
+              1.2,
+              0.36
+            ],
+            [
+              -1.2,
+              0.36
+            ]
+          ],
+          "z": [
+            -1.2,
+            1.2
+          ],
+          "origin": [
+            3.300000216269506,
+            1.0999998210611377
+          ],
+          "yaw": 0,
+          "lod": "detail",
+          "seedVal": 0.1,
+          "meta": {
+            "yawRad": 0,
+            "widthM": 2.4,
+            "depthM": 2.4,
+            "height": 0.18,
+            "baseY": 0.18,
+            "origin": [
+              3.300000216269506,
+              1.0999998210611377
+            ]
+          }
+        },
+        "generation": 8,
+        "version": 10
+      }
+    },
+    "move": {
+      "xy": [
+        988.8585154897914,
+        593.7003991574657
+      ],
+      "dest": [
+        865.3358680801592,
+        762.5726824490152
+      ],
+      "dz": 2.5
+    },
+    "rev": [
+      9,
+      10,
+      11
+    ],
+    "childExact": true,
+    "undoExact": true,
+    "gl": [
+      0,
+      0,
+      0
+    ],
+    "errors": [],
+    "external": []
+  },
+  {
+    "mobile": true,
+    "placementSupport": {
+      "kind": "member",
+      "id": "corner/地／顶板 8",
+      "childId": "corner/地／顶板 8",
+      "version": 8,
+      "generation": 8,
+      "topY": 0.36
+    },
+    "exactChildPreview": true,
+    "before": {
+      "hostOrigin": [
+        2.999999988923094,
+        1.0999999864683145
+      ],
+      "childOrigin": [
+        2.999999833221992,
+        1.0999994484345246
+      ],
+      "hostTop": 0.36,
+      "childBottom": 0.36,
+      "hostWidth": 2.4,
+      "hostDepth": 2.4,
+      "childWidth": 0.28,
+      "childDepth": 0.28,
+      "footprintSeparation": 0,
+      "childRecord": {
+        "id": "corner/立柱 9",
+        "sourceId": "corner/立柱 9",
+        "part": {
+          "id": "corner/立柱 9",
+          "role": "wood",
+          "color": 13797961,
+          "poly": [
+            [
+              -0.14,
+              0.36
+            ],
+            [
+              0.14,
+              0.36
+            ],
+            [
+              0.14,
+              2.76
+            ],
+            [
+              -0.14,
+              2.76
+            ]
+          ],
+          "z": [
+            -0.14,
+            0.14
+          ],
+          "origin": [
+            2.999999833221992,
+            1.0999994484345246
+          ],
+          "yaw": 0,
+          "lod": "detail",
+          "seedVal": 0.1,
+          "meta": {
+            "yawRad": 0,
+            "widthM": 0.28,
+            "depthM": 0.28,
+            "height": 2.4,
+            "baseY": 0.36,
+            "origin": [
+              2.999999833221992,
+              1.0999994484345246
+            ]
+          }
+        },
+        "generation": 9,
+        "version": 9
+      },
+      "hostRecord": {
+        "id": "corner/地／顶板 8",
+        "sourceId": "corner/地／顶板 8",
+        "part": {
+          "id": "corner/地／顶板 8",
+          "role": "concrete",
+          "color": 14736850,
+          "poly": [
+            [
+              -1.2,
+              0.18
+            ],
+            [
+              1.2,
+              0.18
+            ],
+            [
+              1.2,
+              0.36
+            ],
+            [
+              -1.2,
+              0.36
+            ]
+          ],
+          "z": [
+            -1.2,
+            1.2
+          ],
+          "origin": [
+            2.999999988923094,
+            1.0999999864683145
+          ],
+          "yaw": 0,
+          "lod": "detail",
+          "seedVal": 0.1,
+          "meta": {
+            "yawRad": 0,
+            "widthM": 2.4,
+            "depthM": 2.4,
+            "height": 0.18,
+            "baseY": 0.18,
+            "origin": [
+              2.999999988923094,
+              1.0999999864683145
+            ]
+          }
+        },
+        "generation": 8,
+        "version": 8
+      }
+    },
+    "after": {
+      "hostOrigin": [
+        3.000000061193411,
+        3.5645144528425616
+      ],
+      "childOrigin": [
+        2.999999833221992,
+        1.0999994484345246
+      ],
+      "hostTop": 0.36,
+      "childBottom": 0.36,
+      "hostWidth": 2.4,
+      "hostDepth": 2.4,
+      "childWidth": 0.28,
+      "childDepth": 0.28,
+      "footprintSeparation": 1.1245150044080372,
+      "childRecord": {
+        "id": "corner/立柱 9",
+        "sourceId": "corner/立柱 9",
+        "part": {
+          "id": "corner/立柱 9",
+          "role": "wood",
+          "color": 13797961,
+          "poly": [
+            [
+              -0.14,
+              0.36
+            ],
+            [
+              0.14,
+              0.36
+            ],
+            [
+              0.14,
+              2.76
+            ],
+            [
+              -0.14,
+              2.76
+            ]
+          ],
+          "z": [
+            -0.14,
+            0.14
+          ],
+          "origin": [
+            2.999999833221992,
+            1.0999994484345246
+          ],
+          "yaw": 0,
+          "lod": "detail",
+          "seedVal": 0.1,
+          "meta": {
+            "yawRad": 0,
+            "widthM": 0.28,
+            "depthM": 0.28,
+            "height": 2.4,
+            "baseY": 0.36,
+            "origin": [
+              2.999999833221992,
+              1.0999994484345246
+            ]
+          }
+        },
+        "generation": 9,
+        "version": 9
+      },
+      "hostRecord": {
+        "id": "corner/地／顶板 8",
+        "sourceId": "corner/地／顶板 8",
+        "part": {
+          "id": "corner/地／顶板 8",
+          "role": "concrete",
+          "color": 14736850,
+          "poly": [
+            [
+              -1.2,
+              0.18
+            ],
+            [
+              1.2,
+              0.18
+            ],
+            [
+              1.2,
+              0.36
+            ],
+            [
+              -1.2,
+              0.36
+            ]
+          ],
+          "z": [
+            -1.2,
+            1.2
+          ],
+          "origin": [
+            3.000000061193411,
+            3.5645144528425616
+          ],
+          "yaw": 0,
+          "lod": "detail",
+          "seedVal": 0.1,
+          "meta": {
+            "yawRad": 0,
+            "widthM": 2.4,
+            "depthM": 2.4,
+            "height": 0.18,
+            "baseY": 0.18,
+            "origin": [
+              3.000000061193411,
+              3.5645144528425616
+            ]
+          }
+        },
+        "generation": 8,
+        "version": 10
+      }
+    },
+    "move": {
+      "xy": [
+        417.3936703067149,
+        567.7109419358806
+      ],
+      "dest": [
+        324.43855195570114,
+        662.9020118301834
+      ],
+      "dz": 2.5
+    },
+    "rev": [
+      9,
+      10,
+      11
+    ],
+    "childExact": true,
+    "undoExact": true,
+    "gl": [
+      0,
+      0,
+      0
+    ],
+    "errors": [],
+    "external": []
+  }
+]
