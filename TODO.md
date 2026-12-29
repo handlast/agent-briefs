@@ -139,3 +139,7 @@
 - H5 原模型研究回核：[Jimenez、Wu、Pesce、Jarabo，Activision ATVI-TR-16-01 (2016)](https://research.activision.com/publications/archives/atvi-tr-16-01practical-realtime-strategies-for-accurate-indirect-occlusion) 是实际游戏研发的间接光遮挡方案，近场多次反弹补偿环境光损失，原PS4测时不应外推本项目。B26的Filament多项式并非论文完整GTAO，距离衰减也不是真辐照积分；保持DISPLAY_APPROX。只对漫反射间接/环境项进行适当颜色修正，与真实直射投影分开。加同色木/砖白/暖三对照、直接光不被二次压暗、0强度回原六缓冲与像素、阴影范围和稳定性，实际shader输出才算通过。
 - H6 实际成本：[Three.js BufferGeometry 官方](https://threejs.org/docs/pages/BufferGeometry.html) 定义索引、drawRange和多材质groups对应的绘制范围。真实B26探针24/120/512/1024子全部Uint32索引、color和aCol共用BufferAttribute；1024子 CPU唯一底层缓冲1,622,016B，helper估1,843,200B（双计颜色且少计索引）；实际一轮bake 86.30ms，helper只跑checksum .0223ms，0真实geometry groups（非零绘制）而假设5。应将实际几何/唯一buffer字节、逻辑字节和GPU统计分开；引用renderer.info记录实际多材质/玻璃/阴影pass calls/tris，真bake预热5轮再采20轮p50/p95/max，局部编辑与全量重烘对照、关闭详细几何回原图，真实GPU/触屏WAIT。此批不另改全局资源系统，与B25P-05/16/28共用预算合同。
 以上三项一手资料在README文本中未命中题名/链接（Jimenez已在回件中引用，Filament既有研究已用），不擅自增历史来源计数、不发重复任务。引用是技术依据/推断，不是项目实现证明。
+
+
+## 12月30日00:48｜用户补充UI方向
+[9项 H13/H14 UI 前置与实玩验收](batches/helium-ui-contextual-controls-20261230-0048.md)：参考截图的底部紧凑图标工具栏、直接围绕构件的移动/尺寸/旋转控制柄、按上下文出现、Ctrl多选提示；原创手绘视觉，手机安全区及不重叠，保留真实预览、鼠键并行、撤销与材质。用当前真实候选测试，不勾完成、不另计VW号、不改变15关卡总数。P0四项、P1四项、P2一项，先与H13/H14已领核重。

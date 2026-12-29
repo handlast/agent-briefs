@@ -1,3 +1,5 @@
+> **00:48 场景内UI H13/H14**：[UI-01–09细化](batches/helium-ui-contextual-controls-20261230-0048.md)，用户截图参考：紧凑手绘底栏、真实几何控制柄、按需显示、避让、多选与原交互不回归，按原VW与owner执行，不新编号。
+
 > **00:20 B26 阴影/成本独验**：H4/H6返修、H5有限数学前置；575/575，真实假shadow token、旋转缝隙误判、真实成本vs估算差异已沿原号加三一手参考和验收。7/15关卡收到前置。[实证](https://github.com/handlast/vector-world/blob/4018cd3e399c697c8fb9d13f463b0623cd4e18bb/reviewed-receipts/helium-20261230-0020-h4-h6-b26/INDEPENDENT.md)。
 
 > **12月30日 00:16｜30个并行前置细切片**：[B25P-01–30](batches/helium-b25-prerequisite-parallel-30-20261230-0016.md)。基于B25独验668/668实证，按P0/P1/P2、原VW和文件owner分类，修正实际边界/颜色/直角相接/墙角材质及同源接入；不另建正式VW，不重复11项在途。
