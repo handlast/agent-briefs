@@ -1,3 +1,5 @@
+> **01:50 H7/H8 光照诊断**：真实原手绘GLSL函数54次软件WebGL2读回，0GL错；独立艺术底色非物理灯光、五个反序smoothstep源码边界，[实证](https://github.com/handlast/vector-world/blob/ebcc7d40c3c5b5381d9ef9006cde5519cbe04ad0/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/independent/h7-light-floor-0150/INDEPENDENT.md)，保默认原画风，仅补真实验收，不另领。
+
 > **01:20 B29**：30/30前置回、独立合装1252/1252，真实错误仍有无效编辑清空接头、总预算超限与接触ID冲突。[实证](https://github.com/handlast/vector-world/blob/663c39cccb76d216ce41c5aafd1bc341b1e6b3d4/reviewed-receipts/helium-20261230-0120-b29/INDEPENDENT.md)，精准补原任务三技术参考，不勾完成。
 
 > **00:55 B27/B28**：30切片23回、余7 P2。实际墙角3/3有效，独验发现楼层高度与真实材质继承仍错；[真实独验](https://github.com/handlast/vector-world/blob/61a94df41548c20e9ca0efd5de4208ddc7a3df81/reviewed-receipts/helium-20261230-0050-b27-b28/INDEPENDENT.md)，沿原号精准返修。
