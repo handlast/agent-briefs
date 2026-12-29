@@ -1,3 +1,5 @@
+> 16:48 [成熟三渲二技术依据与玩家监督](batches/helium-cel-shading-art-production-20261229-1642.md)：宏观几何法线和材质微纹解耦、真实彩影与远景配色，沿原号完善验收，无新工具。
+
 > 16:42 [三渲二38项真实接入切片](batches/helium-cel-shading-art-production-20261229-1642.md)：6光照/12材质/5轮廓/6环境/5阴影/4验收；首轮11项，优先实接画面，原20项下钻、不新号、不重复领。
 
 > 16:33 [两批11补丁独验与精准返工](batches/helium-cel-gesture-independent-20261229-1633.md)：220/220原测；R1/R3有限真实前置，R2直入0/35，三渲二7件仍未接实际shader/app。状态与原号不升级。
