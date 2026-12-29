@@ -24,4 +24,3 @@ for(let yaw of [0,.37,Math.PI/2]){
  rows.push({yaw,sourceId:wall.id,courseCount:candidate.courseCount,bodyTop:Math.max(...candidate.units.map(x=>x.yTopM)),candidateChildren:children.length,candidateTriangles:candidateGeom.index.count/3,referenceTriangles:correct.index.count/3,declaredExceedsHost:candidate.exceedsHost,declaredMicroSliver:candidate.hasMicroSliver,samples:samples.map((s,i)=>({...s,referenceHits:a[i],candidateHits:b[i]})),actualBoardStill:p.revision===1&&p.list().length===1});correct.dispose();candidateGeom.dispose();
 }
 console.log(JSON.stringify(rows,null,2));
-
