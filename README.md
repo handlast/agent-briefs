@@ -1,3 +1,5 @@
+> **00:55 B27/B28**：30切片23回、余7 P2。实际墙角3/3有效，独验发现楼层高度与真实材质继承仍错；[真实独验](https://github.com/handlast/vector-world/blob/61a94df41548c20e9ca0efd5de4208ddc7a3df81/reviewed-receipts/helium-20261230-0050-b27-b28/INDEPENDENT.md)，沿原号精准返修。
+
 > **00:48 场景内UI H13/H14**：[UI-01–09细化](batches/helium-ui-contextual-controls-20261230-0048.md)，用户截图参考：紧凑手绘底栏、真实几何控制柄、按需显示、避让、多选与原交互不回归，按原VW与owner执行，不新编号。
 
 > **00:20 B26 阴影/成本独验**：H4/H6返修、H5有限数学前置；575/575，真实假shadow token、旋转缝隙误判、真实成本vs估算差异已沿原号加三一手参考和验收。7/15关卡收到前置。[实证](https://github.com/handlast/vector-world/blob/4018cd3e399c697c8fb9d13f463b0623cd4e18bb/reviewed-receipts/helium-20261230-0020-h4-h6-b26/INDEPENDENT.md)。
