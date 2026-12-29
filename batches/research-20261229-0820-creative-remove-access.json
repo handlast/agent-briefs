@@ -1,0 +1,2486 @@
+[
+  {
+    "size": [
+      1280,
+      800
+    ],
+    "mobile": false,
+    "target": "柜台",
+    "stock": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/柜台",
+      "rev": 7,
+      "depth": 7,
+      "source": "6616297be27e2881dec0093ad25c349582c7f0e2e4d180eeced1b0ff74a60dfc",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "a2896baf1b3fd5c925fc28c67c71b792c5d2c680938bfe54bec359f8f48147bb",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "before": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/柜台",
+      "rev": 8,
+      "depth": 8,
+      "source": "244ec0ed0cd4e2621e89421b68aec86bea1ee3ad91cc6b98ba5fbf5821fef9ee",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "7ca70c5ecb5cf7f21d38a7dad650b7bd987024206c9ab50b8d56dd60b5b39cf0",
+        "561f5569efcc570e78e5c2b1d7622342c2149acf97238581a8fd4f3de2bbfd4c",
+        "4e5d4beb42b873b52e067355b915a88c583ee6a4c8514a0a9e63d0706de71886",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "after": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/柜台",
+      "rev": 8,
+      "depth": 8,
+      "source": "244ec0ed0cd4e2621e89421b68aec86bea1ee3ad91cc6b98ba5fbf5821fef9ee",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "7ca70c5ecb5cf7f21d38a7dad650b7bd987024206c9ab50b8d56dd60b5b39cf0",
+        "561f5569efcc570e78e5c2b1d7622342c2149acf97238581a8fd4f3de2bbfd4c",
+        "4e5d4beb42b873b52e067355b915a88c583ee6a4c8514a0a9e63d0706de71886",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "undo": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/柜台",
+      "rev": 9,
+      "depth": 7,
+      "source": "6616297be27e2881dec0093ad25c349582c7f0e2e4d180eeced1b0ff74a60dfc",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "a2896baf1b3fd5c925fc28c67c71b792c5d2c680938bfe54bec359f8f48147bb",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "isolated": {
+      "same": true,
+      "rejected": [
+        [
+          "stale-rev",
+          true,
+          "Error: STALE_REVISION"
+        ],
+        [
+          "stale-version",
+          true,
+          "Error: STALE_VERSION"
+        ]
+      ],
+      "noWrite": true,
+      "allNeighbors": true,
+      "bEq": true,
+      "oldIds": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "remaining": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面"
+      ],
+      "restoredIds": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "restoredPart": true,
+      "exactOrder": true,
+      "sixBuffersExact": true,
+      "rev": [
+        7,
+        8,
+        9
+      ],
+      "depth": 7,
+      "headExact": true
+    },
+    "appUnchanged": true,
+    "errors": [],
+    "external": []
+  },
+  {
+    "size": [
+      1280,
+      800
+    ],
+    "mobile": false,
+    "target": "背板",
+    "stock": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/背板",
+      "rev": 7,
+      "depth": 7,
+      "source": "6616297be27e2881dec0093ad25c349582c7f0e2e4d180eeced1b0ff74a60dfc",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "a2896baf1b3fd5c925fc28c67c71b792c5d2c680938bfe54bec359f8f48147bb",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "before": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/背板",
+      "rev": 8,
+      "depth": 8,
+      "source": "72213d989e72ce4e0c2a781afe0deb22585ef859737505e2feeb564fbd2d404e",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "d11410c7e50f4d08552f2ffd54177cf6be1f22a8c9a2e19ebf078fddcd33d5a5",
+        "760d6092cc32160a8364cb24a40c08e7aeedb573cfe7d91a2622cd9f3338452f",
+        "dacfba52b3d7f0b1d9b9fdc4b2fd9080bb12e29f9dce2897222becf9b839e122",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "after": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/背板",
+      "rev": 8,
+      "depth": 8,
+      "source": "72213d989e72ce4e0c2a781afe0deb22585ef859737505e2feeb564fbd2d404e",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "d11410c7e50f4d08552f2ffd54177cf6be1f22a8c9a2e19ebf078fddcd33d5a5",
+        "760d6092cc32160a8364cb24a40c08e7aeedb573cfe7d91a2622cd9f3338452f",
+        "dacfba52b3d7f0b1d9b9fdc4b2fd9080bb12e29f9dce2897222becf9b839e122",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "undo": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/背板",
+      "rev": 9,
+      "depth": 7,
+      "source": "6616297be27e2881dec0093ad25c349582c7f0e2e4d180eeced1b0ff74a60dfc",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "a2896baf1b3fd5c925fc28c67c71b792c5d2c680938bfe54bec359f8f48147bb",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "isolated": {
+      "same": true,
+      "rejected": [
+        [
+          "stale-rev",
+          true,
+          "Error: STALE_REVISION"
+        ],
+        [
+          "stale-version",
+          true,
+          "Error: STALE_VERSION"
+        ]
+      ],
+      "noWrite": true,
+      "allNeighbors": true,
+      "bEq": true,
+      "oldIds": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "remaining": [
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "restoredIds": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "restoredPart": true,
+      "exactOrder": true,
+      "sixBuffersExact": true,
+      "rev": [
+        7,
+        8,
+        9
+      ],
+      "depth": 7,
+      "headExact": true
+    },
+    "appUnchanged": true,
+    "errors": [],
+    "external": []
+  },
+  {
+    "size": [
+      430,
+      900
+    ],
+    "mobile": true,
+    "target": "柜台",
+    "stock": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/柜台",
+      "rev": 7,
+      "depth": 7,
+      "source": "6616297be27e2881dec0093ad25c349582c7f0e2e4d180eeced1b0ff74a60dfc",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "a2896baf1b3fd5c925fc28c67c71b792c5d2c680938bfe54bec359f8f48147bb",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "before": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/柜台",
+      "rev": 8,
+      "depth": 8,
+      "source": "244ec0ed0cd4e2621e89421b68aec86bea1ee3ad91cc6b98ba5fbf5821fef9ee",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "7ca70c5ecb5cf7f21d38a7dad650b7bd987024206c9ab50b8d56dd60b5b39cf0",
+        "561f5569efcc570e78e5c2b1d7622342c2149acf97238581a8fd4f3de2bbfd4c",
+        "4e5d4beb42b873b52e067355b915a88c583ee6a4c8514a0a9e63d0706de71886",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "after": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/柜台",
+      "rev": 8,
+      "depth": 8,
+      "source": "244ec0ed0cd4e2621e89421b68aec86bea1ee3ad91cc6b98ba5fbf5821fef9ee",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "7ca70c5ecb5cf7f21d38a7dad650b7bd987024206c9ab50b8d56dd60b5b39cf0",
+        "561f5569efcc570e78e5c2b1d7622342c2149acf97238581a8fd4f3de2bbfd4c",
+        "4e5d4beb42b873b52e067355b915a88c583ee6a4c8514a0a9e63d0706de71886",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "undo": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/柜台",
+      "rev": 9,
+      "depth": 7,
+      "source": "6616297be27e2881dec0093ad25c349582c7f0e2e4d180eeced1b0ff74a60dfc",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "a2896baf1b3fd5c925fc28c67c71b792c5d2c680938bfe54bec359f8f48147bb",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "isolated": {
+      "same": true,
+      "rejected": [
+        [
+          "stale-rev",
+          true,
+          "Error: STALE_REVISION"
+        ],
+        [
+          "stale-version",
+          true,
+          "Error: STALE_VERSION"
+        ]
+      ],
+      "noWrite": true,
+      "allNeighbors": true,
+      "bEq": true,
+      "oldIds": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "remaining": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面"
+      ],
+      "restoredIds": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "restoredPart": true,
+      "exactOrder": true,
+      "sixBuffersExact": true,
+      "rev": [
+        7,
+        8,
+        9
+      ],
+      "depth": 7,
+      "headExact": true
+    },
+    "appUnchanged": true,
+    "errors": [],
+    "external": []
+  },
+  {
+    "size": [
+      360,
+      740
+    ],
+    "mobile": true,
+    "target": "背板",
+    "stock": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/背板",
+      "rev": 7,
+      "depth": 7,
+      "source": "6616297be27e2881dec0093ad25c349582c7f0e2e4d180eeced1b0ff74a60dfc",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "a2896baf1b3fd5c925fc28c67c71b792c5d2c680938bfe54bec359f8f48147bb",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "before": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/背板",
+      "rev": 8,
+      "depth": 8,
+      "source": "72213d989e72ce4e0c2a781afe0deb22585ef859737505e2feeb564fbd2d404e",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "d11410c7e50f4d08552f2ffd54177cf6be1f22a8c9a2e19ebf078fddcd33d5a5",
+        "760d6092cc32160a8364cb24a40c08e7aeedb573cfe7d91a2622cd9f3338452f",
+        "dacfba52b3d7f0b1d9b9fdc4b2fd9080bb12e29f9dce2897222becf9b839e122",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "after": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/背板",
+      "rev": 8,
+      "depth": 8,
+      "source": "72213d989e72ce4e0c2a781afe0deb22585ef859737505e2feeb564fbd2d404e",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "d11410c7e50f4d08552f2ffd54177cf6be1f22a8c9a2e19ebf078fddcd33d5a5",
+        "760d6092cc32160a8364cb24a40c08e7aeedb573cfe7d91a2622cd9f3338452f",
+        "dacfba52b3d7f0b1d9b9fdc4b2fd9080bb12e29f9dce2897222becf9b839e122",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "undo": {
+      "ids": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "selected": "corner/背板",
+      "rev": 9,
+      "depth": 7,
+      "source": "6616297be27e2881dec0093ad25c349582c7f0e2e4d180eeced1b0ff74a60dfc",
+      "geo": [
+        "a8285cb6159e01892934afa84a55acfbed614f69b85281468651aa5f9c4cd0b5",
+        "55ca92e1a375517f29f73bd587951627ad19c845178b2a9a7bbd6eab3ffa1f6d",
+        "b63a9e57abf52ba900e2f881957a0e32c00f089a1d06ba68859c9bf4abbea5cb",
+        "a2896baf1b3fd5c925fc28c67c71b792c5d2c680938bfe54bec359f8f48147bb",
+        "0044cf37671b9c819ca956f45f2b5c05dfc2d8ff2a54074861256f085d74a824",
+        "3766ca9934fce31d7ea39cc580f8e50e513c4f0a03acea5f3075bda694c567da"
+      ],
+      "gl": 0,
+      "audio": 0,
+      "buttons": [
+        [
+          "",
+          ""
+        ],
+        [
+          "sound",
+          ""
+        ],
+        [
+          "material-sound",
+          ""
+        ],
+        [
+          "street",
+          ""
+        ],
+        [
+          "home",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "selected-rotate",
+          "水平拖转\n0°"
+        ],
+        [
+          "selected-tilt",
+          "倾斜\n0°"
+        ],
+        [
+          "handle-x",
+          "宽"
+        ],
+        [
+          "handle-y",
+          "高"
+        ],
+        [
+          "handle-z",
+          "厚"
+        ],
+        [
+          "select-mode",
+          "选择"
+        ],
+        [
+          "add",
+          "墙板"
+        ],
+        [
+          "add-slab",
+          "地/顶板"
+        ],
+        [
+          "add-post",
+          "立柱"
+        ],
+        [
+          "add-beam",
+          "横梁"
+        ],
+        [
+          "add-glass",
+          "玻璃板"
+        ],
+        [
+          "undo",
+          "撤销"
+        ],
+        [
+          "",
+          "原木"
+        ],
+        [
+          "",
+          "陶砖"
+        ],
+        [
+          "",
+          "金属"
+        ],
+        [
+          "",
+          "水泥"
+        ],
+        [
+          "",
+          "玻璃"
+        ],
+        [
+          "rotate",
+          "水平"
+        ],
+        [
+          "tilt",
+          "倾斜"
+        ],
+        [
+          "move-selected",
+          "移动"
+        ]
+      ]
+    },
+    "isolated": {
+      "same": true,
+      "rejected": [
+        [
+          "stale-rev",
+          true,
+          "Error: STALE_REVISION"
+        ],
+        [
+          "stale-version",
+          true,
+          "Error: STALE_VERSION"
+        ]
+      ],
+      "noWrite": true,
+      "allNeighbors": true,
+      "bEq": true,
+      "oldIds": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "remaining": [
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "restoredIds": [
+        "corner/背板",
+        "corner/左柱",
+        "corner/右柱",
+        "corner/顶棚",
+        "corner/檐板",
+        "corner/台面",
+        "corner/柜台"
+      ],
+      "restoredPart": true,
+      "exactOrder": true,
+      "sixBuffersExact": true,
+      "rev": [
+        7,
+        8,
+        9
+      ],
+      "depth": 7,
+      "headExact": true
+    },
+    "appUnchanged": true,
+    "errors": [],
+    "external": []
+  }
+]

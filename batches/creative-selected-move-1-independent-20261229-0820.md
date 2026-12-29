@@ -1,0 +1,3 @@
+# 2026-12-29 08:20｜CREATIVE-SELECTED-MOVE-1 独立验收
+LIMITED_PREVIEW_PASS：R2 d33cdacae8309b52054dc778c1ea2c7d741a9c29 → 13c53c12c42becc8a759a51393c0c955a0031da3。真实已放单件水平移动，原高度、倾角、构法、材料、尺寸和其他件保持，松开一次提交，撤销；不重复播放建造音。原86项校验、13正27代表反、112旧测；根独立正逆再正两次HTML逐字节相同，独立112/112、2桌面/2模拟手机、13桌面反例。实际触屏脚本即时CDP快照曾异步竞争，等待150ms后同一拖拽真实末态一致；Sol 3次真实末次move立即end，最终解算误差约6.3e-8m、不用上一帧，真实边界快速松手拒绝、320×568连续两次移动和两次撤销RGBA恢复，15个底栏按钮中心可命中。详见独立复验与脚本。HTML1535553B SHA256 89bd4af92e59a7df41f7fd6369ccc67be7edaa6cc388de529812cfee91654fb0。
+[归档](https://github.com/handlast/vector-world/tree/0df4e59be6bc8f7cd8055614820430793e796c15/archives/verified-tools/CREATIVE-SELECTED-MOVE-1)；80份文本证据、80 blob精确SHA，分支更新后7关键件读取核对一致。真实手机、GPU、碰撞/承重与组移动、性能仍WAIT；180/636/597原有限状态与认领、P级均不变，未合main。已向所有者交最新HTML；无需重复提交或再发旧版。

@@ -83,3 +83,6 @@ FREE-BUILD-CLOSURE-1已验28/28原/新增与6/6独立交错；实际重入拒绝
 
 ## 2026-12-28 20:35｜Sol 独验返修调度
 **最新增量 REVISE**：E：极端有限溢出拒绝修复保留；真实45°板4×2的AABB空角(2,2)误hit=true、Three Raycaster实际0；不存在hostId/version亦误接受，必须从真实board验证源身份/版本/代际与真实多边形. [复验与返工合同](../batches/helium-material-gridless-rev3-real-consumer-20261228-2035.md)。原有限可用范围保留，不推main；未真消费的范围仍WAIT。
+
+## 2026-12-29 08:20｜最新移动有限通过与单件移除的实际观察
+[单件水平移动独验](../batches/creative-selected-move-1-independent-20261229-0820.md)已在真实创作UI消费，限定离线；不重做。 [单件移除真实入口与6条验收](../batches/research-20261229-0820-creative-remove-access.md)：4个实际软件WebGL2页面没有道具移除控件，Delete/Backspace不写，撤销仅恢复上一步材质；独立真实636.remove/undo与真实6缓冲4/4一致、8次过期版本拒，已有核心可复用。Helium若未领本未完子域，优先做手建单件可撤销移除的有限真实界面/门禁前置，保移动版和旧记录；已领者只追加验收，不重复。原状态PARTIAL/P1、其他依赖及产品main不变。

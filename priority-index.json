@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T07:50:00+08:00",
+  "updated_at": "2026-12-29T08:20:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "86317bd2bdbba5cbec723b7eb4d0f3818653eecf",
+    "briefs_commit": "6d24f9d9c1de214f7cc753802a72fe56918e8d5d",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1621,27 +1621,25 @@
     "status": "OWNER_MANUAL_DISPATCH; no acceptance or priority change"
   },
   "latest_research_dispatch": {
-    "at": "2026-12-29T07:50:00+08:00",
-    "path": "batches/research-20261229-0750-creative-move-access.md",
+    "at": "2026-12-29T08:20:00+08:00",
+    "path": "batches/research-20261229-0820-creative-remove-access.md",
     "source_range": [
-      438,
-      440
+      441,
+      443
     ],
-    "source_total": 440,
+    "source_total": 443,
     "reused_vw": [
-      613,
-      596,
       636,
+      634,
       597,
-      598,
       599,
+      613,
       633,
       635,
       659,
       637,
       638,
-      656,
-      634,
+      180,
       639,
       640,
       424,
@@ -1654,7 +1652,7 @@
     ],
     "new_vw_ids": 0,
     "detail_slices": 6,
-    "status": "ACCEPTANCE_SUPPLEMENT / actual selected-part move is not yet wired; verified isolated core; existing priorities and claims respected"
+    "status": "ACCEPTANCE_SUPPLEMENT / actual selected-part remove not wired, verified isolated core; priority/claims unchanged; bounded Helium prep only if unclaimed"
   },
   "abc_closure_receipt": {
     "at": "2026-12-29T00:30:00+08:00",
@@ -1717,5 +1715,13 @@
     "r2_report": "batches/creative-touch-commit-1-r2-independent-20261229-0710.md",
     "r2_archive": "7c59daecc71edea6a0e4274d9a32476af9116310",
     "scope": "Five specific discrete buttons; not all UI; native devices and production WAIT"
+  },
+  "creative_selected_move_receipt": {
+    "at": "2026-12-29T08:20:00+08:00",
+    "status": "LIMITED_PREVIEW_PASS",
+    "tree": "13c53c12c42becc8a759a51393c0c955a0031da3",
+    "archive": "0df4e59be6bc8f7cd8055614820430793e796c15",
+    "report": "batches/creative-selected-move-1-independent-20261229-0820.md",
+    "scope": "Single selected part horizontal move, original height, no support/collision/native hardware claim."
   }
 }
