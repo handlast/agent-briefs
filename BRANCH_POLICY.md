@@ -1,4 +1,4 @@
-# Vector World｜分支选择与退役登记（2026-12-29 北京时间17:44）
+# Vector World｜分支选择与退役登记（2026-12-30 北京时间03:50）
 本文件是后续开发模型**先读的仓库入口导航**，不是新引擎或生产变更。快照 [branch-inventory-20261229.tsv](branch-inventory-20261229.tsv) 记录28个产品仓分支和精确commit，另任务仓单一main。独立比较基准为产品main c24d267347167d932f0bc8b84139ff7ddfd53852，tree 031f1e56c44b5c59385326641c1f3e8a7841e388；任务仓在本次记录之前是 d07eb7cf9f570f6abe0cc21d5a406eca783c7f29。每次开工必须实查最新头、准确写branch/commit/tree；已有任务明示精确候选基线就按任务重建，绝不凭分支名称或更新时间猜最新版本。
  
 ## 单一入口
@@ -7,11 +7,22 @@
 | 生产游戏或原引擎基线 | handlast/vector-world main；固定实际HEAD SHA | main2.0/任意exp、pilot、test-combined |
 | 任务、研究、当前待办 | handlast/agent-briefs main：README、TODO、priority-index | 把任务仓当游戏源码 |
 | 工具/补丁档案 | vector-world archive/verified-tools，目录 archives/verified-tools / reviewed-receipts；明确证据状态 | 从整条归档分支开生产开发；把只收件归档当已通过 |
-| 当前自由创作/材质真实累计候选 | exact tree 5dd4c1943d799a302a314c49ae98295d1d745831，按[完整累计精确重建包](https://github.com/handlast/vector-world/blob/2da84a6cb545f2123d1ea282c641bb3c88cb582e/source-baselines/creative-material-realism-1-exact/README.md)从产品main固定commit重建真实源码，并核 tree；审查入口 review/creative-material-realism-1 b1b59d037dcdc64c9d44bc849a350d6d7c1b5f13 | 从review取证目录直接开工（其包含patch/HTML/报告，不等于已经应用实际代码）。不能复建则WAIT，不私自换main |
-| 三渲二与连续拖绘当前返修 | [最新任务](batches/helium-cel-gesture-real-consumer-rework-20261229-1720.md) | 起同义研究架构；未验Helium消融/未Sol独验不交Astra |
+| 当前自由创作/材质真实累计候选（仅试玩） | **exact tree 754fd43538a82a850921c900cc053cf67258cbfd**，详见本表下方逐段重建顺序与[当前验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。5dd4c1943...是历史中间树，不再作默认最新候选。 | 从review取证目录或整个archive分支直接开发；误把只含前置的df191e2e等树当作实际玩家版。不能精确复建则WAIT，不私自换main。 |
+| 三渲二、体积感及自由建造当前前置 | [H1–H15 总验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)、[B25P-01–30](batches/helium-b25-prerequisite-parallel-30-20261230-0016.md)、[UI-01–09](batches/helium-ui-contextual-controls-20261230-0048.md) | 不重复领取旧任务；未做Helium真实消融、独立验收，不盲交Astra。 |
 | 旧ABC、美术规则及视觉证据 | 对应review/art与art分支，仅按任务明确依赖或查证使用 | 将历史候选当默认或混合任意多个branch |
 | 开发输出 | 独立工作区和任务专用可逆增量；临时分支需要明确用途/实际基线，提交接受后转入授权归档 | 未批准更新产品main、跨分支盲合并、任意覆盖原提交 |
  
+### 当前玩家候选精确重建顺序（逐段已验的历史链，非新测试）
+以产品 `main c24d267347167d932f0bc8b84139ff7ddfd53852` / tree `031f1e56c44b5c59385326641c1f3e8a7841e388` 的隔离索引起步；按序取每个固定commit目录内原件，不按archive当前HEAD或文件日期猜。每步前校验原件SHA与BASE，应用后 `git write-tree` 核实际TREE；任一不一致停止，不能跳段、用旧review替代或单独覆盖共享入口。
+1. [9片完整主线→Realism精确补丁](https://github.com/handlast/vector-world/blob/2da84a6cb545f2123d1ea282c641bb3c88cb582e/source-baselines/creative-material-realism-1-exact/README.md) → `5dd4c1943d799a302a314c49ae98295d1d745831`。
+2. [REAL-CONSUMER-2 forward.patch](https://github.com/handlast/vector-world/blob/c09545042fc7516a098283929a9fcf65e2a01304/reviewed-receipts/CREATIVE-REAL-CONSUMER-2-20261229-1824-astra/forward.patch) → `be877b9b22679d4e270b4ed8cc42518af0345d64`。
+3. [1836回件原件目录7个0001–0007按序](https://github.com/handlast/vector-world/tree/4a4539bc80fbcc84c548f0f455465535a72e9204/reviewed-receipts/helium-20261229-2002-default-material-edit/original) → `da34bdeb4d674ec84f37944408cbb4d72bb2c499`。
+4. [WASD-1 forward.patch](https://github.com/handlast/vector-world/blob/028e60d9968f8aba8793e9da044fa66e6b607db9/reviewed-receipts/CREATIVE-WASD-1-20261229-2036/forward.patch) → `dd5cc6f670139723b8c4f3823b859bb753e94c07`。
+5. [WASD-LIVE-1 forward.patch](https://github.com/handlast/vector-world/blob/84513a3b96fa7718503cb4e9b84ae19a2373bb4d/reviewed-receipts/CREATIVE-WASD-LIVE-1-20261229-2116/forward.patch) → `75db890fb3a8557430a8454ddfdf7c083a34d8a7`。
+6. [WASD-LIVE-R2 forward.patch](https://github.com/handlast/vector-world/blob/ede73d688a61aa724f50526784997adcbc3b1dc8/reviewed-receipts/CREATIVE-WASD-LIVE-R2-20261229-2122/forward.patch) → `79bb1d5dfa0ee27a29c9c4fd9815f972a6f23017`。
+7. [CRAFT-2 forward.patch](https://github.com/handlast/vector-world/blob/fa015dba370f01df9bb2a0bd6a6e7b91e14319b0/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/forward.patch) → **`754fd43538a82a850921c900cc053cf67258cbfd`**。该增量76894B SHA256 c3cb32af79b5dbadbb06b1e26c3fa35a22196e38bb1727af2bc31864ec91b5fa，旧完整HTML 1671426B SHA8ed1aef426a366210faf0e441e5484d9dedd76115d6d5f07ec937c62c3787ddd。
+以上已逐个重新核原件入口存在；此轮没有重新应用全部补丁。B23–29的真实联合前置树 df191e2ec28d751843dba444d5e42445eab990ad **只能用于复验候选前置**，仍有实际缺陷，禁止替换正式试玩或作为无条件生产起点。原main不变，晚到补丁按回件自报精确基线独立核、重基线兼容后再消费。
+
 ## 清理第一阶段（17:35批准，17:40全部完成）
 对全部28分支实际比较：9个严格祖先（ahead=0），其中main2.0是历史版本基线，第一阶段建议保留；其余8个均经所有者授权、实际SHA与PR复核及GitHub删除状态确认，仅删除branch ref，未删源码/提交。已比较主仓仅开放PR#3，head patches/revise-44-offline-rework 不可删。已删除的精确8条：
 - `exp/material-face-profiles` @ `5a6b030e3736590e9a4c9ec3b6941ab859b7510a`（main已包含，落后50提交）

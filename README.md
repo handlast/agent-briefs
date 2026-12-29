@@ -1,3 +1,5 @@
+> **03:50 晨间合装索引**：核对并修正[分支入口与7段精确重建顺序](BRANCH_POLICY.md)；[现有15关卡→6段验收及Astra准入顺序](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。不新领、不盲合、产品main不动。
+
 > **03:20 H15坡地迁移**：平地5/5真实墙底贴合，±10%地面测试夹具末点差±.399m；当前水平拖绘边界，非现有坡地bug。[独验](https://github.com/handlast/vector-world/blob/a2e36ed0fb04ad333ee2cb37c19e32f2da2cef02/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/independent/h15-slope-0320/INDEPENDENT.md)。区分地形附着路径与玩家自由水平建造，沿原任务补验，不另领。
 
 > **01:50 H7/H8 光照诊断**：真实原手绘GLSL函数54次软件WebGL2读回，0GL错；独立艺术底色非物理灯光、五个反序smoothstep源码边界，[实证](https://github.com/handlast/vector-world/blob/ebcc7d40c3c5b5381d9ef9006cde5519cbe04ad0/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/independent/h7-light-floor-0150/INDEPENDENT.md)，保默认原画风，仅补真实验收，不另领。
