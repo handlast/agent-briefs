@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T10:28:00+08:00",
+  "updated_at": "2026-12-29T10:50:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "2304d29e92251730827daf1e1617d213f42ac345",
+    "briefs_commit": "24edf7142c17aa8289264f58d41d2b13a223f5e2",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1587,6 +1587,17 @@
         "different buffer same ID noop"
       ],
       "status": "REVISE material related; remaining offline original tests passed but pending independent actual consumers",
+      "new_ids": 0
+    },
+    "morning_1050": {
+      "batch": "batches/helium-end-envelope-real-20261229-1050.md",
+      "archive": "8e087357c75d14390d3b8a1629792af9732fbc67",
+      "status": "REVISE end envelope candidate; limited interval metrics retain, actual local contact not verified",
+      "original_group": 6,
+      "patches": 4,
+      "original_test_scenarios": 80,
+      "actual_geometry_cases": 6,
+      "false_contact_cases": 2,
       "new_ids": 0
     }
   },
