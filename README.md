@@ -1,3 +1,5 @@
+> 19:20 [真实手建玻璃像素反例](https://github.com/handlast/vector-world/blob/4950788521506e502a539214ab82706edceb59c4/reviewed-receipts/CREATIVE-REAL-CONSUMER-2-20261229-1824-astra/independent/glass-style-pick-1920/INDEPENDENT.md)：真实手建1片玻璃可拾取/水平移/撤销六缓冲恢复，但原照/暮/夜手绘切换整体近30万像素变化，玻璃贡献6003像素皆0变化；新增两官方资料至原D3/F1/E1/E2验收，不重复派单。
+
 > 18:50 追加：[真实拖移工作量独验](https://github.com/handlast/vector-world/blob/31bcbc291b19bf35f63c848301c3b1696f57ee4c/reviewed-receipts/CREATIVE-REAL-CONSUMER-2-20261229-1824-astra/independent/move-event-cost-1850/INDEPENDENT.md)，小板142子、较密277子各8真实鼠标移动触发8预览几何替换，取消零写；两份3D/浏览器一手资料补同批E1/F2验收，非原生性能结论。20切片及原认领保持，不另派。
 
 > **18:36 Helium 挂起：20项实际画风与编辑收敛**：[最新READY_PREP工作包](batches/helium-creative-default-material-edit-20261229-1836.md)，精确累计be877b9b...；用户要求默认唯一日系治愈风格，五材质自然加工质感、移动/拆除与空场回退，根430×900真实模拟证据已归档。[独证](https://github.com/handlast/vector-world/blob/a10a487a5dfed7beab3cf8ce35cfd4fe6544f83c/reviewed-receipts/CREATIVE-REAL-CONSUMER-2-20261229-1824-astra/independent/mobile-edit-1832/INDEPENDENT.md)。先消融当前过度平滑原因，再按真实五材细化。不新VW号，不重复原领，不改产品main。
