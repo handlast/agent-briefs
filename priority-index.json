@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T11:03:00+08:00",
+  "updated_at": "2026-12-29T11:07:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "98562cb29758eba6e1fb8c2c3d8bbeed4c4dfb8b",
+    "briefs_commit": "0f2af24a045c736de402cf68fb35d0e947543891",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1817,6 +1817,18 @@
     "tests": 186,
     "status": "REVISE / LIMITED DISPLAY-ONLY TRYOUT",
     "actual_independent": "35/35 legal combination; split seed/UV 4/4,3/4; single-color paint; nonintersecting glass 14768 pixels; restore unknown recipe and rollback mutation",
+    "new_ids": 0
+  },
+  "player_feedback_priority": {
+    "batch": "batches/creative-player-feedback-20261229-1107-grain-and-draw.md",
+    "priority": "P0 playable proof with existing P0/P1/P2 scopes; preserve claims and formal tier",
+    "candidate_tree": "5dd4c1943d799a302a314c49ae98295d1d745831",
+    "wood_column_axis": "actual solid 0.28×2.4m x, desired explicit longitudinal",
+    "gesture_actual": "8m real mouse drag ghost invisible, 0 writes",
+    "work_packages": [
+      "M material craft and direction",
+      "G actual trajectory geometry"
+    ],
     "new_ids": 0
   }
 }

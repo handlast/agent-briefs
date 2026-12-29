@@ -1,0 +1,94 @@
+{
+  "postInitial": {
+    "rev": 7,
+    "n": 7,
+    "visible": true,
+    "preview": {
+      "valid": true,
+      "origin": [
+        -4.0000006448276535,
+        -3.0000001737314186
+      ],
+      "w": 0.28,
+      "h": 2.4,
+      "construction": null
+    }
+  },
+  "postPlaced": {
+    "rev": 8,
+    "n": 8,
+    "visible": false,
+    "preview": null
+  },
+  "axis": {
+    "id": "corner/\u7acb\u67f1 8",
+    "role": "wood",
+    "width": 0.28,
+    "height": 2.4,
+    "shape": "solid",
+    "explicit": null,
+    "resolved": "x"
+  },
+  "dragStartWorld": [
+    -4,
+    -2.5
+  ],
+  "dragEndWorld": [
+    4,
+    -2.5
+  ],
+  "ghostBefore": {
+    "rev": 8,
+    "n": 8,
+    "visible": true,
+    "preview": {
+      "valid": true,
+      "origin": [
+        -4.000000589088258,
+        -2.5000005524948996
+      ],
+      "w": 1.8,
+      "h": 1.8,
+      "construction": "runningBond"
+    }
+  },
+  "down": {
+    "rev": 8,
+    "n": 8,
+    "visible": true,
+    "preview": {
+      "valid": true,
+      "origin": [
+        -4.000000589088258,
+        -2.5000005524948996
+      ],
+      "w": 1.8,
+      "h": 1.8,
+      "construction": "runningBond"
+    }
+  },
+  "during": {
+    "rev": 8,
+    "n": 8,
+    "visible": false,
+    "preview": null
+  },
+  "up": {
+    "rev": 8,
+    "n": 8,
+    "visible": true,
+    "preview": {
+      "valid": false,
+      "origin": [
+        -4.272694153073694,
+        -3.3352291358189374
+      ],
+      "w": 1.8,
+      "h": 1.8,
+      "construction": "runningBond"
+    }
+  },
+  "errors": [],
+  "network": [],
+  "gl": 0
+}

@@ -1,3 +1,5 @@
+> 11:07 [玩家两项阻塞实际复现](batches/creative-player-feedback-20261229-1107-grain-and-draw.md)：真实木柱纹轴默认x，真实8m拖绘虚影消失/0写。材质与真轨迹建造两个优先包，不重复新号、不推main。
+
 > 11:03：[Neon 材质联合独立复验](batches/creative-material-realism-1-independent-20261229-1103.md)。24原件/186原+新测试/精确树和HTML复建、35真实组合通过；Sol实证4类缺口，REVISE限定试玩。已发布精准返修、原号不变，main不动。
 
 > 10:50 回执独验：[真实构法接边及端部](batches/helium-end-envelope-real-20261229-1050.md)。6真实件、两砖/水泥缝实际0命中却宣称接触；默认策略3个对照不同，零宽和非有限仍通过，组6 REVISE。原号精准返修，455来源/674任务不变，main不动。
