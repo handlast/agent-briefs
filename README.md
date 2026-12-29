@@ -1,3 +1,5 @@
+> 16:33 [两批11补丁独验与精准返工](batches/helium-cel-gesture-independent-20261229-1633.md)：220/220原测；R1/R3有限真实前置，R2直入0/35，三渲二7件仍未接实际shader/app。状态与原号不升级。
+
 > 16:03 [三渲二六组20细切片](batches/helium-cel-shading-granular-20261229-1603.md)：首轮A1/A2/B1–B5、其余按依赖；每项实际文件/具体正反例/真图交付，M/F/美术原号分工不重领，G并行。原编号/正式状态不变，产品main不动。
 
 > 16:00 [三渲二美术纠偏](batches/creative-cel-shading-direction-20261229-1600.md)：所有者明确手绘动画风格，保留真实构件、材质结构及光影源，限制写实密纹，六项原号增量；[TODO](TODO.md)置于视觉首位。G继续，M/F/美术不重领，不新号。
