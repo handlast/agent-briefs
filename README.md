@@ -1,3 +1,5 @@
+> 16:03 [三渲二六组20细切片](batches/helium-cel-shading-granular-20261229-1603.md)：首轮A1/A2/B1–B5、其余按依赖；每项实际文件/具体正反例/真图交付，M/F/美术原号分工不重领，G并行。原编号/正式状态不变，产品main不动。
+
 > 16:00 [三渲二美术纠偏](batches/creative-cel-shading-direction-20261229-1600.md)：所有者明确手绘动画风格，保留真实构件、材质结构及光影源，限制写实密纹，六项原号增量；[TODO](TODO.md)置于视觉首位。G继续，M/F/美术不重领，不新号。
 
 > 15:55 **[长期待办 TODO](TODO.md)**｜[构件组合反应与自然纹理12切片](batches/helium-contextual-composition-natural-material-20261229-1555.md)：15新回件300/300原测、真裁片15射线精确；真实预算/远墙投影/材质35组合/假证据仍有缺口，限定择优，M/G继续。原编号不增，产品main不动。

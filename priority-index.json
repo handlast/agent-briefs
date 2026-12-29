@@ -1893,5 +1893,23 @@
     ],
     "new_ids": 0,
     "claim_policy": "Existing M/F/art scopes only; no duplicate claim; real same-camera A/B/A; G remains independent."
+  },
+  "cel_shading_granular": {
+    "at": "2026-12-29T16:03:00+08:00",
+    "batch": "batches/helium-cel-shading-granular-20261229-1603.md",
+    "scope": "six groups, 20 concrete work slices across existing IDs",
+    "first": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ],
+    "shared_shader_owner": true,
+    "new_ids": 0,
+    "existing_owner": "M/F/art in place; skip duplicate, same-file changes integrate serially",
+    "dependency": "F1 sample, F2 final actual independent evidence; no competing G work"
   }
 }
