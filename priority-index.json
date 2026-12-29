@@ -1,9 +1,9 @@
 {
   "schema_version": "vw-task-priority-v1",
-  "updated_at": "2026-12-29T11:07:00+08:00",
+  "updated_at": "2026-12-29T11:20:00+08:00",
   "snapshot": {
     "scope": "674 unique registered VW task files",
-    "briefs_commit": "0f2af24a045c736de402cf68fb35d0e947543891",
+    "briefs_commit": "e37105b9ccc208c0c01128de7b49086b1a8a03b4",
     "product_main": "c24d267347167d932f0bc8b84139ff7ddfd53852",
     "status_source": "README.md and individual tasks/*.md; priority never replaces acceptance status"
   },
@@ -1598,6 +1598,16 @@
       "original_test_scenarios": 80,
       "actual_geometry_cases": 6,
       "false_contact_cases": 2,
+      "new_ids": 0
+    },
+    "morning_1120": {
+      "batch": "batches/helium-material-craft-opening-independent-20261229-1120.md",
+      "archive": "7bb618c9e4951d4da3934fe1d41b3fe796f414b2",
+      "received_groups": 2,
+      "patches": 13,
+      "reports": 2,
+      "original_test_scenarios": 260,
+      "status": "REVISE selected actual material and opening defects; remaining standalone prep only",
       "new_ids": 0
     }
   },

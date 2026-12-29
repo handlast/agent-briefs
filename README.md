@@ -1,3 +1,5 @@
+> 11:20 [两批13回件独验与真实金属采样](batches/helium-material-craft-opening-independent-20261229-1120.md)。260原单测通过；真实基色被覆盖、版号复用、旋转墙洞边误命中与假图门禁需返修；3组实际金属采样降噪实证，不是最终美术。原674任务/455来源，main不动。
+
 > 11:07 [玩家两项阻塞实际复现](batches/creative-player-feedback-20261229-1107-grain-and-draw.md)：真实木柱纹轴默认x，真实8m拖绘虚影消失/0写。材质与真轨迹建造两个优先包，不重复新号、不推main。
 
 > 11:03：[Neon 材质联合独立复验](batches/creative-material-realism-1-independent-20261229-1103.md)。24原件/186原+新测试/精确树和HTML复建、35真实组合通过；Sol实证4类缺口，REVISE限定试玩。已发布精准返修、原号不变，main不动。

@@ -77,3 +77,7 @@ PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；share
 
 ## 2026-12-29 10:20｜真实同色材质光照和独立饰面
 [三源、六件真实软件WebGL2测量与接口反例](../batches/research-20261229-1020-creative-finish-response.md)。沿本号当前边界追加真实材质差异及饰面/基材/构法分离验收，旧范围和反例保持，未支持仍WAIT；Helium仅独立准备，Neon联合范围保留。无新VW号、无重复认领或状态升级，不改产品main。
+
+
+## 2026-12-29 11:20｜回执真实消费返工与材料采样实证
+[两批真实复验](../batches/helium-material-craft-opening-independent-20261229-1120.md)：真实锁定砖6/8视觉尺寸缩短、非有限template仍接受；真实自定义基色被目录色覆盖。沿原号现有负责范围及依赖，保持旧优先级/状态/认领；无重复领取，不把原型当已接入，不推产品main。

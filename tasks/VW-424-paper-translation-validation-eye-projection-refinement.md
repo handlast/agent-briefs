@@ -26,3 +26,7 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 - [替换候选PR #3](https://github.com/handlast/vector-world/pull/3)，head `218dec9e3306d1460468eb0c879743143a762e69`；该任务独立SHA/bytes/候选tree/新增文件manifest精确核对。
 - 360真实Node眼睛记录仍可整体改id=99/draw=999/scene=fake_scene，VERIFIED_LOSSLESS 360，无拒绝，只有页内一致性而非真实帧绑定。
 - 保留已修正功能、维持P0/REVISE；离线范围，GPU/实战WAIT_INPUT。不合入，不自动重新派发。
+
+
+## 2026-12-29 11:20｜回执真实消费返工与材料采样实证
+[两批真实复验](../batches/helium-material-craft-opening-independent-20261229-1120.md)：凭空10项元数据、假pairings/布尔pixels通过，必须实际采集与真实独立A2。沿原号现有负责范围及依赖，保持旧优先级/状态/认领；无重复领取，不把原型当已接入，不推产品main。

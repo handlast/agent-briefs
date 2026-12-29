@@ -58,3 +58,7 @@ D/E/F实际复跑见[独立报告](../batches/helium-def-independent-review-2026
 
 ## 19:13｜第四版真操作验收和本轮玩家反馈
 [反馈候选及下一步](../batches/creative-feedback-1-real-touch-animation-audio-20261228-1913.md)。原有精确有限范围保留；用户要求自由旋转/可浏览的构件类型，现有独立原事务与工具接入，两个增量在途不重领，未完仍WAIT。产品main不动。
+
+
+## 2026-12-29 11:20｜回执真实消费返工与材料采样实证
+[两批真实复验](../batches/helium-material-craft-opening-independent-20261229-1120.md)：凭空10项元数据、假pairings/布尔pixels通过，必须实际采集与真实独立A2。沿原号现有负责范围及依赖，保持旧优先级/状态/认领；无重复领取，不把原型当已接入，不推产品main。
