@@ -72,3 +72,8 @@
 
 ## 17:55 在途接续
 17:53 Astra Fast Ultra限额终止，5个源文件WIP已独立归档，正逆精确 5dd4c1943...→2ee4848186eac5d6f4d38fa90efba022f2058072→5dd4...；仅4mjs语法检查，实际app/着色器未接，不能宣布拖绘和三渲二通过。[检查点](https://github.com/handlast/vector-world/blob/487ce92bfb45911d9c6f2d77ba4a91caf8093433/reviewed-receipts/CREATIVE-REAL-CONSUMER-2-20261229-1753-interrupted/CHECKPOINT.md)。17:55所有者批准自然刷新后同一Astra用High Standard续做，从已保存检查点继续，不重领，不更新产品main。白天50%保留仅限距刷新超过30分钟；实际刷新前30分钟自动排有用任务。
+
+
+## 18:03真实回件指导Astra续接
+17:58 Helium首次用累计真树交1744六补丁；独验116/116，实际G02 1225拒、G04正确yaw横偏.06、M03真实y、三渲二实际shader已修改；但真G05默认scope失败，正确prefix后8m墙范围[-4,4]非[0,8]；L两段两事务、单撤仍1；既有980后新增245错误提交，真实bake拒。2×2消融仍硬写结论。实际UI未接、着色器需真实渲染验收。 [独验](https://github.com/handlast/vector-world/blob/31fc82e7d07c900e469b27cc0eb7b1701d166b50/reviewed-receipts/helium-20261229-1758-real-consumer/INDEPENDENT.md)。续跑Astra按已存WIP与1744实用部分择优整合，render重叠不盲apply；不重复造工具，不改产品main。
+实际修复：使用真实scope生成ID；origin取两端中心；保持yawRad=atan2(-dz,dx)；DP保真实回走语义；真实同一board读取既有children，先完整预检，再原子batch commit，单撤全部；验错scope/stale版本/既有980+245/两段L撤销。M真实shader的宏光阶由Ng而非N；图中仍要保阴影和材质，Astra的真实setter及UI与1744 shader协调使用同一模式状态，真正同机位与真实B-X/2×2消融。已通过的G02 count、正负yaw和元数据读取不重做。
