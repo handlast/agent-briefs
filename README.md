@@ -1,3 +1,5 @@
+> **23:13 CRAFT-2 联合候选有限通过**：当前精确玩家TREE `754fd43538a82a850921c900cc053cf67258cbfd`，根515测试、23真实画面SHA一致、实际三木饰面/玻璃/拖移和W+连绘。**美术与体积感未通过**，用户已收新HTML；[精确增量与28原件归档](https://github.com/handlast/vector-world/tree/fa015dba370f01df9bb2a0bd6a6e7b91e14319b0/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305)。main不动。H1–H15全挂，等待Helium前置。
+
 > **23:08［15项可玩Demo验收总表］**：[Helium 前置 (H1–H15)](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。8项体积感已挂，新增7项原编号协调覆盖几何组合、自动门窗、屋顶、手感和独立小屋闭环。已有领取复用；Astra只封装实际通过的增量；不直接改main。
 
 > **22:59 Helium 前置任务**：[8个体积感细切片](batches/helium-volume-craft-prep-20261229-2259.md)；仅新几何/接触/稳定差异与参考验收，复用原号，无重复领取。当前 Astra 只做已返回B21/B22的封装与实际独验。
