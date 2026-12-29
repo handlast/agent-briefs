@@ -1,3 +1,5 @@
+> 15:38 [P012下一批体验优先队列](batches/helium-p012-playability-priority-20261229-1538.md)：10个既有编号（P0 424/488，P1 603/569/612/299/306，P2 474/477/614），五组真实证据。已有认领仅补缺口，不抢M/G；P2人工。674任务、455来源、产品main不变。
+
 > 14:50 [轨迹建造前置4件真实独验与研究](batches/helium-gesture-prerequisite-independent-20261229-1450.md)：4/4精确树和逆向、80/80原测；真实8m采样依赖、35合法构法仅3支持、旋转墙错层洞误判，4件REVISE，不当做可玩，附9原号。main不动。
 
 > 12:50 [工艺s2真实砌筑开洞独验](batches/helium-course-real-cut-independent-20261229-1250.md)：三墙旋转实际15射线9个误空，整行裁洞与顶部.11m余量漏失，s2 REVISE，附原任务，不计新回件；原main不动。

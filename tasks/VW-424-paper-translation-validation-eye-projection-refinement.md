@@ -30,3 +30,7 @@ Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr (2021), 
 
 ## 2026-12-29 11:20｜回执真实消费返工与材料采样实证
 [两批真实复验](../batches/helium-material-craft-opening-independent-20261229-1120.md)：凭空10项元数据、假pairings/布尔pixels通过，必须实际采集与真实独立A2。沿原号现有负责范围及依赖，保持旧优先级/状态/认领；无重复领取，不把原型当已接入，不推产品main。
+
+
+## 2026-12-29 15:38｜玩家体验原号优先队列
+[具体证据、范围与验收](../batches/helium-p012-playability-priority-20261229-1538.md)。保留原状态/P级/既有负责人；只在真实输入明确且无人领时领取，已领取增量转原负责人，P2人工；不重复M材质/G拖绘、共用验收器，不改产品main。

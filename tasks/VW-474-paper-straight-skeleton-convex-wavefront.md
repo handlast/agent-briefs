@@ -24,3 +24,7 @@ Aichholzer、Aurenhammer、Alberts、Gärtner（1995），*A Novel Type of Skele
 
 ## 2026-12-29 03:20 真实旋转反例（P3→P2，仅用户手动选择）
 24组真实闭合墙→实际候选三角输出，所有旧verify自称valid但长方转角丢屋脊/坡度、0.4m檐口被忽略，见[24组原件及精准验收](../batches/research-20261229-0320-roof-rotation-local-geometry.md)。原有验收与认领状态不变，E组473/479/480已有返工；不重领、不重写整套工具。按该路径的局部实际输入/独立几何验收补充，缺真实消费者则WAIT_INPUT。
+
+
+## 2026-12-29 15:38｜玩家体验原号优先队列
+[具体证据、范围与验收](../batches/helium-p012-playability-priority-20261229-1538.md)。保留原状态/P级/既有负责人；只在真实输入明确且无人领时领取，已领取增量转原负责人，P2人工；不重复M材质/G拖绘、共用验收器，不改产品main。

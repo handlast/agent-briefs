@@ -1840,5 +1840,27 @@
       "G actual trajectory geometry"
     ],
     "new_ids": 0
+  },
+  "playability_priority_1538": {
+    "batch": "batches/helium-p012-playability-priority-20261229-1538.md",
+    "at": "2026-12-29T15:38:00+08:00",
+    "P0": [
+      424,
+      488
+    ],
+    "P1": [
+      603,
+      569,
+      612,
+      299,
+      306
+    ],
+    "P2": [
+      474,
+      477,
+      614
+    ],
+    "new_ids": 0,
+    "claim_policy": "Existing claimant continues; manual P2, no high model launch, no overlap M/G; prerequisite/actual evidence before claim."
   }
 }
