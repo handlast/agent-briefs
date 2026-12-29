@@ -1,0 +1,317 @@
+{
+  "rows": [
+    {
+      "requested": [
+        3.3,
+        -1.4
+      ],
+      "valid": true,
+      "origin": [
+        3.3000000686983157,
+        -1.4000004536965687
+      ],
+      "baseY": 0.18,
+      "support": {
+        "kind": "platform",
+        "id": "platform",
+        "topY": 0.18
+      },
+      "visible": 1025,
+      "hidden": 0,
+      "occluders": {},
+      "hiddenColored": 0,
+      "hiddenDepthEqual": 0,
+      "visibleColored": 1025,
+      "visibleDepthSame": 1025,
+      "aba": true,
+      "depthTest": false,
+      "depthWrite": false,
+      "gl": 0
+    },
+    {
+      "requested": [
+        3.6,
+        0.6
+      ],
+      "valid": true,
+      "origin": [
+        3.5999998389158043,
+        0.599999818930292
+      ],
+      "baseY": 0.18,
+      "support": {
+        "kind": "platform",
+        "id": "platform",
+        "topY": 0.18
+      },
+      "visible": 1569,
+      "hidden": 0,
+      "occluders": {},
+      "hiddenColored": 0,
+      "hiddenDepthEqual": 0,
+      "visibleColored": 1569,
+      "visibleDepthSame": 1569,
+      "aba": true,
+      "depthTest": false,
+      "depthWrite": false,
+      "gl": 0
+    },
+    {
+      "requested": [
+        -2.5,
+        -2.2
+      ],
+      "valid": false,
+      "origin": [
+        -2.5000002287505154,
+        -2.199999872970066
+      ],
+      "baseY": 0.18,
+      "support": null,
+      "visible": 62,
+      "hidden": 289,
+      "occluders": {
+        "corner/台面": 2,
+        "corner/背板": 154,
+        "corner/檐板": 85,
+        "corner/顶棚": 48
+      },
+      "hiddenColored": 288,
+      "hiddenDepthEqual": 289,
+      "visibleColored": 62,
+      "visibleDepthSame": 62,
+      "aba": true,
+      "depthTest": false,
+      "depthWrite": false,
+      "gl": 0
+    },
+    {
+      "requested": [
+        -1.9,
+        -2.5
+      ],
+      "valid": false,
+      "origin": [
+        -1.9000005464908467,
+        -2.5000003315311012
+      ],
+      "baseY": 0.18,
+      "support": null,
+      "visible": 0,
+      "hidden": 360,
+      "occluders": {
+        "corner/背板": 203,
+        "corner/檐板": 92,
+        "corner/顶棚": 65
+      },
+      "hiddenColored": 360,
+      "hiddenDepthEqual": 360,
+      "visibleColored": 0,
+      "visibleDepthSame": 0,
+      "aba": true,
+      "depthTest": false,
+      "depthWrite": false,
+      "gl": 0
+    },
+    {
+      "requested": [
+        -2.7,
+        0
+      ],
+      "valid": true,
+      "origin": [
+        -2.699999806288843,
+        2.5165898698276123e-08
+      ],
+      "baseY": 0.18,
+      "support": {
+        "kind": "platform",
+        "id": "platform",
+        "topY": 0.18
+      },
+      "visible": 254,
+      "hidden": 148,
+      "occluders": {
+        "corner/柜台": 32,
+        "corner/左柱": 63,
+        "corner/台面": 53
+      },
+      "hiddenColored": 148,
+      "hiddenDepthEqual": 147,
+      "visibleColored": 254,
+      "visibleDepthSame": 254,
+      "aba": true,
+      "depthTest": false,
+      "depthWrite": false,
+      "gl": 0
+    },
+    {
+      "requested": [
+        -1.9,
+        1.5
+      ],
+      "valid": true,
+      "origin": [
+        -1.9000001839039315,
+        1.500000033781527
+      ],
+      "baseY": 0.18,
+      "support": {
+        "kind": "platform",
+        "id": "platform",
+        "topY": 0.18
+      },
+      "visible": 518,
+      "hidden": 0,
+      "occluders": {},
+      "hiddenColored": 0,
+      "hiddenDepthEqual": 0,
+      "visibleColored": 518,
+      "visibleDepthSame": 518,
+      "aba": true,
+      "depthTest": false,
+      "depthWrite": false,
+      "gl": 0
+    },
+    {
+      "requested": [
+        0,
+        -2.5
+      ],
+      "valid": false,
+      "origin": [
+        -4.995331615020859e-08,
+        -2.4999996418761317
+      ],
+      "baseY": 0.18,
+      "support": null,
+      "visible": 13,
+      "hidden": 474,
+      "occluders": {
+        "corner/背板": 321,
+        "corner/右柱": 57,
+        "corner/檐板": 44,
+        "corner/顶棚": 52
+      },
+      "hiddenColored": 474,
+      "hiddenDepthEqual": 474,
+      "visibleColored": 13,
+      "visibleDepthSame": 13,
+      "aba": true,
+      "depthTest": false,
+      "depthWrite": false,
+      "gl": 0
+    },
+    {
+      "requested": [
+        1.9,
+        -1.65
+      ],
+      "valid": true,
+      "origin": [
+        1.899999730936377,
+        -1.6499999542333494
+      ],
+      "baseY": 0.18,
+      "support": {
+        "kind": "platform",
+        "id": "platform",
+        "topY": 0.18
+      },
+      "visible": 628,
+      "hidden": 116,
+      "occluders": {
+        "corner/背板": 116
+      },
+      "hiddenColored": 115,
+      "hiddenDepthEqual": 116,
+      "visibleColored": 628,
+      "visibleDepthSame": 626,
+      "aba": true,
+      "depthTest": false,
+      "depthWrite": false,
+      "gl": 0
+    },
+    {
+      "requested": [
+        1.8,
+        0.0
+      ],
+      "valid": true,
+      "origin": [
+        1.8000000709962185,
+        -2.1658602822327566e-07
+      ],
+      "baseY": 0.18,
+      "support": {
+        "kind": "platform",
+        "id": "platform",
+        "topY": 0.18
+      },
+      "visible": 741,
+      "hidden": 179,
+      "occluders": {
+        "corner/右柱": 118,
+        "corner/柜台": 6,
+        "corner/台面": 55
+      },
+      "hiddenColored": 179,
+      "hiddenDepthEqual": 179,
+      "visibleColored": 741,
+      "visibleDepthSame": 741,
+      "aba": true,
+      "depthTest": false,
+      "depthWrite": false,
+      "gl": 0
+    }
+  ],
+  "actions": [
+    {
+      "requested": [
+        -1.9,
+        -2.5
+      ],
+      "expectedValid": false,
+      "actualValid": false,
+      "revBefore": 7,
+      "revAfter": 7,
+      "countBefore": 7,
+      "countAfter": 7,
+      "exactPreviewPart": false,
+      "noWrite": true
+    },
+    {
+      "requested": [
+        -2.7,
+        0
+      ],
+      "expectedValid": true,
+      "actualValid": true,
+      "revBefore": 7,
+      "revAfter": 8,
+      "countBefore": 7,
+      "countAfter": 8,
+      "exactPreviewPart": true,
+      "noWrite": false,
+      "undoRecordsExact": true
+    },
+    {
+      "requested": [
+        1.9,
+        -1.65
+      ],
+      "expectedValid": true,
+      "actualValid": true,
+      "revBefore": 9,
+      "revAfter": 10,
+      "countBefore": 7,
+      "countAfter": 8,
+      "exactPreviewPart": true,
+      "noWrite": false,
+      "undoRecordsExact": true
+    }
+  ],
+  "unchanged": true,
+  "errors": [],
+  "external": []
+}
