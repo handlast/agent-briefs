@@ -1,3 +1,5 @@
+> 17:53 Astra Fast Ultra限额终止，5个源文件WIP已独立归档，正逆精确 5dd4c1943...→2ee4848186eac5d6f4d38fa90efba022f2058072→5dd4...；仅4mjs语法检查，实际app/着色器未接，不能宣布拖绘和三渲二通过。[检查点](https://github.com/handlast/vector-world/blob/487ce92bfb45911d9c6f2d77ba4a91caf8093433/reviewed-receipts/CREATIVE-REAL-CONSUMER-2-20261229-1753-interrupted/CHECKPOINT.md)。17:55所有者批准自然刷新后同一Astra用High Standard续做，从已保存检查点继续，不重领，不更新产品main。白天50%保留仅限距刷新超过30分钟；实际刷新前30分钟自动排有用任务。
+
 > **17:44 最新精确源码入口**：[CREATIVE-MATERIAL-REALISM-1 完整累计重建](https://github.com/handlast/vector-world/blob/2da84a6cb545f2123d1ea282c641bb3c88cb582e/source-baselines/creative-material-realism-1-exact/README.md)。1,613,627B、9分片逐哈希核验，main→5dd4c1943...正反精确；不用新增分支。17:40已清仓28→20，8个历史已合并分支仅删引用；[分支导航](BRANCH_POLICY.md)。[1720回件独验](https://github.com/handlast/vector-world/blob/2da84a6cb545f2123d1ea282c641bb3c88cb582e/reviewed-receipts/helium-20261229-1737-cel-gesture-fixes/INDEPENDENT.md)：120/120，真实35/35、175砖四采样一致，斜向墙/预算/实际木轴/编译仍有反例；沿原批实际接入/消融，不升任务状态。
 
 > **开发入口：先读 [BRANCH_POLICY.md](BRANCH_POLICY.md)**，固定实际源码 commit/tree；归档、review、旧 exp/pilot 不是默认工作分支。已记录28条远端引用和清理候选。
