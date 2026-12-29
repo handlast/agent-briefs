@@ -1,3 +1,5 @@
+> **21:22 最新可玩候选：CREATIVE-WASD-LIVE R2（LIMITED_PLAYABLE / OWNER_RETEST）**。用户实机发现镜头与连绘互斥及“最短一段5厘米·未提交”；目前已改为同步鼠键与8m/s、短内折修复，真实浏览器急转/快速尾段/二笔/闭合圆和撤销通过，根353/353回归。候选树 `79bb1d5dfa0ee27a29c9c4fd9815f972a6f23017`；[精确正逆补丁、实证及回归](https://github.com/handlast/vector-world/tree/ede73d688a61aa724f50526784997adcbc3b1dc8/reviewed-receipts/CREATIVE-WASD-LIVE-R2-20261229-2122)。已交实际HTML，真实人手/移动设备/GPU仍待确认。旧20:36验收互斥结论被实际用户推翻，不能作为完成依据。当前TODO 26未完、7有限；下一步[真实墙接角](batches/helium-contextual-composition-natural-material-20261229-1555.md)与原材质四项返工。产品main不动。
+
 > 20:36 WASD最低切片实际通过，[独立验收](https://github.com/handlast/vector-world/blob/028e60d9968f8aba8793e9da044fa66e6b607db9/reviewed-receipts/CREATIVE-WASD-1-20261229-2036/INDEPENDENT.md)：da34bdeb→dd5cc6f6→原树→再正，327/327，真实W/A/S/D、斜向、停止Esc、菜单/输入不抢，触屏画墙中W不移动相机、删/撤六缓冲精确；已给用户HTML。不是完整FPS或第一人称角色，真实硬件手感WAIT。
 
 > 20:27：用户实际试玩要求首先接WASD镜头；VW-680由P1升P0，[真实源码与Tiny Glade官方宣传对照](batches/creative-wasd-p0-20261229-2027.md)。本地独立候选在途，Helium继续四项材质返工，不重领。待办20主要+5细化共25未勾、7有限成果。
