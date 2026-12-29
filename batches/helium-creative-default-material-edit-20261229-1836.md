@@ -42,3 +42,9 @@ A/B/C/D修改同一shader须单一负责人有序合并，E为独立真实操作
 - A1/F1 默认风格必须在全新启动（没有调试脚本切换）、同一五材裁切、晴日/暮/夜逐次真画面验证。paintedSurface 当前 amount=.86*(1-uNight*.88)，全夜 .1032；天空手绘分支 uNight<.92 才启。仅mode flag正确不足以证明夜间仍是日系手绘，不等同所有赛璐璐效果消失。固定曝光、相机、选择状态，单列平台和实际透明片。原版仍开发者诊断，仅一个玩家默认样式。
 - E1/F2 真实 selected_move.mjs:106 每次被接受的不同坐标都从 board.list 重新烘焙全部手建部分，调用 onPreviewDisplay/syncDisplayGlass；若直接操作手柄只复用旧路径，复杂场景可能卡顿，尚无实测性能结论。以同一真实短拖动、相同相机与机器，对比小板及较密集板（在256预览/1024全局预算内），采集pointer事件数、实际预览bake数、实际frame/CPU时间、最终up位置所有权和cancel零写。只有实测过重才借现有 stroke_input:133 requestAnimationFrame合并，避免漏最后一点、不为优化而重写编译器。模拟触屏与真机分开。
 以上为同批验收补充，不要求新补丁或新认领，已有Helium返回前后均以实际拍摄/计数为准，源码观察不是浏览器通过。
+
+
+## 18:50 实际移动消费者工作量（E1/F2 非重复验收）
+[根真实软件WebGL2探针](https://github.com/handlast/vector-world/blob/31bcbc291b19bf35f63c848301c3b1696f57ee4c/reviewed-receipts/CREATIVE-REAL-CONSUMER-2-20261229-1824-astra/independent/move-event-cost-1850/INDEPENDENT.md)：实际鼠标连续8独立移动坐标，小板8父件/142子、密板9父件/277子均生成8次非权威预览全板几何替换；两次各仅提交1revision，密板取消9坐标8preview、revision11不变且6缓冲一致。探针集中setter观察，确实是现有selected_move:106整板预览，不是模拟构建器。两次放置尝试被拒/退出，密板仅277子；由于视角/软件GPU/工具调度不同，原始frame interval不作为密度导致卡顿的因果基准、不得冒充原生性能。
+- [Chrome Aligned input events](https://developer.chrome.com/blog/aligning-input-events/)（Chrome 60 开发者技术文）区别连续输入帧对齐与离散结束事件顺序；[Build with Chrome 实际3D项目](https://web.dev/case-studies/buildwithchrome) 采用缓存真实指针输入、帧回调更新3D。两源在当前已查README未见相同链接，补充既有W3C与性能研究，不增任务号、不要求再做一个调度器。
+- 真实直接操作移动优先复用现有 stroke_input 的帧采样，只有实测一帧多次烘焙或明显阻塞才改；单件移动可用最新合法坐标，连绘保全部有效弯折样本。释放时同步消费末样本并确认一次事务；Escape/多点/失焦须撤回临时几何，源六缓冲/rev/音效零变。下一轮Sol在实际新HTML同一机位、同宿主和真正密度近1024预算内对照；本轮不重复派Helium、不增新工具、不改main。
