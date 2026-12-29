@@ -1,3 +1,5 @@
+> 14:50 [轨迹建造前置4件真实独验与研究](batches/helium-gesture-prerequisite-independent-20261229-1450.md)：4/4精确树和逆向、80/80原测；真实8m采样依赖、35合法构法仅3支持、旋转墙错层洞误判，4件REVISE，不当做可玩，附9原号。main不动。
+
 > 12:50 [工艺s2真实砌筑开洞独验](batches/helium-course-real-cut-independent-20261229-1250.md)：三墙旋转实际15射线9个误空，整行裁洞与顶部.11m余量漏失，s2 REVISE，附原任务，不计新回件；原main不动。
 
 > 12:20 [真实拖绘多段预算](batches/research-20261229-1220-gesture-budget-real.md)：70单段/50四边实际烘焙检查，3个单段均合法但联合超限反例；复用G包与原子预检，不放宽限额、不冒充已实现拖绘。main不动。

@@ -31,3 +31,6 @@ Umut A. Acar, Guy E. Blelloch, Matthias Blume, Robert Harper, Kanat Tangwongsan 
 
 ## 2026-12-29 12:20｜G包真实多段预算
 [真实端口矩阵与联合反例](../batches/research-20261229-1220-gesture-budget-real.md)。实际单段合法而六段8m砖1050子、五段1225子、已有90加980均超1024；须整组真实预算、单次原子确认/撤销，不能部分提交、删真件或放宽限额。沿原编号边界与已领G包，保留旧P级、状态和认领，不新增工具，不推产品main。
+
+## 2026-12-29 14:50｜10:05 G前置真实独验 REVISE
+[新回件独验及三个一手研究补充](../batches/helium-gesture-prerequisite-independent-20261229-1450.md)：同8m直线取样造成175/240/800真实子件、161点拒；真35合法构法仅3被支持且草稿不是真源；两旋转墙洞失败、错层地面路径误挖；原gate仍valid。沿本号原范围修R1–R4，不新编号/新工具、不重领或更改状态优先级，不推产品main。
