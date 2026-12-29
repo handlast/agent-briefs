@@ -1911,5 +1911,21 @@
     "new_ids": 0,
     "existing_owner": "M/F/art in place; skip duplicate, same-file changes integrate serially",
     "dependency": "F1 sample, F2 final actual independent evidence; no competing G work"
+  },
+  "creative_default_material_edit_1836": {
+    "at": "2026-12-29T18:36:00+08:00",
+    "batch": "batches/helium-creative-default-material-edit-20261229-1836.md",
+    "state": "READY_PREP",
+    "baseTree": "be877b9b22679d4e270b4ed8cc42518af0345d64",
+    "sourceArchive": "c09545042fc7516a098283929a9fcf65e2a01304",
+    "evidenceArchive": "a10a487a5dfed7beab3cf8ce35cfd4fe6544f83c",
+    "scope": "20 concrete acceptance slices in six work packages, actual source only",
+    "priorities": {
+      "P0": "default style + real place/selection/move/remove",
+      "P1": "five material craft & color structure",
+      "P2": "joint real ablation and cost"
+    },
+    "new_ids": 0,
+    "claim_policy": "Helium first; existing IDs and owners, no duplicate claims; no product main change"
   }
 }
