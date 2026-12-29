@@ -1961,11 +1961,16 @@
     }
   },
   "creative_wasd_p0_2027": {
-    "state": "IN_PROGRESS",
+    "state": "LIMITED_PLAYABLE_PASS",
     "task": 680,
     "baseTree": "da34bdeb4d674ec84f37944408cbb4d72bb2c499",
     "scope": "camera only via existing OrbitControls; no geometry writes; no competing Helium material work",
     "batch": "batches/creative-wasd-p0-20261229-2027.md",
-    "new_ids": 0
+    "new_ids": 0,
+    "candidateTree": "dd5cc6f670139723b8c4f3823b859bb753e94c07",
+    "archive": "028e60d9968f8aba8793e9da044fa66e6b607db9",
+    "verified": "327/327; actual desktop directions, input guards, gesture and edit; root simulated touch",
+    "wait": "Full FPS, avatar, native devices, user feedback",
+    "claim_policy": "WASD slice complete; do not duplicate. Other VW-680 scope still open. Material four followups remain separate."
   }
 }

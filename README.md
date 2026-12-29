@@ -1,3 +1,5 @@
+> 20:36 WASD最低切片实际通过，[独立验收](https://github.com/handlast/vector-world/blob/028e60d9968f8aba8793e9da044fa66e6b607db9/reviewed-receipts/CREATIVE-WASD-1-20261229-2036/INDEPENDENT.md)：da34bdeb→dd5cc6f6→原树→再正，327/327，真实W/A/S/D、斜向、停止Esc、菜单/输入不抢，触屏画墙中W不移动相机、删/撤六缓冲精确；已给用户HTML。不是完整FPS或第一人称角色，真实硬件手感WAIT。
+
 > 20:27：用户实际试玩要求首先接WASD镜头；VW-680由P1升P0，[真实源码与Tiny Glade官方宣传对照](batches/creative-wasd-p0-20261229-2027.md)。本地独立候选在途，Helium继续四项材质返工，不重领。待办20主要+5细化共25未勾、7有限成果。
 
 > 20:02 回件，[独立验收](https://github.com/handlast/vector-world/blob/4a4539bc80fbcc84c548f0f455465535a72e9204/reviewed-receipts/helium-20261229-2002-default-material-edit/INDEPENDENT.md)：7补丁8原件，292/292（原155+新137）、正逆树精确。真实默认手绘/桌面逐件拆除→空场→撤销→再建、模拟触屏新直接移动/删除/撤销通过；木材局部切端三组4/6面错、第三饰面真实入口不可达、三档真实手建玻璃6003px均无画风变化，继续返工，不勾完整美术待办。候选da34bdeb，不推产品main。

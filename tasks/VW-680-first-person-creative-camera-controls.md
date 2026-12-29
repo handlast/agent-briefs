@@ -36,3 +36,8 @@
 
 ## 2026-12-29 20:27｜P0 WASD即用镜头
 [真实接口、官方宣传与最低验收](../batches/creative-wasd-p0-20261229-2027.md)。先实现自由创作视角平移，真实当前da34候选，其他第一人称/角色/指针锁仍待后续，不重复认领。此切片独立worker在途；其余材质返工由Helium原任务继续。用户明确WASD第一优先，不开昂贵模型或修改产品main。
+
+
+## 20:36｜WASD最低切片：LIMITED_PLAYABLE_PASS
+20:36 WASD最低切片实际通过，[独立验收](https://github.com/handlast/vector-world/blob/028e60d9968f8aba8793e9da044fa66e6b607db9/reviewed-receipts/CREATIVE-WASD-1-20261229-2036/INDEPENDENT.md)：da34bdeb→dd5cc6f6→原树→再正，327/327，真实W/A/S/D、斜向、停止Esc、菜单/输入不抢，触屏画墙中W不移动相机、删/撤六缓冲精确；已给用户HTML。不是完整FPS或第一人称角色，真实硬件手感WAIT。
+整个VW-680继续P0但不重复派已验WASD；完整FPS、鼠模型、锁鼠/用户真机验证另依现有任务。
