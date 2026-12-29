@@ -28,3 +28,12 @@
 ## 统一返回与调度
 Helium 先分解独立真前置，各切片可并行纯算法与可复现探针，任何同一消费者/同一shader必须有序衔接。独立≥8正/12反，联合≥6正/8反，历史真实失败先复现；必须给精确BASE/TREE/原件正逆、SHA、命令和真实消费者证据，不把一条测试通过等同玩家体验。独立补丁、明确已验/REVISE/WAIT状态，先消融，再Sol验真、Astra合装。只实际新缺口新增工作，不重复原任务或重领正在返修的内容，任务数和实际补丁数不同。
 23:13 CRAFT-2 有限实际累计候选已独验及留档：[实证](https://github.com/handlast/vector-world/blob/fa015dba370f01df9bb2a0bd6a6e7b91e14319b0/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/INDEPENDENT.md)。从精确 R2 79bb1d5dfa0ee27a29c9c4fd9815f972a6f23017→当前 754fd43538a82a850921c900cc053cf67258cbfd，正逆再正精确，根515/515、23/23软件WebGL2原始帧SHA精确一致、真实三木饰面与最终拖移误差0m、W+连续绘制，回退六缓冲；玻璃三时段真实贡献和2×2 A/B/A归零。木纹仍规律、砖水泥近似、无新的真实倒角/接触影/几何扰动，美术未通过，真实用户硬件WAIT。原包60/60、28归档文件核回读；[真实增量和原交付](https://github.com/handlast/vector-world/tree/fa015dba370f01df9bb2a0bd6a6e7b91e14319b0/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305)。已发实际HTML，产品main不动。**今后玩家候选前置从最新精确754fd树开始**：沿此前R2重建链再用此归档forward.patch（76894B SHA c3cb32af79b5dbadbb06b1e26c3fa35a22196e38bb1727af2bc31864ec91b5fa），核真实tree。不得拿档案分支整条当代码。已领取的前置先在原精确基线完成并注明，再按新TREE兼容/联合，不重复领取。H1–H15仍未完成，CREATIVE-MATERIAL-CRAFT-2合装已结束，不启重复Astra，等待Helium新回件。
+
+23:55 B23/B24 8 patch 10原件（仅H9与H1–H3，4/15关卡）已独验，[实证](https://github.com/handlast/vector-world/blob/b0d37c4259a2028571bd712abccf13ffe34c0a99/reviewed-receipts/helium-20261229-2350-h9-volume-prep/INDEPENDENT.md)。两个同精确754fd...基线，正逆再正，Node24各575/575。H9实际60砖子件三外角0→独立接头2命中，外对照0，LIMITED_PREP；但实际tile不触发灰浆相位（仅brick/stone）、色差兼容判断及接头key随平移变化，缺aCol/aUv/aSem/真实身份，不能称玩家已连好。H1实际32三角XZ倒角有限，零倒角16vs原12，仍需真实编译；H2三seed偏移参数不同但三顶点SHA相同，新种子同ID与已有stableSubpartSeed不同；H3两真实砖yaw0接合面正确，yaw.47两块AABB接合均空。H2/H3及H9真实phase/身份REVISE，不能盲封装，实机/GPU/浏览器WAIT。保最新可玩TREE754fd...
+
+**原工作切片的精准返修**（不新号、不重复其余在途，优先准备可合装合同）：
+- H9 用真实tile、runningBond门类，规范化真实默认饰面/角色并尊重独立玩家配色；用父/相邻源ID与局部拓扑构 join稳定身份，验证同构平移/旋转/撤销。实体接头核心保留，真实同一bake材质、aCol/aUv/aSem、预算与拾取接口；实际弧长消费跨两段砖排而非只报descriptor。正负控重复21:24真实三射线，闭环、不同颜色、瓦砖、开洞及源身份不回归。
+- H1 真实轮廓切角只作为有限原型，零倒角/锁全部回原12tri或明确16实际三角预算并不换旧源；真实几何和纹理/面语义、倾斜及正交源消费。无需重写32tri已经过的基础几何。
+- H2 复用existing stableSubpartSeed而非同名不同值，既有旧seed保持；安全受限、露边真实实际顶点/颜色变化（3seed不同几何且同seed稳定），洞口/支撑/尺寸/接合锁面零变，不靠descriptor或每帧随机。
+- H3 复用本地宿主真实接合面/旋转窄相，不以world AABB当接触面；yaw0/.47/π/2真实.24×.06×.12m双砖正控，非接触间隙、隔层、错误宿主与故意缝隙负控，真实射线确认零假漏；在舞台真合约缺失时诚实WAIT。
+其余H4–H8/H10–H15当前未见新回件；先按实际到件验，不重领或声称全15已完成。产品main不动。

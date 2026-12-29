@@ -1,3 +1,5 @@
+> **23:55 B23/B24前置独验**：H9/H1–H3 8 patch、10原件，两组575/575。H9外角真实接头、H1几何有限可用；H2种子重复/顶点不变、H3旋转接合失效，真实耗材和接头ID需返工。https://github.com/handlast/vector-world/blob/b0d37c4259a2028571bd712abccf13ffe34c0a99/reviewed-receipts/helium-20261229-2350-h9-volume-prep/INDEPENDENT.md。现有15关卡未勾，主线不动。
+
 > **23:13 CRAFT-2 联合候选有限通过**：当前精确玩家TREE `754fd43538a82a850921c900cc053cf67258cbfd`，根515测试、23真实画面SHA一致、实际三木饰面/玻璃/拖移和W+连绘。**美术与体积感未通过**，用户已收新HTML；[精确增量与28原件归档](https://github.com/handlast/vector-world/tree/fa015dba370f01df9bb2a0bd6a6e7b91e14319b0/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305)。main不动。H1–H15全挂，等待Helium前置。
 
 > **23:08［15项可玩Demo验收总表］**：[Helium 前置 (H1–H15)](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。8项体积感已挂，新增7项原编号协调覆盖几何组合、自动门窗、屋顶、手感和独立小屋闭环。已有领取复用；Astra只封装实际通过的增量；不直接改main。
