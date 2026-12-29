@@ -1,3 +1,5 @@
+> 15:55 **[长期待办 TODO](TODO.md)**｜[构件组合反应与自然纹理12切片](batches/helium-contextual-composition-natural-material-20261229-1555.md)：15新回件300/300原测、真裁片15射线精确；真实预算/远墙投影/材质35组合/假证据仍有缺口，限定择优，M/G继续。原编号不增，产品main不动。
+
 > 15:38 [P012下一批体验优先队列](batches/helium-p012-playability-priority-20261229-1538.md)：10个既有编号（P0 424/488，P1 603/569/612/299/306，P2 474/477/614），五组真实证据。已有认领仅补缺口，不抢M/G；P2人工。674任务、455来源、产品main不变。
 
 > 14:50 [轨迹建造前置4件真实独验与研究](batches/helium-gesture-prerequisite-independent-20261229-1450.md)：4/4精确树和逆向、80/80原测；真实8m采样依赖、35合法构法仅3支持、旋转墙错层洞误判，4件REVISE，不当做可玩，附9原号。main不动。

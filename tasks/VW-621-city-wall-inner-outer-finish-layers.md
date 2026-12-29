@@ -84,3 +84,7 @@ PREP_REVIEWED：历史NaN origin拒绝，明确zeroCoincidentFaces=false；share
 
 ## 2026-12-29 12:50｜工艺s2独立实证 REVISE
 [真实定位与射线.](../batches/helium-course-real-cut-independent-20261229-1250.md) 三方向实际开洞内0命中正确，但洞上/洞下/顶端9处应实体却空；按真实二维剪裁及顶部余量回归本号原范围，不重新认领、不升状态、不推产品main。
+
+
+## 2026-12-29 15:55｜构件联动与天然材质专项
+按[用户方向、12项切片及真实补丁筛选](../batches/helium-contextual-composition-natural-material-20261229-1555.md)在本原号对应范围推进；[长期待办](../TODO.md)持续追踪。既有M/G/ABC/F负责人继续，不重复领取；已有有限验收保留、失败精准返工、优先级不变。不改产品main。

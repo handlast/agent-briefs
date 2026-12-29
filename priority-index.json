@@ -1862,5 +1862,16 @@
     ],
     "new_ids": 0,
     "claim_policy": "Existing claimant continues; manual P2, no high model launch, no overlap M/G; prerequisite/actual evidence before claim."
+  },
+  "composition_natural_material_dispatch": {
+    "at": "2026-12-29T15:55:00+08:00",
+    "batch": "batches/helium-contextual-composition-natural-material-20261229-1555.md",
+    "todo": "TODO.md",
+    "archive": "262087126f0ff30cc2f01dcfc32f4f852f4e3d1c",
+    "patches": 15,
+    "tests": 300,
+    "new_ids": 0,
+    "priority": "M/G existing first; common composition and materials, no duplicate claim",
+    "review": "Limited 2D cutting and fixed budget only; other real integration gaps remain."
   }
 }
