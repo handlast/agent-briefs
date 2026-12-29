@@ -1915,7 +1915,7 @@
   "creative_default_material_edit_1836": {
     "at": "2026-12-29T18:36:00+08:00",
     "batch": "batches/helium-creative-default-material-edit-20261229-1836.md",
-    "state": "READY_PREP",
+    "state": "RECEIVED_PARTIAL_REVISE",
     "baseTree": "be877b9b22679d4e270b4ed8cc42518af0345d64",
     "sourceArchive": "c09545042fc7516a098283929a9fcf65e2a01304",
     "evidenceArchive": "a10a487a5dfed7beab3cf8ce35cfd4fe6544f83c",
@@ -1926,6 +1926,29 @@
       "P2": "joint real ablation and cost"
     },
     "new_ids": 0,
-    "claim_policy": "Helium first; existing IDs and owners, no duplicate claims; no product main change"
+    "claim_policy": "Helium first; existing IDs and owners, no duplicate claims; no product main change",
+    "receipt_review": {
+      "at": "2026-12-29T20:12:00+08:00",
+      "archive": "4a4539bc80fbcc84c548f0f455465535a72e9204",
+      "actualTree": "da34bdeb4d674ec84f37944408cbb4d72bb2c499",
+      "tests": "292/292",
+      "realLimitedPass": [
+        "A1",
+        "E1",
+        "E2",
+        "E5"
+      ],
+      "revise": [
+        "B1-B3",
+        "D3"
+      ],
+      "wait": [
+        "C1-C4 actual visual",
+        "D1-D2 actual visual",
+        "F1-F2 complete ablation",
+        "native GPU/mobile"
+      ],
+      "followup": "R1-R4 same batch; don't repeat completed UI; actual Helium claim not yet confirmed"
+    }
   }
 }

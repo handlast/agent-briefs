@@ -1,3 +1,5 @@
+> 20:02 回件，[独立验收](https://github.com/handlast/vector-world/blob/4a4539bc80fbcc84c548f0f455465535a72e9204/reviewed-receipts/helium-20261229-2002-default-material-edit/INDEPENDENT.md)：7补丁8原件，292/292（原155+新137）、正逆树精确。真实默认手绘/桌面逐件拆除→空场→撤销→再建、模拟触屏新直接移动/删除/撤销通过；木材局部切端三组4/6面错、第三饰面真实入口不可达、三档真实手建玻璃6003px均无画风变化，继续返工，不勾完整美术待办。候选da34bdeb，不推产品main。
+
 > 19:20 [真实手建玻璃像素反例](https://github.com/handlast/vector-world/blob/4950788521506e502a539214ab82706edceb59c4/reviewed-receipts/CREATIVE-REAL-CONSUMER-2-20261229-1824-astra/independent/glass-style-pick-1920/INDEPENDENT.md)：真实手建1片玻璃可拾取/水平移/撤销六缓冲恢复，但原照/暮/夜手绘切换整体近30万像素变化，玻璃贡献6003像素皆0变化；新增两官方资料至原D3/F1/E1/E2验收，不重复派单。
 
 > 18:50 追加：[真实拖移工作量独验](https://github.com/handlast/vector-world/blob/31bcbc291b19bf35f63c848301c3b1696f57ee4c/reviewed-receipts/CREATIVE-REAL-CONSUMER-2-20261229-1824-astra/independent/move-event-cost-1850/INDEPENDENT.md)，小板142子、较密277子各8真实鼠标移动触发8预览几何替换，取消零写；两份3D/浏览器一手资料补同批E1/F2验收，非原生性能结论。20切片及原认领保持，不另派。
