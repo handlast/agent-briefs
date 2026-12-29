@@ -1,3 +1,5 @@
+> 20:27：用户实际试玩要求首先接WASD镜头；VW-680由P1升P0，[真实源码与Tiny Glade官方宣传对照](batches/creative-wasd-p0-20261229-2027.md)。本地独立候选在途，Helium继续四项材质返工，不重领。待办20主要+5细化共25未勾、7有限成果。
+
 > 20:02 回件，[独立验收](https://github.com/handlast/vector-world/blob/4a4539bc80fbcc84c548f0f455465535a72e9204/reviewed-receipts/helium-20261229-2002-default-material-edit/INDEPENDENT.md)：7补丁8原件，292/292（原155+新137）、正逆树精确。真实默认手绘/桌面逐件拆除→空场→撤销→再建、模拟触屏新直接移动/删除/撤销通过；木材局部切端三组4/6面错、第三饰面真实入口不可达、三档真实手建玻璃6003px均无画风变化，继续返工，不勾完整美术待办。候选da34bdeb，不推产品main。
 
 > 19:20 [真实手建玻璃像素反例](https://github.com/handlast/vector-world/blob/4950788521506e502a539214ab82706edceb59c4/reviewed-receipts/CREATIVE-REAL-CONSUMER-2-20261229-1824-astra/independent/glass-style-pick-1920/INDEPENDENT.md)：真实手建1片玻璃可拾取/水平移/撤销六缓冲恢复，但原照/暮/夜手绘切换整体近30万像素变化，玻璃贡献6003像素皆0变化；新增两官方资料至原D3/F1/E1/E2验收，不重复派单。
