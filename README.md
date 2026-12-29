@@ -1,3 +1,5 @@
+> **17:44 最新精确源码入口**：[CREATIVE-MATERIAL-REALISM-1 完整累计重建](https://github.com/handlast/vector-world/blob/2da84a6cb545f2123d1ea282c641bb3c88cb582e/source-baselines/creative-material-realism-1-exact/README.md)。1,613,627B、9分片逐哈希核验，main→5dd4c1943...正反精确；不用新增分支。17:40已清仓28→20，8个历史已合并分支仅删引用；[分支导航](BRANCH_POLICY.md)。[1720回件独验](https://github.com/handlast/vector-world/blob/2da84a6cb545f2123d1ea282c641bb3c88cb582e/reviewed-receipts/helium-20261229-1737-cel-gesture-fixes/INDEPENDENT.md)：120/120，真实35/35、175砖四采样一致，斜向墙/预算/实际木轴/编译仍有反例；沿原批实际接入/消融，不升任务状态。
+
 > **开发入口：先读 [BRANCH_POLICY.md](BRANCH_POLICY.md)**，固定实际源码 commit/tree；归档、review、旧 exp/pilot 不是默认工作分支。已记录28条远端引用和清理候选。
 
 > 17:20 [17:20 16项真实修复与消融门禁](batches/helium-cel-gesture-real-consumer-rework-20261229-1720.md)：G7、M8、J1；根据17:10真失败调研CGAL/PBRT/W3C/Khronos，指定实际消费者、旧反例与修法。Helium逐组消融、Sol独验后才择优Astra。原号、不重复领、不增工具，不动产品main。
