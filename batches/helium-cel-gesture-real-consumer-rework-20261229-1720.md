@@ -77,3 +77,11 @@
 ## 18:03真实回件指导Astra续接
 17:58 Helium首次用累计真树交1744六补丁；独验116/116，实际G02 1225拒、G04正确yaw横偏.06、M03真实y、三渲二实际shader已修改；但真G05默认scope失败，正确prefix后8m墙范围[-4,4]非[0,8]；L两段两事务、单撤仍1；既有980后新增245错误提交，真实bake拒。2×2消融仍硬写结论。实际UI未接、着色器需真实渲染验收。 [独验](https://github.com/handlast/vector-world/blob/31fc82e7d07c900e469b27cc0eb7b1701d166b50/reviewed-receipts/helium-20261229-1758-real-consumer/INDEPENDENT.md)。续跑Astra按已存WIP与1744实用部分择优整合，render重叠不盲apply；不重复造工具，不改产品main。
 实际修复：使用真实scope生成ID；origin取两端中心；保持yawRad=atan2(-dz,dx)；DP保真实回走语义；真实同一board读取既有children，先完整预检，再原子batch commit，单撤全部；验错scope/stale版本/既有980+245/两段L撤销。M真实shader的宏光阶由Ng而非N；图中仍要保阴影和材质，Astra的真实setter及UI与1744 shader协调使用同一模式状态，真正同机位与真实B-X/2×2消融。已通过的G02 count、正负yaw和元数据读取不重做。
+
+
+## 18:20 独验1803及三份一手事务参考（不重复新任务）
+18:20 新1803回件4补丁（126/126原测、5/5字节、4SHA、真实604d1054→ec2ddcfa→逆回）已独验：四采样175砖2100三角真实x[0,8]，回走点保留，真实980+245预算拒绝不写入。G05仍REVISE：普通board.undo只撤L后一段；插入无关木件后undoLastStroke误删该木件并留第一段、声称成功，重建controller复用ID冲突。M01/M08仅真实宏Ng shader前置，J01四格仍CPU替代，不是真UI消融。[独验](https://github.com/handlast/vector-world/blob/c88064b353d20f2df094a51c0106963d8031de48/reviewed-receipts/helium-20261229-1820-real-board-fixes/INDEPENDENT.md)。当前Astra已另做真实批事务、拖绘及画风，禁止重复领/盲合；18:10用户实际反馈治愈日系三渲二不明显，18:18新图树冠/木材有改善但城市道路与楼体仍硬，必须实际同机位视觉评审。155项候选测试过，HTML已生成，浏览器验收仍在途。
+- [Qt QUndoStack](https://doc.qt.io/qt-6/qundostack.html)：一个宏命令可含多个子命令，外部撤销是一个历史步。
+- [SQLite Atomic Commit](https://www.sqlite.org/atomiccommit.html)：原子提交全有或全无的设计原则；只是内存账本借鉴，不引入数据库。
+- [Unity Undo.CollapseUndoOperations](https://docs.unity3d.com/kr/current/ScriptReference/Undo.CollapseUndoOperations.html)：一次交互结束后统一历史步。与已有Godot UndoRedo研究#132–134互补。
+沿原G05/J01/VW-636/633/613验实际同一账本：真实L一次历史步及版本增量，传统全局撤销一次整笔恢复；L后无关对象普通撤销只撤后者，再撤L；组撤销不得误删无关对象；控制器重建及存档恢复后ID无冲突；2段中第二段注入失败要求source/buffer/revision/undo栈完全不变；先完整预算预检。Astra在途只做独验，不转发重复Helium任务；如失败再针对真实返回源精确返修。美术以实际用户截图观感为准，不以像素数为目标。三源已去重，不新增VW号/不改P级或正式状态。

@@ -1,6 +1,6 @@
 # 向量世界｜长期待办清单
 
-更新：2026-12-29 北京时间18:03。此为所有者的长期创意、缺口和验收清单，**不代替正式VW任务/优先级/领取记录**。新想法落在这里；真正完成才勾选，并附可复跑证据。已领取/正在返工不重复派；候选、原测试通过不等于实际玩家完成。优先级按实际反馈动态调整，正式编号见 [priority-index.json](priority-index.json)，细节见 [任务索引](README.md)。每次整理任务、收件复验、封装或用户反馈后，维护对应项状态和下一步；保留未完成项，不因换话题删除。
+更新：2026-12-29 北京时间18:20。此为所有者的长期创意、缺口和验收清单，**不代替正式VW任务/优先级/领取记录**。新想法落在这里；真正完成才勾选，并附可复跑证据。已领取/正在返工不重复派；候选、原测试通过不等于实际玩家完成。优先级按实际反馈动态调整，正式编号见 [priority-index.json](priority-index.json)，细节见 [任务索引](README.md)。每次整理任务、收件复验、封装或用户反馈后，维护对应项状态和下一步；保留未完成项，不因换话题删除。
 
 **研究及拆题规则（16:00所有者要求）**：每轮先查这份清单，再选择当前未解决、有实际阻塞和明确收益的条目，检索相关论文、官方技术文档及开发者案例。每个研究结果必须指向具体待办、原VW编号、真实消费入口及独立验收；已解决/重复/已领取不再派，缺少可执行收益不凑篇数。当前优先三渲二、构件组合、真实拖绘，随着实测进度动态排序。17:20所有者要求：验收证据出现具体失败后自动查成熟一手参考资料，提出真实修复路径及可复现门禁，沿原任务更新，再验收；不得只重复提出问题。交Astra之前，Helium先逐组消融、Sol独立回放；没有真实收益的重复代码不封装。
 
@@ -57,3 +57,12 @@
 - [x] 1250 B2 真实三旋转墙15射线独立裁切核对，构件组合相关的有限可复用证据；仍非玩家交互完成。
 
 最新派工：[构件联动与自然度专项](batches/helium-contextual-composition-natural-material-20261229-1555.md)（以原号为准），[15:50回件独验原件](https://github.com/handlast/vector-world/tree/archive/verified-tools/reviewed-receipts/helium-20261229-1550-composition-material)。产品main仍 c24d267，不根据数量或额度开工。
+
+
+
+## 18:20 独验1803及三份一手事务参考（不重复新任务）
+18:20 新1803回件4补丁（126/126原测、5/5字节、4SHA、真实604d1054→ec2ddcfa→逆回）已独验：四采样175砖2100三角真实x[0,8]，回走点保留，真实980+245预算拒绝不写入。G05仍REVISE：普通board.undo只撤L后一段；插入无关木件后undoLastStroke误删该木件并留第一段、声称成功，重建controller复用ID冲突。M01/M08仅真实宏Ng shader前置，J01四格仍CPU替代，不是真UI消融。[独验](https://github.com/handlast/vector-world/blob/c88064b353d20f2df094a51c0106963d8031de48/reviewed-receipts/helium-20261229-1820-real-board-fixes/INDEPENDENT.md)。当前Astra已另做真实批事务、拖绘及画风，禁止重复领/盲合；18:10用户实际反馈治愈日系三渲二不明显，18:18新图树冠/木材有改善但城市道路与楼体仍硬，必须实际同机位视觉评审。155项候选测试过，HTML已生成，浏览器验收仍在途。
+- [Qt QUndoStack](https://doc.qt.io/qt-6/qundostack.html)：一个宏命令可含多个子命令，外部撤销是一个历史步。
+- [SQLite Atomic Commit](https://www.sqlite.org/atomiccommit.html)：原子提交全有或全无的设计原则；只是内存账本借鉴，不引入数据库。
+- [Unity Undo.CollapseUndoOperations](https://docs.unity3d.com/kr/current/ScriptReference/Undo.CollapseUndoOperations.html)：一次交互结束后统一历史步。与已有Godot UndoRedo研究#132–134互补。
+沿原G05/J01/VW-636/633/613验实际同一账本：真实L一次历史步及版本增量，传统全局撤销一次整笔恢复；L后无关对象普通撤销只撤后者，再撤L；组撤销不得误删无关对象；控制器重建及存档恢复后ID无冲突；2段中第二段注入失败要求source/buffer/revision/undo栈完全不变；先完整预算预检。Astra在途只做独验，不转发重复Helium任务；如失败再针对真实返回源精确返修。美术以实际用户截图观感为准，不以像素数为目标。三源已去重，不新增VW号/不改P级或正式状态。
