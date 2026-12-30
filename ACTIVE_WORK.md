@@ -1,5 +1,5 @@
 # 12月30日18:34｜当前活跃 P012 派工总表（以可玩小屋为目标）
-原Helium真实玩家复现树 **b80bae64408c29c8adb8d39c101fb9f82d9940c1**；已交用户第一人称窄试玩 **27e92b3a65f5cc31b84a2fb2b2bb34dd2f8935aa**，后者仅新的实际试玩入口；当前在途前置照原基线。旧64199076是存档前置，旧754fd是材质前置；禁止猜基线或开新分支。Sol Standard 正在狭义第一人称试玩接入（相机/真实已有输入），Helium先独立前置、消融，Sol负责独验，Astra成熟后择优合装；所有新代码只在精准隔离候选，不动产品main。
+原Helium真实玩家复现树 **b80bae64408c29c8adb8d39c101fb9f82d9940c1**；已交用户第一人称窄试玩 **27e92b3a65f5cc31b84a2fb2b2bb34dd2f8935aa**，后者仅新的实际试玩入口；当前在途前置照原基线。旧64199076是存档前置，旧754fd是材质前置；禁止猜基线或开新分支。Sol Standard 狭义第一人称试玩接入已完成并独验（相机/真实已有输入），待用户真人反馈，Helium先独立前置、消融，Sol负责独验，Astra成熟后择优合装；所有新代码只在精准隔离候选，不动产品main。
 ## 已挂与本轮重新整理
 - 首批 [FPSP-01–12](batches/helium-fps-p012-prerequisites-20261230-1827.md) 已挂：P0 6/P1 4/P2 2；原 B6 相机负责独立测试，不抢正在接线的Sol。
 - 本轮额外从具体未解决证据拆出 **18个可推进切片**（P0 4/P1 10/P2 4），沿原H9–15、VW编号，不是新18个VW号，也不声称对端已领取。若已经在途只附下列验收条件，禁止再领或重发同一工作。两批共30个优先切片。A1–8及B组原任务仍保持，不将其重复计入30项。目标：第一人称不仅能走，还可真正建小屋、门/屋顶/地板变化正确、修改与保存可靠，同时有用户认可画面。
@@ -27,7 +27,7 @@
 | HOUSEP-18 | P2 H15/VW-178/223–227/465/469/620 | **可玩世界简场景前置**：现有生成入口3个种子同一原规则（长数字/类型分开），一块合法可编辑小坡地、可接道路与树草，提供连续实际地面、门口与可建楼板，不交固定建筑模型。真正五分钟画→长→通→盖→改留在合装后用户验；不抢地形支承或美术owner，尚无地表消费者则真实WAIT。 |
 
 ## 不再重复
-- 现有手工存档可用、WASD、狭义旋转移动、真实预算计数、V4子片唯一ID与UV倒角有效核心，先复用不重新实现。第一人称实际入口仍Sol在途；Helium只做预检。美术默认日系治愈、花枝鼠模型原A/B保持，不另复制。长期新风格、规模建筑样板、联机、其他玩法、发布先排后。
+- 现有手工存档可用、WASD、狭义旋转移动、真实预算计数、V4子片唯一ID与UV倒角有效核心，先复用不重新实现。第一人称实际窄入口已交；Helium继续原前置与消融。美术默认日系治愈、花枝鼠模型原A/B保持，不另复制。长期新风格、规模建筑样板、联机、其他玩法、发布先排后。
 - 各独立补丁至少8真实正例12代表反例，联合6正8反，保真实原558回归及实际适用的R4/R5回归；精确 BASE/TREE/SHA，正逆再正与真入口/软件WebGL2，Helium消融→Sol独立真验→Astra成熟封装。实测原件优先，历史失败复现，不能凭helper/PASS、截图或数量关闭关卡。
 - 实据：[H10/11/12 12:54独验](https://github.com/handlast/vector-world/blob/e1d2937de9f5e062d72f3f06ea7442dec055b98b/reviewed-receipts/helium-20261230-1254-h10-h11-h12-wire/INDEPENDENT.md)、[16:20 V4](https://github.com/handlast/vector-world/blob/88f27461212590854b1dd84fec804549d8657a46/reviewed-receipts/helium-20261230-1620-b34fix-v4/INDEPENDENT.md)、[B29](https://github.com/handlast/vector-world/blob/663c39cccb76d216ce41c5aafd1bc341b1e6b3d4/reviewed-receipts/helium-20261230-0120-b29/INDEPENDENT.md)、[真实存档](https://github.com/handlast/vector-world/blob/8707746306ec5c0b3183701f96d2df2f6ba74e7e/reviewed-receipts/CREATIVE-SAVE-1-20261230-1310/INDEPENDENT.md)。所有原等级/原领取保留；本表P0/P1/P2是当前执行顺序，非全库优先级擅自变更。
 
@@ -67,3 +67,7 @@
 - buildingSMART IFC 4.3.2.0 [IfcRelVoidsElement](https://standards.buildingsmart.org/IFC/DEV/IFC4_3/HTML/lexical/IfcRelVoidsElement.html) 与 [IfcRelFillsElement](https://standards.buildingsmart.org/IFC/DEV/IFC4_3/HTML/lexical/IfcRelFillsElement.html)，官方工作草案（非要求遵循IFC）：区分宿主与实际开洞的几何扣除关系、开洞与独立门窗填充件关系。原H10/H14只借该数据契约：墙/洞/可选门窗三类稳定身份，以现有权威源记录宿主及局部u/v/深度和填充件，派生裁片不得另占宿主身份。删除填充件时可保空洞；取消路径创建洞必须原子撤销；移动或缩放墙时复算/显式提示不合法，不能直接把同名异层门洞套到墙上。保存/重载只从真实源与明确关系重建，不保存显示三角冒充对象，不另加第二账本。
 - [Blender 4.1 Boolean Modifier 官方手册](https://docs.blender.org/manual/en/4.1/modeling/modifiers/generate/booleans.html)：布尔差集几何与材质归属分开，材质传递不同于索引替换；重叠、共面、非流形适用算法也不同。本项目不调用Blender或通用布尔，沿已有实际deriveCreativeParts/bakeSector与明确真实限定裁切；保留原材质role/seed/米制UV，不用新切面索引冒充母材。仅用当前真实五构法，测试同墙两个洞的交叠/相离、父移动/尺寸或楼层改变、玻璃框填充移除/撤销、原有木栏空隙、斜板不支持时零写；真实中心射线和保留空隙分别测、记录材料组/源ID/子ID/六缓冲、一次事务及逆向恢复，原UI预览/提交来源一致。独立测试及A/B/A后再给Astra，不把结构线稿当发布成果。
 三份一手页面仅精化原HOUSEP02/04/07/08，无新VW、无重复领取；README/TODO/priority-index/ACTIVE_WORK此前未匹配该两关系/Blender布尔手册，但未核全历史不增来源统计。产品main不动，15完整门保持未勾。
+
+### 12月30日20:50｜屋顶边界与面缝的真实验收补充（HOUSEP-09/10/11）
+实际 [V4独验](https://github.com/handlast/vector-world/blob/88f27461212590854b1dd84fec804549d8657a46/reviewed-receipts/helium-20261230-1620-b34fix-v4/INDEPENDENT.md) 蝴蝶结四墙误写rev4→5，L形误铺4.5×4.5方框，旋转菱形误铺6.4414×6.4414轴对齐框；原VW-480已有等面积复制三角漏面仍通过反例，VW-479有自报hash及长矩形单尖顶反例。三条均仍按原任务处理。
+- [Mapbox Earcut 官方开发仓库（Robustness/API）](https://github.com/mapbox/earcut#robustness)：浏览器三角剖分在不合法输入上可能返回看似可用、实则重叠或漏面的三角；输出还可能有不共边的T形接缝，对显示无影响却影响导航或几何接合。已有Shewchuk、CGAL轮廓及直骨架参考不再作为新来源。此处仅借验收原则，**不引入Earcut，不创建新屋顶工具**。在当前H11真实墙源提取与bakeSector范围，按现有精确局部轮廓先判合法，按实际檐口参数独立核候选屋面投影；若现有凸棱柱编译器不能正确表达，就保留明确WAIT/拒绝，不做铺满外接框的替代。新增实测约束：每个屋面边界的裸边必须能映回合法檐口/屋脊或正确连接相邻面，内部T接处若真实只显示而不形成可供后续接合的边，就不授权它作几何宿主；在6×12旋转矩形和L形用独立点/线及向下射线验证缺角不被覆盖、共享脊无贯穿缝、实际几何覆盖无漏重，面积总和仅作辅证。墙编辑旋转/坡度后重算真实几何，反向撤销不只还原自报hash。既有支持形状必须保留，不支持形状零写，记录真实源/六缓冲/合法状态、预览与最终面一致；GPU/实玩另验。本轮仅补原HOUSEP09–11/VW473/479/480，不另领、无新VW、不更改正式状态，历史来源未全核不增计数。
