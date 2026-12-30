@@ -1,3 +1,5 @@
+> **10:31 云Astra H7窄封装独验通过**：实际五处光影跨显卡潜在未定义表达改为明确计算，根521/521，24帧实际WebGL2、回退一致、仅1像素蓝色差一级。[独验](https://github.com/handlast/vector-world/blob/93fbf77fdf00685879a32f427afe5283b74cc74d/reviewed-receipts/CREATIVE-LIGHT-PORTABILITY-1-20261230-1028/INDEPENDENT.md)；[当前精确源码链](BRANCH_POLICY.md)更新为6362b1f，非新美术/玩家全部完成。
+
 > **10:20 B30回件**：6份补丁全校验、联合1372/1372；存档仍拒真实构件/丢字段，实际阴影证据、角接资源原子性与安全整数仍返修。[独验](https://github.com/handlast/vector-world/blob/58d7a69a4fbb652f8761da8fb2ec0aae4c1f05cf/reviewed-receipts/helium-20261230-1020-b30/INDEPENDENT.md)。H7已启动 Astra 6.3 High Standard 窄封装（真实五处着色器跨设备隐患），其余按[原15关卡](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)返工；不更改产品main。 
 
 > **04:20 H11屋顶前置**：旧真实矩形屋顶spec当前账本拒roof字段；0.4m/0.84m矮墙对应真实屋墙间隙，明确自愿附着和自由留隙。[独验](https://github.com/handlast/vector-world/blob/3d60c3a4452b216cad9989ae2f5b62aae6217efe/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/independent/h11-roof-0420/INDEPENDENT.md)，沿原号完善验收，不另领。
