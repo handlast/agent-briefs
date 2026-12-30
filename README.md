@@ -1,3 +1,5 @@
+> **10:50 真木条倒角接入缺口**：已有候选零倒角虽仍12tri，但实际木端纹标记与局部UV丢失；正倒角真实削竖角、顶前水平边仍锐。[独验](https://github.com/handlast/vector-world/blob/cd232d33038be3a1d55b3d195f8256c41c9ae072/reviewed-receipts/CREATIVE-LIGHT-PORTABILITY-1-20261230-1028/independent/h1-bevel-real-1050/INDEPENDENT.md)，沿原H1/B25P要求实际消费者/零量完全退回原bake。
+
 > **10:31 云Astra H7窄封装独验通过**：实际五处光影跨显卡潜在未定义表达改为明确计算，根521/521，24帧实际WebGL2、回退一致、仅1像素蓝色差一级。[独验](https://github.com/handlast/vector-world/blob/93fbf77fdf00685879a32f427afe5283b74cc74d/reviewed-receipts/CREATIVE-LIGHT-PORTABILITY-1-20261230-1028/INDEPENDENT.md)；[当前精确源码链](BRANCH_POLICY.md)更新为6362b1f，非新美术/玩家全部完成。
 
 > **10:20 B30回件**：6份补丁全校验、联合1372/1372；存档仍拒真实构件/丢字段，实际阴影证据、角接资源原子性与安全整数仍返修。[独验](https://github.com/handlast/vector-world/blob/58d7a69a4fbb652f8761da8fb2ec0aae4c1f05cf/reviewed-receipts/helium-20261230-1020-b30/INDEPENDENT.md)。H7已启动 Astra 6.3 High Standard 窄封装（真实五处着色器跨设备隐患），其余按[原15关卡](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)返工；不更改产品main。 
