@@ -75,3 +75,12 @@ H8 **交付证据与消融**：同真几何同底色，实拍现几何/厚边增
 
 ### 14:50 H1/H3 原号补三份实用一手依据（不新增任务）
 [Three.js BufferGeometry](https://threejs.org/docs/pages/BufferGeometry.html) 说明自定义属性随顶点/索引、绘制组必须准确，不重叠不漏；原倒角只验数组长度不够，以真实 index 的每个三角属性映射、原件身份、玻璃组全覆盖验收。[Three.js Color Management](https://threejs.org/manual/pages/color-management.html) 明确顶点颜色在线性工作空间；实际旧 bakeSector 的urbanAlbedoFor是唯一颜色来源，不得简单RGB/255替代。 [Khronos GLSL ES 3.00 §4.3.9](https://registry.khronos.org/OpenGL/specs/es/3.0/GLSL_ES_Specification_3.00.pdf) flat 属性每三角采用固定值；我们真实aSem.x/y/z/w分别角色/稳定种子/发光/面模式，新增倒角三角每三个顶点保该源语义一致，端面用既有面规则，不能插值/复用为倒角标。测试原木真实种子、投影米尺度/端纹细节、实际线性颜色及真实shader读取，局部几何改变才有贡献，零量输出字节一致。非要求新增属性/框架，沿H1/H3原返工。
+
+## 12月30日15:08｜B34-FIX-V2 新返修实测及自动挂回原号
+[完整10件独验](https://github.com/handlast/vector-world/blob/f48398706df853fb8f1c54171ff5dd34d70a6011/reviewed-receipts/helium-20261230-1505-b34fix-v2/INDEPENDENT.md)。 6件83210B，5份声明SHA全匹配，旧独立前置 ec8d06b3→a924578ef35c4738d3bfed8ce1d39fa801d2b290→旧→再正，Node24共223/223，新增4×8P12N、联合6P8N、旧B34与核心回归实跑；仍全是tools/creative_corner_b34未接实际消费者。真实probe两次逐字节一致。当前唯一实际试玩64199076，累计94补丁含返修，15完整关卡仍未勾。
+
+- H1/H3 **P0 REVISE**：保44tri局部正确几何与零量直通、实际原材质角色/种子/线性色及总体米UV范围现正确。**同一真实主表面坐标重心插值比较，直木条与倾木条分别24/24个顶点UV错2.244m最大，横向木纹实体8/24 UV错、8/24面语义错，max1.692m**。不是全局范围相同就正确。直接沿原bakeSector/localVertexUV/真正物件局部轴与faceKind传入同点真实UV、原grainAxis与各面模式；倒角边缘只改几何位置和明确真实法线，旧主面同点米UV/端纹位/角色/线性色/种子保真。测试两个方向、world/local、旋转倾斜移动、跨相邻面，实际三角的重心坐标对照，UV误差≤1e-5m，零量六缓冲完全相同。真实WebGL2同机位与预算是必须，不增工具或造第二材质语义。
+- H10 **P1 LIMITED_PREP+REVISE**：部分深度明确拒、真倾斜相交明确拒，斜木条空角原9.29倍放大已消失，真实12tri和.0672m³保持；真3裁11保持，192tri。**5个留存分片全部随机种子变，例如 .19521184→.12885115/.58942956**。继续用原源ID和稳定材料seed/米UV，派生分片自己的几何ID不能换木纹/砖色。真实保留表面同点UV/相同材质seed，守真实玻璃组、空隙、取消无写。斜向有效真实裁切仍未支持，明示WAIT或继续原任务，不合到玩家工具或用拒绝代表可用。
+- H11 **P1 REVISE**：斜墙真实topY4.511346739正确、倾斜及地板拒且rev1保持；**单独真实开放直墙 closed2D=false、contact3D=true仍提交屋顶 rev1→2**。自动屋顶须实际闭环、真实屋面和墙顶空间接触（用真实几何射线/截面），不是高度标量相同；非闭合、重复边/断裂/多个不相连环明确拒不写；需要有意自由棚顶则独立玩家显式工具且不谎称闭合，不偷偷改变创作规则。依实际轮廓生成而非全局AABB平板，单交易/撤销。
+- H12 **P1 LIMITED_PREP+REVISE**：五真实族、默认solid与NaN yaw已正，**有限矛盾yaw=+.43/meta=-.43仍通过并能实际bake，两个来源冲突**。必须用现有权威源validator，拒或从唯一真值规范化，保证derive/bake/选中/移动、存档/撤销同一朝向，绝不默默用两个来源。真实源和精确回退。
+沿四原任务/原owner继续这些明确验收，保早期已过前置，H7/H8与UI优先，当前Astra仅窄UI在途不重领/不混合本批。不新建命名分支、不动产品main，真实app/材质和实际用户体验未接入不勾完成。
