@@ -615,3 +615,6 @@ R4 [独立证据](https://github.com/handlast/vector-world/blob/04c9558709553c18
 - [ ] **自己建的家园有生命**：从可种花坛/容器、播种浇水、游戏日推进、真实植物生长、采收到带回家摆放；不做强迫签到/复杂农业经济。 [GARDEN-01–10](batches/helium-forward-living-garden-20261231-0120.md)，与[上一轮入住](batches/helium-forward-living-home-20261231-0050.md)相连；原自然植被/地表任务、旧15核心真实状态不变。实际接入和用户认可方可勾选。
 
 > **01:28 真实源码阻塞已解除**：Helium R组用一键入口两次完整重建第14步；6补丁正逆、52/52通过，真实软件WebGL2双爪可见但粗大、两视角状态仍REVISE。见[原人物返工](batches/helium-night-player-prereq-20261231-0017.md)。非新玩家交付。
+
+### 01:50 前瞻待办（实际尚未通过）
+- [ ] **温柔的动态天气**：在小屋里听雨看窗外，真实遮雨、湿润的石砖/木材、轻风草花、雨后晴天、自然雨水连接花园；不改变建造手感、源与存档，晴天完全退原预设。 [WEATHER-01–10](batches/helium-forward-cozy-weather-20261231-0150.md)，依LIFE/GARDEN，原VW609等验收状态保持。
