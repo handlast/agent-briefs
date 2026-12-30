@@ -244,3 +244,8 @@
 - **H11**：真实当前合法墙part被拒NON_FINITE_WALL_GEOMETRY（现尺寸在meta），RoofTransactionPort另存后尺寸丢失、baseY .18→0，不能称已有UI联动。复用真实墙原id/meta/几何/关系、同一账本，保独立四高度间隙测量、有意间隙与显式附着，禁止再次独立假屋顶源；斜顶仍WAIT。
 - **H12**：实际五材fixture中tile runningBond拒，wood slats被当column/metal openFrame当railing/glass glazedFrame当opening，4/5 meta丢失；localYaw .43原真实坐标(0.908966,-.416871)被算作(0.908966,+.416871)。材质role必须独立于构件用途/实际统一局部坐标；支持判断从真形体/有效宿主而非只AABB、真实材料不受风格强制。禁止第二账本。组件局部可选联动与源身份、真实空隙/接合、草地反应后续使用原实际源，未具备正确场景不得表示已完成。
 继续沿各原VW编号/owner，不另领。H10/H11/H12三组前置同时返修，不阻塞存档窄包；实际入app、software WebGL2同机位A/B/A，旧回归、8正12反+联合6正8反，原生GPU/用户实玩WAIT。
+
+
+## 12月30日13:13｜CREATIVE-SAVE-1 真实存档玩家候选独验（不勾整个H14）
+[独验](https://github.com/handlast/vector-world/blob/8707746306ec5c0b3183701f96d2df2f6ba74e7e/reviewed-receipts/CREATIVE-SAVE-1-20261230-1310/INDEPENDENT.md)。Astra 6.3 High Standard 12:58–13:09实际结束682571ms，本轮仅实际文件保存/导入，不合倒角/门洞/屋顶/组合，产品main c24d267不动。原 manifest 37/37，根独立真实6362b1f→**6419907613e2f81000c983add5cc6e52c00d6728**正逆再正，重打包HTML 1701587B SHA c679ee649ed400b34468ef0f505ecc5b41c18c411510c57f202e83219128815a，与原逐字节相同；根558/558（521+37）。实际软件Chromium用鼠标移/画新增作品8件、seed23/dusk，实际下载JSON、关闭/重启回默认7件/seed11/day，打开时取消/坏构法保持B源/历史/六缓冲/画面不动，真实确认恢复8件/seed23/dusk/选中源记录/六属性与A1画布PNG完全相同。再画一笔至9、普通Ctrl+Z回8，六属性/原源与A1相同。根六状态source/6SHA/png与worker各状态逐项完全一致、下载JSON字节一致；0 GL、page、external，真实shader链接全过。另独立注入读取错误保持原源/几何引用/版本不动、旧空记录v2实际打开成功。HTML已交用户。H14手动存档子切片LIMITED_PLAYABLE_PASS：打开显式确认替换、清空旧撤销历史，后续新操作可撤销；非自动存档/线上备份，临时预览/相机不存，当前支持真实tokyo-city/同宿主格式。真实用户/原生GPU、独立全场景WASD、其他H14及整个H15仍WAIT，15核心不勾。后续玩家消费者最新**精确64199076**，不要使用旧6362或仅前置9aa8527做默认；沿[BRANCH_POLICY九步重建](../BRANCH_POLICY.md)；保H10–12、H1/H3返修和H8/H13原任务。实际完成后5h45%/周91%，低于白天50%目标，本窗口不再启新高模；14:53:30真实刷新前核查保持。
+- [x] CREATIVE-SAVE-1 手动文件保存、刷新/重启浏览器重新打开并恢复，旧撤销栈不保存；实际真实试玩候选，整体H14和H15仍待。
