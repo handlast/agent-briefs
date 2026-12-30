@@ -1,3 +1,5 @@
+> **15:36 用户实玩失败，P0输入/UI画风返工**：最新b80bae64只保留复现用，左键/镜头旋转实玩反馈故障，操作设计仍杂乱、画风未改。见[原UI返工](batches/helium-ui-contextual-controls-20261230-0048.md)与[待办](TODO.md)。不新开分支、不动产品main。
+
 > **15:18 最新真实试玩已独验**：唯一b80bae644，根558/558、真实桌面40/40、360/430各32/32及WASD连绘/撤销。只修操作，画风仍返工。[十步源码链](BRANCH_POLICY.md) / [完整独验](https://github.com/handlast/vector-world/blob/130cdad7f5570e485eac10a43cf3dfc3c19977f2/reviewed-receipts/CREATIVE-UI-01-04-20261230-1514/INDEPENDENT.md)。产品main未动，不新建分支。
 
 > **13:13 实际存档候选已独验**：558/558、真实下载/关闭/重新打开8件源/6属性/画面完全一致，取消/坏文件不覆盖作品；最新试玩源码64199076，已发HTML。[独验](https://github.com/handlast/vector-world/blob/8707746306ec5c0b3183701f96d2df2f6ba74e7e/reviewed-receipts/CREATIVE-SAVE-1-20261230-1310/INDEPENDENT.md)。
