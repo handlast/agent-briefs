@@ -1,3 +1,5 @@
+> **21:52 H13-R7独验**：原薄墙折返恢复3件，390°以上拒；真实细交叉仍被拟合删掉错误提交，110/111（旧诊断1失）。[独验](https://github.com/handlast/vector-world/blob/53909cc9ac630f82d644254a62215935236ad707/reviewed-receipts/helium-20261230-2152-stroke-r7/INDEPENDENT.md)，I-01/I-02原任务返工，不重领。
+
 > **21:50 动效补充**：沿原I-15/I-18，将角色动作与实际相机、世界移动及建造提交隔离，真实动作/跨视角回归。见[夜间批次](./batches/helium-night-p012-playable-house-20261230-2114.md)。
 
 > **21:20 自然材质参考**：原I-07/A3补NVIDIA开发者局部非周期细节及真实同机位消融，不扩任务。[夜间任务](./batches/helium-night-p012-playable-house-20261230-2114.md)。
