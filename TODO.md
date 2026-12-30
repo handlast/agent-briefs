@@ -1,3 +1,16 @@
+> **12月31日｜八批前瞻64切片（16P0/40P1/8P2），与原任务分轨。** 逐项正反例、复用旧VW编号；前瞻完成仅为规划假设，未整体验收。先独立前置与消融，真实入口统一合装；不创建新分支、不修改产品main。优先真正可玩的建造和默认手绘三渲二，角色为原创卡通而非写实。
+>
+> - [散步探索：WALK-01–08](batches/helium-forward-cozy-walk-20261231-0320.md)（2P0/5P1/1P2）。
+> - [室内剖视：VIEW-01–08](batches/helium-forward-interior-cutaway-20261231-0350.md)（2P0/5P1/1P2）。
+> - [材质脚步声：PAW-01–08](batches/helium-forward-material-footfalls-20261231-0420.md)（2P0/5P1/1P2）。
+> - [庭院地表绘画：GROUND-01–08](batches/helium-forward-yard-ground-paint-20261231-0450.md)（2P0/5P1/1P2）。
+> - [材质风格取样：STYLE-01–08](batches/helium-forward-style-pick-reuse-20261231-0520.md)（2P0/5P1/1P2）。
+> - [低配渲染：SCALE-01–08](batches/helium-forward-render-scale-20261231-0550.md)（2P0/5P1/1P2）；基础两档已独立接入，余项继续。
+> - [可选工坊：CRAFT-01–08](batches/helium-forward-cozy-workshop-20261231-0620.md)（2P0/5P1/1P2）。
+> - [空间卷尺：RULER-01–08](batches/helium-forward-world-ruler-20261231-0650.md)（2P0/5P1/1P2）。
+>
+> [R01/R02/R04原号返修与实际接入范围](batches/helium-night-player-prereq-20261231-0017.md)：独立候选双爪及视角保持已验，真实动作待验；不重复已完成部分。
+
 > **待办：新手第一次自由建造**（未完成）。[GUIDE-01–08](batches/helium-forward-first-build-coach-20261231-0250.md)，真实拖绘、尺寸编辑、撤销、切换视角与可跳过提示。按实际玩家入口、独立正反例验收，不替代原V01、原15核心门槛。
 
 > **00:39 最新真实源码入口**：[一键重建第14步](REBUILD_PLAYER.md)，从公开 main + 固定 archive 增量自动重放14步；根两次14/14精确验证。对端不得因直接查不到候选tree便报“私有源码”，先执行脚本。真机/真人另验。
