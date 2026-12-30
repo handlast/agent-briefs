@@ -20,3 +20,6 @@
 
 ### 18:30｜两份同基线R4并行候选，已择优防重复
 [第二份三patch原件与独验](https://github.com/handlast/vector-world/blob/b218ccda129734b1f6ca57945824412a45b20c8b/reviewed-receipts/helium-20261230-1828-stroke-r4-alternative/INDEPENDENT.md)：4件27,794B、3SHA、94/94，受影响子集31cd912f→e2449ea3→原→再正，真实探针重复一致；与18:23五patch**并行同R3基线**，不能先后apply。实测第二份.2m直角折回仍1件、端点偏2.001m；.2m斜回偏2.994m；NaN/10001m/强封.9m仍放过。第一份五patch同组真3件端点0、硬域正确拒，双圈0写。后续**仅第一份五patch R4作有价值修复底稿**（仍LIMITED_PREP/REVISE，不是玩家主线），第二份只归档，垂直连接腿可作为独立消融思路。不重复开发两个R4、不另领原FPSP-06/H13/613/680，不抢Sol第一人称。累计121个补丁含返修，15完整门仍未勾。产品main不动。
+
+### 18:37｜H13-R5 独验：薄墙短步、真实拒绝与rawTrace已修；稀疏快拖仍返工
+[独立可复验原件](https://github.com/handlast/vector-world/blob/ab1cc20aae64e9610ce69c1bc155f5672ff0441b/reviewed-receipts/helium-20261230-1835-stroke-r5/INDEPENDENT.md) 5件20223B、4 SHA一致；首份R4真实受影响子集f007b788→0e937d6b→原→再正（完整申报树WAIT），Node24 98/98，重复真实探针SHA72e8b0b7c0dd49f2a2825e833e8269f35daee7206e55da8bfc4c65dc9edcdee6。短步0.05–.12m薄木墙真实3件36tri端点0，圈数410–720°默认采样/预算拒，maxSamples4原收7现4、布尔/NaN/硬域/门隙非法覆盖均拒，原真实圆/快回拖/砖预算保。**LIMITED_PREP 保留已修。**仍REVISE：同样合法折返稀采[0,0]→[5,0]→[3,z]→[1,z]的z=.05/.08/.10/.12四例却误撤2次、实际1墙替代3墙/端点偏z；显式freeform实际3墙0误差，用户需清晰可见意图、默认不要按1.5m采样间距暗删；thinWallLateralGuardM=.5仍可覆盖保护。allowRejected:true可输出双圈60点预算OK972砖但真consumer拒，限定仅诊断、正式入口预算及提交都不可绕；400°真实拒也需统一反馈。既有原FPSP-06继续，不再重做已通过的短步/硬域；真实输入、库存/256预览/1024正式与每帧成本WAIT。首人称Sol独立在途，不混入未验真实入口。累计125补丁含返修、15核心未勾、产品main不动。

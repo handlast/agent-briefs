@@ -3,7 +3,7 @@
 ## 已挂与本轮重新整理
 - 首批 [FPSP-01–12](batches/helium-fps-p012-prerequisites-20261230-1827.md) 已挂：P0 6/P1 4/P2 2；原 B6 相机负责独立测试，不抢正在接线的Sol。
 - 本轮额外从具体未解决证据拆出 **18个可推进切片**（P0 4/P1 10/P2 4），沿原H9–15、VW编号，不是新18个VW号，也不声称对端已领取。若已经在途只附下列验收条件，禁止再领或重发同一工作。两批共30个优先切片。A1–8及B组原任务仍保持，不将其重复计入30项。目标：第一人称不仅能走，还可真正建小屋、门/屋顶/地板变化正确、修改与保存可靠，同时有用户认可画面。
-- H13 最新R5收到但尚待独验，暂不复制派同一返修；只用五patch R4有限证据作现有前置，第二份R4归档不采用。以下独立组不依赖R5或Sol首版即可开展，待实际新入口合装再验。
+- H13 最新R5已独验，短步薄墙和硬限制修复保留、稀疏快拖仍返工（下方18:37证据）。只用首份R4→R5有限证据，第二份R4归档不采用。以下独立组不依赖R5或Sol首版即可开展，待实际新入口合装再验。
 ## 第二批：结构闭环与实际表现（18项）
 | 切片 | 级别/原任务 | 要解决的真实缺口与前置交付 |
 |---|---|---|
@@ -30,3 +30,6 @@
 - 现有手工存档可用、WASD、狭义旋转移动、真实预算计数、V4子片唯一ID与UV倒角有效核心，先复用不重新实现。第一人称实际入口仍Sol在途；Helium只做预检。美术默认日系治愈、花枝鼠模型原A/B保持，不另复制。长期新风格、规模建筑样板、联机、其他玩法、发布先排后。
 - 各独立补丁至少8真实正例12代表反例，联合6正8反，保真实原558回归及实际适用的R4/R5回归；精确 BASE/TREE/SHA，正逆再正与真入口/软件WebGL2，Helium消融→Sol独立真验→Astra成熟封装。实测原件优先，历史失败复现，不能凭helper/PASS、截图或数量关闭关卡。
 - 实据：[H10/11/12 12:54独验](https://github.com/handlast/vector-world/blob/e1d2937de9f5e062d72f3f06ea7442dec055b98b/reviewed-receipts/helium-20261230-1254-h10-h11-h12-wire/INDEPENDENT.md)、[16:20 V4](https://github.com/handlast/vector-world/blob/88f27461212590854b1dd84fec804549d8657a46/reviewed-receipts/helium-20261230-1620-b34fix-v4/INDEPENDENT.md)、[B29](https://github.com/handlast/vector-world/blob/663c39cccb76d216ce41c5aafd1bc341b1e6b3d4/reviewed-receipts/helium-20261230-0120-b29/INDEPENDENT.md)、[真实存档](https://github.com/handlast/vector-world/blob/8707746306ec5c0b3183701f96d2df2f6ba74e7e/reviewed-receipts/CREATIVE-SAVE-1-20261230-1310/INDEPENDENT.md)。所有原等级/原领取保留；本表P0/P1/P2是当前执行顺序，非全库优先级擅自变更。
+
+### 18:37｜H13-R5 独验：薄墙短步、真实拒绝与rawTrace已修；稀疏快拖仍返工
+[独立可复验原件](https://github.com/handlast/vector-world/blob/ab1cc20aae64e9610ce69c1bc155f5672ff0441b/reviewed-receipts/helium-20261230-1835-stroke-r5/INDEPENDENT.md) 5件20223B、4 SHA一致；首份R4真实受影响子集f007b788→0e937d6b→原→再正（完整申报树WAIT），Node24 98/98，重复真实探针SHA72e8b0b7c0dd49f2a2825e833e8269f35daee7206e55da8bfc4c65dc9edcdee6。短步0.05–.12m薄木墙真实3件36tri端点0，圈数410–720°默认采样/预算拒，maxSamples4原收7现4、布尔/NaN/硬域/门隙非法覆盖均拒，原真实圆/快回拖/砖预算保。**LIMITED_PREP 保留已修。**仍REVISE：同样合法折返稀采[0,0]→[5,0]→[3,z]→[1,z]的z=.05/.08/.10/.12四例却误撤2次、实际1墙替代3墙/端点偏z；显式freeform实际3墙0误差，用户需清晰可见意图、默认不要按1.5m采样间距暗删；thinWallLateralGuardM=.5仍可覆盖保护。allowRejected:true可输出双圈60点预算OK972砖但真consumer拒，限定仅诊断、正式入口预算及提交都不可绕；400°真实拒也需统一反馈。既有原FPSP-06继续，不再重做已通过的短步/硬域；真实输入、库存/256预览/1024正式与每帧成本WAIT。首人称Sol独立在途，不混入未验真实入口。累计125补丁含返修、15核心未勾、产品main不动。
