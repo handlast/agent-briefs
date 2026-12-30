@@ -1,3 +1,5 @@
+> **10:53 B31真实数据独验**：累计1472/1472，实际5种构件各5字段被拒，禁止继续假schema。[真实源JSON](https://github.com/handlast/vector-world/blob/e186b6acab91fa554944fbc7c4e47fd52ea2ccd3/reviewed-receipts/helium-20261230-1053-b31/actual-record-fixture.json)及[独验](https://github.com/handlast/vector-world/blob/e186b6acab91fa554944fbc7c4e47fd52ea2ccd3/reviewed-receipts/helium-20261230-1053-b31/INDEPENDENT.md)已给原任务；优先实际保存—重开—恢复，不再接受独立helper的单测宣称。
+
 > **10:50 真木条倒角接入缺口**：已有候选零倒角虽仍12tri，但实际木端纹标记与局部UV丢失；正倒角真实削竖角、顶前水平边仍锐。[独验](https://github.com/handlast/vector-world/blob/cd232d33038be3a1d55b3d195f8256c41c9ae072/reviewed-receipts/CREATIVE-LIGHT-PORTABILITY-1-20261230-1028/independent/h1-bevel-real-1050/INDEPENDENT.md)，沿原H1/B25P要求实际消费者/零量完全退回原bake。
 
 > **10:31 云Astra H7窄封装独验通过**：实际五处光影跨显卡潜在未定义表达改为明确计算，根521/521，24帧实际WebGL2、回退一致、仅1像素蓝色差一级。[独验](https://github.com/handlast/vector-world/blob/93fbf77fdf00685879a32f427afe5283b74cc74d/reviewed-receipts/CREATIVE-LIGHT-PORTABILITY-1-20261230-1028/INDEPENDENT.md)；[当前精确源码链](BRANCH_POLICY.md)更新为6362b1f，非新美术/玩家全部完成。
