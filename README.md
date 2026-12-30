@@ -1,4 +1,4 @@
-> **12月31日00:23 最新默认派工入口**：[Helium 滚动清仓与正反例规则](HELIUM_DISPATCH_POLICY.md)。每次挂新任务先处理旧P012、列未闭和返修/依赖，逐项明确最低正反例；[当前全部前置与人物重新调整](batches/helium-night-player-prereq-20261231-0017.md)，当前唯一试玩第14步ee9bf732，旧原号保留，不动main、不新分支。
+> **12月31日00:27 最新默认派工入口**：[Helium 前瞻发散与正反例规则](HELIUM_DISPATCH_POLICY.md)。规划假设上一轮已解决，自主探索下一代方向；真实旧任务验收、返工独立并行，不用等旧任务清完。逐项明确正反例。当前唯一试玩第14步ee9bf732，原号保留，不动main、不新分支。
 
 > **22:25 控制点实际玩家入口原型**：单一Sol Standard继续，Helium原独立前置不抢入口；[原I01/02架构门禁](batches/tiny-glade-control-point-architecture-20261230-2156.md)。原试玩与产品main保持。
 
