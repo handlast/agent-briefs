@@ -613,3 +613,5 @@ R4 [独立证据](https://github.com/handlast/vector-world/blob/04c9558709553c18
 **REVISE（C01 原号）**：砖环19段实际494子件，真实planGesture预览预算256拒，但不传estimateChildren或传-1会获合法确认；实际board执行19件 rev1。只有传真实估算器才正确拒绝。真实当前board从rev0改到rev1之后，旧token没有显式传当前rev/head仍获确认，用当前真实board commit后rev2/20件。必须让当前真实board revision/head、真正已显示的预览及真实budget来自唯一权威消费者且为必填、当下核验；拒负估算、可调用假回调或未显示的成交，不仅比较调用者可省略字段。按 [一键重建](REBUILD_PLAYER.md) 实现真入口，14步源不是私有；在真实遮挡/取消/预算/快速重放并验证零写及单步撤销前，不合装到现玩家。保已纠正的schema、误差上限及一次token子逻辑，不重启旧fitStroke R8+阈值。每次返修12正20反，全部旧真回归保留。原件未获这批公开授权，不上传源码/原附件。
 ### 01:20 前瞻规划（实际未完成）
 - [ ] **自己建的家园有生命**：从可种花坛/容器、播种浇水、游戏日推进、真实植物生长、采收到带回家摆放；不做强迫签到/复杂农业经济。 [GARDEN-01–10](batches/helium-forward-living-garden-20261231-0120.md)，与[上一轮入住](batches/helium-forward-living-home-20261231-0050.md)相连；原自然植被/地表任务、旧15核心真实状态不变。实际接入和用户认可方可勾选。
+
+> **01:28 真实源码阻塞已解除**：Helium R组用一键入口两次完整重建第14步；6补丁正逆、52/52通过，真实软件WebGL2双爪可见但粗大、两视角状态仍REVISE。见[原人物返工](batches/helium-night-player-prereq-20261231-0017.md)。非新玩家交付。
