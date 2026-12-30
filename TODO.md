@@ -1,6 +1,6 @@
 # 向量世界｜长期待办清单
 
-更新：2026-12-30 北京时间19:50。**当前执行入口：[活跃P012派工总表（30个切片）](ACTIVE_WORK.md)**。此为所有者的长期创意、缺口和验收清单，**不代替正式VW任务/优先级/领取记录**。新想法落在这里；真正完成才勾选，并附可复跑证据。已领取/正在返工不重复派；候选、原测试通过不等于实际玩家完成。优先级按实际反馈动态调整，正式编号见 [priority-index.json](priority-index.json)，细节见 [任务索引](README.md)。每次整理任务、收件复验、封装或用户反馈后，维护对应项状态和下一步；保留未完成项，不因换话题删除。
+更新：2026-12-30 北京时间20:20。**当前执行入口：[活跃P012派工总表（30个切片）](ACTIVE_WORK.md)**。此为所有者的长期创意、缺口和验收清单，**不代替正式VW任务/优先级/领取记录**。新想法落在这里；真正完成才勾选，并附可复跑证据。已领取/正在返工不重复派；候选、原测试通过不等于实际玩家完成。优先级按实际反馈动态调整，正式编号见 [priority-index.json](priority-index.json)，细节见 [任务索引](README.md)。每次整理任务、收件复验、封装或用户反馈后，维护对应项状态和下一步；保留未完成项，不因换话题删除。
 
 **研究及拆题规则（16:00所有者要求）**：每轮先查这份清单，再选择当前未解决、有实际阻塞和明确收益的条目，检索相关论文、官方技术文档及开发者案例。每个研究结果必须指向具体待办、原VW编号、真实消费入口及独立验收；已解决/重复/已领取不再派，缺少可执行收益不凑篇数。当前优先三渲二、构件组合、真实拖绘，随着实测进度动态排序。17:20所有者要求：验收证据出现具体失败后自动查成熟一手参考资料，提出真实修复路径及可复现门禁，沿原任务更新，再验收；不得只重复提出问题。交Astra之前，Helium先逐组消融、Sol独立回放；没有真实收益的重复代码不封装。
 
@@ -458,3 +458,9 @@ R4 [独立证据](https://github.com/handlast/vector-world/blob/04c9558709553c18
 - [Microsoft Game Dev Xbox Accessibility Guideline 117: Visual distractions and motion settings](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117) 官方指南：视野、水平/竖直灵敏度和非必要自动相机运动可调。对本项目的设计建议：默认平稳走动，小爪和呼吸做表现层，非必要头部晃动关闭；不要为可爱让玩家拖墙时镜头自行晃。实际不同鼠标移动量、屏宽、默认速度和俯视地面，以原副本验两个有限参数方案与现行基线；不要求给玩家再造复杂配置UI。
 - [Godot 4.4 Advanced physics interpolation](https://docs.godotengine.org/en/4.4/tutorials/physics/interpolation/advanced_physics_interpolation.html) 官方开发者文档区分物理位置平滑与鼠标直接控制旋转。若后续FPSP-08真地面接入需要插值，只平滑可见相机位移，转向不刻意延迟；显示画面与真正用来构建的射线必须用同一最终视图矩阵。实际30/60/120fps或受控时序，用户键鼠同时操作、释放右键继续拖绘、停下看向和坡地/台阶过渡，记录视点坐标/投影点/时间。验收注意不跨越墙板、不因相机平滑导致虚影与落点不同、一笔一次提交/撤销原六缓冲；真人舒适度及GPU仍WAIT，现有软件测试不冒称真实手感。
 仅两份新参考、原任务owner不变。现有README/TODO/priority-index未匹配上述链接，未完成全库来源去重，不报新总数；不增VW号、不复制相机、不启高级模型、不动产品main。
+
+### 12月30日20:20｜门窗开洞和填充件是两种关系，不应把墙替换为壳（HOUSEP-02/04/07/08）
+依据真实[H10 V4独验](https://github.com/handlast/vector-world/blob/88f27461212590854b1dd84fec804549d8657a46/reviewed-receipts/helium-20261230-1620-b34fix-v4/INDEPENDENT.md)：真实14木条→16件16唯一ID/192三角，5切片seed保持；独立裁切LIMITED_PREP，实际app、UV、重复洞、撤销、玻璃组仍WAIT；旧整墙adapter会填992真实空隙/玻璃组13→0。不要重写已过子片ID算法或复制新工具。
+- buildingSMART IFC 4.3.2.0 [IfcRelVoidsElement](https://standards.buildingsmart.org/IFC/DEV/IFC4_3/HTML/lexical/IfcRelVoidsElement.html) 与 [IfcRelFillsElement](https://standards.buildingsmart.org/IFC/DEV/IFC4_3/HTML/lexical/IfcRelFillsElement.html)，官方工作草案（非要求遵循IFC）：区分宿主与实际开洞的几何扣除关系、开洞与独立门窗填充件关系。原H10/H14只借该数据契约：墙/洞/可选门窗三类稳定身份，以现有权威源记录宿主及局部u/v/深度和填充件，派生裁片不得另占宿主身份。删除填充件时可保空洞；取消路径创建洞必须原子撤销；移动或缩放墙时复算/显式提示不合法，不能直接把同名异层门洞套到墙上。保存/重载只从真实源与明确关系重建，不保存显示三角冒充对象，不另加第二账本。
+- [Blender 4.1 Boolean Modifier 官方手册](https://docs.blender.org/manual/en/4.1/modeling/modifiers/generate/booleans.html)：布尔差集几何与材质归属分开，材质传递不同于索引替换；重叠、共面、非流形适用算法也不同。本项目不调用Blender或通用布尔，沿已有实际deriveCreativeParts/bakeSector与明确真实限定裁切；保留原材质role/seed/米制UV，不用新切面索引冒充母材。仅用当前真实五构法，测试同墙两个洞的交叠/相离、父移动/尺寸或楼层改变、玻璃框填充移除/撤销、原有木栏空隙、斜板不支持时零写；真实中心射线和保留空隙分别测、记录材料组/源ID/子ID/六缓冲、一次事务及逆向恢复，原UI预览/提交来源一致。独立测试及A/B/A后再给Astra，不把结构线稿当发布成果。
+三份一手页面仅精化原HOUSEP02/04/07/08，无新VW、无重复领取；README/TODO/priority-index/ACTIVE_WORK此前未匹配该两关系/Blender布尔手册，但未核全历史不增来源统计。产品main不动，15完整门保持未勾。
