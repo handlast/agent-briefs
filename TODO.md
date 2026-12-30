@@ -490,3 +490,7 @@ R4 [独立证据](https://github.com/handlast/vector-world/blob/04c9558709553c18
 22:20 原控制点架构补实际局部派生/受影响身份验收，见[架构方案](batches/tiny-glade-control-point-architecture-20261230-2156.md)，不新增编号。
 
 22:25 原控制点A/B真实入口原型开始，稳定点/边身份、采样密度、真实尺寸材料及一次事务验收，现有试版未替换。
+
+
+## 12月30日22:45｜CREATIVE-CONTROL-POINT-AB 有限实际试玩候选
+[20文件公开授权归档与独立验收](https://github.com/handlast/vector-world/tree/7ad2d45a49b756d2f9fcb66790c9c81917137ccb/reviewed-receipts/CREATIVE-CONTROL-POINT-AB-20261230-2238)。**最新窄实验玩家树 dbf3d3521d802af47274b6c674efe3551aa4482f**，精确第11步27e92b3a65f5cc31b84a2fb2b2bb34dd2f8935aa→正→逆→再正，根重包HTML 1801747B SHA256 3c6dd4cf0653b9b29515dd1ced1b1aa21fe33622a8456a4b2d206aaad3e8a68c，根实际Node602/602、原浏览器76/76、新控制点33/33，0 GL/页面/外联错；已交用户试玩。A为原连绘，B是可切换实验：原木/陶砖直墙、单折角的实时真实虚影、同一路径疏/密同源ID与六缓冲，确认一次事务、草稿可拖端点和转角、显式拉直/取消/撤销、第一人称与鸟瞰共用账本。原始窄交叉、闭环及361°过画零写。**LIMITED_PLAYABLE_PASS 仅本子项**，真人手感、B触屏、圆弧/多折角/闭合确认、已放整组控制点持久化、墙/路/屋顶联动与完整美术仍WAIT；15核心不勾、不以测试数量代替体验。后续Helium原I01/02、FPSP06、VW613/680只做独立数据合同和消融（固定密度无关的自适应段、真实5cm/预算、稳定点/边身份、闭合意图），既有原领取按原精确前置树完成并注明兼容；共享app/gesture/stroke_input不并发改。新实际玩家入口才从第12步树复建，先用户反馈，不新增正式VW编号、不新建branch、不动产品main。

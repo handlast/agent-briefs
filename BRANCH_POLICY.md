@@ -1,5 +1,6 @@
-# Vector World｜分支选择与退役登记（2026-12-30 北京时间18:52）
-**18:52最新第一人称试玩候选 27e92b3a65f5cc31b84a2fb2b2bb34dd2f8935aa，用户实玩待反馈；原 b80bae644 为十步基线，已领Helium前置保持原精确基线。第11步见末尾CREATIVE-FPS归档，产品main保持。**
+# Vector World｜分支选择与退役登记（2026-12-30 北京时间22:45）
+**22:45最新实际可玩第12步有限实验候选 `dbf3d3521d802af47274b6c674efe3551aa4482f`（原连绘A默认，控制点B可选；用户已收到、真人反馈WAIT）；前11步27e92仍用于精确对照。已有在途Helium保持原领取与基线。不动产品main，严禁新建分支。**
+**18:52历史第11步第一人称试玩候选 27e92b3a65f5cc31b84a2fb2b2bb34dd2f8935aa，用户实玩待反馈；原 b80bae644 为十步基线，已领Helium前置保持原精确基线。第11步见末尾CREATIVE-FPS归档，产品main保持。**
 
 本文件是后续开发模型**先读的仓库入口导航**，不是新引擎或生产变更。快照 [branch-inventory-20261229.tsv](branch-inventory-20261229.tsv) 记录28个产品仓分支和精确commit，另任务仓单一main。独立比较基准为产品main c24d267347167d932f0bc8b84139ff7ddfd53852，tree 031f1e56c44b5c59385326641c1f3e8a7841e388；任务仓在本次记录之前是 d07eb7cf9f570f6abe0cc21d5a406eca783c7f29。每次开工必须实查最新头、准确写branch/commit/tree；已有任务明示精确候选基线就按任务重建，绝不凭分支名称或更新时间猜最新版本。
  
@@ -11,7 +12,7 @@
 | 生产游戏或原引擎基线 | handlast/vector-world main；固定实际HEAD SHA | main2.0/任意exp、pilot、test-combined |
 | 任务、研究、当前待办 | handlast/agent-briefs main：README、TODO、priority-index | 把任务仓当游戏源码 |
 | 工具/补丁档案 | vector-world archive/verified-tools，目录 archives/verified-tools / reviewed-receipts；明确证据状态 | 从整条归档分支开生产开发；把只收件归档当已通过 |
-| 当前自由创作/材质真实累计候选（仅试玩） | **exact tree b80bae64408c29c8adb8d39c101fb9f82d9940c1**（CREATIVE-UI-01–04，64199076为第九步），详见本表下方逐段重建顺序与[当前验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。5dd4c1943...是历史中间树，不再作默认最新候选。 | 从review取证目录或整个archive分支直接开发；误把只含前置的df191e2e等树当作实际玩家版。不能精确复建则WAIT，不私自换main。 |
+| 当前自由创作/材质真实累计候选（仅试玩） | **exact tree dbf3d3521d802af47274b6c674efe3551aa4482f**（第12步CREATIVE-CONTROL-POINT-AB，27e92第11步对照，b80bae644为第10步），详见本表下方逐段重建顺序与[当前验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。5dd4c1943...是历史中间树，不再作默认最新候选。 | 从review取证目录或整个archive分支直接开发；误把只含前置的df191e2e等树当作实际玩家版。不能精确复建则WAIT，不私自换main。 |
 | 三渲二、体积感及自由建造当前前置 | [H1–H15 总验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)、[B25P-01–30](batches/helium-b25-prerequisite-parallel-30-20261230-0016.md)、[UI-01–09](batches/helium-ui-contextual-controls-20261230-0048.md) | 不重复领取旧任务；未做Helium真实消融、独立验收，不盲交Astra。 |
 | 旧ABC、美术规则及视觉证据 | 对应review/art与art分支，仅按任务明确依赖或查证使用 | 将历史候选当默认或混合任意多个branch |
 | 开发输出 | 独立工作区和任务专用可逆增量；不再新建分支；隔离工作区/可逆增量，验收后转入现有授权归档 | 未批准更新产品main、跨分支盲合并、任意覆盖原提交 |
@@ -80,3 +81,9 @@
 ## 12月30日18:52｜CREATIVE-FPS-HANDFEEL-1-CHORDS 限定试玩交付
 [根独立验收](https://github.com/handlast/vector-world/blob/70cbca7b93622cf82588e7b30bc76803bbb8ee25/reviewed-receipts/CREATIVE-FPS-HANDFEEL-1-20261230-1848/INDEPENDENT.md)：用户收到真实可玩HTML，base b80bae64408c29c8adb8d39c101fb9f82d9940c1→**27e92b3a65f5cc31b84a2fb2b2bb34dd2f8935aa**→base→candidate精确，原80/80、根Node579/579、独立浏览器76/76（桌面23、双键/安全14、锁5、两模拟触屏14+14、AB6），0GL/页面/外联。真实左拖+WASD、右键临时观察、松右再松左一次提交、先松左仍按右时立即取消零写，恢复可新画、一撤六缓冲；两视角跨编辑/撤销同一源。AB原鸟瞰/B鸟瞰/B回鸟瞰/反向A2的PNG SHA完全一致。HTML 1727788B SHA964013758123da92354f14d658bcb78722554160f207b60f02361cd7d25de847。新视角为限定试玩，眼高1.62m、水平10m平台、固定入场，建筑碰撞/可走真实坡地/角色/人手与GPU未验，R5智能拟合和艺术未合；保持真实源与目标。**FPSP-01/02/03/05/12 对应狭义软件浏览器已通过的子项，不重复实现，真机/完整控制仍WAIT**；FPSP-07/08下一步跟真实用户反馈，与B组角色/H15地形衔接。当前优先实际试玩反馈，15核心整体仍未勾，不改产品main。
 新候选仅通过[归档](https://github.com/handlast/vector-world/tree/70cbca7b93622cf82588e7b30bc76803bbb8ee25/reviewed-receipts/CREATIVE-FPS-HANDFEEL-1-20261230-1848)的 `original/forward.patch`（35809B SHA6e6c8a1b4bc99b44274f368b6ada9c8b7493d46e296762a445382a3eb5671a90）添加至十步b80树；只复建目标候选，不从archive整条开发。**b80 是原Helium前置基线，已在途继续原基线并报告兼容；新建实际玩家入口验证才用27e92b3a，不是生产main。** 无新分支。
+
+
+## 12月30日22:45｜CREATIVE-CONTROL-POINT-AB 有限实际试玩候选
+[20文件公开授权归档与独立验收](https://github.com/handlast/vector-world/tree/7ad2d45a49b756d2f9fcb66790c9c81917137ccb/reviewed-receipts/CREATIVE-CONTROL-POINT-AB-20261230-2238)。**最新窄实验玩家树 dbf3d3521d802af47274b6c674efe3551aa4482f**，精确第11步27e92b3a65f5cc31b84a2fb2b2bb34dd2f8935aa→正→逆→再正，根重包HTML 1801747B SHA256 3c6dd4cf0653b9b29515dd1ced1b1aa21fe33622a8456a4b2d206aaad3e8a68c，根实际Node602/602、原浏览器76/76、新控制点33/33，0 GL/页面/外联错；已交用户试玩。A为原连绘，B是可切换实验：原木/陶砖直墙、单折角的实时真实虚影、同一路径疏/密同源ID与六缓冲，确认一次事务、草稿可拖端点和转角、显式拉直/取消/撤销、第一人称与鸟瞰共用账本。原始窄交叉、闭环及361°过画零写。**LIMITED_PLAYABLE_PASS 仅本子项**，真人手感、B触屏、圆弧/多折角/闭合确认、已放整组控制点持久化、墙/路/屋顶联动与完整美术仍WAIT；15核心不勾、不以测试数量代替体验。后续Helium原I01/02、FPSP06、VW613/680只做独立数据合同和消融（固定密度无关的自适应段、真实5cm/预算、稳定点/边身份、闭合意图），既有原领取按原精确前置树完成并注明兼容；共享app/gesture/stroke_input不并发改。新实际玩家入口才从第12步树复建，先用户反馈，不新增正式VW编号、不新建branch、不动产品main。
+
+12. [CREATIVE-CONTROL-POINT-AB forward.patch](https://github.com/handlast/vector-world/blob/7ad2d45a49b756d2f9fcb66790c9c81917137ccb/reviewed-receipts/CREATIVE-CONTROL-POINT-AB-20261230-2238/forward.patch)（79479B SHA256 b6edd87cba806d11325e478ab60659a5297d3da3508b7dbfcae45f74de249ce5）从第11步27e92实际应用，→ **dbf3d3521d802af47274b6c674efe3551aa4482f**。独立正逆再正精确。已验真实桌面两视角有限试玩，A保留、B可选，禁止把归档branch整条当源码。
