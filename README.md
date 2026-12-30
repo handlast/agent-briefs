@@ -1,3 +1,5 @@
+> **21:56 轨迹架构纠偏**：[Tiny Glade公开开发资料与真实A/B原型任务](batches/tiny-glade-control-point-architecture-20261230-2156.md)。从继续叠阈值改为可编辑中心线、用途材质派生和实际关系验证，守同一事务；原I01/02不扩编号。
+
 > **21:52 H13-R7独验**：原薄墙折返恢复3件，390°以上拒；真实细交叉仍被拟合删掉错误提交，110/111（旧诊断1失）。[独验](https://github.com/handlast/vector-world/blob/53909cc9ac630f82d644254a62215935236ad707/reviewed-receipts/helium-20261230-2152-stroke-r7/INDEPENDENT.md)，I-01/I-02原任务返工，不重领。
 
 > **21:50 动效补充**：沿原I-15/I-18，将角色动作与实际相机、世界移动及建造提交隔离，真实动作/跨视角回归。见[夜间批次](./batches/helium-night-p012-playable-house-20261230-2114.md)。
