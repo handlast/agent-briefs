@@ -1,3 +1,5 @@
+> **22:20 控制点架构参考**：借Bevy与独立增量算法公开文档，为原I-04/11/13/16补真实依赖局部重算和一次事务，不推断Tiny Glade内部实现。见[架构纠偏](./batches/tiny-glade-control-point-architecture-20261230-2156.md)。
+
 > **22:04 Tiny Glade公开开发参考资料已集中归档**：[13条原作者/官方入口 + 1条社区资料](references/tiny-glade-developer-reference-pack-20261230.md)，原文/作者PPT链接和中文证据梳理、逐任务对应。无新任务号。
 
 > **21:56 轨迹架构纠偏**：[Tiny Glade公开开发资料与真实A/B原型任务](batches/tiny-glade-control-point-architecture-20261230-2156.md)。从继续叠阈值改为可编辑中心线、用途材质派生和实际关系验证，守同一事务；原I01/02不扩编号。
