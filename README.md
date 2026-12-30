@@ -1,3 +1,5 @@
+> **21:50 动效补充**：沿原I-15/I-18，将角色动作与实际相机、世界移动及建造提交隔离，真实动作/跨视角回归。见[夜间批次](./batches/helium-night-p012-playable-house-20261230-2114.md)。
+
 > **21:20 自然材质参考**：原I-07/A3补NVIDIA开发者局部非周期细节及真实同机位消融，不扩任务。[夜间任务](./batches/helium-night-p012-playable-house-20261230-2114.md)。
 
 > **21:14 夜间 Helium 优先派工已发布**：[18个执行切片（7 P0 / 8 P1 / 3 P2）](batches/helium-night-p012-playable-house-20261230-2114.md)，从既有30及A/B中排序，不增加VW号；实际首人称、真建造、默认三渲二与真实小鼠。原owner继续，不重复领。
