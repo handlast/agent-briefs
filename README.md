@@ -1,3 +1,5 @@
+> **10:20 B30回件**：6份补丁全校验、联合1372/1372；存档仍拒真实构件/丢字段，实际阴影证据、角接资源原子性与安全整数仍返修。[独验](https://github.com/handlast/vector-world/blob/58d7a69a4fbb652f8761da8fb2ec0aae4c1f05cf/reviewed-receipts/helium-20261230-1020-b30/INDEPENDENT.md)。H7已启动 Astra 6.3 High Standard 窄封装（真实五处着色器跨设备隐患），其余按[原15关卡](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)返工；不更改产品main。 
+
 > **04:20 H11屋顶前置**：旧真实矩形屋顶spec当前账本拒roof字段；0.4m/0.84m矮墙对应真实屋墙间隙，明确自愿附着和自由留隙。[独验](https://github.com/handlast/vector-world/blob/3d60c3a4452b216cad9989ae2f5b62aae6217efe/reviewed-receipts/CREATIVE-MATERIAL-CRAFT-2-20261229-2305/independent/h11-roof-0420/INDEPENDENT.md)，沿原号完善验收，不另领。
 
 > **03:50 晨间合装索引**：核对并修正[分支入口与7段精确重建顺序](BRANCH_POLICY.md)；[现有15关卡→6段验收及Astra准入顺序](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。不新领、不盲合、产品main不动。
