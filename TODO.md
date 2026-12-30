@@ -1,6 +1,6 @@
 # 向量世界｜长期待办清单
 
-更新：2026-12-30 北京时间19:20。**当前执行入口：[活跃P012派工总表（30个切片）](ACTIVE_WORK.md)**。此为所有者的长期创意、缺口和验收清单，**不代替正式VW任务/优先级/领取记录**。新想法落在这里；真正完成才勾选，并附可复跑证据。已领取/正在返工不重复派；候选、原测试通过不等于实际玩家完成。优先级按实际反馈动态调整，正式编号见 [priority-index.json](priority-index.json)，细节见 [任务索引](README.md)。每次整理任务、收件复验、封装或用户反馈后，维护对应项状态和下一步；保留未完成项，不因换话题删除。
+更新：2026-12-30 北京时间19:50。**当前执行入口：[活跃P012派工总表（30个切片）](ACTIVE_WORK.md)**。此为所有者的长期创意、缺口和验收清单，**不代替正式VW任务/优先级/领取记录**。新想法落在这里；真正完成才勾选，并附可复跑证据。已领取/正在返工不重复派；候选、原测试通过不等于实际玩家完成。优先级按实际反馈动态调整，正式编号见 [priority-index.json](priority-index.json)，细节见 [任务索引](README.md)。每次整理任务、收件复验、封装或用户反馈后，维护对应项状态和下一步；保留未完成项，不因换话题删除。
 
 **研究及拆题规则（16:00所有者要求）**：每轮先查这份清单，再选择当前未解决、有实际阻塞和明确收益的条目，检索相关论文、官方技术文档及开发者案例。每个研究结果必须指向具体待办、原VW编号、真实消费入口及独立验收；已解决/重复/已领取不再派，缺少可执行收益不凑篇数。当前优先三渲二、构件组合、真实拖绘，随着实测进度动态排序。17:20所有者要求：验收证据出现具体失败后自动查成熟一手参考资料，提出真实修复路径及可复现门禁，沿原任务更新，再验收；不得只重复提出问题。交Astra之前，Helium先逐组消融、Sol独立回放；没有真实收益的重复代码不封装。
 
@@ -452,3 +452,9 @@ R4 [独立证据](https://github.com/handlast/vector-world/blob/04c9558709553c18
 - Christopher Dyken, Morten Dæhlen, Thomas Sevaldrud (2009). Simultaneous curve simplification. *Journal of Geographical Systems* 11:273–289. [DOI 10.1007/s10109-009-0078-8](https://doi.org/10.1007/s10109-009-0078-8)，[作者机构书目](https://www.sintef.no/en/publications/publication/353571/)；只核书目及作者同主题论文材料，具体工程实现以CGAL手册为依据。
 - Andreas Fabri, [CGAL 6.2.1 2D Polyline Simplification](https://doc.cgal.org/latest/Polyline_simplification_2/) 官方开发者手册：删顶点先判断新线不会改变拓扑；成本可考虑附近线段间距，保存特定顶点。借思路，不引入C++依赖：现有 fallback 的局部近邻间距、墙厚和实际米制误差相结合，保留造成平行回折/相交关系、真实门缝和人工明确转角的关键点；候选简化先比较相邻和非相邻原/新段关系。不要为保点停止普通直线化。
 - [GEOS TopologyPreservingSimplifier 官方API](https://libgeos.org/doxygen/classgeos_1_1simplify_1_1TopologyPreservingSimplifier.html)：简化要保有效几何和原组件，约束位移误差；它本身并不保证建筑通道宽或墙体厚度。本项目追加**双向局部路径偏差+实际实体关系**，不安装新依赖，回归：同一 .04/.045/.05/.055/.06/.07/.08m折返，旋转/镜像/不同采样密度；合法普通圆/直线简化与显式撤回正控继续。以原合法的三段几何、实际通道/侧向间隔、端点、非相邻交叠及真实交易记录为真值，端点相等不能单独过关；默认及所有可接受配置先检查交叉/开放路径合法性，再编制真实预算，若不能确定保形则保守保原轨迹或明确无写提示。记录旧/新候选消融、真实256/1024预算和帧成本，接入由已在途入口owner协调。原 H13/FPSP-06/VW-613/680 继续，不另领、不建分支、不改main；本轮查现有README/TODO/priority-index未匹配，但未核全部历史研究源，不冒称增加累计数。
+
+### 12月30日19:50｜第一人称手感：视线稳定、可调灵敏度与角色动效（原FPSP-07/10/12）
+实际已交试玩27e92b3a的[第11步原源码](https://github.com/handlast/vector-world/blob/70cbca7b93622cf82588e7b30bc76803bbb8ee25/reviewed-receipts/CREATIVE-FPS-HANDFEEL-1-20261230-1848/original/forward.patch) 显示固定 WALK_SPEED=3.6m/s、EYE_HEIGHT=1.62m、LOOK_SENSITIVITY=.003rad/px，按帧调用cameraPanDelta，视角俯仰限幅，不含自动头部抖动。尚无用户实玩反馈/角色落脚或可调眼高，故仅补原B5/FPSP-07/10/12的测试选择，不声称现有操作故障，不改已验输入路径。
+- [Microsoft Game Dev Xbox Accessibility Guideline 117: Visual distractions and motion settings](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117) 官方指南：视野、水平/竖直灵敏度和非必要自动相机运动可调。对本项目的设计建议：默认平稳走动，小爪和呼吸做表现层，非必要头部晃动关闭；不要为可爱让玩家拖墙时镜头自行晃。实际不同鼠标移动量、屏宽、默认速度和俯视地面，以原副本验两个有限参数方案与现行基线；不要求给玩家再造复杂配置UI。
+- [Godot 4.4 Advanced physics interpolation](https://docs.godotengine.org/en/4.4/tutorials/physics/interpolation/advanced_physics_interpolation.html) 官方开发者文档区分物理位置平滑与鼠标直接控制旋转。若后续FPSP-08真地面接入需要插值，只平滑可见相机位移，转向不刻意延迟；显示画面与真正用来构建的射线必须用同一最终视图矩阵。实际30/60/120fps或受控时序，用户键鼠同时操作、释放右键继续拖绘、停下看向和坡地/台阶过渡，记录视点坐标/投影点/时间。验收注意不跨越墙板、不因相机平滑导致虚影与落点不同、一笔一次提交/撤销原六缓冲；真人舒适度及GPU仍WAIT，现有软件测试不冒称真实手感。
+仅两份新参考、原任务owner不变。现有README/TODO/priority-index未匹配上述链接，未完成全库来源去重，不报新总数；不增VW号、不复制相机、不启高级模型、不动产品main。

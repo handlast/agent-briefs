@@ -1,3 +1,5 @@
+> **19:50 首人称手感前置**：固定速度/灵敏度/眼高的实际第11步源码核对，补两份玩家舒适度及物理插值参考至原FPSP-07/10/12；只测试可调参数与射线一致，不重领、不改当前试玩，见[总表](ACTIVE_WORK.md)。
+
 > **19:20 H13-R6独验与三份拓扑保形参考**：103/103，默认快拖不再误撤，但真实 .04–.06m折返拟合丢一段，配置可让相交路径假预算OK；[R6独验](https://github.com/handlast/vector-world/blob/b9be2285fe8bf0c1e6e0f7500e2adffaa097c0a5/reviewed-receipts/helium-20261230-1917-stroke-r6/INDEPENDENT.md)，原FPSP-06继续返修，见[活跃总表](ACTIVE_WORK.md)。累计129补丁含返修，15核心未勾，产品main不动。
 
 > **18:52 第一人称窄试玩已独验并交用户**：真实候选27e92b3a（原b80bae644之后第11步），579/579 Node、实际软件WebGL2 76/76、跨视角统一源与双键释放正例。真实用户/完整碰撞/坡地/角色/艺术仍WAIT。[验收](https://github.com/handlast/vector-world/blob/70cbca7b93622cf82588e7b30bc76803bbb8ee25/reviewed-receipts/CREATIVE-FPS-HANDFEEL-1-20261230-1848/INDEPENDENT.md) / [重建入口](BRANCH_POLICY.md) / [30项活跃切片](ACTIVE_WORK.md)。产品main不动。
