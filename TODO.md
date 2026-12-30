@@ -524,3 +524,6 @@ R4 [独立证据](https://github.com/handlast/vector-world/blob/04c9558709553c18
 - [SketchUp 官方 Drawing Basic Shapes](https://help.sketchup.com/en/sketchup/drawing-basic-shapes)：矩形通过鼠标空间位置直接确定长宽，精确输入仅在需要数值时使用，轴/相邻几何关系有可见提示。借操作约定，不照搬界面或网格。测试玩家选楼板后按鼠标起点拖对角，实际尺寸随世界投影连续变化，不需额外选择连绘或精确尺寸面板；可选相邻边提示，取消0写，真实合法薄木板/厚水泥台的同材质几何应真实不同。
 - [Epic Unreal Engine 官方 EDrawPolygonExtrudeMode](https://dev.epicgames.com/documentation/unreal-engine/API/Plugins/MeshModelingTools/EDrawPolygonExtrudeMode)：区分平面、定高与画轮廓后由鼠标决定立体高度三种交互。借这种平面范围与高度/厚度分阶段但同一草稿的设计，并非移植UE或通用布尔。我们的墙、板、柱和梁选用合适现成真实类型；鼠标拖范围，厚度可在有效草稿中直接调，尺寸拖柄跟几何而非表单；同一真实候选验证松手或显式确认才写一笔，退出或非法0写，旧相机操作与拾取保留。
 - 复用历史已收录的 [SketchUp 官方 Push/Pull](https://help.sketchup.com/en/sketchup/pushing-and-pulling-shapes-3d)：鼠标针对已选择真实面增减实际深度，数值输入并非必需。与原VW635/659接口结合，记录0.04m薄木 vs 0.3m厚水泥实际顶/底/侧面、选中源与局部轴、存档回退一一对应。这里只学交互，不借其法线外推或宣称支持一般实体差集。真实旧版与候选比较从选材到首次实心墙的鼠标动作/菜单次数、预览每步画面、最终实物尺寸/六缓冲；同轨迹独立A1/B/A2，真机再验，保持已有602/109。两个新增链接当前主要清单未匹配，历史全库未核不增加累计统计，旧Push/Pull不重复计数。
+
+
+22:54 所有者明确要求继续挂Helium前置：[原任务10切片执行顺序（6 P0/3 P1/1 P2）](batches/helium-night-p012-playable-house-20261230-2114.md#2254helium-并行前置仅重排当前原卡服务下一个可玩变化6-p0--3-p1--1-p2)。仅重排现有任务、先角色/美术与真正可消费的数据，独立验收后交Sol；当前Sol仅负责直接鼠标塑形共享入口，其他前置不抢文件。原编号/领取/状态不变，无新分支、不动产品main。
