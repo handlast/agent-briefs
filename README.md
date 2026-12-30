@@ -1,3 +1,5 @@
+> **12:32 B33六份独验**：真实五材导入导出后1596tri/六缓冲一致，真三维倒角60tri无退化/未配边、锁边实际生效；1672/1672，仍待真实UI、坏文件保护和几何属性严格门禁。[独验](https://github.com/handlast/vector-world/blob/d9bfd882f614ce33da657a49c1dec0d79f36ee5b/reviewed-receipts/helium-20261230-1228-b33/INDEPENDENT.md)。
+
 > **11:17 B32四份真实倒角前置独验**：三维真实棱裁切有效，实际木条材质角色/seed和正量联合仍失败、12退化三角、锁边不消费。[独验](https://github.com/handlast/vector-world/blob/b9fd125fc4a39f949ca88abc2ae95be01e99ce29/reviewed-receipts/helium-20261230-1117-b32/INDEPENDENT.md)；沿原任务要求实际玩家入口。
 
 > **10:53 B31真实数据独验**：累计1472/1472，实际5种构件各5字段被拒，禁止继续假schema。[真实源JSON](https://github.com/handlast/vector-world/blob/e186b6acab91fa554944fbc7c4e47fd52ea2ccd3/reviewed-receipts/helium-20261230-1053-b31/actual-record-fixture.json)及[独验](https://github.com/handlast/vector-world/blob/e186b6acab91fa554944fbc7c4e47fd52ea2ccd3/reviewed-receipts/helium-20261230-1053-b31/INDEPENDENT.md)已给原任务；优先实际保存—重开—恢复，不再接受独立helper的单测宣称。

@@ -223,3 +223,14 @@
 
 
 12:20 [H15草地与玩家建造联动研究](batches/helium-tinyglade-playable-demo-15-20261229-2308.md#12月30日1220森林小屋的草地与玩家建造联动h15h12原号研究不另领)：Anno 117 真实开发者技术分享和JCGT草地论文。真地表通过后，路径/落地房基局部让草，撤销恢复原实例，悬空楼板/其他区域不受影响。同一源与空间局部更新，实际画面和存档验收；原H15仍WAIT，不新增编号。
+
+
+## 12月30日12:32｜B33 六补丁实质突破与接入前限界
+[独验](https://github.com/handlast/vector-world/blob/d9bfd882f614ce33da657a49c1dec0d79f36ee5b/reviewed-receipts/helium-20261230-1228-b33/INDEPENDENT.md)。7/7原件字节及SHA、精确main 031f1e56→42fcf9df→逆→再正，累计B32前置abdc3a6f→d0ddd8d630118e7da0e43369b43eb477132c7b31→逆→再正。独立 Node24 120/120、累计1672/1672；当前真实玩家6362b1f97723a99bd49b27b1a6cd4b782876c7af、产品main不动。54份补丁含返修，10/15核心有部分前置，15最终不勾。必须实际接入口，禁止再发脱离玩家的单独helper。
+- **P0 H14/H15**：真实原B31 fixture字节相等；5真实材质倾斜/抬高记录导出→导入→真实bake，1596tri和6实际属性SHA完全相同。优先保留这项LIMITED_PREP。下一步真实文件保存/刷新/导入、实际同一账本和旧记录恢复、街区seed/type；真实meta.construction未知通过validator但烘焙UNKNOWN_CONSTRUCTION，非法tilt poly通过但烘焙INVALID_TILT_SOURCE。用实际源校验/真实bake预检及原子提交防止坏文件替换旧作品，失败保原src/history/6数组。严禁新独立store/schema。用已附fixture做实际玩家正控并复跑坏recipe/tilt、真实超容/重复宿主/取消等反例。
+- **P0 H1/H3/B25P-02~05**：实际首木条正倒角60tri/零退化零未配边；三种棱切除0/中心2，锁top_front后顶部恢复2；实测预算59拒60，实际角色和seed首值保留。优先有限真实木条接入，但0量四组数据SHA不等原件，错误aSem=NaN/UV空仍审计过、反转一三角仍过，30m高40tri却12未配对边。零直接原bake引用/原六缓冲；正量按真实闭合邻接、反向边、属性长度和有限值、源面局部UV与材质/姿态、实际尺寸范围；只在真实安全且已有支持的构法接入，玻璃/锁边待原合同。不允许固定位置或颜色的样板替代。
+- H4：unused声明已拒，但采样乘0+4字节伪数据仍VERIFIED，必须从真实renderer采集可复算同机位原帧，shader源码仅候选。
+- B25P-21/23：旧异高/宿主冲突/真实高度不交三拒，1e308加法非有限仍允许，必须限制真有限几何与真实宿主真实接合，不盲合。
+- B25P-24/H9：深冻结和preValidate修改拒绝有效；回调闭包重入commit后返回false，外层报告失败而真实version1→2/hist1/parts c。单一真实账本与不可重入、阶段预检，不以第二store为实现。
+- B25P-28/16：旧unsafe/超格/预算/空self配对已拒，小纯函数LIMITED_PREP，仍须实际总预算和真实consumer。
+真实文件/几何接入及软件WebGL2+用户实际可玩优先，Helium完成前置真实入口/消融后交Astra，保原8正12反+联合6正8反与原1672回归，产品main不动。
