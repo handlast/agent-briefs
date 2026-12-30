@@ -255,3 +255,8 @@
 
 ## 12月30日13:48｜Batch34独验：UI和画风仍未接真实入口
 [回件独验与原件](https://github.com/handlast/vector-world/blob/55445ef025bfe98104f6f490c4ce91698c765169/reviewed-receipts/helium-20261230-1345-b34-ui-art/INDEPENDENT.md)：7件82353B/SHA匹配，原main→95db4b5e→原→候选，120/120 Node24；6全是独立helper，无实际app/index/CITY_FS修改。UI真part五柄3拒、余2无法连接真实账本；画风仅CPU，粗糙度/高光变化RGB完全相同，night拒、假四格通过。正量局部倒角不再扩体积但只4水平边，无UV/颜色，零量仍非原输出。H10真14子0裁/三角NaN、z50米误切；H11真实widthM/depthM和origin不匹配/真实port拒；H12五真实构法全default、poly/z/color丢失，保5材meta与yaw修正有限有效。全部不够资格进入当前实际试玩，81补丁含修订，15/15有部分前置或回件，15正式仍未勾。不新建分支，现有唯一64199076试玩树保持。**优先原UI-01–04/H7–H8实际消费者与消融，Helium原owner必须交真实app/index/shader改动及可运行HTML，禁止再交相同孤立helper。** 验收明确：UI接现有widthM/depthM/height/yaw和原controlled transaction、实际拖移/旋转/缩放，真实DOM手机尺寸点击命中、未激活工具不暴露、超预算收敛折叠；风格实际正/侧/顶面光照、材质粗糙高光真正作用、同机位真实WebGL2四格（不可只检查cameraId）、支持原默认日/暮/夜。固定558旧回归、8正12反、联合6正8反、真实用户反馈；现有其他owner修复上述真实字段和顶点，不另领或新工具。产品main不动。
+
+## 长期返工闭环（12月30日14:08 所有者明确要求）
+每次独立验收发现可修复缺口，即刻将原任务标记 REVISE 并自动挂回现有 Helium 批次，附复现证据、精确基线、真实入口、具体修复及正反例和交付要求；同步本待办，核实仓库更新，不只做报告或等用户催。已有 owner 不重复领取，真缺输入才标 WAIT_INPUT 并注明阻塞。返修须实际接入、消融、Sol 独验，通过后才允许 Astra 合装并按实际玩家结果勾选。UI 与默认手绘三渲二优先；不添新分支，不动产品 main。
+
+14:20 已补充 [UI-03/04 原任务真实屏幕布局与命中规范](batches/helium-ui-contextual-controls-20261230-0048.md)，不额外拆号。

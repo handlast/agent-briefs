@@ -44,3 +44,10 @@
 
 ## 12月30日13:48｜Batch34独验：UI和画风仍未接真实入口
 [回件独验与原件](https://github.com/handlast/vector-world/blob/55445ef025bfe98104f6f490c4ce91698c765169/reviewed-receipts/helium-20261230-1345-b34-ui-art/INDEPENDENT.md)：7件82353B/SHA匹配，原main→95db4b5e→原→候选，120/120 Node24；6全是独立helper，无实际app/index/CITY_FS修改。UI真part五柄3拒、余2无法连接真实账本；画风仅CPU，粗糙度/高光变化RGB完全相同，night拒、假四格通过。正量局部倒角不再扩体积但只4水平边，无UV/颜色，零量仍非原输出。H10真14子0裁/三角NaN、z50米误切；H11真实widthM/depthM和origin不匹配/真实port拒；H12五真实构法全default、poly/z/color丢失，保5材meta与yaw修正有限有效。全部不够资格进入当前实际试玩，81补丁含修订，15/15有部分前置或回件，15正式仍未勾。不新建分支，现有唯一64199076试玩树保持。**优先原UI-01–04/H7–H8实际消费者与消融，Helium原owner必须交真实app/index/shader改动及可运行HTML，禁止再交相同孤立helper。** 验收明确：UI接现有widthM/depthM/height/yaw和原controlled transaction、实际拖移/旋转/缩放，真实DOM手机尺寸点击命中、未激活工具不暴露、超预算收敛折叠；风格实际正/侧/顶面光照、材质粗糙高光真正作用、同机位真实WebGL2四格（不可只检查cameraId）、支持原默认日/暮/夜。固定558旧回归、8正12反、联合6正8反、真实用户反馈；现有其他owner修复上述真实字段和顶点，不另领或新工具。产品main不动。
+
+## 12月30日14:20｜UI-03/04 返工的屏幕布局参考与实际命中门槛
+针对 B34 在 360×740、100 项菜单中 top=-20 仍返回合法，以及未激活删除同时显示/折叠的真反例，原 UI-03/04 owner 继续，不另领。三份一手技术资料：
+- [W3C CSS Anchor Positioning 工作草案，2026-03-27](https://www.w3.org/TR/2026/WD-css-anchor-position-1-20260327/)：候选位置溢出时按备选方位选择；只借策略，实际游戏已有 projection/freeScreenSlot，勿引入新框架或强依赖尚未验证兼容的 CSS 新功能。
+- [Floating UI 官方 flip](https://floating-ui.com/docs/flip) / [shift](https://floating-ui.com/docs/shift)：翻到另一侧与沿布局轴位移是不同步骤；横向位移可能覆盖原锚点。先保选中构件的空间关联，再按空间调整，最后折叠次要操作而非把控件夹到同一坐标；活跃拖动期间固定柄与世界锚的绑定，避免布局变化吞输入。
+- [W3C CSSOM View 工作草案，2025-09-16](https://www.w3.org/TR/2025/WD-cssom-view-1-20250916/)：真实 DOM 几何边界和命中目标应由浏览器取证，不信 helper 的 ok。测试用 getBoundingClientRect、elementFromPoint 与真实 pointer 路径，统一 CSS 像素及有效可视区域；支持缩放/触屏视口变化时真实测量，不把画布像素当 CSS 像素。
+**补充既有验收**：360×740/430×900/1280×800、DPR1/2、短薄顶板和靠边/过近对象；每个当前可用柄完整落在实际可视区内，44px热区之间不重叠，中心及四方向内部测试点命中自身或子元素；工具栏/弹出层计入障碍。异步视口变化与相机连续运动仍能访问原功能；无足够空间时仅保活跃主柄，次项进可访问的有限高度菜单（长列表内部滚动，顶部不得负值），未启用/不可用动作不得同时被两个入口宣称为可操作。关闭菜单、取消、Esc、失焦和另一指针不写源；真实有效拖动只提交一次。报告逐场景 DOM bounds、实际命中对象、录屏、唯一 transaction 版本前后；无真实页面不是 PASS。保原验收与真实玩家树64199076，无新增ID或新分支。
