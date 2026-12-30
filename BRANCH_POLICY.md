@@ -1,5 +1,6 @@
-# Vector World｜分支选择与退役登记（2026-12-30 北京时间22:45）
-**22:45最新实际可玩第12步有限实验候选 `dbf3d3521d802af47274b6c674efe3551aa4482f`（原连绘A默认，控制点B可选；用户已收到、真人反馈WAIT）；前11步27e92仍用于精确对照。已有在途Helium保持原领取与基线。不动产品main，严禁新建分支。**
+# Vector World｜分支选择与退役登记（2026-12-30 北京时间23:27）
+**23:27最新唯一真实玩家候选第13步 b80d57a7c1c5455fb2b68a9362f6bf1199918f97（选墙或地板材质即桌面鼠标拖绘；实际体验待用户确认）；dbf3d352第12步是对照。已有在途Helium保原领取和树。无新分支，产品main不动。**
+**22:45历史第12步有限实验候选 `dbf3d3521d802af47274b6c674efe3551aa4482f`（原连绘A默认，控制点B可选；用户已收到、真人反馈WAIT）；前11步27e92仍用于精确对照。已有在途Helium保持原领取与基线。不动产品main，严禁新建分支。**
 **18:52历史第11步第一人称试玩候选 27e92b3a65f5cc31b84a2fb2b2bb34dd2f8935aa，用户实玩待反馈；原 b80bae644 为十步基线，已领Helium前置保持原精确基线。第11步见末尾CREATIVE-FPS归档，产品main保持。**
 
 本文件是后续开发模型**先读的仓库入口导航**，不是新引擎或生产变更。快照 [branch-inventory-20261229.tsv](branch-inventory-20261229.tsv) 记录28个产品仓分支和精确commit，另任务仓单一main。独立比较基准为产品main c24d267347167d932f0bc8b84139ff7ddfd53852，tree 031f1e56c44b5c59385326641c1f3e8a7841e388；任务仓在本次记录之前是 d07eb7cf9f570f6abe0cc21d5a406eca783c7f29。每次开工必须实查最新头、准确写branch/commit/tree；已有任务明示精确候选基线就按任务重建，绝不凭分支名称或更新时间猜最新版本。
@@ -12,7 +13,7 @@
 | 生产游戏或原引擎基线 | handlast/vector-world main；固定实际HEAD SHA | main2.0/任意exp、pilot、test-combined |
 | 任务、研究、当前待办 | handlast/agent-briefs main：README、TODO、priority-index | 把任务仓当游戏源码 |
 | 工具/补丁档案 | vector-world archive/verified-tools，目录 archives/verified-tools / reviewed-receipts；明确证据状态 | 从整条归档分支开生产开发；把只收件归档当已通过 |
-| 当前自由创作/材质真实累计候选（仅试玩） | **exact tree dbf3d3521d802af47274b6c674efe3551aa4482f**（第12步CREATIVE-CONTROL-POINT-AB，27e92第11步对照，b80bae644为第10步），详见本表下方逐段重建顺序与[当前验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。5dd4c1943...是历史中间树，不再作默认最新候选。 | 从review取证目录或整个archive分支直接开发；误把只含前置的df191e2e等树当作实际玩家版。不能精确复建则WAIT，不私自换main。 |
+| 当前自由创作/材质真实累计候选（仅试玩） | **exact tree b80d57a7c1c5455fb2b68a9362f6bf1199918f97**（第13步CREATIVE-DIRECT-BUILD，dbf3d352第12步对照，27e92第11步），详见本表下方逐段重建顺序与[当前验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。5dd4c1943...是历史中间树，不再作默认最新候选。 | 从review取证目录或整个archive分支直接开发；误把只含前置的df191e2e等树当作实际玩家版。不能精确复建则WAIT，不私自换main。 |
 | 三渲二、体积感及自由建造当前前置 | [H1–H15 总验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)、[B25P-01–30](batches/helium-b25-prerequisite-parallel-30-20261230-0016.md)、[UI-01–09](batches/helium-ui-contextual-controls-20261230-0048.md) | 不重复领取旧任务；未做Helium真实消融、独立验收，不盲交Astra。 |
 | 旧ABC、美术规则及视觉证据 | 对应review/art与art分支，仅按任务明确依赖或查证使用 | 将历史候选当默认或混合任意多个branch |
 | 开发输出 | 独立工作区和任务专用可逆增量；不再新建分支；隔离工作区/可逆增量，验收后转入现有授权归档 | 未批准更新产品main、跨分支盲合并、任意覆盖原提交 |
@@ -91,3 +92,11 @@
 
 ## 22:48｜所有者反馈分支过多造成遗忘
 重新枚举实际20条，当前与17:40数量一致：main 1、archive 2、art 3、review 4、exp 3、pilot 3、codex WIP 1、main2.0 1、patches 1、test-combined 1。精确分支与main比较：仅main2.0 ahead=0 behind=140；余18均有独有提交，archive/verified-tools ahead=113，patches/revise-44-offline-rework 被开放PR #3使用。**不删除任何未合并唯一成果，不新增branch。** 日常模型只认本导航明确的main、现有archive以及任务仓main；其他历史/取证分支默认冻结，按原任务精确引用读取，不用于新的默认开发。若进一步减少可见分支，先逐一验证可恢复的原始提交/依赖和持久归档引用，再给用户具体清单审批，不盲删。用户主要监督[TODO顶部五方向](TODO.md)而非仓库分支。
+
+
+## 23:27｜两批具体原件授权公开、最新第13步可重建
+33份文件经所有者明确批准，现有 archive/verified-tools 前进至 a5c09de95e47f220b631fa1917e75035e4a032a2，tree c285f25437af43ab1a6cc71e8d8136eb85d1f81e；33/33文件远端逐字节核对，产品main c24d267 不变、无新branch。
+- [CREATIVE-DIRECT-BUILD 20份归档](https://github.com/handlast/vector-world/tree/a5c09de95e47f220b631fa1917e75035e4a032a2/reviewed-receipts/CREATIVE-DIRECT-BUILD-20261230-2310)：第13步唯一真实玩家入口 **b80d57a7c1c5455fb2b68a9362f6bf1199918f97**，由第12步 dbf3d3521d802af47274b6c674efe3551aa4482f 应用已验[forward.patch](https://github.com/handlast/vector-world/blob/a5c09de95e47f220b631fa1917e75035e4a032a2/reviewed-receipts/CREATIVE-DIRECT-BUILD-20261230-2310/forward.patch)（41401B SHA256 afc6f93dc9b755f6e754fad883f3f0c5d066ecad085efdda53e3c263570010bd），逆回同树再正精确；根重建HTML 1817097B SHA9b55b8307de744c5eb178fe6faf05fc7518b63e93310de8dace3607dbdcf9eee，613/613 Node+157/157最终软件WebGL2，已交主人。默认墙板/地板选材即拖，实际滚轮厚度、微调端点/墙高、松手一笔、一次撤销、旧FPS双键；仍限桌面直/单折墙与轴向矩形楼板，闭环曲线、真实触屏/GPU、角色、美术与人手验收未过。15核心保持未勾。正式main不动。新玩家入口验证仅按第13步重建，所有在途原Helium前置按原领取精确基线并验证兼容，不把归档整条或R2数据树当玩家源码。
+- [Helium H13-CP-R2 13份原件及独验](https://github.com/handlast/vector-world/tree/a5c09de95e47f220b631fa1917e75035e4a032a2/reviewed-receipts/helium-20261230-2300-h13-cp-r2)：LIMITED_PREP/REVISE，半圆疏密实际段数一致；真实schema、闭环身份和预算仍有反例。沿23:05原I01/I02/FPSP06继续，不盲合、不作为玩家树，不重复认领。两批公开仅本次具体33文件，后续回件按独立授权范围处理。
+
+13. [CREATIVE-DIRECT-BUILD forward.patch](https://github.com/handlast/vector-world/blob/a5c09de95e47f220b631fa1917e75035e4a032a2/reviewed-receipts/CREATIVE-DIRECT-BUILD-20261230-2310/forward.patch) 从精确第12步 dbf3d352 实际应用 → **b80d57a7c1c5455fb2b68a9362f6bf1199918f97**。正逆再正、重打包精确；该有限试玩是当前唯一累计实际玩家测试入口，不是产品发布。
