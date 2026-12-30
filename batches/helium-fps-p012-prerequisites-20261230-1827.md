@@ -17,3 +17,6 @@
 
 **R4实际独验**：[归档证据](https://github.com/handlast/vector-world/blob/04c9558709553c188e7d5dccbd84e243cd38f5f6/reviewed-receipts/helium-20261230-1824-stroke-r4/INDEPENDENT.md)，全部6件43886B、5SHA、独立88/88、受影响子集31cd912f→f007b788→原→再正，完整申报树尚WAIT。真2m双圈现在0写（此前51件），.2/.3m平行折回真实3件且端点准确，硬坐标、NaN、过宽闭合配置正确拒。0.05–0.12m平行转折合法薄木墙原实际可写3件而R4误写1件；410–720°拒绝标志被预算忽略仍OK，rawTrace配置max4→7、字符串'false'仍当true（见真实探针）。**保已有效修复，原H13继续精准返工**，不能凭88/88称完整体验。
 严格门槛：每个独立实际代码补丁至少8个真实正例、12个代表性反例，联合6正8反，保原558回归及R4 88（独立真实前置的回归边界）。非源码研究/测试前置提交对应实际反例和可复跑证据，不凑测试数或虚构已完成；成品必须真实接入口/实际软件WebGL2/正逆A→B→A→B和精确BASE、TREE、SHA，阶段未验标WAIT。只收增量独立patch+原任务报告；不新建分支、不动产品main、不发布第二套工具、不重复占有 app/index/现有 Sol 工作。
+
+### 18:30｜两份同基线R4并行候选，已择优防重复
+[第二份三patch原件与独验](https://github.com/handlast/vector-world/blob/b218ccda129734b1f6ca57945824412a45b20c8b/reviewed-receipts/helium-20261230-1828-stroke-r4-alternative/INDEPENDENT.md)：4件27,794B、3SHA、94/94，受影响子集31cd912f→e2449ea3→原→再正，真实探针重复一致；与18:23五patch**并行同R3基线**，不能先后apply。实测第二份.2m直角折回仍1件、端点偏2.001m；.2m斜回偏2.994m；NaN/10001m/强封.9m仍放过。第一份五patch同组真3件端点0、硬域正确拒，双圈0写。后续**仅第一份五patch R4作有价值修复底稿**（仍LIMITED_PREP/REVISE，不是玩家主线），第二份只归档，垂直连接腿可作为独立消融思路。不重复开发两个R4、不另领原FPSP-06/H13/613/680，不抢Sol第一人称。累计121个补丁含返修，15完整门仍未勾。产品main不动。

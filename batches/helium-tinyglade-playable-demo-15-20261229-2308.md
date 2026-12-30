@@ -366,3 +366,6 @@ Helium 先分解独立真前置，各切片可并行纯算法与可复现探针�
 ## 12月30日18:27｜第一人称前置 P0/P1/P2 已挂（6/4/2）与 R4 独验
 [12项并行前置/消融（复用原VW/FPS/H13编号）](batches/helium-fps-p012-prerequisites-20261230-1827.md)，原B6仅真实测试及边界，Sol Standard狭义第一人称正在实际接入，不重复主入口/分支；A/B其他任务继续。用户要求仍整理P012，后续研究依实际待办。
 R4 [独立证据](https://github.com/handlast/vector-world/blob/04c9558709553c188e7d5dccbd84e243cd38f5f6/reviewed-receipts/helium-20261230-1824-stroke-r4/INDEPENDENT.md)：6件43886B、5 SHA、88/88 Node24，真实受影响子集31cd912f→f007b788→原→再正（完整申报树仍WAIT）。双圈真实0写（R3错误51件）、.2/.3平行真3墙且端点零偏，NaN/越硬域/恶意放宽闭合正确拒；保有效前置。P0原H13返工：0.04m木墙0.05–0.12m合法平行折返结果误写1件（原实可写3），410–720度rejected预算却OK，重复rawTrace max4→7、字符串false仍真，精准复测见档案。累计118个补丁含返修，15核心完整门仍未勾；未接实际玩家输入，不合主线，产品main不动。
+
+### 18:30｜两份同基线R4并行候选，已择优防重复
+[第二份三patch原件与独验](https://github.com/handlast/vector-world/blob/b218ccda129734b1f6ca57945824412a45b20c8b/reviewed-receipts/helium-20261230-1828-stroke-r4-alternative/INDEPENDENT.md)：4件27,794B、3SHA、94/94，受影响子集31cd912f→e2449ea3→原→再正，真实探针重复一致；与18:23五patch**并行同R3基线**，不能先后apply。实测第二份.2m直角折回仍1件、端点偏2.001m；.2m斜回偏2.994m；NaN/10001m/强封.9m仍放过。第一份五patch同组真3件端点0、硬域正确拒，双圈0写。后续**仅第一份五patch R4作有价值修复底稿**（仍LIMITED_PREP/REVISE，不是玩家主线），第二份只归档，垂直连接腿可作为独立消融思路。不重复开发两个R4、不另领原FPSP-06/H13/613/680，不抢Sol第一人称。累计121个补丁含返修，15完整门仍未勾。产品main不动。
