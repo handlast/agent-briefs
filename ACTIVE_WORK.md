@@ -90,3 +90,5 @@
 ## 22:04｜Tiny Glade开发资料集中附件
 [原作者参考文档包](./references/tiny-glade-developer-reference-pack-20261230.md)，按原任务逐项链接，保留原论文及真实验收边界。
 22:20 原I-04/11/13/16追加[真实源局部派生与版本依赖参考](./batches/tiny-glade-control-point-architecture-20261230-2156.md)，缓存只作显示、失败原子回退。
+
+22:25 单一Sol Standard实际入口原型已启动；[原I01/02控制点架构门禁](./batches/tiny-glade-control-point-architecture-20261230-2156.md)，Helium保持独立数据合同，不重领。
