@@ -1,5 +1,6 @@
-# Vector World｜分支选择与退役登记（2026-12-30 北京时间23:27）
-**23:27最新唯一真实玩家候选第13步 b80d57a7c1c5455fb2b68a9362f6bf1199918f97（选墙或地板材质即桌面鼠标拖绘；实际体验待用户确认）；dbf3d352第12步是对照。已有在途Helium保原领取和树。无新分支，产品main不动。**
+# Vector World｜分支选择与退役登记（2026-12-31 北京时间00:02）
+**00:02最新真实玩家候选第14步 ee9bf7321eac1730f894f1dbf511ef675c70a6ff（手机/桌面线条控件，已有直接建造保留；真实用户反馈WAIT）。第13步b80d57a7为精确对照。当前在途Helium按原任务基线，不动产品main、不新建分支。**
+**23:27历史第13步真实玩家候选 b80d57a7c1c5455fb2b68a9362f6bf1199918f97（选墙或地板材质即桌面鼠标拖绘；实际体验待用户确认）；dbf3d352第12步是对照。已有在途Helium保原领取和树。无新分支，产品main不动。**
 **22:45历史第12步有限实验候选 `dbf3d3521d802af47274b6c674efe3551aa4482f`（原连绘A默认，控制点B可选；用户已收到、真人反馈WAIT）；前11步27e92仍用于精确对照。已有在途Helium保持原领取与基线。不动产品main，严禁新建分支。**
 **18:52历史第11步第一人称试玩候选 27e92b3a65f5cc31b84a2fb2b2bb34dd2f8935aa，用户实玩待反馈；原 b80bae644 为十步基线，已领Helium前置保持原精确基线。第11步见末尾CREATIVE-FPS归档，产品main保持。**
 
@@ -13,7 +14,7 @@
 | 生产游戏或原引擎基线 | handlast/vector-world main；固定实际HEAD SHA | main2.0/任意exp、pilot、test-combined |
 | 任务、研究、当前待办 | handlast/agent-briefs main：README、TODO、priority-index | 把任务仓当游戏源码 |
 | 工具/补丁档案 | vector-world archive/verified-tools，目录 archives/verified-tools / reviewed-receipts；明确证据状态 | 从整条归档分支开生产开发；把只收件归档当已通过 |
-| 当前自由创作/材质真实累计候选（仅试玩） | **exact tree b80d57a7c1c5455fb2b68a9362f6bf1199918f97**（第13步CREATIVE-DIRECT-BUILD，dbf3d352第12步对照，27e92第11步），详见本表下方逐段重建顺序与[当前验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。5dd4c1943...是历史中间树，不再作默认最新候选。 | 从review取证目录或整个archive分支直接开发；误把只含前置的df191e2e等树当作实际玩家版。不能精确复建则WAIT，不私自换main。 |
+| 当前自由创作/材质真实累计候选（仅试玩） | **exact tree ee9bf7321eac1730f894f1dbf511ef675c70a6ff**（第14步CREATIVE-LINE-UI，b80d57a7第13步对照，dbf3d352第12步），详见本表下方逐段重建顺序与[当前验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)。5dd4c1943...是历史中间树，不再作默认最新候选。 | 从review取证目录或整个archive分支直接开发；误把只含前置的df191e2e等树当作实际玩家版。不能精确复建则WAIT，不私自换main。 |
 | 三渲二、体积感及自由建造当前前置 | [H1–H15 总验收](batches/helium-tinyglade-playable-demo-15-20261229-2308.md)、[B25P-01–30](batches/helium-b25-prerequisite-parallel-30-20261230-0016.md)、[UI-01–09](batches/helium-ui-contextual-controls-20261230-0048.md) | 不重复领取旧任务；未做Helium真实消融、独立验收，不盲交Astra。 |
 | 旧ABC、美术规则及视觉证据 | 对应review/art与art分支，仅按任务明确依赖或查证使用 | 将历史候选当默认或混合任意多个branch |
 | 开发输出 | 独立工作区和任务专用可逆增量；不再新建分支；隔离工作区/可逆增量，验收后转入现有授权归档 | 未批准更新产品main、跨分支盲合并、任意覆盖原提交 |
@@ -100,3 +101,11 @@
 - [Helium H13-CP-R2 13份原件及独验](https://github.com/handlast/vector-world/tree/a5c09de95e47f220b631fa1917e75035e4a032a2/reviewed-receipts/helium-20261230-2300-h13-cp-r2)：LIMITED_PREP/REVISE，半圆疏密实际段数一致；真实schema、闭环身份和预算仍有反例。沿23:05原I01/I02/FPSP06继续，不盲合、不作为玩家树，不重复认领。两批公开仅本次具体33文件，后续回件按独立授权范围处理。
 
 13. [CREATIVE-DIRECT-BUILD forward.patch](https://github.com/handlast/vector-world/blob/a5c09de95e47f220b631fa1917e75035e4a032a2/reviewed-receipts/CREATIVE-DIRECT-BUILD-20261230-2310/forward.patch) 从精确第12步 dbf3d352 实际应用 → **b80d57a7c1c5455fb2b68a9362f6bf1199918f97**。正逆再正、重打包精确；该有限试玩是当前唯一累计实际玩家测试入口，不是产品发布。
+
+
+## 12月31日00:02｜两批34份公开归档，第14步唯一真实玩家试版
+所有者明确批准本次Sol UI+Helium R3具体34份文件。现有archive/verified-tools 前进至 56fb990766bda6a778aeee16ea7061308ba432b6 tree1b2681daca33887b96df7988b0833abc562212c5；34/34远端逐字节一致，产品main c24d267未动，无新分支，用户原始参考截图不公开。
+- [CREATIVE-LINE-UI 22份项目源码及独验](https://github.com/handlast/vector-world/tree/56fb990766bda6a778aeee16ea7061308ba432b6/reviewed-receipts/CREATIVE-LINE-UI-20261230-2350)。第14步唯一实际玩家入口 **ee9bf7321eac1730f894f1dbf511ef675c70a6ff** 从第13步 b80d57a7c1c5455fb2b68a9362f6bf1199918f97 应用[forward.patch](https://github.com/handlast/vector-world/blob/56fb990766bda6a778aeee16ea7061308ba432b6/reviewed-receipts/CREATIVE-LINE-UI-20261230-2350/forward.patch)（45576B SHA256 3000d3ae039fdffd994fcef3a745b5feee613a006afff81bd603241bb0a2db45），正逆再正精确；根独立重建HTML1831906B SHA256 ba948a6fb1269255dd92d51d88beffe5aee39803fd9ca6d722a4d27c3b397f21，613/613 Node、224/224最终软件WebGL2检查（新增67、旧157）、0GL/页面/外联。真实393×852同机位选中柜台，浮控矩形面积由24862.5降至2904 CSS px²（非像素覆盖率），底栏158→94 CSS px，44px有效触区不缩水；拖高宽厚、移动、旋转倾斜、拆除及单撤、草稿、旧直接鼠标路径实际通过。已给主人改前改后图和实际HTML，真实用户手机/审美待复验；仅有限线条控制，辅助网格邻接自动对齐、小鼠爪、材质/美术、圆弧闭环和完整玩法仍WAIT，15核心不勾。新实际玩家入口只能按实际第14步重新建。已在途Helium前置按原指定精确树、回件注明兼容；旧第13步仅对照。
+- [H13-CP-R3 12份原件及真实独验](https://github.com/handlast/vector-world/tree/56fb990766bda6a778aeee16ea7061308ba432b6/reviewed-receipts/helium-20261230-2348-h13-cp-r3)。有限5材7构法枚举与闭环删除ID修正可留；真实构件直传仍0/35、origin/seed/yaw真实接口错误、明确确认凭据可重用和真实预览预算不一致。原I01/02返修保持，要求真构件/真实消费者测试，不继续用stub冒称ready；绝不把R3树当实际玩家候选。两批仅本次授权，后续新邮件及源码包单独明确授权。
+
+14. [CREATIVE-LINE-UI forward.patch](https://github.com/handlast/vector-world/blob/56fb990766bda6a778aeee16ea7061308ba432b6/reviewed-receipts/CREATIVE-LINE-UI-20261230-2350/forward.patch) 从第13步 b80d57a7 实际应用 → **ee9bf7321eac1730f894f1dbf511ef675c70a6ff**。正逆再正和HTML字节精确，当前唯一真实玩家试版、非生产发布。
