@@ -312,3 +312,11 @@ Helium 先分解独立真前置，各切片可并行纯算法与可复现探针�
 - **H10 P1 LIMITED_PREP**：真14木条裁后16件16唯一ID、192真实三角，5切片seed全部保持原值，部分深度/倾斜切拒、远深度0改保留。只交原H10实际消费者接线：同一次真实开洞与撤销、真实子ID选择/局部dirty、实际局部UV保持、重复开洞、五族及玻璃组；多次开洞与原用户轨迹联动，不重复已过唯一ID或种子算法。无真实app、浏览器验收，未勾整关。
 - **H11 P1 REVISE**：此前重复墙ID和双不连通闭环均正确拒绝零写；真4×4正环通过。但真实四墙蝴蝶结路径[(0,0),(4,4),(0,4),(4,0)]自交仍写rev4→5；真实6墙L形仍输出4.5×4.5全球矩形覆盖缺角；旋转菱形输出6.4414×6.4414轴对齐屋顶而非旋转轮廓。必须从连通图获得有序简单闭合轮廓，非相邻线段相交、零面积、重复/近重合拒绝；不支持的轮廓如实零写拒绝；合法旋转矩形实际屋顶跟随，L形复用既有真实生成器或标WAIT，逐面接触，不以高度/AABB重叠冒充，保一次撤销。参考CGAL官方[简单多边形判定](https://doc.cgal.org/latest/Polygon/group__PkgPolygon2Functions.html)、[直骨架与轮廓偏移](https://doc.cgal.org/6.1.4/Straight_skeleton_2/index.html)（只学习算法约束，不新增依赖）。8正12反及真实两组对照，保原回归，Helium先消融再Sol。
 - A画风/B花枝鼠原15切片仍优先；本件仅几何前置，无真实绘图/角色交付，不抢已领路线，不新建分支，不扩任务号。
+
+### 16:32 VW-613/680/H13 轨迹自动拟合首批独验（P0 原owner）
+[证据](https://github.com/handlast/vector-world/blob/c006b436ee3ea2507d9ef2230afbf4dd126aebe5/reviewed-receipts/helium-20261230-1632-stroke-fit/INDEPENDENT.md)：4原件43,242B，3SHA准确，bbaaeed8→5a3ccee1→原→再正，Node24 24/24。真实planGesture/ManualPartTransactionPort/材质消费者与b80bae644实际源码相同；5种9/24/25/81/161采样4m圈均生成64段实体墙/768三角/一笔rev1及撤销0剩余，LIMITED_PREP保住拟合核心，非玩家入口完成。
+**原H13/613/680/VW-UI-04 P0继续返工，具体证据：**
+1. 原始轨迹[0,0]→[5,0]→[3,0]被错误当直线，实际生成4.936m到点而松手在3m（偏1.936m），两圈重叠被压一圈甚至提交51件；先校验全部原始轨迹拓扑和方向变化，拒绝无意回走、交叉、重绘，若明确是拖回缩长度则按实际起止点，不可偷换。拟合前后保持意图及真实提交一致。
+2. 4m半径352°开弧被吸合为整圈，关闭约0.558m缺口；建议可以自动出现，但实际虚影明确显示开/闭切换，允许保持平滑开弧不强迫折线，松手只提交确认所见；迟滞随样本数变化稳定，24→25采样半径/端点突变2.26/2.21cm纳入连续性门禁，小0.2m圆落成折线，尺度化转角阈值或公开可用最小半径，禁止假声称全尺寸。
+3. 同4m圆砖墙实际BOARD_BUDGET_EXCEEDED, rev0（真实木墙可建）。先使用真实材质子件成本评估与曲线误差自适应细分，合法预算内曲线实际成形；无法实现明确红虚影、零写，不能靠绕限或把砖变为色块。无效NaN配置被接受，maxAbsCoordM=20000错误容许10001m；配置有限域和硬上限不可覆盖，输出点/最短段/量化再检查。
+4. 真玩家入口接入，逐帧显示轨迹→拟合虚影→随笔生长→自动可忽略真实接触建议→同一来源单提交，WASD并行、FPS Tab建造/右键观察暂停采样、取消/松手/失焦真实事件；嘴上不称完成。正反例8/12、联合6/8、旧回归558保留，前置先由Helium实际消融；Sol独立软件WebGL2+真用户验证后Astra择优封装。参考[Taubin 1991 原始论文](https://research.ibm.com/publications/estimation-of-planar-curves-surfaces-and-nonplanar-space-curves-defined-by-implicit-equations-with-applications-to-edge-and-range-image-segmentation)（几何拟合不等于意图）、既有[PaleoSketch 原文](https://www.cs.ucf.edu/courses/cap6105/fall2015/readings/paulson.pdf)（单圈总转向约2π、多个解释可选择）。无新增编号或新分支；A三渲二画面/B花枝鼠并行，不抢其owner。累计106补丁含返工，15核心关未勾。

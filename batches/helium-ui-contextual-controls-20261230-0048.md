@@ -129,3 +129,11 @@
 | B7 P2 | **真实交付与验收**：实际可运行同一场景HTML/独立角色检视入口，正侧背/低角度图+短操作录像；可逆patch、资产源、真实三角/资源、源坐标和兼容证据，0GL/page外联，原558回归与至少8正12反、联合6正8反。有意不完整先诚实标WAIT。 |
 
 两条独立可并行，H7/H8画风不再只改夜间高光；主人明确“直接点进行”，不为了研究拖延交出实际样片。角色不硬塞进当前正式主线、不让开发模型误以为已完整第一人称。真实建造体验P0仍沿原任务，不用角色替代。用户可以先在真实场景里挑偏好的画风和角色轮廓，再由原owner迭代；最终独立Sol验收，满足后Astra才做同一玩家版本合装。
+
+### 16:32 VW-613/680/H13 轨迹自动拟合首批独验（P0 原owner）
+[证据](https://github.com/handlast/vector-world/blob/c006b436ee3ea2507d9ef2230afbf4dd126aebe5/reviewed-receipts/helium-20261230-1632-stroke-fit/INDEPENDENT.md)：4原件43,242B，3SHA准确，bbaaeed8→5a3ccee1→原→再正，Node24 24/24。真实planGesture/ManualPartTransactionPort/材质消费者与b80bae644实际源码相同；5种9/24/25/81/161采样4m圈均生成64段实体墙/768三角/一笔rev1及撤销0剩余，LIMITED_PREP保住拟合核心，非玩家入口完成。
+**原H13/613/680/VW-UI-04 P0继续返工，具体证据：**
+1. 原始轨迹[0,0]→[5,0]→[3,0]被错误当直线，实际生成4.936m到点而松手在3m（偏1.936m），两圈重叠被压一圈甚至提交51件；先校验全部原始轨迹拓扑和方向变化，拒绝无意回走、交叉、重绘，若明确是拖回缩长度则按实际起止点，不可偷换。拟合前后保持意图及真实提交一致。
+2. 4m半径352°开弧被吸合为整圈，关闭约0.558m缺口；建议可以自动出现，但实际虚影明确显示开/闭切换，允许保持平滑开弧不强迫折线，松手只提交确认所见；迟滞随样本数变化稳定，24→25采样半径/端点突变2.26/2.21cm纳入连续性门禁，小0.2m圆落成折线，尺度化转角阈值或公开可用最小半径，禁止假声称全尺寸。
+3. 同4m圆砖墙实际BOARD_BUDGET_EXCEEDED, rev0（真实木墙可建）。先使用真实材质子件成本评估与曲线误差自适应细分，合法预算内曲线实际成形；无法实现明确红虚影、零写，不能靠绕限或把砖变为色块。无效NaN配置被接受，maxAbsCoordM=20000错误容许10001m；配置有限域和硬上限不可覆盖，输出点/最短段/量化再检查。
+4. 真玩家入口接入，逐帧显示轨迹→拟合虚影→随笔生长→自动可忽略真实接触建议→同一来源单提交，WASD并行、FPS Tab建造/右键观察暂停采样、取消/松手/失焦真实事件；嘴上不称完成。正反例8/12、联合6/8、旧回归558保留，前置先由Helium实际消融；Sol独立软件WebGL2+真用户验证后Astra择优封装。参考[Taubin 1991 原始论文](https://research.ibm.com/publications/estimation-of-planar-curves-surfaces-and-nonplanar-space-curves-defined-by-implicit-equations-with-applications-to-edge-and-range-image-segmentation)（几何拟合不等于意图）、既有[PaleoSketch 原文](https://www.cs.ucf.edu/courses/cap6105/fall2015/readings/paulson.pdf)（单圈总转向约2π、多个解释可选择）。无新增编号或新分支；A三渲二画面/B花枝鼠并行，不抢其owner。累计106补丁含返工，15核心关未勾。
