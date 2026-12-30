@@ -1,3 +1,5 @@
+> **22:04 Tiny Glade公开开发参考资料已集中归档**：[13条原作者/官方入口 + 1条社区资料](references/tiny-glade-developer-reference-pack-20261230.md)，原文/作者PPT链接和中文证据梳理、逐任务对应。无新任务号。
+
 > **21:56 轨迹架构纠偏**：[Tiny Glade公开开发资料与真实A/B原型任务](batches/tiny-glade-control-point-architecture-20261230-2156.md)。从继续叠阈值改为可编辑中心线、用途材质派生和实际关系验证，守同一事务；原I01/02不扩编号。
 
 > **21:52 H13-R7独验**：原薄墙折返恢复3件，390°以上拒；真实细交叉仍被拟合删掉错误提交，110/111（旧诊断1失）。[独验](https://github.com/handlast/vector-world/blob/53909cc9ac630f82d644254a62215935236ad707/reviewed-receipts/helium-20261230-2152-stroke-r7/INDEPENDENT.md)，I-01/I-02原任务返工，不重领。

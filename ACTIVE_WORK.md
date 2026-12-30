@@ -86,3 +86,6 @@
 
 ## 21:56｜Tiny Glade开发资料触发架构纠偏
 [公开证据与A/B原型合同](./batches/tiny-glade-control-point-architecture-20261230-2156.md)：不再沿I01/I02机械叠阈值；原owner以当前真实入口（已有前后checkTopology）为基准，R7只保已验前置。验证可编辑控制点/曲线源→用途材质派生→真实关系→统一事务的最小真实原型；可见选择、有意闭合/撤回、原始拓扑和实际预算统一。其他I03–18不变，禁止重复领取/新分支，不动main。
+
+## 22:04｜Tiny Glade开发资料集中附件
+[原作者参考文档包](./references/tiny-glade-developer-reference-pack-20261230.md)，按原任务逐项链接，保留原论文及真实验收边界。
