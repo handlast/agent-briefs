@@ -381,3 +381,10 @@
 2. 4m半径352°开弧被吸合为整圈，关闭约0.558m缺口；建议可以自动出现，但实际虚影明确显示开/闭切换，允许保持平滑开弧不强迫折线，松手只提交确认所见；迟滞随样本数变化稳定，24→25采样半径/端点突变2.26/2.21cm纳入连续性门禁，小0.2m圆落成折线，尺度化转角阈值或公开可用最小半径，禁止假声称全尺寸。
 3. 同4m圆砖墙实际BOARD_BUDGET_EXCEEDED, rev0（真实木墙可建）。先使用真实材质子件成本评估与曲线误差自适应细分，合法预算内曲线实际成形；无法实现明确红虚影、零写，不能靠绕限或把砖变为色块。无效NaN配置被接受，maxAbsCoordM=20000错误容许10001m；配置有限域和硬上限不可覆盖，输出点/最短段/量化再检查。
 4. 真玩家入口接入，逐帧显示轨迹→拟合虚影→随笔生长→自动可忽略真实接触建议→同一来源单提交，WASD并行、FPS Tab建造/右键观察暂停采样、取消/松手/失焦真实事件；嘴上不称完成。正反例8/12、联合6/8、旧回归558保留，前置先由Helium实际消融；Sol独立软件WebGL2+真用户验证后Astra择优封装。参考[Taubin 1991 原始论文](https://research.ibm.com/publications/estimation-of-planar-curves-surfaces-and-nonplanar-space-curves-defined-by-implicit-equations-with-applications-to-edge-and-range-image-segmentation)（几何拟合不等于意图）、既有[PaleoSketch 原文](https://www.cs.ucf.edu/courses/cap6105/fall2015/readings/paulson.pdf)（单圈总转向约2π、多个解释可选择）。无新增编号或新分支；A三渲二画面/B花枝鼠并行，不抢其owner。累计106补丁含返工，15核心关未勾。
+
+### 16:50 补充真实开发者参考（仅供 A/B 原工作包直接出图，不另领任务）
+已核对公开一手原文，当前现有README/TODO/priority及原批次未见以下条目。只借方法，原创美术、模型、图标、代码不得复刻素材。
+- **Adam Robinson-Yu, 2021-08-05, A Short Hike 开发者自述**（[原文](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/)）：低像素的目标首先是实际游玩时清晰，配合统一的平面式光照和柔轮廓，不是简单缩低分辨率。A1/A3/A6/B1/B3原owner追加验收：同场景原始分辨率与低像素角色渲染各一张/短运动序列；花枝鼠耳、鼻、长尾和爪在实际近/中景辨识，不使用全屏像素化来掩盖建筑材质或遮挡UI；原始操作热区及字体仍清晰。适用其阅读性方法，不照搬画风或复刻动物。
+- **Unity 对Shedworks开发团队的2022-07-12 Sable案例**（[原文](https://unity.com/resources/shedworks-sable-modular-design-approach)）：团队用可复用模块、手绘纹理与色彩塑造统一的情绪，用噪声辅助生成环境；不是靠逐栋手工样板。A1/A2/A3/A5原owner追加：同三组真实种子、晴日同机位与角色近景，用统一色调键/材料局部稳定变化/真实光影比对；昼间画面必须可见差别，保持五材相互辨识、低饱和背景与受控焦点，不能全景贴统一色滤镜。只借模块统一、可读性与色彩组织，不搬Sable线稿或资产。
+- **Three.js 官方 Layers API**（[原文](https://threejs.org/docs/pages/Layers.html)）：按摄像机与对象共有图层控制可见性。B4/B6原owner可在现有Three.js场景用专用角色可见层隔离第一人称小爪与身体，同时保真实世界摄像机/拾取；如需独立前景渲染只作为渲染层，不是第二套场景状态。用黑白测试几何/前景角色正反例验证不遮挡建造准星、不误入世界选取/可建宿主、切到第三/鸟瞰能检视全身，切回不改任何建筑ID或历史；真实WebGL2正反例、资源成本，必要时诚实WAIT。不得建一个假FPS壳。
+不新建编号、不多建工具、无实图不验画风。A/B依既有15切片推进；本轮研究支持原owner实际渲染，不重复派、未宣称成果已做。
