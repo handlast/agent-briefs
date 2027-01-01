@@ -1,3 +1,5 @@
+> **1月1日｜8项林间木桥前置（2P0/5P1/1P2，待回件）**：[BRIDGE-01–08](batches/helium-forward-woodland-bridge-20270101-1120.md)。真正跨水施工与通行，复用WORLD/SHORE/DECK；不勾旧VW任务，不冒充已接入。
+
 > **1月1日｜16项并行前置（4P0/10P1/2P2，已挂待回件）**：[正式入口、可步行林地、房屋组合、材质重生](batches/helium-p012-entry-woodland-house-material-20270101-1112.md)；每项独立正反例，沿原号，按实际消费者验证，不等连绘返修完成。不勾旧待办。
 
 > **1月1日｜已挂前置：连绘真实输入三项返修（2P0/1P1）**：[任务说明](batches/helium-fps-chord-resume-20270101-1056.md)。原FPSP/H9/H13与VW编号，不重领；独立前置、真实宿主待验，回件后独验。
