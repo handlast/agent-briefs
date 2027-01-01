@@ -1,3 +1,13 @@
+> **1月1日17:30｜所有者批准56项技术任务（14 P0 / 35 P1 / 7 P2），已挂待实际回件、独验。** 七个独立前瞻方向，编枝/茅草/烟囱优先改善小屋质感和体积；既有8项P0真实消费者R3优先实际主线接入。复用既有编号与依赖、真实入口、严格逐项正反例；不勾旧待办，不新增正式VW号、不新增远端分支、不改产品main。回放不在本批。
+>
+> - [天然编枝篱笆（WEAVE-01–08）](batches/helium-forward-wattle-weave-20270101-1720.md)（2P0/5P1/1P2）
+> - [天然茅草屋顶（THATCH-01–08）](batches/helium-forward-thatch-20270101-1550.md)（2P0/5P1/1P2）
+> - [小屋烟囱与温馨炊烟（CHIMNEY-01–08）](batches/helium-forward-chimney-20270101-1420.md)（2P0/5P1/1P2）
+> - [布帘、挂布与地毯（TEXTILE-01–08）](batches/helium-forward-textile-20270101-1450.md)（2P0/5P1/1P2）
+> - [林地地图与归家书签（TRAILMAP-01–08）](batches/helium-forward-trailmap-20270101-1520.md)（2P0/5P1/1P2）
+> - [林间邻居来访（VISIT-01–08）](batches/helium-forward-woodland-visitors-20270101-1650.md)（2P0/5P1/1P2）
+> - [可选自动画质（FLOWQ-01–08）](batches/helium-forward-adaptive-quality-20270101-1620.md)（2P0/5P1/1P2）
+
 > **1月1日15:07｜所有者批准8项原号P0 R3返修，优先实际消费者。** [8项原号R3派工](batches/helium-b148-r3-20270101-1400.md)：FPSP-02/03/12、VW181/613、ENTRY-A1、WORLD-B1、HOUSE-C1、MAT-D1、BRIDGE-01/02。59项原号回件已完整收到（另有1联合检测），独立模块测试不代表游戏入口接入。先按 [REBUILD_PLAYER.md](REBUILD_PLAYER.md) 重建真实第14步，接实际玩家入口、渲染、碰撞及同账本；原号不另计，仍待实际返修和独验。产品main不动、不新增远端分支。
 
 > **1月1日13:35｜所有者批准公开全部59项（16 P0 / 36 P1 / 7 P2）；已挂，待实际执行、回件、独验。** 核心27原号返修优先，32前瞻可独立并行；原任务已回件不代表已接入。He做实际消费/反例/消融，不新增正式VW号，不重复领取，不改变产品main或创建远端分支。真实入口/源尚不可用明确WAIT，原来独立helper的有效部分复用，不再重复制造孤立工具。
